@@ -189,7 +189,9 @@ def header_keys(header: str, spans: list[tuple[int, int]]) -> list[str]:
     for a, b in spans:
         lo, hi = max(0, a - 1), b + 1
         word = header[lo:hi].strip().lower()
-        word = re.sub(r"\s+", " ", word)
+        word = re.sub(r"\s+", " ", word).strip(" .,:")
+        word = {"bibno": "bib", "bib no": "bib", "bibno.": "bib", "div pl": "divpl", "age group": "div", "agegroup": "div",
+                "net time": "net", "gun time": "gun", "chip time": "net", "clock time": "gun", "o/a": "place", "oa": "place"}.get(word, word)
         keys.append(COLS.get(word, COLS.get(word.replace(" ", ""), word or "?")))
     return keys
 
@@ -233,6 +235,117 @@ def row_from_fields(keys: list[str], fields: list[str], base: dict) -> Row | Non
                bib=d["bib"], team=d["team"], raw_line=base["raw_line"], method=base["method"])
 
 
+def display_name(name: str) -> str:
+    """'Robinson, Craig' reads 'Craig Robinson'; anything else stays as written, single spaced."""
+    name = re.sub(r"\s+", " ", name.strip().strip("*"))
+    m = re.fullmatch(r"([A-Za-z'\-. ]+),\s*([A-Za-z'\-. ]+)", name)
+    if m and len(m.group(1).split()) <= 2:
+        return f"{m.group(2).strip()} {m.group(1).strip()}"
+    return name
+
+
+def _is_time(t: str) -> bool:
+    return bool(TIME_RE.match(t.rstrip("*")))
+
+
+def _fits(key: str, tok: str) -> bool:
+    """Does one token fit a fixed-shape column?"""
+    if key == "place":
+        return bool(re.fullmatch(r"\d{1,5}\.?", tok))
+    if key in ("divtot", "sextot"):
+        return bool(re.fullmatch(r"\d{1,5}/\d{1,5}", tok))
+    if key == "div":
+        return bool(re.fullmatch(r"[MFmf]?\d{1,2}[-&]?\d{0,2}|[MF]-?\d{1,2}\+?|[MF]?\d{2}&?(Under|Over|under|over|\+)?|OPEN|MAST|Open|Masters?|Under|Over|M|F", tok))
+    if key in ("gun", "net", "time", "split"):
+        return _is_time(tok)
+    if key == "pace":
+        return _is_time(tok) and (to_seconds(tok.rstrip("*")) or 0) < 40 * 60
+    if key == "age":
+        return bool(re.fullmatch(r"\d{1,2}", tok)) or bool(re.fullmatch(r"[MF]\d{1,2}", tok))
+    if key == "sex":
+        return tok.upper() in ("M", "F", "W", "X") or bool(re.fullmatch(r"[MF]\d{1,2}", tok))
+    if key == "bib":
+        return bool(re.fullmatch(r"\d{1,5}", tok))
+    if key == "state":
+        return bool(re.fullmatch(r"[A-Z]{2}", tok))
+    if key in ("flag", "grade", "score", "teamplace", "divpl", "tot", "country"):
+        return len(tok) <= 6
+    return False
+
+
+VARIABLE = ("name", "first", "last", "city", "team")
+
+
+def row_by_keys(line: str, keys: list[str], base: dict) -> Row | None:
+    """Tokens assigned to the header's columns in order; a name, a town or a club takes as many tokens as it needs,
+    stopping where the next fixed-shape column fits the token that follows."""
+    toks = line.split()
+    if not toks or not keys or not re.fullmatch(r"\d{1,5}\.?", toks[0]):
+        return None
+    vals: dict[str, str] = {}
+    i = 0
+    for k_i, key in enumerate(keys):
+        if i >= len(toks):
+            break
+        if key in VARIABLE:
+            nxt = [k for k in keys[k_i + 1:] if k not in VARIABLE and k != "?"]
+            words = []
+            while i < len(toks):
+                t = toks[i]
+                if nxt and _fits(nxt[0], t) and (len(nxt) == 1 or i + 1 >= len(toks) or _fits(nxt[1], toks[i + 1]) or
+                                                 nxt[1] in VARIABLE):
+                    if words or key not in ("name", "first", "last"):
+                        break
+                words.append(t)
+                i += 1
+                if key in ("name", "first", "last") and len(words) >= 5:
+                    break
+            vals[key] = " ".join(words)
+        else:
+            t = toks[i]
+            if _fits(key, t) or key == "?":
+                vals[key] = vals.get(key, "")
+                vals[key] = t if not vals[key] else vals[key]
+                i += 1
+            elif key in ("divtot", "sextot", "div", "bib", "flag", "team", "state", "country", "pace", "gun", "net"):
+                continue        # an empty optional column
+            else:
+                return None
+    d = {k: vals.get(k, "") for k in ("place", "name", "first", "last", "age", "sex", "city", "state", "gun", "net", "time",
+                                      "pace", "divtot", "div", "bib", "team")}
+    if re.fullmatch(r"[MF]\d{1,2}", d["age"]):
+        d["sex"], d["age"] = d["age"][0], d["age"][1:]
+    if re.fullmatch(r"[MF]\d{1,2}", d["sex"]):
+        d["sex"], d["age"] = d["sex"][0], d["age"] or d["sex"][1:]
+    name = d["name"] or (d["first"] + " " + d["last"]).strip()
+    if not name or not re.search(r"[A-Za-z]{2}", name) or re.search(r"\d", name):
+        return None
+    times = {k: to_seconds(d[k].rstrip("*")) for k in ("gun", "net", "time", "pace")}
+    t = times["net"] or times["time"] or times["gun"]
+    if t is None:
+        return None
+    place = int(d["place"].rstrip(".")) if d["place"] else None
+    age = int(d["age"]) if re.fullmatch(r"\d{1,2}", d["age"]) else None
+    return Row(race_index=base["race_index"], volume_year=base["volume_year"], page=base["page"], section=base["section"],
+               place=place, name=display_name(name), age=age, sex=d["sex"].upper()[:1], city=d["city"], state=d["state"].upper()[:2],
+               gun_s=times["gun"], net_s=times["net"], time_s=t, pace_s=times["pace"], divtot=d["divtot"], div=d["div"],
+               bib=d["bib"], team=d["team"], raw_line=base["raw_line"], method="keys")
+
+
+def valid_row(r: Row | None, keys: list[str]) -> bool:
+    if r is None:
+        return False
+    if re.search(r"\d", r.name) or len(r.name) < 3:
+        return False
+    if r.time_s is None and (any(k in keys for k in ("time", "net", "gun")) or TIME_IN.search(r.raw_line)):
+        return False
+    if r.age is not None and not 3 <= r.age <= 99:
+        return False
+    if r.state and not re.fullmatch(r"[A-Z]{2}", r.state):
+        return False
+    return True
+
+
 def tokens_row(line: str, base: dict) -> Row | None:
     """No ruler and no usable header: place, times, age, sex by their shapes; the name is the first run of words."""
     toks = line.split()
@@ -256,6 +369,9 @@ def tokens_row(line: str, base: dict) -> Row | None:
         if t.upper() in ("M", "F", "W") and i + 1 < len(toks) and re.fullmatch(r"\d{1,2}", toks[i + 1]) and 5 <= int(toks[i + 1]) <= 99:
             age, sex = int(toks[i + 1]), t.upper()[0]
             break
+        if re.fullmatch(r"[MF]\d{1,2}", t):
+            age, sex = int(t[1:]), t[0]
+            break
     words = []
     for t in toks[1:]:
         if TIME_RE.match(t) or re.fullmatch(r"\d+/\d+", t) or re.fullmatch(r"\d{1,5}", t) or re.fullmatch(r"[MF]\d{2,4}|[MF]-\d+", t):
@@ -266,8 +382,8 @@ def tokens_row(line: str, base: dict) -> Row | None:
             words.append(t)
         elif words:
             break
-    name = " ".join(words[:4])
-    if not name:
+    name = display_name(" ".join(words[:4]))
+    if not name or len(name) < 3:
         return None
     return Row(race_index=base["race_index"], volume_year=base["volume_year"], page=base["page"], section=base["section"],
                place=place, name=name, age=age, sex=sex or "", city="", state="", gun_s=None, net_s=None, time_s=finish,
@@ -275,7 +391,8 @@ def tokens_row(line: str, base: dict) -> Row | None:
 
 
 NOT_PLACE = {"classic", "race", "run", "road", "miler", "marathon", "annual", "results", "overall", "half", "relay",
-             "festival", "trot", "k", "m", "mile", "miles", "the", "of", "and", "at", "in", "for", "to", "by"}
+             "festival", "trot", "k", "m", "mile", "miles", "the", "of", "and", "at", "in", "for", "to", "by", "women",
+             "men", "female", "male", "series", "walk", "event", "finish", "start", "course", "sunday", "saturday"}
 
 
 def clean_title_block(lines: list[str]) -> list[str]:
@@ -285,10 +402,12 @@ def clean_title_block(lines: list[str]) -> list[str]:
         s = ln.strip()
         if not s or PAGE_RE.match(s) or s.startswith("*") or s.startswith("="):
             continue
-        if re.match(r"^\d{1,5}\.?\s", s) and TIME_IN.search(s):
-            continue
+        if re.match(r"^\d{1,5}\.?\s+[A-Z]", s) or (TIME_IN.search(s) and re.search(r"\b\d{1,2}\s+[MF]\b", s)):
+            continue                      # a result row, whole or split across two lines
         if len(s) > 75 or (s.count(" ") > 9 and s.endswith(".")):
             continue
+        if s.endswith(".") and not re.search(r"\d", s) and len(s.split()) <= 3:
+            continue                      # the tail of a sentence of the volume's introduction
         out.append(s)
     return out[-8:]
 
@@ -314,6 +433,10 @@ def find_location(text: str) -> str:
     return best
 
 
+RACEISH = re.compile(r"(?i)\b(race|run|5k|10k|\d+k|mile|miler|marathon|half|classic|trot|relay|festival|annual|invitational|"
+                     r"championship|series|challenge|dash|jog|sprint|shuffle|scramble|rover|road|trail|xc|cross)\b|\d")
+
+
 def _same_race(a: "Race", b: "Race") -> bool:
     """Two title blocks name one race: the same words, or no new name, or a near match on the same date."""
     na = re.sub(r"[^a-z0-9]+", " ", a.name.lower()).strip()
@@ -324,6 +447,17 @@ def _same_race(a: "Race", b: "Race") -> bool:
         return False
     from rapidfuzz import fuzz
     return fuzz.token_set_ratio(na, nb) >= 85
+
+
+def _adopt(cur: "Race", cand: "Race") -> bool:
+    """A block that opened under a stray line (the volume's introduction, 'Last Completed Event') on the same date as the
+    real title that follows takes that title: one race, not two."""
+    if not cur.date or cur.date != cand.date or RACEISH.search(cur.name) or not RACEISH.search(cand.name):
+        return False
+    cur.name, cur.title_lines = cand.name, cand.title_lines
+    cur.distance_text, cur.distance_km = cand.distance_text or cur.distance_text, cand.distance_km or cur.distance_km
+    cur.location, cur.timer = cand.location or cur.location, cand.timer or cur.timer
+    return True
 
 
 def race_from_title(lines: list[str], volume_year: int, page: int) -> Race:
@@ -389,7 +523,7 @@ def parse_volume(pdf_path: Path, volume_year: int, text_dir: Path | None = None)
                 keys = header_keys(hdr, spans) if hdr else ["?"] * len(spans)
                 title = clean_title_block([ln for ln in pending if ln.strip() != hdr.strip()])
                 cand = race_from_title(title, volume_year, page) if title else None
-                if cur is not None and (cand is None or _same_race(cur, cand)):
+                if cur is not None and (cand is None or _same_race(cur, cand) or _adopt(cur, cand)):
                     cur.header, cur.columns = hdr.strip(), keys
                     if cand is not None and not cur.date and cand.date:
                         cur.date, cur.date_text = cand.date, cand.date_text
@@ -415,7 +549,11 @@ def parse_volume(pdf_path: Path, volume_year: int, text_dir: Path | None = None)
                 base = {"race_index": len(races) - 1, "volume_year": volume_year, "page": page, "section": section,
                         "raw_line": s, "method": "ruler"}
                 r = row_from_fields(keys, fields, base)
-                if r is None:
+                if r is not None:
+                    r.name = display_name(r.name)
+                if not valid_row(r, keys):
+                    r = row_by_keys(s, keys, base)
+                if not valid_row(r, keys):
                     r = tokens_row(s, base)
                 if r is not None:
                     rows.append(r)
@@ -428,7 +566,7 @@ def parse_volume(pdf_path: Path, volume_year: int, text_dir: Path | None = None)
                         or (pending and not spans):
                     title = clean_title_block([ln for ln in pending if ln.strip() != header_line.strip()])
                     cand = race_from_title(title, volume_year, page) if title else None
-                    if cur is None or (cand is not None and not _same_race(cur, cand)):
+                    if cur is None or (cand is not None and not _same_race(cur, cand) and not _adopt(cur, cand)):
                         cur = cand or race_from_title([header_line] if header_line else ["(untitled results)"], volume_year, page)
                         cur.header = header_line.strip()
                         cur.method = "header" if header_line else "tokens"
@@ -438,7 +576,10 @@ def parse_volume(pdf_path: Path, volume_year: int, text_dir: Path | None = None)
                     spans, method = [], cur.method
                 base = {"race_index": len(races) - 1, "volume_year": volume_year, "page": page, "section": section,
                         "raw_line": s, "method": "tokens"}
-                r = tokens_row(s, base)
+                hk = header_keys(header_line, [(m.start(), m.end()) for m in re.finditer(r"\S+", header_line)]) if header_line else []
+                r = row_by_keys(s, hk, base) if hk else None
+                if not valid_row(r, hk):
+                    r = tokens_row(s, base)
                 if r is not None:
                     rows.append(r)
                     cur.n_rows += 1
