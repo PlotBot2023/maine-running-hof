@@ -1,5 +1,5 @@
-"""Every inductee finish in the results volumes, with its race's field: how many finished, how many the inductee beat,
-the age group (by decade of age) and the place in it. Positive framing on the page: "beat 1,130 of 1,180",
+"""Every inductee finish in the results volumes and the magazines (issue #4), with its race's field: how many finished,
+how many the inductee beat, the age group (by decade of age) and the place in it. Positive framing on the page: "beat 1,130 of 1,180",
 "1st of 60 in the 60s" (the owner, 2026-11-29). One SQL pass, all inductees.
 
     python -m mrhof.finish_fields       writes data/finish_fields.json  {result_id: {...}}
@@ -17,7 +17,7 @@ from mrhof.paths import DATA
 SQL = """
 WITH mine AS (
     SELECT DISTINCT (f.detail->>'result_id')::BIGINT AS result_id, f.inductee_id
-    FROM mrhof.bio_fact f WHERE f.reader = 'volumes' AND f.detail ? 'result_id'
+    FROM mrhof.bio_fact f WHERE f.reader IN ('volumes', 'magazines') AND f.detail ? 'result_id' AND f.verified IS DISTINCT FROM false
 ), me AS (
     SELECT m.inductee_id, r.result_id, r.race_id, r.time_s, r.age, (r.age / 10) * 10 AS band
     FROM mine m JOIN mrhof.race_result r USING (result_id)

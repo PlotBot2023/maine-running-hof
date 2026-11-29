@@ -76,7 +76,8 @@ def main(argv=None) -> int:
             by_key[(p["first"], al)].append(p)
     cur.execute("""SELECT r.result_id, r.race_id, r.volume_year, r.name, r.name_key, r.age, r.sex, r.city, r.state, r.time_s, r.place,
                           c.name, c.race_date, c.distance_text, c.distance_km, c.town, c.state
-                   FROM mrhof.race_result r JOIN mrhof.race c ON c.race_id = r.race_id""")
+                   FROM mrhof.race_result r JOIN mrhof.race c ON c.race_id = r.race_id
+                   WHERE c.method IS DISTINCT FROM 'magazine'""")      # the magazines' rows are matched by mrhof.magazine_load
     matches: dict[int, list[dict]] = defaultdict(list)
     n_rows = 0
     for row in cur:
