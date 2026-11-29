@@ -20,6 +20,26 @@ This repository is the Maine Running Hall of Fame dashboard and its data loaders
 - **Every row keeps its source text.** A parsed result row stores the line it came from, a parsed bio fact stores
   the sentence; nothing is dropped to save space (the owner, 2026-11-29: "all data should be stored").
 
+## The look of this project (the owner, 2026-11-29)
+
+- **Readers are 65 to 90** ("these folks are older", "65-90", "bigger"). No text under 22px; body and labels 24px;
+  names 32px or more; key numbers 48px or more; every control at least 56px tall; contrast 7:1; no thin weights.
+  This is stricter than the SportsAnalytics floors (which are set for 45 to 65) and wins here.
+- **No dead space** ("why all this dead space", "poor use of space"): every view fills its window; panels grow into
+  their cells; nothing scrolls; detail is paged.
+- **Photos lead** ("if there's a picture then this should be the majority of their tile"): a photo is at least 60% of
+  its tile; a tile without one is the same size with strong type.
+- **A Maine feel** (rugged coastal and outdoor, unpretentious, heritage craft): evergreen, slate and ocean blue,
+  granite greys, warm wood and drift-sand neutrals; the Hall's own link blue #2384BD and its programmes' parchment.
+- **A running feel mixed in** ("Mix in a running feel"): bibs, finish tape, track lanes, mile markers, the race clock,
+  as structure, not stickers.
+- **Badges with character** ("better badges", "more character like the nfl ones"): drawn crests or pins in the manner
+  of the SportsAnalytics archetype crests, not plain pills.
+- **Positive words only** ("only positive and uplifting monikers and badges"): a finish reads "beat 1,130 of 1,180"
+  or "1st of 60 in the 60s"; never bad, poor, weak, slow, decline. Career phases are rising, peak, enduring.
+- **Age groups** ("parse by age group too"): every finish keeps its age group and the place in it where the source
+  prints one, or it is computed from the race's own field.
+
 ## Layout
 
 - `mrhof/` the package: `site.py` (the WordPress site), `archive.py` (Digital Maine), `results_parse.py` (the

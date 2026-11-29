@@ -1,0 +1,8955 @@
+[
+{
+"year": 2004,
+"bib": "4470",
+"name": "Ellis, Bruce",
+"age": 29,
+"sex": "M",
+"city": "Toronto",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"4970",
+"16743"
+],
+"gender": [
+"4077",
+"10504"
+],
+"division": [
+"2097",
+"3995"
+],
+"official_s": 14206,
+"net_s": 14090,
+"raw": " Overall Gender Division Official Time Net Time 4970 / 16743 4077 / 10504 2097 / 3995 3:56:46 3:54:50",
+"inductee_id": 40,
+"inductee": "Bruce Ellis",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "5338",
+"name": "Ellis, Bruce C.",
+"age": 31,
+"sex": "M",
+"city": "Toronto",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"4934",
+"19682"
+],
+"gender": [
+"4333",
+"12061"
+],
+"division": [
+"2344",
+"4401"
+],
+"official_s": 12336,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 4934 / 19682 4333 / 12061 2344 / 4401 3:25:36 ",
+"inductee_id": 40,
+"inductee": "Bruce Ellis",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "5777",
+"name": "Ellis, Bruce C.",
+"age": 32,
+"sex": "M",
+"city": "Toronto",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"3011",
+"20348"
+],
+"gender": [
+"2749",
+"12373"
+],
+"division": [
+"1776",
+"4525"
+],
+"official_s": 11863,
+"net_s": 11863,
+"raw": " Overall Gender Division Official Time Net Time 3011 / 20348 2749 / 12373 1776 / 4525 3:17:43 3:17:43",
+"inductee_id": 40,
+"inductee": "Bruce Ellis",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "5221",
+"name": "Ellis, Bruce",
+"age": 37,
+"sex": "M",
+"city": "Berkeley",
+"state": "CA",
+"country": "USA",
+"overall": [
+"3443",
+"21616"
+],
+"gender": [
+"2934",
+"12621"
+],
+"division": [
+"1740",
+"4335"
+],
+"official_s": 13018,
+"net_s": 12773,
+"raw": " Overall Gender Division Official Time Net Time 3443 / 21616 2934 / 12621 1740 / 4335 3:36:58 3:32:53",
+"inductee_id": 40,
+"inductee": "Bruce Ellis",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "13105",
+"name": "Mendell, Carlton E.",
+"age": 79,
+"sex": "M",
+"city": "Portland",
+"state": "ME",
+"country": "USA",
+"overall": [
+"12435",
+"13408"
+],
+"gender": [
+"8058",
+"8594"
+],
+"division": [
+"12",
+"17"
+],
+"official_s": 17957,
+"net_s": 17885,
+"raw": " Overall Gender Division Official Time Net Time 12435 / 13408 8058 / 8594 12 / 17 4:59:17 4:58:05",
+"inductee_id": 68,
+"inductee": "Carlton Mendell",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "13269",
+"name": "Mendell, Carlton",
+"age": 80,
+"sex": "M",
+"city": "Portland",
+"state": "ME",
+"country": "USA",
+"overall": [
+"13806",
+"14573"
+],
+"gender": [
+"8830",
+"9234"
+],
+"division": [
+"18",
+"29"
+],
+"official_s": 18425,
+"net_s": 18108,
+"raw": " Overall Gender Division Official Time Net Time 13806 / 14573 8830 / 9234 18 / 29 5:07:05 5:01:48",
+"inductee_id": 68,
+"inductee": "Carlton Mendell",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "16571",
+"name": "Mendell, Carlton E.",
+"age": 81,
+"sex": "M",
+"city": "Portland",
+"state": "ME",
+"country": "USA",
+"overall": [
+"17022",
+"17030"
+],
+"gender": [
+"10727",
+"10728"
+],
+"division": [
+"60",
+"60"
+],
+"official_s": 22760,
+"net_s": 21938,
+"raw": " Overall Gender Division Official Time Net Time 17022 / 17030 10727 / 10728 60 / 60 6:19:20 6:05:38",
+"inductee_id": 68,
+"inductee": "Carlton Mendell",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "8200",
+"name": "Moody, Kimberly A.",
+"age": 45,
+"sex": "F",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"3787",
+"13408"
+],
+"gender": [
+"377",
+"4814"
+],
+"division": [
+"64",
+"1263"
+],
+"official_s": 12448,
+"net_s": 12114,
+"raw": " Overall Gender Division Official Time Net Time 3787 / 13408 377 / 4814 64 / 1263 3:27:28 3:21:54",
+"inductee_id": 90,
+"inductee": "Kim Moody",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "26435",
+"name": "Moody, Kimberly A.",
+"age": 52,
+"sex": "F",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"9044",
+"21948"
+],
+"gender": [
+"2153",
+"8929"
+],
+"division": [
+"48",
+"884"
+],
+"official_s": 13143,
+"net_s": 13143,
+"raw": " Overall Gender Division Official Time Net Time 9044 / 21948 2153 / 8929 48 / 884 3:39:03 3:39:03",
+"inductee_id": 90,
+"inductee": "Kim Moody",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "21748",
+"name": "Moody, Kim",
+"age": 45,
+"sex": "F",
+"city": "Columbia",
+"state": "MD",
+"country": "USA",
+"overall": [
+"16963",
+"26400"
+],
+"gender": [
+"6672",
+"11969"
+],
+"division": [
+"972",
+"1864"
+],
+"official_s": 15061,
+"net_s": 14780,
+"raw": " Overall Gender Division Official Time Net Time 16963 / 26400 6672 / 11969 972 / 1864 4:11:01 4:06:20",
+"inductee_id": 90,
+"inductee": "Kim Moody",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "4381",
+"name": "Paul, Daniel J.",
+"age": 31,
+"sex": "M",
+"city": "Herndon",
+"state": "VA",
+"country": "USA",
+"overall": [
+"4928",
+"26598"
+],
+"gender": [
+"4466",
+"14580"
+],
+"division": [
+"2828",
+"4964"
+],
+"official_s": 11636,
+"net_s": 11484,
+"raw": " Overall Gender Division Official Time Net Time 4928 / 26598 4466 / 14580 2828 / 4964 3:13:56 3:11:24",
+"inductee_id": 108,
+"inductee": "Danny Paul",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "6860",
+"name": "Paulsen, Daniel L.",
+"age": 41,
+"sex": "M",
+"city": "Mazon",
+"state": "IL",
+"country": "USA",
+"overall": [
+"5866",
+"14573"
+],
+"gender": [
+"4979",
+"9234"
+],
+"division": [
+"1868",
+"3377"
+],
+"official_s": 13008,
+"net_s": 12734,
+"raw": " Overall Gender Division Official Time Net Time 5866 / 14573 4979 / 9234 1868 / 3377 3:36:48 3:32:14",
+"inductee_id": 108,
+"inductee": "Danny Paul",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "7490",
+"name": "Paulsen, Daniel L.",
+"age": 42,
+"sex": "M",
+"city": "Mazon",
+"state": "IL",
+"country": "USA",
+"overall": [
+"6785",
+"17030"
+],
+"gender": [
+"5440",
+"10728"
+],
+"division": [
+"2190",
+"3956"
+],
+"official_s": 13729,
+"net_s": 13485,
+"raw": " Overall Gender Division Official Time Net Time 6785 / 17030 5440 / 10728 2190 / 3956 3:48:49 3:44:45",
+"inductee_id": 108,
+"inductee": "Danny Paul",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "2267",
+"name": "Farley, David E.",
+"age": 41,
+"sex": "M",
+"city": "Petoskey",
+"state": "MI",
+"country": "USA",
+"overall": [
+"12002",
+"23879"
+],
+"gender": [
+"8516",
+"13806"
+],
+"division": [
+"1674",
+"2303"
+],
+"official_s": 13506,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 12002 / 23879 8516 / 13806 1674 / 2303 3:45:06 ",
+"inductee_id": 100,
+"inductee": "Dave Farley",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "10500",
+"name": "Ross, Stephen A.",
+"age": 49,
+"sex": "M",
+"city": "Canmore",
+"state": "AB",
+"country": "CAN",
+"overall": [
+"7828",
+"23879"
+],
+"gender": [
+"6376",
+"13806"
+],
+"division": [
+"1056",
+"2556"
+],
+"official_s": 12629,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 7828 / 23879 6376 / 13806 1056 / 2556 3:30:29 ",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "10031",
+"name": "Ross, Stephen A.",
+"age": 50,
+"sex": "M",
+"city": "Canmore",
+"state": "AB",
+"country": "CAN",
+"overall": [
+"17976",
+"21616"
+],
+"gender": [
+"10797",
+"12621"
+],
+"division": [
+"1617",
+"1881"
+],
+"official_s": 18674,
+"net_s": 18205,
+"raw": " Overall Gender Division Official Time Net Time 17976 / 21616 10797 / 12621 1617 / 1881 5:11:14 5:03:25",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "5147",
+"name": "Ross, Steve",
+"age": 43,
+"sex": "M",
+"city": "Kitimat",
+"state": "BC",
+"country": "CAN",
+"overall": [
+"4088",
+"17528"
+],
+"gender": [
+"3633",
+"10884"
+],
+"division": [
+"1245",
+"4047"
+],
+"official_s": 12882,
+"net_s": 12698,
+"raw": " Overall Gender Division Official Time Net Time 4088 / 17528 3633 / 10884 1245 / 4047 3:34:42 3:31:38",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "7490",
+"name": "Ross, Steve",
+"age": 44,
+"sex": "M",
+"city": "Kitimat",
+"state": "BC",
+"country": "CAN",
+"overall": [
+"5648",
+"19682"
+],
+"gender": [
+"4849",
+"12061"
+],
+"division": [
+"1879",
+"4456"
+],
+"official_s": 12499,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 5648 / 19682 4849 / 12061 1879 / 4456 3:28:19 ",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "12601",
+"name": "Ross, Steven M.",
+"age": 58,
+"sex": "M",
+"city": "Cordova",
+"state": "TN",
+"country": "USA",
+"overall": [
+"13140",
+"19682"
+],
+"gender": [
+"8839",
+"12061"
+],
+"division": [
+"1692",
+"2523"
+],
+"official_s": 14340,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 13140 / 19682 8839 / 12061 1692 / 2523 3:59:00 ",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "8153",
+"name": "Ross, Steve W.",
+"age": 44,
+"sex": "M",
+"city": "Ottawa",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"8010",
+"21948"
+],
+"gender": [
+"6333",
+"13019"
+],
+"division": [
+"2497",
+"4642"
+],
+"official_s": 12910,
+"net_s": 12910,
+"raw": " Overall Gender Division Official Time Net Time 8010 / 21948 6333 / 13019 2497 / 4642 3:35:10 3:35:10",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "14278",
+"name": "Ross, Steven",
+"age": 60,
+"sex": "M",
+"city": "Cordova",
+"state": "TN",
+"country": "USA",
+"overall": [
+"11277",
+"21948"
+],
+"gender": [
+"8038",
+"13019"
+],
+"division": [
+"116",
+"800"
+],
+"official_s": 13635,
+"net_s": 13635,
+"raw": " Overall Gender Division Official Time Net Time 11277 / 21948 8038 / 13019 116 / 800 3:47:15 3:47:15",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "18788",
+"name": "Ross, Steven",
+"age": 62,
+"sex": "M",
+"city": "Cordova",
+"state": "TN",
+"country": "USA",
+"overall": [
+"18852",
+"22672"
+],
+"gender": [
+"11324",
+"13120"
+],
+"division": [
+"456",
+"633"
+],
+"official_s": 15770,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 18852 / 22672 11324 / 13120 456 / 633 4:22:50 ",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "8552",
+"name": "Ross, Steve W.",
+"age": 47,
+"sex": "M",
+"city": "Ottawa",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"7155",
+"23879"
+],
+"gender": [
+"5951",
+"13806"
+],
+"division": [
+"933",
+"2556"
+],
+"official_s": 12497,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 7155 / 23879 5951 / 13806 933 / 2556 3:28:17 ",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "12321",
+"name": "Ross, Steve W",
+"age": 51,
+"sex": "M",
+"city": "Ottawa",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"7631",
+"26598"
+],
+"gender": [
+"6336",
+"14580"
+],
+"division": [
+"525",
+"2055"
+],
+"official_s": 12324,
+"net_s": 12142,
+"raw": " Overall Gender Division Official Time Net Time 7631 / 26598 6336 / 14580 525 / 2055 3:25:24 3:22:22",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "12681",
+"name": "Ross, Steve W",
+"age": 52,
+"sex": "M",
+"city": "Ottawa Ontario",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"9046",
+"26629"
+],
+"gender": [
+"6766",
+"14463"
+],
+"division": [
+"771",
+"2032"
+],
+"official_s": 13057,
+"net_s": 12865,
+"raw": " Overall Gender Division Official Time Net Time 9046 / 26629 6766 / 14463 771 / 2032 3:37:37 3:34:25",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "14280",
+"name": "Ross, Steve",
+"age": 55,
+"sex": "M",
+"city": "Ottawa",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"16941",
+"26657"
+],
+"gender": [
+"10410",
+"14675"
+],
+"division": [
+"962",
+"1552"
+],
+"official_s": 14694,
+"net_s": 14429,
+"raw": " Overall Gender Division Official Time Net Time 16941 / 26657 10410 / 14675 962 / 1552 4:04:54 4:00:29",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "19868",
+"name": "Rossler, Steve",
+"age": 55,
+"sex": "M",
+"city": "Newton",
+"state": "IA",
+"country": "USA",
+"overall": [
+"19646",
+"26598"
+],
+"gender": [
+"11604",
+"14580"
+],
+"division": [
+"1148",
+"1497"
+],
+"official_s": 14820,
+"net_s": 14668,
+"raw": " Overall Gender Division Official Time Net Time 19646 / 26598 11604 / 14580 1148 / 1497 4:07:00 4:04:28",
+"inductee_id": 104,
+"inductee": "Steve Ross",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "12990",
+"name": "Smith, Donald E.",
+"age": 46,
+"sex": "M",
+"city": "West Warwick",
+"state": "RI",
+"country": "USA",
+"overall": [
+"8410",
+"13408"
+],
+"gender": [
+"5995",
+"8594"
+],
+"division": [
+"2280",
+"3064"
+],
+"official_s": 14363,
+"net_s": 13714,
+"raw": " Overall Gender Division Official Time Net Time 8410 / 13408 5995 / 8594 2280 / 3064 3:59:23 3:48:34",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "13783",
+"name": "Smith, Donald L.",
+"age": 51,
+"sex": "M",
+"city": "Box Springs",
+"state": "GA",
+"country": "USA",
+"overall": [
+"12635",
+"14573"
+],
+"gender": [
+"8192",
+"9234"
+],
+"division": [
+"1236",
+"1423"
+],
+"official_s": 16662,
+"net_s": 16085,
+"raw": " Overall Gender Division Official Time Net Time 12635 / 14573 8192 / 9234 1236 / 1423 4:37:42 4:28:05",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "5162",
+"name": "Smith, Donald J.",
+"age": 30,
+"sex": "M",
+"city": "Olympia",
+"state": "WA",
+"country": "USA",
+"overall": [
+"3202",
+"17030"
+],
+"gender": [
+"2915",
+"10728"
+],
+"division": [
+"1737",
+"4130"
+],
+"official_s": 12434,
+"net_s": 12283,
+"raw": " Overall Gender Division Official Time Net Time 3202 / 17030 2915 / 10728 1737 / 4130 3:27:14 3:24:43",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "11804",
+"name": "Smith, Donald L.",
+"age": 60,
+"sex": "M",
+"city": "Watertown",
+"state": "CT",
+"country": "USA",
+"overall": [
+"9889",
+"16743"
+],
+"gender": [
+"6761",
+"10504"
+],
+"division": [
+"123",
+"539"
+],
+"official_s": 16190,
+"net_s": 15659,
+"raw": " Overall Gender Division Official Time Net Time 9889 / 16743 6761 / 10504 123 / 539 4:29:50 4:20:59",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "7323",
+"name": "Smith, Don",
+"age": 45,
+"sex": "M",
+"city": "Bethel Park",
+"state": "PA",
+"country": "USA",
+"overall": [
+"1488",
+"16743"
+],
+"gender": [
+"1380",
+"10504"
+],
+"division": [
+"395",
+"3877"
+],
+"official_s": 12337,
+"net_s": 12037,
+"raw": " Overall Gender Division Official Time Net Time 1488 / 16743 1380 / 10504 395 / 3877 3:25:37 3:20:37",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "7556",
+"name": "Smith, Don",
+"age": 46,
+"sex": "M",
+"city": "Pittsburgh",
+"state": "PA",
+"country": "USA",
+"overall": [
+"6449",
+"17528"
+],
+"gender": [
+"5227",
+"10884"
+],
+"division": [
+"2088",
+"4047"
+],
+"official_s": 13792,
+"net_s": 13423,
+"raw": " Overall Gender Division Official Time Net Time 6449 / 17528 5227 / 10884 2088 / 4047 3:49:52 3:43:43",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "9712",
+"name": "Smith, Donald W.",
+"age": 45,
+"sex": "M",
+"city": "Erving",
+"state": "MA",
+"country": "USA",
+"overall": [
+"9093",
+"17528"
+],
+"gender": [
+"6628",
+"10884"
+],
+"division": [
+"2768",
+"4047"
+],
+"official_s": 14724,
+"net_s": 14302,
+"raw": " Overall Gender Division Official Time Net Time 9093 / 17528 6628 / 10884 2768 / 4047 4:05:24 3:58:22",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "16218",
+"name": "Smith, Donna L.",
+"age": 51,
+"sex": "F",
+"city": "Flagstaff",
+"state": "AZ",
+"country": "USA",
+"overall": [
+"12400",
+"17528"
+],
+"gender": [
+"4250",
+"6644"
+],
+"division": [
+"185",
+"559"
+],
+"official_s": 16135,
+"net_s": 15016,
+"raw": " Overall Gender Division Official Time Net Time 12400 / 17528 4250 / 6644 185 / 559 4:28:55 4:10:16",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "14041",
+"name": "Smith, Donna M.",
+"age": 38,
+"sex": "F",
+"city": "Slinger",
+"state": "WI",
+"country": "USA",
+"overall": [
+"13377",
+"19682"
+],
+"gender": [
+"4426",
+"7621"
+],
+"division": [
+"2914",
+"4372"
+],
+"official_s": 14416,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 13377 / 19682 4426 / 7621 2914 / 4372 4:00:16 ",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "3898",
+"name": "Smith, Don",
+"age": 47,
+"sex": "M",
+"city": "Pittsburgh",
+"state": "PA",
+"country": "USA",
+"overall": [
+"2676",
+"19682"
+],
+"gender": [
+"2512",
+"12061"
+],
+"division": [
+"763",
+"4456"
+],
+"official_s": 11600,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 2676 / 19682 2512 / 12061 763 / 4456 3:13:20 ",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "10737",
+"name": "Smith, Don W.",
+"age": 46,
+"sex": "M",
+"city": "Erving",
+"state": "MA",
+"country": "USA",
+"overall": [
+"11090",
+"19682"
+],
+"gender": [
+"7885",
+"12061"
+],
+"division": [
+"3249",
+"4456"
+],
+"official_s": 13815,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 11090 / 19682 7885 / 12061 3249 / 4456 3:50:15 ",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "7224",
+"name": "Smith, Donald E.",
+"age": 45,
+"sex": "M",
+"city": "Canberra Act",
+"state": "",
+"country": "AUS",
+"overall": [
+"3759",
+"20348"
+],
+"gender": [
+"3374",
+"12373"
+],
+"division": [
+"1107",
+"4520"
+],
+"official_s": 12123,
+"net_s": 12123,
+"raw": " Overall Gender Division Official Time Net Time 3759 / 20348 3374 / 12373 1107 / 4520 3:22:03 3:22:03",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "5002",
+"name": "Smith, Donald F.",
+"age": 27,
+"sex": "M",
+"city": "Tallahassee",
+"state": "FL",
+"country": "USA",
+"overall": [
+"1931",
+"20348"
+],
+"gender": [
+"1816",
+"12373"
+],
+"division": [
+"1286",
+"4525"
+],
+"official_s": 11415,
+"net_s": 11415,
+"raw": " Overall Gender Division Official Time Net Time 1931 / 20348 1816 / 12373 1286 / 4525 3:10:15 3:10:15",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "4230",
+"name": "Smith, Don",
+"age": 48,
+"sex": "M",
+"city": "Pittsburgh",
+"state": "PA",
+"country": "USA",
+"overall": [
+"5870",
+"20348"
+],
+"gender": [
+"4932",
+"12373"
+],
+"division": [
+"1856",
+"4520"
+],
+"official_s": 12691,
+"net_s": 12691,
+"raw": " Overall Gender Division Official Time Net Time 5870 / 20348 4932 / 12373 1856 / 4520 3:31:31 3:31:31",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "11545",
+"name": "Smith, Donald W.",
+"age": 47,
+"sex": "M",
+"city": "Erving",
+"state": "MA",
+"country": "USA",
+"overall": [
+"9199",
+"20348"
+],
+"gender": [
+"6955",
+"12373"
+],
+"division": [
+"2788",
+"4520"
+],
+"official_s": 13487,
+"net_s": 13487,
+"raw": " Overall Gender Division Official Time Net Time 9199 / 20348 6955 / 12373 2788 / 4520 3:44:47 3:44:47",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "4898",
+"name": "Smith, Don",
+"age": 50,
+"sex": "M",
+"city": "Pittsburgh",
+"state": "PA",
+"country": "USA",
+"overall": [
+"7685",
+"22849"
+],
+"gender": [
+"6327",
+"13547"
+],
+"division": [
+"584",
+"1838"
+],
+"official_s": 12684,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 7685 / 22849 6327 / 13547 584 / 1838 3:31:24 ",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "18786",
+"name": "Smith, Don",
+"age": 61,
+"sex": "M",
+"city": "Camarillo",
+"state": "CA",
+"country": "USA",
+"overall": [
+"16594",
+"22849"
+],
+"gender": [
+"10595",
+"13547"
+],
+"division": [
+"346",
+"636"
+],
+"official_s": 14683,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 16594 / 22849 10595 / 13547 346 / 636 4:04:43 ",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "13284",
+"name": "Smith, Donald Jr.",
+"age": 50,
+"sex": "M",
+"city": "Vancouver",
+"state": "BC",
+"country": "CAN",
+"overall": [
+"5901",
+"22849"
+],
+"gender": [
+"5113",
+"13547"
+],
+"division": [
+"372",
+"1838"
+],
+"official_s": 12318,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 5901 / 22849 5113 / 13547 372 / 1838 3:25:18 ",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "9842",
+"name": "Smith, Don",
+"age": 46,
+"sex": "M",
+"city": "North Vancouver",
+"state": "BC",
+"country": "CAN",
+"overall": [
+"18847",
+"23879"
+],
+"gender": [
+"11406",
+"13806"
+],
+"division": [
+"2249",
+"2556"
+],
+"official_s": 15328,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 18847 / 23879 11406 / 13806 2249 / 2556 4:15:28 ",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "12863",
+"name": "Smith, Donald C.",
+"age": 53,
+"sex": "M",
+"city": "Vancouver",
+"state": "BC",
+"country": "CAN",
+"overall": [
+"9068",
+"21616"
+],
+"gender": [
+"6431",
+"12621"
+],
+"division": [
+"763",
+"1881"
+],
+"official_s": 14734,
+"net_s": 14532,
+"raw": " Overall Gender Division Official Time Net Time 9068 / 21616 6431 / 12621 763 / 1881 4:05:34 4:02:12",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "13427",
+"name": "Smith, Donald W.",
+"age": 53,
+"sex": "M",
+"city": "Pleasant Prairie",
+"state": "WI",
+"country": "USA",
+"overall": [
+"15375",
+"17600"
+],
+"gender": [
+"9687",
+"10649"
+],
+"division": [
+"1417",
+"1583"
+],
+"official_s": 14383,
+"net_s": 14199,
+"raw": " Overall Gender Division Official Time Net Time 15375 / 17600 9687 / 10649 1417 / 1583 3:59:43 3:56:39",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "19930",
+"name": "Smith, Donna Hayashi",
+"age": 46,
+"sex": "F",
+"city": "Silver Spring",
+"state": "MD",
+"country": "USA",
+"overall": [
+"11247",
+"31925"
+],
+"gender": [
+"3049",
+"14343"
+],
+"division": [
+"273",
+"2293"
+],
+"official_s": 13059,
+"net_s": 12980,
+"raw": " Overall Gender Division Official Time Net Time 11247 / 31925 3049 / 14343 273 / 2293 3:37:39 3:36:20",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "19157",
+"name": "Smith, Donna Hayashi",
+"age": 47,
+"sex": "F",
+"city": "Silver Spring",
+"state": "MD",
+"country": "USA",
+"overall": [
+"14069",
+"26598"
+],
+"gender": [
+"4645",
+"12018"
+],
+"division": [
+"433",
+"1832"
+],
+"official_s": 13456,
+"net_s": 13325,
+"raw": " Overall Gender Division Official Time Net Time 14069 / 26598 4645 / 12018 433 / 1832 3:44:16 3:42:05",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "21624",
+"name": "Smith, Donna Hayashi",
+"age": 48,
+"sex": "F",
+"city": "Silver Spring",
+"state": "MD",
+"country": "USA",
+"overall": [
+"10559",
+"26629"
+],
+"gender": [
+"3034",
+"12166"
+],
+"division": [
+"234",
+"1901"
+],
+"official_s": 13396,
+"net_s": 13154,
+"raw": " Overall Gender Division Official Time Net Time 10559 / 26629 3034 / 12166 234 / 1901 3:43:16 3:39:14",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "17833",
+"name": "Smith, Donna Hayashi",
+"age": 49,
+"sex": "F",
+"city": "Silver Spring",
+"state": "MD",
+"country": "USA",
+"overall": [
+"8421",
+"26400"
+],
+"gender": [
+"2095",
+"11969"
+],
+"division": [
+"153",
+"1864"
+],
+"official_s": 12949,
+"net_s": 12912,
+"raw": " Overall Gender Division Official Time Net Time 8421 / 26400 2095 / 11969 153 / 1864 3:35:49 3:35:12",
+"inductee_id": 150,
+"inductee": "Don Smith",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "11665",
+"name": "Andrews, Anna B.",
+"age": 28,
+"sex": "F",
+"city": "San Diego",
+"state": "CA",
+"country": "USA",
+"overall": [
+"13466",
+"19682"
+],
+"gender": [
+"4481",
+"7621"
+],
+"division": [
+"2930",
+"4372"
+],
+"official_s": 14446,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 13466 / 19682 4481 / 7621 2930 / 4372 4:00:46 ",
+"inductee_id": 155,
+"inductee": "Ann Turbyne Andrews",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "2562",
+"name": "Payne, Robert L. Jr.",
+"age": 48,
+"sex": "M",
+"city": "Westerly",
+"state": "RI",
+"country": "USA",
+"overall": [
+"1241",
+"13408"
+],
+"gender": [
+"1174",
+"8594"
+],
+"division": [
+"293",
+"3064"
+],
+"official_s": 11141,
+"net_s": 11094,
+"raw": " Overall Gender Division Official Time Net Time 1241 / 13408 1174 / 8594 293 / 3064 3:05:41 3:04:54",
+"inductee_id": 157,
+"inductee": "Bob Payne",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "3275",
+"name": "Payne, Robert L. Jr.",
+"age": 49,
+"sex": "M",
+"city": "Westerly",
+"state": "RI",
+"country": "USA",
+"overall": [
+"1762",
+"14573"
+],
+"gender": [
+"1674",
+"9234"
+],
+"division": [
+"422",
+"3377"
+],
+"official_s": 11249,
+"net_s": 11170,
+"raw": " Overall Gender Division Official Time Net Time 1762 / 14573 1674 / 9234 422 / 3377 3:07:29 3:06:10",
+"inductee_id": 157,
+"inductee": "Bob Payne",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "3842",
+"name": "Payne, Robert L. Jr.",
+"age": 50,
+"sex": "M",
+"city": "Westerly",
+"state": "RI",
+"country": "USA",
+"overall": [
+"1190",
+"17030"
+],
+"gender": [
+"1127",
+"10728"
+],
+"division": [
+"39",
+"2083"
+],
+"official_s": 11349,
+"net_s": 11279,
+"raw": " Overall Gender Division Official Time Net Time 1190 / 17030 1127 / 10728 39 / 2083 3:09:09 3:07:59",
+"inductee_id": 157,
+"inductee": "Bob Payne",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "5781",
+"name": "Palmer, Andrew",
+"age": 36,
+"sex": "M",
+"city": "Holyoke",
+"state": "MA",
+"country": "USA",
+"overall": [
+"2436",
+"25831"
+],
+"gender": [
+"2300",
+"14203"
+],
+"division": [
+"1795",
+"4772"
+],
+"official_s": 11243,
+"net_s": 11052,
+"raw": " Overall Gender Division Official Time Net Time 2436 / 25831 2300 / 14203 1795 / 4772 3:07:23 3:04:12",
+"inductee_id": 180,
+"inductee": "Andy Palmer",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "30877",
+"name": "Palmer, Andy",
+"age": 30,
+"sex": "M",
+"city": "Auckland",
+"state": "",
+"country": "NZL",
+"overall": [
+"2950",
+"26598"
+],
+"gender": [
+"2782",
+"14580"
+],
+"division": [
+"2023",
+"4964"
+],
+"official_s": 11320,
+"net_s": 10894,
+"raw": " Overall Gender Division Official Time Net Time 2950 / 26598 2782 / 14580 2023 / 4964 3:08:40 3:01:34",
+"inductee_id": 180,
+"inductee": "Andy Palmer",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "533",
+"name": "Hammond, Paul",
+"age": 42,
+"sex": "M",
+"city": "Lexington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"75",
+"14573"
+],
+"gender": [
+"68",
+"9234"
+],
+"division": [
+"11",
+"3377"
+],
+"official_s": 9117,
+"net_s": 9112,
+"raw": " Overall Gender Division Official Time Net Time 75 / 14573 68 / 9234 11 / 3377 2:31:57 2:31:52",
+"inductee_id": 212,
+"inductee": "Paul Hammond",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "1052",
+"name": "Hammond, Paul",
+"age": 43,
+"sex": "M",
+"city": "Lexington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"53",
+"17030"
+],
+"gender": [
+"44",
+"10728"
+],
+"division": [
+"9",
+"3956"
+],
+"official_s": 9517,
+"net_s": 9507,
+"raw": " Overall Gender Division Official Time Net Time 53 / 17030 44 / 10728 9 / 3956 2:38:37 2:38:27",
+"inductee_id": 212,
+"inductee": "Paul Hammond",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "1137",
+"name": "Hammond, Paul",
+"age": 44,
+"sex": "M",
+"city": "Lexington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"100",
+"16743"
+],
+"gender": [
+"89",
+"10504"
+],
+"division": [
+"11",
+"3877"
+],
+"official_s": 9981,
+"net_s": 9975,
+"raw": " Overall Gender Division Official Time Net Time 100 / 16743 89 / 10504 11 / 3877 2:46:21 2:46:15",
+"inductee_id": 212,
+"inductee": "Paul Hammond",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "1148",
+"name": "Hammond, Paul E.",
+"age": 45,
+"sex": "M",
+"city": "Lexington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"48",
+"17528"
+],
+"gender": [
+"43",
+"10884"
+],
+"division": [
+"5",
+"4047"
+],
+"official_s": 9199,
+"net_s": 9195,
+"raw": " Overall Gender Division Official Time Net Time 48 / 17528 43 / 10884 5 / 4047 2:33:19 2:33:15",
+"inductee_id": 212,
+"inductee": "Paul Hammond",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "508",
+"name": "Hammond, Paul E.",
+"age": 46,
+"sex": "M",
+"city": "Lexington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"124",
+"19682"
+],
+"gender": [
+"110",
+"12061"
+],
+"division": [
+"16",
+"4456"
+],
+"official_s": 9535,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 124 / 19682 110 / 12061 16 / 4456 2:38:55 ",
+"inductee_id": 212,
+"inductee": "Paul Hammond",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "1172",
+"name": "Hammond, Paul E.",
+"age": 47,
+"sex": "M",
+"city": "Lexington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"340",
+"20348"
+],
+"gender": [
+"314",
+"12373"
+],
+"division": [
+"48",
+"4520"
+],
+"official_s": 10167,
+"net_s": 10167,
+"raw": " Overall Gender Division Official Time Net Time 340 / 20348 314 / 12373 48 / 4520 2:49:27 2:49:27",
+"inductee_id": 212,
+"inductee": "Paul Hammond",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "1028",
+"name": "Hammond, Paul E.",
+"age": 48,
+"sex": "M",
+"city": "Lexington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"567",
+"21948"
+],
+"gender": [
+"547",
+"13019"
+],
+"division": [
+"112",
+"4642"
+],
+"official_s": 10366,
+"net_s": 10366,
+"raw": " Overall Gender Division Official Time Net Time 567 / 21948 547 / 13019 112 / 4642 2:52:46 2:52:46",
+"inductee_id": 212,
+"inductee": "Paul Hammond",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "14098",
+"name": "Talbot, William",
+"age": 51,
+"sex": "M",
+"city": "Stanford",
+"state": "CA",
+"country": "USA",
+"overall": [
+"14627",
+"25831"
+],
+"gender": [
+"9226",
+"14203"
+],
+"division": [
+"1252",
+"1868"
+],
+"official_s": 14409,
+"net_s": 14087,
+"raw": " Overall Gender Division Official Time Net Time 14627 / 25831 9226 / 14203 1252 / 1868 4:00:09 3:54:47",
+"inductee_id": 218,
+"inductee": "Deke Talbot",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "13616",
+"name": "Hatch, Andrea J.",
+"age": 57,
+"sex": "F",
+"city": "Charlestown",
+"state": "MA",
+"country": "USA",
+"overall": [
+"12067",
+"13408"
+],
+"gender": [
+"4232",
+"4814"
+],
+"division": [
+"220",
+"266"
+],
+"official_s": 17378,
+"net_s": 16656,
+"raw": " Overall Gender Division Official Time Net Time 12067 / 13408 4232 / 4814 220 / 266 4:49:38 4:37:36",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "14202",
+"name": "Hatch, Andrea J.",
+"age": 58,
+"sex": "F",
+"city": "Charlestown",
+"state": "MA",
+"country": "USA",
+"overall": [
+"12728",
+"14573"
+],
+"gender": [
+"4487",
+"5339"
+],
+"division": [
+"249",
+"331"
+],
+"official_s": 16770,
+"net_s": 16516,
+"raw": " Overall Gender Division Official Time Net Time 12728 / 14573 4487 / 5339 249 / 331 4:39:30 4:35:16",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "18340",
+"name": "Hatch, Andrea J.",
+"age": 59,
+"sex": "F",
+"city": "Charlestown",
+"state": "MA",
+"country": "USA",
+"overall": [
+"15928",
+"17030"
+],
+"gender": [
+"5801",
+"6302"
+],
+"division": [
+"435",
+"489"
+],
+"official_s": 18965,
+"net_s": 17815,
+"raw": " Overall Gender Division Official Time Net Time 15928 / 17030 5801 / 6302 435 / 489 5:16:05 4:56:55",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "18227",
+"name": "Hatch, Andrea J.",
+"age": 60,
+"sex": "F",
+"city": "Charlestown",
+"state": "MA",
+"country": "USA",
+"overall": [
+"15363",
+"16743"
+],
+"gender": [
+"5617",
+"6239"
+],
+"division": [
+"54",
+"76"
+],
+"official_s": 20131,
+"net_s": 18846,
+"raw": " Overall Gender Division Official Time Net Time 15363 / 16743 5617 / 6239 54 / 76 5:35:31 5:14:06",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "18165",
+"name": "Hatch, Andrea J.",
+"age": 61,
+"sex": "F",
+"city": "Charlestown",
+"state": "MA",
+"country": "USA",
+"overall": [
+"16349",
+"17528"
+],
+"gender": [
+"6115",
+"6644"
+],
+"division": [
+"57",
+"76"
+],
+"official_s": 19333,
+"net_s": 19119,
+"raw": " Overall Gender Division Official Time Net Time 16349 / 17528 6115 / 6644 57 / 76 5:22:13 5:18:39",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "20349",
+"name": "Hatch, Andrea J.",
+"age": 62,
+"sex": "F",
+"city": "Castine",
+"state": "ME",
+"country": "USA",
+"overall": [
+"18188",
+"19682"
+],
+"gender": [
+"6908",
+"7621"
+],
+"division": [
+"74",
+"101"
+],
+"official_s": 17361,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 18188 / 19682 6908 / 7621 74 / 101 4:49:21 ",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "22283",
+"name": "Hatch, Andrea J.",
+"age": 63,
+"sex": "F",
+"city": "Castine",
+"state": "ME",
+"country": "USA",
+"overall": [
+"19491",
+"20348"
+],
+"gender": [
+"7550",
+"7975"
+],
+"division": [
+"99",
+"117"
+],
+"official_s": 18925,
+"net_s": 18925,
+"raw": " Overall Gender Division Official Time Net Time 19491 / 20348 7550 / 7975 99 / 117 5:15:25 5:15:25",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "25350",
+"name": "Hatch, Andrea J.",
+"age": 64,
+"sex": "F",
+"city": "Castine",
+"state": "ME",
+"country": "USA",
+"overall": [
+"20545",
+"21948"
+],
+"gender": [
+"8212",
+"8929"
+],
+"division": [
+"123",
+"153"
+],
+"official_s": 17926,
+"net_s": 17926,
+"raw": " Overall Gender Division Official Time Net Time 20545 / 21948 8212 / 8929 123 / 153 4:58:46 4:58:46",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "21523",
+"name": "Hatch, Andrea J.",
+"age": 65,
+"sex": "F",
+"city": "Castine",
+"state": "ME",
+"country": "USA",
+"overall": [
+"22048",
+"22849"
+],
+"gender": [
+"8883",
+"9302"
+],
+"division": [
+"32",
+"37"
+],
+"official_s": 18757,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 22048 / 22849 8883 / 9302 32 / 37 5:12:37 ",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "22159",
+"name": "Hatch, Andrea J.",
+"age": 66,
+"sex": "F",
+"city": "Colorado Springs",
+"state": "CO",
+"country": "USA",
+"overall": [
+"22215",
+"22672"
+],
+"gender": [
+"9319",
+"9552"
+],
+"division": [
+"42",
+"43"
+],
+"official_s": 19555,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 22215 / 22672 9319 / 9552 42 / 43 5:25:55 ",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "21605",
+"name": "Hatch, Andrea",
+"age": 67,
+"sex": "F",
+"city": "Colorado Springs",
+"state": "CO",
+"country": "USA",
+"overall": [
+"23711",
+"23879"
+],
+"gender": [
+"9972",
+"10073"
+],
+"division": [
+"43",
+"45"
+],
+"official_s": 20688,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 23711 / 23879 9972 / 10073 43 / 45 5:44:48 ",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "21639",
+"name": "Hatch, Andrea",
+"age": 68,
+"sex": "F",
+"city": "Colorado Springs",
+"state": "CO",
+"country": "USA",
+"overall": [
+"21610",
+"21616"
+],
+"gender": [
+"8994",
+"8995"
+],
+"division": [
+"45",
+"45"
+],
+"official_s": 28648,
+"net_s": 28648,
+"raw": " Overall Gender Division Official Time Net Time 21610 / 21616 8994 / 8995 45 / 45 7:57:28 7:57:28",
+"inductee_id": 236,
+"inductee": "Andrea Hatch",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "1046",
+"name": "Brown, Scott E.",
+"age": 44,
+"sex": "M",
+"city": "Lewiston",
+"state": "ME",
+"country": "USA",
+"overall": [
+"269",
+"17030"
+],
+"gender": [
+"251",
+"10728"
+],
+"division": [
+"56",
+"3956"
+],
+"official_s": 10349,
+"net_s": 10339,
+"raw": " Overall Gender Division Official Time Net Time 269 / 17030 251 / 10728 56 / 3956 2:52:29 2:52:19",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "18694",
+"name": "Brown, Scott S.",
+"age": 32,
+"sex": "M",
+"city": "Woburn",
+"state": "MA",
+"country": "USA",
+"overall": [
+"16217",
+"17030"
+],
+"gender": [
+"10284",
+"10728"
+],
+"division": [
+"3977",
+"4130"
+],
+"official_s": 19551,
+"net_s": 18394,
+"raw": " Overall Gender Division Official Time Net Time 16217 / 17030 10284 / 10728 3977 / 4130 5:25:51 5:06:34",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "1119",
+"name": "Brown, Scott E.",
+"age": 45,
+"sex": "M",
+"city": "Lewiston",
+"state": "ME",
+"country": "USA",
+"overall": [
+"689",
+"16743"
+],
+"gender": [
+"644",
+"10504"
+],
+"division": [
+"156",
+"3877"
+],
+"official_s": 11516,
+"net_s": 11401,
+"raw": " Overall Gender Division Official Time Net Time 689 / 16743 644 / 10504 156 / 3877 3:11:56 3:10:01",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "7099",
+"name": "Brown, Scott E.",
+"age": 50,
+"sex": "M",
+"city": "Lewiston",
+"state": "ME",
+"country": "USA",
+"overall": [
+"3604",
+"22849"
+],
+"gender": [
+"3320",
+"13547"
+],
+"division": [
+"175",
+"1838"
+],
+"official_s": 11691,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 3604 / 22849 3320 / 13547 175 / 1838 3:14:51 ",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "3527",
+"name": "Brown, Scott D.",
+"age": 26,
+"sex": "M",
+"city": "West Des Moines",
+"state": "IA",
+"country": "USA",
+"overall": [
+"1356",
+"22849"
+],
+"gender": [
+"1288",
+"13547"
+],
+"division": [
+"951",
+"4981"
+],
+"official_s": 10811,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 1356 / 22849 1288 / 13547 951 / 4981 3:00:11 ",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "21902",
+"name": "Brown, Scott D.",
+"age": 39,
+"sex": "M",
+"city": "Wayland",
+"state": "MA",
+"country": "USA",
+"overall": [
+"22574",
+"22849"
+],
+"gender": [
+"13421",
+"13547"
+],
+"division": [
+"4940",
+"4981"
+],
+"official_s": 20396,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 22574 / 22849 13421 / 13547 4940 / 4981 5:39:56 ",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "11884",
+"name": "Brown, Scott",
+"age": 45,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"7753",
+"22672"
+],
+"gender": [
+"6186",
+"13120"
+],
+"division": [
+"1095",
+"2389"
+],
+"official_s": 12731,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 7753 / 22672 6186 / 13120 1095 / 2389 3:32:11 ",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "25634",
+"name": "Brown, Scott A.",
+"age": 39,
+"sex": "M",
+"city": "Canton",
+"state": "MA",
+"country": "USA",
+"overall": [
+"20753",
+"22672"
+],
+"gender": [
+"12164",
+"13120"
+],
+"division": [
+"4336",
+"4660"
+],
+"official_s": 17198,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 20753 / 22672 12164 / 13120 4336 / 4660 4:46:38 ",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "11357",
+"name": "Brown, Scott E.",
+"age": 46,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"11047",
+"23879"
+],
+"gender": [
+"8069",
+"13806"
+],
+"division": [
+"1535",
+"2556"
+],
+"official_s": 13306,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 11047 / 23879 8069 / 13806 1535 / 2556 3:41:46 ",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "7193",
+"name": "Brown, Scott A",
+"age": 38,
+"sex": "M",
+"city": "San Diego",
+"state": "CA",
+"country": "USA",
+"overall": [
+"5050",
+"31925"
+],
+"gender": [
+"4517",
+"17582"
+],
+"division": [
+"2652",
+"5919"
+],
+"official_s": 11983,
+"net_s": 11639,
+"raw": " Overall Gender Division Official Time Net Time 5050 / 31925 4517 / 17582 2652 / 5919 3:19:43 3:13:59",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "16247",
+"name": "Brown, Scott E.",
+"age": 50,
+"sex": "M",
+"city": "Stratham",
+"state": "NH",
+"country": "USA",
+"overall": [
+"13377",
+"26598"
+],
+"gender": [
+"9140",
+"14580"
+],
+"division": [
+"1276",
+"2055"
+],
+"official_s": 13197,
+"net_s": 13195,
+"raw": " Overall Gender Division Official Time Net Time 13377 / 26598 9140 / 14580 1276 / 2055 3:39:57 3:39:55",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "1169",
+"name": "Brown, Scott A.",
+"age": 50,
+"sex": "M",
+"city": "Sakai",
+"state": "",
+"country": "JPN",
+"overall": [
+"1165",
+"26598"
+],
+"gender": [
+"1116",
+"14580"
+],
+"division": [
+"17",
+"2055"
+],
+"official_s": 10359,
+"net_s": 10332,
+"raw": " Overall Gender Division Official Time Net Time 1165 / 26598 1116 / 14580 17 / 2055 2:52:39 2:52:12",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "27749",
+"name": "Brown, Scott",
+"age": 37,
+"sex": "M",
+"city": "Dunwoody",
+"state": "GA",
+"country": "USA",
+"overall": [
+"20128",
+"25831"
+],
+"gender": [
+"11557",
+"14203"
+],
+"division": [
+"4076",
+"4772"
+],
+"official_s": 17505,
+"net_s": 15992,
+"raw": " Overall Gender Division Official Time Net Time 20128 / 25831 11557 / 14203 4076 / 4772 4:51:45 4:26:32",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "27709",
+"name": "Brown, Scott",
+"age": 38,
+"sex": "M",
+"city": "Dunwoody",
+"state": "GA",
+"country": "USA",
+"overall": [
+"20521",
+"26657"
+],
+"gender": [
+"11871",
+"14675"
+],
+"division": [
+"4351",
+"5092"
+],
+"official_s": 16572,
+"net_s": 15768,
+"raw": " Overall Gender Division Official Time Net Time 20521 / 26657 11871 / 14675 4351 / 5092 4:36:12 4:22:48",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "6720",
+"name": "Browning, Scott L.",
+"age": 43,
+"sex": "M",
+"city": "Port Townsend",
+"state": "WA",
+"country": "USA",
+"overall": [
+"3885",
+"17528"
+],
+"gender": [
+"3471",
+"10884"
+],
+"division": [
+"1163",
+"4047"
+],
+"official_s": 12813,
+"net_s": 12581,
+"raw": " Overall Gender Division Official Time Net Time 3885 / 17528 3471 / 10884 1163 / 4047 3:33:33 3:29:41",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "8135",
+"name": "Brownlee, Scott",
+"age": 40,
+"sex": "M",
+"city": "Auburn",
+"state": "WA",
+"country": "USA",
+"overall": [
+"12725",
+"22849"
+],
+"gender": [
+"8897",
+"13547"
+],
+"division": [
+"1620",
+"2178"
+],
+"official_s": 13716,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 12725 / 22849 8897 / 13547 1620 / 2178 3:48:36 ",
+"inductee_id": 242,
+"inductee": "Scott Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "13446",
+"name": "Booker, Robert W.",
+"age": 50,
+"sex": "M",
+"city": "Mesa",
+"state": "AZ",
+"country": "USA",
+"overall": [
+"16449",
+"17600"
+],
+"gender": [
+"10136",
+"10649"
+],
+"division": [
+"1484",
+"1583"
+],
+"official_s": 14718,
+"net_s": 14548,
+"raw": " Overall Gender Division Official Time Net Time 16449 / 17600 10136 / 10649 1484 / 1583 4:05:18 4:02:28",
+"inductee_id": 350,
+"inductee": "Bob Booker",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "19118",
+"name": "Booker, Robert",
+"age": 55,
+"sex": "M",
+"city": "Mesa",
+"state": "AZ",
+"country": "USA",
+"overall": [
+"21326",
+"25831"
+],
+"gender": [
+"12128",
+"14203"
+],
+"division": [
+"1249",
+"1466"
+],
+"official_s": 17003,
+"net_s": 16693,
+"raw": " Overall Gender Division Official Time Net Time 21326 / 25831 12128 / 14203 1249 / 1466 4:43:23 4:38:13",
+"inductee_id": 350,
+"inductee": "Bob Booker",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "6417",
+"name": "Croteau, Joel L.",
+"age": 57,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4546",
+"13408"
+],
+"gender": [
+"3972",
+"8594"
+],
+"division": [
+"309",
+"1311"
+],
+"official_s": 12762,
+"net_s": 12529,
+"raw": " Overall Gender Division Official Time Net Time 4546 / 13408 3972 / 8594 309 / 1311 3:32:42 3:28:49",
+"inductee_id": 352,
+"inductee": "Joel Croteau",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "9205",
+"name": "Croteau, Joel L.",
+"age": 58,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"5860",
+"14573"
+],
+"gender": [
+"4974",
+"9234"
+],
+"division": [
+"494",
+"1423"
+],
+"official_s": 13006,
+"net_s": 12644,
+"raw": " Overall Gender Division Official Time Net Time 5860 / 14573 4974 / 9234 494 / 1423 3:36:46 3:30:44",
+"inductee_id": 352,
+"inductee": "Joel Croteau",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "7466",
+"name": "Coughlin, Bob",
+"age": 62,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"9057",
+"13408"
+],
+"gender": [
+"6278",
+"8594"
+],
+"division": [
+"115",
+"257"
+],
+"official_s": 14704,
+"net_s": 14428,
+"raw": " Overall Gender Division Official Time Net Time 9057 / 13408 6278 / 8594 115 / 257 4:05:04 4:00:28",
+"inductee_id": 342,
+"inductee": "Bob Coughlin",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "7966",
+"name": "Coughlin, Bob C.",
+"age": 65,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"8334",
+"16743"
+],
+"gender": [
+"5988",
+"10504"
+],
+"division": [
+"82",
+"539"
+],
+"official_s": 15566,
+"net_s": 15293,
+"raw": " Overall Gender Division Official Time Net Time 8334 / 16743 5988 / 10504 82 / 539 4:19:26 4:14:53",
+"inductee_id": 342,
+"inductee": "Bob Coughlin",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "10687",
+"name": "Hackett, Jeanne",
+"age": 51,
+"sex": "F",
+"city": "Scarborough",
+"state": "ME",
+"country": "USA",
+"overall": [
+"3751",
+"22672"
+],
+"gender": [
+"369",
+"9552"
+],
+"division": [
+"7",
+"785"
+],
+"official_s": 11754,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 3751 / 22672 369 / 9552 7 / 785 3:15:54 ",
+"inductee_id": 329,
+"inductee": "Jeanne Hackett",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "3081",
+"name": "Ryan, Michael F.",
+"age": 33,
+"sex": "M",
+"city": "Mobile",
+"state": "AL",
+"country": "USA",
+"overall": [
+"1127",
+"14573"
+],
+"gender": [
+"1080",
+"9234"
+],
+"division": [
+"790",
+"4153"
+],
+"official_s": 10845,
+"net_s": 10773,
+"raw": " Overall Gender Division Official Time Net Time 1127 / 14573 1080 / 9234 790 / 4153 3:00:45 2:59:33",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "4483",
+"name": "Ryan, Michael G.",
+"age": 37,
+"sex": "M",
+"city": "Arlington Heights",
+"state": "IL",
+"country": "USA",
+"overall": [
+"3378",
+"16743"
+],
+"gender": [
+"2946",
+"10504"
+],
+"division": [
+"1711",
+"3995"
+],
+"official_s": 13511,
+"net_s": 13377,
+"raw": " Overall Gender Division Official Time Net Time 3378 / 16743 2946 / 10504 1711 / 3995 3:45:11 3:42:57",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "16869",
+"name": "Ryan, Michael J.",
+"age": 50,
+"sex": "M",
+"city": "Plymouth",
+"state": "MA",
+"country": "USA",
+"overall": [
+"15572",
+"16743"
+],
+"gender": [
+"9872",
+"10504"
+],
+"division": [
+"1886",
+"2037"
+],
+"official_s": 20397,
+"net_s": 19302,
+"raw": " Overall Gender Division Official Time Net Time 15572 / 16743 9872 / 10504 1886 / 2037 5:39:57 5:21:42",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "2954",
+"name": "Ryan, Michael",
+"age": 39,
+"sex": "M",
+"city": "Arlington Heights",
+"state": "IL",
+"country": "USA",
+"overall": [
+"1473",
+"19682"
+],
+"gender": [
+"1407",
+"12061"
+],
+"division": [
+"985",
+"4401"
+],
+"official_s": 11062,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 1473 / 19682 1407 / 12061 985 / 4401 3:04:22 ",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "2198",
+"name": "Ryan, Michael",
+"age": 41,
+"sex": "M",
+"city": "Arlington Heights",
+"state": "IL",
+"country": "USA",
+"overall": [
+"1351",
+"21948"
+],
+"gender": [
+"1287",
+"13019"
+],
+"division": [
+"302",
+"4642"
+],
+"official_s": 10879,
+"net_s": 10879,
+"raw": " Overall Gender Division Official Time Net Time 1351 / 21948 1287 / 13019 302 / 4642 3:01:19 3:01:19",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "22383",
+"name": "Ryan, Michael B.",
+"age": 36,
+"sex": "M",
+"city": "Plymouth",
+"state": "MA",
+"country": "USA",
+"overall": [
+"18791",
+"22849"
+],
+"gender": [
+"11557",
+"13547"
+],
+"division": [
+"4298",
+"4981"
+],
+"official_s": 15627,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 18791 / 22849 11557 / 13547 4298 / 4981 4:20:27 ",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "4120",
+"name": "Ryan, Michael G.",
+"age": 43,
+"sex": "M",
+"city": "Arlington Heights",
+"state": "IL",
+"country": "USA",
+"overall": [
+"2449",
+"22672"
+],
+"gender": [
+"2267",
+"13120"
+],
+"division": [
+"360",
+"2120"
+],
+"official_s": 11325,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 2449 / 22672 2267 / 13120 360 / 2120 3:08:45 ",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "7453",
+"name": "Ryan, Michael",
+"age": 42,
+"sex": "M",
+"city": "Edmonton",
+"state": "AB",
+"country": "CAN",
+"overall": [
+"5974",
+"23879"
+],
+"gender": [
+"5125",
+"13806"
+],
+"division": [
+"1067",
+"2303"
+],
+"official_s": 12242,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 5974 / 23879 5125 / 13806 1067 / 2303 3:24:02 ",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "2593",
+"name": "Ryan, Michael",
+"age": 34,
+"sex": "M",
+"city": "Flower Mound",
+"state": "TX",
+"country": "USA",
+"overall": [
+"1157",
+"21616"
+],
+"gender": [
+"1081",
+"12621"
+],
+"division": [
+"792",
+"4335"
+],
+"official_s": 11740,
+"net_s": 11533,
+"raw": " Overall Gender Division Official Time Net Time 1157 / 21616 1081 / 12621 792 / 4335 3:15:40 3:12:13",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "23394",
+"name": "Ryan, Michael B.",
+"age": 39,
+"sex": "M",
+"city": "Plymouth",
+"state": "MA",
+"country": "USA",
+"overall": [
+"21115",
+"21616"
+],
+"gender": [
+"12359",
+"12621"
+],
+"division": [
+"4263",
+"4335"
+],
+"official_s": 23118,
+"net_s": 22832,
+"raw": " Overall Gender Division Official Time Net Time 21115 / 21616 12359 / 12621 4263 / 4335 6:25:18 6:20:32",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "10091",
+"name": "Ryan, Michael F. Sr.",
+"age": 50,
+"sex": "M",
+"city": "Anaheim",
+"state": "CA",
+"country": "USA",
+"overall": [
+"11108",
+"21616"
+],
+"gender": [
+"7432",
+"12621"
+],
+"division": [
+"967",
+"1881"
+],
+"official_s": 15227,
+"net_s": 15166,
+"raw": " Overall Gender Division Official Time Net Time 11108 / 21616 7432 / 12621 967 / 1881 4:13:47 4:12:46",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "1716",
+"name": "Ryan, Michael P",
+"age": 24,
+"sex": "M",
+"city": "Niskayuna",
+"state": "NY",
+"country": "USA",
+"overall": [
+"1102",
+"17600"
+],
+"gender": [
+"1039",
+"10649"
+],
+"division": [
+"817",
+"3776"
+],
+"official_s": 10443,
+"net_s": 10405,
+"raw": " Overall Gender Division Official Time Net Time 1102 / 17600 1039 / 10649 817 / 3776 2:54:03 2:53:25",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "2206",
+"name": "Ryan, Michael P",
+"age": 25,
+"sex": "M",
+"city": "Niskayuna",
+"state": "NY",
+"country": "USA",
+"overall": [
+"2967",
+"31925"
+],
+"gender": [
+"2785",
+"17582"
+],
+"division": [
+"1911",
+"5919"
+],
+"official_s": 11123,
+"net_s": 11017,
+"raw": " Overall Gender Division Official Time Net Time 2967 / 31925 2785 / 17582 1911 / 5919 3:05:23 3:03:37",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "5843",
+"name": "Ryan, Michael J.",
+"age": 21,
+"sex": "M",
+"city": "Annapolis",
+"state": "MD",
+"country": "USA",
+"overall": [
+"4493",
+"31925"
+],
+"gender": [
+"4069",
+"17582"
+],
+"division": [
+"2494",
+"5919"
+],
+"official_s": 11702,
+"net_s": 11501,
+"raw": " Overall Gender Division Official Time Net Time 4493 / 31925 4069 / 17582 2494 / 5919 3:15:02 3:11:41",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "26420",
+"name": "Ryan, Michael B.",
+"age": 41,
+"sex": "M",
+"city": "Plymouth",
+"state": "MA",
+"country": "USA",
+"overall": [
+"30797",
+"31925"
+],
+"gender": [
+"17088",
+"17582"
+],
+"division": [
+"2574",
+"2628"
+],
+"official_s": 21969,
+"net_s": 21337,
+"raw": " Overall Gender Division Official Time Net Time 30797 / 31925 17088 / 17582 2574 / 2628 6:06:09 5:55:37",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "8874",
+"name": "Ryan, Michael",
+"age": 49,
+"sex": "M",
+"city": "Arlington Hts",
+"state": "IL",
+"country": "USA",
+"overall": [
+"6663",
+"26629"
+],
+"gender": [
+"5402",
+"14463"
+],
+"division": [
+"895",
+"2502"
+],
+"official_s": 12422,
+"net_s": 12387,
+"raw": " Overall Gender Division Official Time Net Time 6663 / 26629 5402 / 14463 895 / 2502 3:27:02 3:26:27",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "3532",
+"name": "Ryan, Michael",
+"age": 27,
+"sex": "M",
+"city": "Niskayuna",
+"state": "NY",
+"country": "USA",
+"overall": [
+"2399",
+"26629"
+],
+"gender": [
+"2212",
+"14463"
+],
+"division": [
+"1557",
+"4802"
+],
+"official_s": 11339,
+"net_s": 11230,
+"raw": " Overall Gender Division Official Time Net Time 2399 / 26629 2212 / 14463 1557 / 4802 3:08:59 3:07:10",
+"inductee_id": 340,
+"inductee": "Michael James Ryan",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "3660",
+"name": "Kelly, Ron E.",
+"age": 40,
+"sex": "M",
+"city": "Seattle",
+"state": "WA",
+"country": "USA",
+"overall": [
+"1150",
+"22672"
+],
+"gender": [
+"1080",
+"13120"
+],
+"division": [
+"135",
+"2120"
+],
+"official_s": 10715,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 1150 / 22672 1080 / 13120 135 / 2120 2:58:35 ",
+"inductee_id": 338,
+"inductee": "Ron Kelly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "14174",
+"name": "Kelly, Ronald",
+"age": 52,
+"sex": "M",
+"city": "Vancouver",
+"state": "BC",
+"country": "CAN",
+"overall": [
+"15287",
+"21616"
+],
+"gender": [
+"9433",
+"12621"
+],
+"division": [
+"1394",
+"1881"
+],
+"official_s": 17306,
+"net_s": 16682,
+"raw": " Overall Gender Division Official Time Net Time 15287 / 21616 9433 / 12621 1394 / 1881 4:48:26 4:38:02",
+"inductee_id": 338,
+"inductee": "Ron Kelly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "4248",
+"name": "Kelly, Ron",
+"age": 43,
+"sex": "M",
+"city": "Seattle",
+"state": "WA",
+"country": "USA",
+"overall": [
+"2036",
+"17600"
+],
+"gender": [
+"1910",
+"10649"
+],
+"division": [
+"288",
+"1695"
+],
+"official_s": 10928,
+"net_s": 10780,
+"raw": " Overall Gender Division Official Time Net Time 2036 / 17600 1910 / 10649 288 / 1695 3:02:08 2:59:40",
+"inductee_id": 338,
+"inductee": "Ron Kelly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "4456",
+"name": "Kelly, Ron E",
+"age": 44,
+"sex": "M",
+"city": "Seattle",
+"state": "WA",
+"country": "USA",
+"overall": [
+"4770",
+"31925"
+],
+"gender": [
+"4294",
+"17582"
+],
+"division": [
+"818",
+"2628"
+],
+"official_s": 11762,
+"net_s": 11569,
+"raw": " Overall Gender Division Official Time Net Time 4770 / 31925 4294 / 17582 818 / 2628 3:16:02 3:12:49",
+"inductee_id": 338,
+"inductee": "Ron Kelly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "12243",
+"name": "Kelly, Ronald",
+"age": 54,
+"sex": "M",
+"city": "Vancouver",
+"state": "BC",
+"country": "CAN",
+"overall": [
+"19876",
+"31925"
+],
+"gender": [
+"11947",
+"17582"
+],
+"division": [
+"1786",
+"2475"
+],
+"official_s": 15122,
+"net_s": 14946,
+"raw": " Overall Gender Division Official Time Net Time 19876 / 31925 11947 / 17582 1786 / 2475 4:12:02 4:09:06",
+"inductee_id": 338,
+"inductee": "Ron Kelly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "7747",
+"name": "Paquette, Ronald J.",
+"age": 49,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4544",
+"13408"
+],
+"gender": [
+"3970",
+"8594"
+],
+"division": [
+"1408",
+"3064"
+],
+"official_s": 12762,
+"net_s": 12491,
+"raw": " Overall Gender Division Official Time Net Time 4544 / 13408 3970 / 8594 1408 / 3064 3:32:42 3:28:11",
+"inductee_id": 336,
+"inductee": "Ron Paquette",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "9085",
+"name": "Paquette, Ronald J.",
+"age": 50,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"11334",
+"14573"
+],
+"gender": [
+"7526",
+"9234"
+],
+"division": [
+"1126",
+"1423"
+],
+"official_s": 15507,
+"net_s": 15145,
+"raw": " Overall Gender Division Official Time Net Time 11334 / 14573 7526 / 9234 1126 / 1423 4:18:27 4:12:25",
+"inductee_id": 336,
+"inductee": "Ron Paquette",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "15800",
+"name": "Paquette, Ronald J.",
+"age": 56,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"9947",
+"21948"
+],
+"gender": [
+"7359",
+"13019"
+],
+"division": [
+"1143",
+"2796"
+],
+"official_s": 13350,
+"net_s": 13350,
+"raw": " Overall Gender Division Official Time Net Time 9947 / 21948 7359 / 13019 1143 / 2796 3:42:30 3:42:30",
+"inductee_id": 336,
+"inductee": "Ron Paquette",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "17149",
+"name": "Paquette, Ronald",
+"age": 57,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"11467",
+"22849"
+],
+"gender": [
+"8330",
+"13547"
+],
+"division": [
+"388",
+"1064"
+],
+"official_s": 13455,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 11467 / 22849 8330 / 13547 388 / 1064 3:44:15 ",
+"inductee_id": 336,
+"inductee": "Ron Paquette",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "17970",
+"name": "Paquette, Ronald",
+"age": 58,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"10563",
+"22672"
+],
+"gender": [
+"7656",
+"13120"
+],
+"division": [
+"355",
+"1118"
+],
+"official_s": 13306,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 10563 / 22672 7656 / 13120 355 / 1118 3:41:46 ",
+"inductee_id": 336,
+"inductee": "Ron Paquette",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "18145",
+"name": "Paquette, Ronald",
+"age": 62,
+"sex": "M",
+"city": "Biddeford",
+"state": "ME",
+"country": "USA",
+"overall": [
+"18472",
+"31925"
+],
+"gender": [
+"11342",
+"17582"
+],
+"division": [
+"415",
+"1111"
+],
+"official_s": 14516,
+"net_s": 14511,
+"raw": " Overall Gender Division Official Time Net Time 18472 / 31925 11342 / 17582 415 / 1111 4:01:56 4:01:51",
+"inductee_id": 336,
+"inductee": "Ron Paquette",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "2492",
+"name": "Toulouse, James W.",
+"age": 53,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"890",
+"14573"
+],
+"gender": [
+"851",
+"9234"
+],
+"division": [
+"24",
+"1423"
+],
+"official_s": 10680,
+"net_s": 10642,
+"raw": " Overall Gender Division Official Time Net Time 890 / 14573 851 / 9234 24 / 1423 2:58:00 2:57:22",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "2193",
+"name": "Toulouse, James W.",
+"age": 54,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"835",
+"17030"
+],
+"gender": [
+"799",
+"10728"
+],
+"division": [
+"21",
+"2083"
+],
+"official_s": 11069,
+"net_s": 11038,
+"raw": " Overall Gender Division Official Time Net Time 835 / 17030 799 / 10728 21 / 2083 3:04:29 3:03:58",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "3062",
+"name": "Toulouse, James W.",
+"age": 55,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1310",
+"16743"
+],
+"gender": [
+"1220",
+"10504"
+],
+"division": [
+"47",
+"2037"
+],
+"official_s": 12176,
+"net_s": 12110,
+"raw": " Overall Gender Division Official Time Net Time 1310 / 16743 1220 / 10504 47 / 2037 3:22:56 3:21:50",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "7796",
+"name": "Toulouse, James W.",
+"age": 56,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1847",
+"17528"
+],
+"gender": [
+"1712",
+"10884"
+],
+"division": [
+"72",
+"2186"
+],
+"official_s": 11817,
+"net_s": 11733,
+"raw": " Overall Gender Division Official Time Net Time 1847 / 17528 1712 / 10884 72 / 2186 3:16:57 3:15:33",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "6436",
+"name": "Toulouse, James W.",
+"age": 57,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2400",
+"19682"
+],
+"gender": [
+"2265",
+"12061"
+],
+"division": [
+"94",
+"2523"
+],
+"official_s": 11491,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 2400 / 19682 2265 / 12061 94 / 2523 3:11:31 ",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "5628",
+"name": "Toulouse, James W.",
+"age": 58,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1742",
+"20348"
+],
+"gender": [
+"1644",
+"12373"
+],
+"division": [
+"52",
+"2606"
+],
+"official_s": 11331,
+"net_s": 11331,
+"raw": " Overall Gender Division Official Time Net Time 1742 / 20348 1644 / 12373 52 / 2606 3:08:51 3:08:51",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "4777",
+"name": "Toulouse, James W.",
+"age": 60,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4106",
+"22849"
+],
+"gender": [
+"3738",
+"13547"
+],
+"division": [
+"12",
+"636"
+],
+"official_s": 11846,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 4106 / 22849 3738 / 13547 12 / 636 3:17:26 ",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "2084",
+"name": "Toulouse, Jim",
+"age": 52,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1463",
+"13408"
+],
+"gender": [
+"1389",
+"8594"
+],
+"division": [
+"48",
+"1311"
+],
+"official_s": 11278,
+"net_s": 11235,
+"raw": " Overall Gender Division Official Time Net Time 1463 / 13408 1389 / 8594 48 / 1311 3:07:58 3:07:15",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "11230",
+"name": "Toulouse, Jim",
+"age": 65,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"7661",
+"31925"
+],
+"gender": [
+"6295",
+"17582"
+],
+"division": [
+"9",
+"537"
+],
+"official_s": 12352,
+"net_s": 12270,
+"raw": " Overall Gender Division Official Time Net Time 7661 / 31925 6295 / 17582 9 / 537 3:25:52 3:24:30",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "17689",
+"name": "Toulouse, Jim",
+"age": 67,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"12310",
+"26629"
+],
+"gender": [
+"8326",
+"14463"
+],
+"division": [
+"34",
+"421"
+],
+"official_s": 13532,
+"net_s": 13488,
+"raw": " Overall Gender Division Official Time Net Time 12310 / 26629 8326 / 14463 34 / 421 3:45:32 3:44:48",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "21222",
+"name": "Toulouse, Jim",
+"age": 68,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"14160",
+"26400"
+],
+"gender": [
+"9102",
+"14431"
+],
+"division": [
+"59",
+"426"
+],
+"official_s": 14327,
+"net_s": 14092,
+"raw": " Overall Gender Division Official Time Net Time 14160 / 26400 9102 / 14431 59 / 426 3:58:47 3:54:52",
+"inductee_id": 399,
+"inductee": "Jim Toulouse",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "27391",
+"name": "Lane, Matthew P.",
+"age": 40,
+"sex": "M",
+"city": "Halifax",
+"state": "MA",
+"country": "USA",
+"overall": [
+"22115",
+"22672"
+],
+"gender": [
+"12846",
+"13120"
+],
+"division": [
+"2084",
+"2120"
+],
+"official_s": 19229,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 22115 / 22672 12846 / 13120 2084 / 2120 5:20:29 ",
+"inductee_id": 386,
+"inductee": "Matt Lane",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "26408",
+"name": "Lane, Matt",
+"age": 41,
+"sex": "M",
+"city": "Halifax",
+"state": "MA",
+"country": "USA",
+"overall": [
+"22860",
+"23879"
+],
+"gender": [
+"13330",
+"13806"
+],
+"division": [
+"2244",
+"2303"
+],
+"official_s": 18429,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 22860 / 23879 13330 / 13806 2244 / 2303 5:07:09 ",
+"inductee_id": 386,
+"inductee": "Matt Lane",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "7304",
+"name": "Lane, Matt",
+"age": 40,
+"sex": "M",
+"city": "Hopkinton",
+"state": "NH",
+"country": "USA",
+"overall": [
+"2558",
+"25831"
+],
+"gender": [
+"2406",
+"14203"
+],
+"division": [
+"325",
+"1929"
+],
+"official_s": 11398,
+"net_s": 11099,
+"raw": " Overall Gender Division Official Time Net Time 2558 / 25831 2406 / 14203 325 / 1929 3:09:58 3:04:59",
+"inductee_id": 386,
+"inductee": "Matt Lane",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "16540",
+"name": "Kenniston, Polly W.",
+"age": 66,
+"sex": "F",
+"city": "Scarborough",
+"state": "ME",
+"country": "USA",
+"overall": [
+"15269",
+"17030"
+],
+"gender": [
+"5497",
+"6302"
+],
+"division": [
+"37",
+"63"
+],
+"official_s": 18106,
+"net_s": 17267,
+"raw": " Overall Gender Division Official Time Net Time 15269 / 17030 5497 / 6302 37 / 63 5:01:46 4:47:47",
+"inductee_id": 383,
+"inductee": "Pauline  Kenniston",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "16445",
+"name": "Kenniston, Polly W.",
+"age": 67,
+"sex": "F",
+"city": "Scarborough",
+"state": "ME",
+"country": "USA",
+"overall": [
+"13714",
+"16743"
+],
+"gender": [
+"4891",
+"6239"
+],
+"division": [
+"28",
+"76"
+],
+"official_s": 18407,
+"net_s": 17480,
+"raw": " Overall Gender Division Official Time Net Time 13714 / 16743 4891 / 6239 28 / 76 5:06:47 4:51:20",
+"inductee_id": 383,
+"inductee": "Pauline  Kenniston",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "16539",
+"name": "Kenniston, Polly W.",
+"age": 68,
+"sex": "F",
+"city": "Scarborough",
+"state": "ME",
+"country": "USA",
+"overall": [
+"15200",
+"17528"
+],
+"gender": [
+"5569",
+"6644"
+],
+"division": [
+"39",
+"76"
+],
+"official_s": 18097,
+"net_s": 17169,
+"raw": " Overall Gender Division Official Time Net Time 15200 / 17528 5569 / 6644 39 / 76 5:01:37 4:46:09",
+"inductee_id": 383,
+"inductee": "Pauline  Kenniston",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "19598",
+"name": "Kenniston, Polly W.",
+"age": 70,
+"sex": "F",
+"city": "Scarborough",
+"state": "ME",
+"country": "USA",
+"overall": [
+"19503",
+"20348"
+],
+"gender": [
+"7557",
+"7975"
+],
+"division": [
+"8",
+"16"
+],
+"official_s": 18953,
+"net_s": 18953,
+"raw": " Overall Gender Division Official Time Net Time 19503 / 20348 7557 / 7975 8 / 16 5:15:53 5:15:53",
+"inductee_id": 383,
+"inductee": "Pauline  Kenniston",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "7943",
+"name": "Piers, Sheri L.",
+"age": 33,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"3844",
+"17528"
+],
+"gender": [
+"406",
+"6644"
+],
+"division": [
+"324",
+"3913"
+],
+"official_s": 12795,
+"net_s": 12452,
+"raw": " Overall Gender Division Official Time Net Time 3844 / 17528 406 / 6644 324 / 3913 3:33:15 3:27:32",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "9560",
+"name": "Piers, Sheri",
+"age": 34,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2062",
+"19682"
+],
+"gender": [
+"108",
+"7621"
+],
+"division": [
+"90",
+"4372"
+],
+"official_s": 11355,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 2062 / 19682 108 / 7621 90 / 4372 3:09:15 ",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "2064",
+"name": "Piers, Sheri L.",
+"age": 35,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1758",
+"20348"
+],
+"gender": [
+"100",
+"7975"
+],
+"division": [
+"86",
+"4534"
+],
+"official_s": 11340,
+"net_s": 11340,
+"raw": " Overall Gender Division Official Time Net Time 1758 / 20348 100 / 7975 86 / 4534 3:09:00 3:09:00",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "F20",
+"name": "Piers, Sheri",
+"age": 37,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"129",
+"22849"
+],
+"gender": [
+"11",
+"9302"
+],
+"division": [
+"9",
+"5023"
+],
+"official_s": 9424,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 129 / 22849 11 / 9302 9 / 5023 2:37:04 ",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "F26",
+"name": "Piers, Sheri",
+"age": 38,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"221",
+"22672"
+],
+"gender": [
+"22",
+"9552"
+],
+"division": [
+"22",
+"4996"
+],
+"official_s": 9646,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 221 / 22672 22 / 9552 22 / 4996 2:40:46 ",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "F29",
+"name": "Piers, Sheri L.",
+"age": 39,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"202",
+"23879"
+],
+"gender": [
+"22",
+"10073"
+],
+"division": [
+"20",
+"5202"
+],
+"official_s": 9563,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 202 / 23879 22 / 10073 20 / 5202 2:39:23 ",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "F104",
+"name": "Piers, Sheri L.",
+"age": 40,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"99",
+"21616"
+],
+"gender": [
+"10",
+"8995"
+],
+"division": [
+"2",
+"1521"
+],
+"official_s": 9715,
+"net_s": 9715,
+"raw": " Overall Gender Division Official Time Net Time 99 / 21616 10 / 8995 2 / 1521 2:41:55 2:41:55",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "F103",
+"name": "Piers, Sheri",
+"age": 41,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"265",
+"17600"
+],
+"gender": [
+"20",
+"6951"
+],
+"division": [
+"2",
+"1220"
+],
+"official_s": 9565,
+"net_s": 9565,
+"raw": " Overall Gender Division Official Time Net Time 265 / 17600 20 / 6951 2 / 1220 2:39:25 2:39:25",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "F105",
+"name": "Piers, Sheri",
+"age": 42,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"455",
+"31925"
+],
+"gender": [
+"31",
+"14343"
+],
+"division": [
+"4",
+"2335"
+],
+"official_s": 9760,
+"net_s": 9760,
+"raw": " Overall Gender Division Official Time Net Time 455 / 31925 31 / 14343 4 / 2335 2:42:40 2:42:40",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "F102",
+"name": "Piers, Sheri",
+"age": 44,
+"sex": "F",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"663",
+"26629"
+],
+"gender": [
+"29",
+"12166"
+],
+"division": [
+"2",
+"1938"
+],
+"official_s": 10345,
+"net_s": 10345,
+"raw": " Overall Gender Division Official Time Net Time 663 / 26629 29 / 12166 2 / 1938 2:52:25 2:52:25",
+"inductee_id": 391,
+"inductee": "Sheri Piers",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "F101",
+"name": "Beck, Susannah M.",
+"age": 32,
+"sex": "F",
+"city": "Eugene",
+"state": "OR",
+"country": "USA",
+"overall": [
+"96",
+"13408"
+],
+"gender": [
+"15",
+"4814"
+],
+"division": [
+"14",
+"3254"
+],
+"official_s": 9432,
+"net_s": 9431,
+"raw": " Overall Gender Division Official Time Net Time 96 / 13408 15 / 4814 14 / 3254 2:37:12 2:37:11",
+"inductee_id": 379,
+"inductee": "Susannah Beck",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "30639",
+"name": "Allen, Lawrence",
+"age": 56,
+"sex": "M",
+"city": "Westborough",
+"state": "MA",
+"country": "USA",
+"overall": [
+"23756",
+"26657"
+],
+"gender": [
+"13381",
+"14675"
+],
+"division": [
+"1372",
+"1552"
+],
+"official_s": 19029,
+"net_s": 17643,
+"raw": " Overall Gender Division Official Time Net Time 23756 / 26657 13381 / 14675 1372 / 1552 5:17:09 4:54:03",
+"inductee_id": 422,
+"inductee": "Lawrence  Allen",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "11539",
+"name": "Westphal, Michael",
+"age": 58,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"10469",
+"26629"
+],
+"gender": [
+"7481",
+"14463"
+],
+"division": [
+"435",
+"1563"
+],
+"official_s": 13254,
+"net_s": 13139,
+"raw": " Overall Gender Division Official Time Net Time 10469 / 26629 7481 / 14463 435 / 1563 3:40:54 3:38:59",
+"inductee_id": 425,
+"inductee": "Michael Westphal",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "20800",
+"name": "Westphal, Michael",
+"age": 60,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"20169",
+"25831"
+],
+"gender": [
+"11580",
+"14203"
+],
+"division": [
+"705",
+"1021"
+],
+"official_s": 16016,
+"net_s": 16016,
+"raw": " Overall Gender Division Official Time Net Time 20169 / 25831 11580 / 14203 705 / 1021 4:26:56 4:26:56",
+"inductee_id": 425,
+"inductee": "Michael Westphal",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "26227",
+"name": "Westphalen, Michael",
+"age": 39,
+"sex": "M",
+"city": "Basel",
+"state": "",
+"country": "SUI",
+"overall": [
+"8683",
+"21616"
+],
+"gender": [
+"6218",
+"12621"
+],
+"division": [
+"2792",
+"4335"
+],
+"official_s": 14737,
+"net_s": 14409,
+"raw": " Overall Gender Division Official Time Net Time 8683 / 21616 6218 / 12621 2792 / 4335 4:05:37 4:00:09",
+"inductee_id": 425,
+"inductee": "Michael Westphal",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "5866",
+"name": "Pierce, Philip S.",
+"age": 59,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4568",
+"13408"
+],
+"gender": [
+"3985",
+"8594"
+],
+"division": [
+"314",
+"1311"
+],
+"official_s": 12771,
+"net_s": 12752,
+"raw": " Overall Gender Division Official Time Net Time 4568 / 13408 3985 / 8594 314 / 1311 3:32:51 3:32:32",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "9882",
+"name": "Pierce, Philip S.",
+"age": 60,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"7092",
+"14573"
+],
+"gender": [
+"5667",
+"9234"
+],
+"division": [
+"48",
+"252"
+],
+"official_s": 13493,
+"net_s": 13474,
+"raw": " Overall Gender Division Official Time Net Time 7092 / 14573 5667 / 9234 48 / 252 3:44:53 3:44:34",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "10604",
+"name": "Pierce, Philip S.",
+"age": 61,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4281",
+"17030"
+],
+"gender": [
+"3786",
+"10728"
+],
+"division": [
+"15",
+"499"
+],
+"official_s": 12852,
+"net_s": 12452,
+"raw": " Overall Gender Division Official Time Net Time 4281 / 17030 3786 / 10728 15 / 499 3:34:12 3:27:32",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "9184",
+"name": "Pierce, Philip S.",
+"age": 62,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4360",
+"16743"
+],
+"gender": [
+"3661",
+"10504"
+],
+"division": [
+"25",
+"539"
+],
+"official_s": 13956,
+"net_s": 13555,
+"raw": " Overall Gender Division Official Time Net Time 4360 / 16743 3661 / 10504 25 / 539 3:52:36 3:45:55",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "14106",
+"name": "Pierce, Philip S.",
+"age": 65,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"11205",
+"20348"
+],
+"gender": [
+"7948",
+"12373"
+],
+"division": [
+"111",
+"648"
+],
+"official_s": 13960,
+"net_s": 13960,
+"raw": " Overall Gender Division Official Time Net Time 11205 / 20348 7948 / 12373 111 / 648 3:52:40 3:52:40",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "17069",
+"name": "Pierce, Philip S.",
+"age": 66,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"13309",
+"21948"
+],
+"gender": [
+"8996",
+"13019"
+],
+"division": [
+"192",
+"800"
+],
+"official_s": 14108,
+"net_s": 14108,
+"raw": " Overall Gender Division Official Time Net Time 13309 / 21948 8996 / 13019 192 / 800 3:55:08 3:55:08",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "19714",
+"name": "Pierce, Philip",
+"age": 67,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"13430",
+"22849"
+],
+"gender": [
+"9219",
+"13547"
+],
+"division": [
+"30",
+"220"
+],
+"official_s": 13879,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 13430 / 22849 9219 / 13547 30 / 220 3:51:19 ",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "19611",
+"name": "Pierce, Philip S.",
+"age": 68,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"17484",
+"22672"
+],
+"gender": [
+"10722",
+"13120"
+],
+"division": [
+"79",
+"217"
+],
+"official_s": 15132,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 17484 / 22672 10722 / 13120 79 / 217 4:12:12 ",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "19117",
+"name": "Pierce, Philip S. PhD.",
+"age": 69,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"19876",
+"23879"
+],
+"gender": [
+"11867",
+"13806"
+],
+"division": [
+"111",
+"216"
+],
+"official_s": 15806,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 19876 / 23879 11867 / 13806 111 / 216 4:23:26 ",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "21288",
+"name": "Pierce, Philip S.",
+"age": 70,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"18348",
+"21616"
+],
+"gender": [
+"10997",
+"12621"
+],
+"division": [
+"33",
+"72"
+],
+"official_s": 18652,
+"net_s": 18524,
+"raw": " Overall Gender Division Official Time Net Time 18348 / 21616 10997 / 12621 33 / 72 5:10:52 5:08:44",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "24933",
+"name": "Pierce, Philip S",
+"age": 72,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"29505",
+"31925"
+],
+"gender": [
+"16484",
+"17582"
+],
+"division": [
+"115",
+"164"
+],
+"official_s": 20146,
+"net_s": 19797,
+"raw": " Overall Gender Division Official Time Net Time 29505 / 31925 16484 / 17582 115 / 164 5:35:46 5:29:57",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "27822",
+"name": "Pierce, Philip",
+"age": 73,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"24348",
+"26598"
+],
+"gender": [
+"13615",
+"14580"
+],
+"division": [
+"83",
+"123"
+],
+"official_s": 17489,
+"net_s": 17313,
+"raw": " Overall Gender Division Official Time Net Time 24348 / 26598 13615 / 14580 83 / 123 4:51:29 4:48:33",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "27386",
+"name": "Pierce, Philip S.",
+"age": 75,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"22843",
+"26400"
+],
+"gender": [
+"12852",
+"14431"
+],
+"division": [
+"10",
+"28"
+],
+"official_s": 17426,
+"net_s": 17219,
+"raw": " Overall Gender Division Official Time Net Time 22843 / 26400 12852 / 14431 10 / 28 4:50:26 4:46:59",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "28348",
+"name": "Pierce, Philip",
+"age": 76,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"25085",
+"25831"
+],
+"gender": [
+"13873",
+"14203"
+],
+"division": [
+"18",
+"24"
+],
+"official_s": 22311,
+"net_s": 20872,
+"raw": " Overall Gender Division Official Time Net Time 25085 / 25831 13873 / 14203 18 / 24 6:11:51 5:47:52",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "29865",
+"name": "Pierce, Philip",
+"age": 77,
+"sex": "M",
+"city": "Falmouth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"24684",
+"26657"
+],
+"gender": [
+"13799",
+"14675"
+],
+"division": [
+"21",
+"39"
+],
+"official_s": 19235,
+"net_s": 18558,
+"raw": " Overall Gender Division Official Time Net Time 24684 / 26657 13799 / 14675 21 / 39 5:20:35 5:09:18",
+"inductee_id": 434,
+"inductee": "Phil Pierce",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "457",
+"name": "Ashby, Robert S.",
+"age": 43,
+"sex": "M",
+"city": "Brunswick",
+"state": "ME",
+"country": "USA",
+"overall": [
+"235",
+"21616"
+],
+"gender": [
+"221",
+"12621"
+],
+"division": [
+"24",
+"2019"
+],
+"official_s": 10276,
+"net_s": 10269,
+"raw": " Overall Gender Division Official Time Net Time 235 / 21616 221 / 12621 24 / 2019 2:51:16 2:51:09",
+"inductee_id": 431,
+"inductee": "Robert Ashby",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "469",
+"name": "Ashby, Robert S.",
+"age": 44,
+"sex": "M",
+"city": "Brunswick",
+"state": "ME",
+"country": "USA",
+"overall": [
+"409",
+"17600"
+],
+"gender": [
+"385",
+"10649"
+],
+"division": [
+"51",
+"1695"
+],
+"official_s": 9813,
+"net_s": 9799,
+"raw": " Overall Gender Division Official Time Net Time 409 / 17600 385 / 10649 51 / 1695 2:43:33 2:43:19",
+"inductee_id": 431,
+"inductee": "Robert Ashby",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "618",
+"name": "Ashby, Robert S",
+"age": 45,
+"sex": "M",
+"city": "Brunswick",
+"state": "ME",
+"country": "USA",
+"overall": [
+"3693",
+"31925"
+],
+"gender": [
+"3417",
+"17582"
+],
+"division": [
+"356",
+"2919"
+],
+"official_s": 11265,
+"net_s": 11260,
+"raw": " Overall Gender Division Official Time Net Time 3693 / 31925 3417 / 17582 356 / 2919 3:07:45 3:07:40",
+"inductee_id": 431,
+"inductee": "Robert Ashby",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "453",
+"name": "Ashby, Robert S",
+"age": 46,
+"sex": "M",
+"city": "Brunswick",
+"state": "ME",
+"country": "USA",
+"overall": [
+"387",
+"26598"
+],
+"gender": [
+"371",
+"14580"
+],
+"division": [
+"6",
+"2485"
+],
+"official_s": 9776,
+"net_s": 9763,
+"raw": " Overall Gender Division Official Time Net Time 387 / 26598 371 / 14580 6 / 2485 2:42:56 2:42:43",
+"inductee_id": 431,
+"inductee": "Robert Ashby",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "537",
+"name": "Ashby, Robert S",
+"age": 47,
+"sex": "M",
+"city": "Brunswick",
+"state": "ME",
+"country": "USA",
+"overall": [
+"370",
+"26629"
+],
+"gender": [
+"353",
+"14463"
+],
+"division": [
+"11",
+"2502"
+],
+"official_s": 10077,
+"net_s": 10070,
+"raw": " Overall Gender Division Official Time Net Time 370 / 26629 353 / 14463 11 / 2502 2:47:57 2:47:50",
+"inductee_id": 431,
+"inductee": "Robert Ashby",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "472",
+"name": "Ashby, Robert S",
+"age": 48,
+"sex": "M",
+"city": "Brunswick",
+"state": "ME",
+"country": "USA",
+"overall": [
+"391",
+"26400"
+],
+"gender": [
+"361",
+"14431"
+],
+"division": [
+"17",
+"2551"
+],
+"official_s": 9994,
+"net_s": 9982,
+"raw": " Overall Gender Division Official Time Net Time 391 / 26400 361 / 14431 17 / 2551 2:46:34 2:46:22",
+"inductee_id": 431,
+"inductee": "Robert Ashby",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "627",
+"name": "Ashby, Robert",
+"age": 50,
+"sex": "M",
+"city": "Brunswick",
+"state": "ME",
+"country": "USA",
+"overall": [
+"294",
+"26657"
+],
+"gender": [
+"273",
+"14675"
+],
+"division": [
+"3",
+"1858"
+],
+"official_s": 9511,
+"net_s": 9503,
+"raw": " Overall Gender Division Official Time Net Time 294 / 26657 273 / 14675 3 / 1858 2:38:31 2:38:23",
+"inductee_id": 431,
+"inductee": "Robert Ashby",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "8091",
+"name": "Reilly, Bill",
+"age": 55,
+"sex": "M",
+"city": "Brownfield",
+"state": "ME",
+"country": "USA",
+"overall": [
+"15871",
+"17030"
+],
+"gender": [
+"10096",
+"10728"
+],
+"division": [
+"1940",
+"2083"
+],
+"official_s": 18867,
+"net_s": 18598,
+"raw": " Overall Gender Division Official Time Net Time 15871 / 17030 10096 / 10728 1940 / 2083 5:14:27 5:09:58",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name",
+"Maine",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "25268",
+"name": "Reilly, Bill",
+"age": 64,
+"sex": "M",
+"city": "New York",
+"state": "NY",
+"country": "USA",
+"overall": [
+"26397",
+"26400"
+],
+"gender": [
+"14430",
+"14431"
+],
+"division": [
+"1041",
+"1041"
+],
+"official_s": 26444,
+"net_s": 26444,
+"raw": " Overall Gender Division Official Time Net Time 26397 / 26400 14430 / 14431 1041 / 1041 7:20:44 7:20:44",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "23958",
+"name": "Reilly, Bill",
+"age": 66,
+"sex": "M",
+"city": "Kew Gardens",
+"state": "NY",
+"country": "USA",
+"overall": [
+"26657",
+"26657"
+],
+"gender": [
+"14675",
+"14675"
+],
+"division": [
+"469",
+"469"
+],
+"official_s": 27843,
+"net_s": 27828,
+"raw": " Overall Gender Division Official Time Net Time 26657 / 26657 14675 / 14675 469 / 469 7:44:03 7:43:48",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "13663",
+"name": "Reilly, William J. III",
+"age": 25,
+"sex": "M",
+"city": "Boston",
+"state": "MA",
+"country": "USA",
+"overall": [
+"13899",
+"14573"
+],
+"gender": [
+"8886",
+"9234"
+],
+"division": [
+"4021",
+"4153"
+],
+"official_s": 18629,
+"net_s": 17983,
+"raw": " Overall Gender Division Official Time Net Time 13899 / 14573 8886 / 9234 4021 / 4153 5:10:29 4:59:43",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "26296",
+"name": "Reilly, William",
+"age": 43,
+"sex": "M",
+"city": "Wakefield",
+"state": "RI",
+"country": "USA",
+"overall": [
+"21799",
+"22849"
+],
+"gender": [
+"13034",
+"13547"
+],
+"division": [
+"2118",
+"2178"
+],
+"official_s": 18279,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 21799 / 22849 13034 / 13547 2118 / 2178 5:04:39 ",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "21617",
+"name": "Reilly, William J.",
+"age": 58,
+"sex": "M",
+"city": "Kew Gardens",
+"state": "NY",
+"country": "USA",
+"overall": [
+"23905",
+"23879"
+],
+"gender": [
+"13833",
+"13806"
+],
+"division": [
+"1133",
+"1132"
+],
+"official_s": 22777,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 23905 / 23879 13833 / 13806 1133 / 1132 6:19:37 ",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "21666",
+"name": "Reilly, William",
+"age": 59,
+"sex": "M",
+"city": "Kew Gardens Hills",
+"state": "NY",
+"country": "USA",
+"overall": [
+"21431",
+"21616"
+],
+"gender": [
+"12522",
+"12621"
+],
+"division": [
+"1067",
+"1080"
+],
+"official_s": 24458,
+"net_s": 24454,
+"raw": " Overall Gender Division Official Time Net Time 21431 / 21616 12522 / 12621 1067 / 1080 6:47:38 6:47:34",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "25413",
+"name": "Reilly, William",
+"age": 61,
+"sex": "M",
+"city": "Kew Garden",
+"state": "NY",
+"country": "USA",
+"overall": [
+"31871",
+"31925"
+],
+"gender": [
+"17549",
+"17582"
+],
+"division": [
+"1108",
+"1111"
+],
+"official_s": 25803,
+"net_s": 25802,
+"raw": " Overall Gender Division Official Time Net Time 31871 / 31925 17549 / 17582 1108 / 1111 7:10:03 7:10:02",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "25651",
+"name": "Reilly, William",
+"age": 62,
+"sex": "M",
+"city": "Kew Garden",
+"state": "NY",
+"country": "USA",
+"overall": [
+"26598",
+"26598"
+],
+"gender": [
+"14580",
+"14580"
+],
+"division": [
+"898",
+"898"
+],
+"official_s": 29161,
+"net_s": 29161,
+"raw": " Overall Gender Division Official Time Net Time 26598 / 26598 14580 / 14580 898 / 898 8:06:01 8:06:01",
+"inductee_id": 447,
+"inductee": "William  Reilly",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "12828",
+"name": "Rice, Ed",
+"age": 53,
+"sex": "M",
+"city": "Jackman",
+"state": "ME",
+"country": "USA",
+"overall": [
+"13359",
+"13408"
+],
+"gender": [
+"8562",
+"8594"
+],
+"division": [
+"1306",
+"1311"
+],
+"official_s": 21237,
+"net_s": 20909,
+"raw": " Overall Gender Division Official Time Net Time 13359 / 13408 8562 / 8594 1306 / 1311 5:53:57 5:48:29",
+"inductee_id": 507,
+"inductee": "Ed Rice",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "6577",
+"name": "Rice, Ted L. Jr.",
+"age": 35,
+"sex": "M",
+"city": "Westerly",
+"state": "RI",
+"country": "USA",
+"overall": [
+"2589",
+"22849"
+],
+"gender": [
+"2440",
+"13547"
+],
+"division": [
+"1691",
+"4981"
+],
+"official_s": 11357,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 2589 / 22849 2440 / 13547 1691 / 4981 3:09:17 ",
+"inductee_id": 507,
+"inductee": "Ed Rice",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "3166",
+"name": "Allen, Gary L.",
+"age": 45,
+"sex": "M",
+"city": "Cranberry Island",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1139",
+"14573"
+],
+"gender": [
+"1090",
+"9234"
+],
+"division": [
+"259",
+"3377"
+],
+"official_s": 10850,
+"net_s": 10785,
+"raw": " Overall Gender Division Official Time Net Time 1139 / 14573 1090 / 9234 259 / 3377 3:00:50 2:59:45",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "1796",
+"name": "Allen, Gary",
+"age": 46,
+"sex": "M",
+"city": "Cranberry Island",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2098",
+"17030"
+],
+"gender": [
+"1952",
+"10728"
+],
+"division": [
+"584",
+"3956"
+],
+"official_s": 11910,
+"net_s": 11903,
+"raw": " Overall Gender Division Official Time Net Time 2098 / 17030 1952 / 10728 584 / 3956 3:18:30 3:18:23",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "1730",
+"name": "Allen, Gary",
+"age": 47,
+"sex": "M",
+"city": "Cranberry Island",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1186",
+"16743"
+],
+"gender": [
+"1103",
+"10504"
+],
+"division": [
+"300",
+"3877"
+],
+"official_s": 12065,
+"net_s": 12054,
+"raw": " Overall Gender Division Official Time Net Time 1186 / 16743 1103 / 10504 300 / 3877 3:21:05 3:20:54",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "1714",
+"name": "Allen, Gary",
+"age": 48,
+"sex": "M",
+"city": "Cranberry Island",
+"state": "ME",
+"country": "USA",
+"overall": [
+"491",
+"17528"
+],
+"gender": [
+"461",
+"10884"
+],
+"division": [
+"91",
+"4047"
+],
+"official_s": 10645,
+"net_s": 10641,
+"raw": " Overall Gender Division Official Time Net Time 491 / 17528 461 / 10884 91 / 4047 2:57:25 2:57:21",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "1375",
+"name": "Allen, Gary",
+"age": 49,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"599",
+"19682"
+],
+"gender": [
+"572",
+"12061"
+],
+"division": [
+"124",
+"4456"
+],
+"official_s": 10460,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 599 / 19682 572 / 12061 124 / 4456 2:54:20 ",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "1469",
+"name": "Allen, Gary",
+"age": 50,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"576",
+"20348"
+],
+"gender": [
+"542",
+"12373"
+],
+"division": [
+"9",
+"2606"
+],
+"official_s": 10516,
+"net_s": 10516,
+"raw": " Overall Gender Division Official Time Net Time 576 / 20348 542 / 12373 9 / 2606 2:55:16 2:55:16",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "1740",
+"name": "Allen, Gary",
+"age": 51,
+"sex": "M",
+"city": "Cranberry Island",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1074",
+"21948"
+],
+"gender": [
+"1029",
+"13019"
+],
+"division": [
+"37",
+"2796"
+],
+"official_s": 10734,
+"net_s": 10734,
+"raw": " Overall Gender Division Official Time Net Time 1074 / 21948 1029 / 13019 37 / 2796 2:58:54 2:58:54",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "2007",
+"name": "Allen, Gary",
+"age": 52,
+"sex": "M",
+"city": "Cranberry Island",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1036",
+"22849"
+],
+"gender": [
+"986",
+"13547"
+],
+"division": [
+"31",
+"1838"
+],
+"official_s": 10662,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 1036 / 22849 986 / 13547 31 / 1838 2:57:42 ",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "1760",
+"name": "Allen, Gary",
+"age": 53,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"848",
+"22672"
+],
+"gender": [
+"796",
+"13120"
+],
+"division": [
+"24",
+"1870"
+],
+"official_s": 10533,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 848 / 22672 796 / 13120 24 / 1870 2:55:33 ",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "808",
+"name": "Allen, Gary",
+"age": 54,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1010",
+"23879"
+],
+"gender": [
+"944",
+"13806"
+],
+"division": [
+"28",
+"1924"
+],
+"official_s": 10546,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 1010 / 23879 944 / 13806 28 / 1924 2:55:46 ",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "1777",
+"name": "Allen, Gary",
+"age": 55,
+"sex": "M",
+"city": "Great Cranberry Island",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1453",
+"21616"
+],
+"gender": [
+"1346",
+"12621"
+],
+"division": [
+"13",
+"1080"
+],
+"official_s": 11802,
+"net_s": 11770,
+"raw": " Overall Gender Division Official Time Net Time 1453 / 21616 1346 / 12621 13 / 1080 3:16:42 3:16:10",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year",
+"hometown"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "3203",
+"name": "Allen, Gary L.",
+"age": 56,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4505",
+"17600"
+],
+"gender": [
+"4030",
+"10649"
+],
+"division": [
+"80",
+"1000"
+],
+"official_s": 11642,
+"net_s": 11636,
+"raw": " Overall Gender Division Official Time Net Time 4505 / 17600 4030 / 10649 80 / 1000 3:14:02 3:13:56",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "3003",
+"name": "Allen, Gary L.",
+"age": 57,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2050",
+"31925"
+],
+"gender": [
+"1939",
+"17582"
+],
+"division": [
+"20",
+"1780"
+],
+"official_s": 10721,
+"net_s": 10716,
+"raw": " Overall Gender Division Official Time Net Time 2050 / 31925 1939 / 17582 20 / 1780 2:58:41 2:58:36",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "3174",
+"name": "Allen, Gary L.",
+"age": 58,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"7063",
+"26598"
+],
+"gender": [
+"5982",
+"14580"
+],
+"division": [
+"155",
+"1497"
+],
+"official_s": 12041,
+"net_s": 12016,
+"raw": " Overall Gender Division Official Time Net Time 7063 / 26598 5982 / 14580 155 / 1497 3:20:41 3:20:16",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "5939",
+"name": "Allen, Gary",
+"age": 59,
+"sex": "M",
+"city": "Cranberry Isles",
+"state": "ME",
+"country": "USA",
+"overall": [
+"25666",
+"26629"
+],
+"gender": [
+"14071",
+"14463"
+],
+"division": [
+"1520",
+"1563"
+],
+"official_s": 19797,
+"net_s": 19614,
+"raw": " Overall Gender Division Official Time Net Time 25666 / 26629 14071 / 14463 1520 / 1563 5:29:57 5:26:54",
+"inductee_id": 477,
+"inductee": "Gary Allen",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "24515",
+"name": "Bottomley, Peter M.",
+"age": 45,
+"sex": "M",
+"city": "Cape Elizabeth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"3754",
+"20348"
+],
+"gender": [
+"3371",
+"12373"
+],
+"division": [
+"1106",
+"4520"
+],
+"official_s": 12122,
+"net_s": 12122,
+"raw": " Overall Gender Division Official Time Net Time 3754 / 20348 3371 / 12373 1106 / 4520 3:22:02 3:22:02",
+"inductee_id": 486,
+"inductee": "Pete Bottomley",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "1520",
+"name": "Reed, Stephen D. M.D.",
+"age": 53,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"772",
+"13408"
+],
+"gender": [
+"729",
+"8594"
+],
+"division": [
+"22",
+"1311"
+],
+"official_s": 10711,
+"net_s": 10706,
+"raw": " Overall Gender Division Official Time Net Time 772 / 13408 729 / 8594 22 / 1311 2:58:31 2:58:26",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "1995",
+"name": "Reed, Stephen D. M.D.",
+"age": 54,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"957",
+"14573"
+],
+"gender": [
+"915",
+"9234"
+],
+"division": [
+"26",
+"1423"
+],
+"official_s": 10730,
+"net_s": 10723,
+"raw": " Overall Gender Division Official Time Net Time 957 / 14573 915 / 9234 26 / 1423 2:58:50 2:58:43",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "1683",
+"name": "Reed, Stephen D. M.D.",
+"age": 55,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1116",
+"17030"
+],
+"gender": [
+"1061",
+"10728"
+],
+"division": [
+"34",
+"2083"
+],
+"official_s": 11294,
+"net_s": 11289,
+"raw": " Overall Gender Division Official Time Net Time 1116 / 17030 1061 / 10728 34 / 2083 3:08:14 3:08:09",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "1693",
+"name": "Reed, Stephen D. M.D.",
+"age": 56,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4301",
+"16743"
+],
+"gender": [
+"3612",
+"10504"
+],
+"division": [
+"290",
+"2037"
+],
+"official_s": 13925,
+"net_s": 13921,
+"raw": " Overall Gender Division Official Time Net Time 4301 / 16743 3612 / 10504 290 / 2037 3:52:05 3:52:01",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "2280",
+"name": "Reed, Stephen D. M.D.",
+"age": 57,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"988",
+"17528"
+],
+"gender": [
+"926",
+"10884"
+],
+"division": [
+"27",
+"2186"
+],
+"official_s": 11222,
+"net_s": 11196,
+"raw": " Overall Gender Division Official Time Net Time 988 / 17528 926 / 10884 27 / 2186 3:07:02 3:06:36",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "2342",
+"name": "Reed, Stephen D. M.D.",
+"age": 58,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2446",
+"19682"
+],
+"gender": [
+"2306",
+"12061"
+],
+"division": [
+"98",
+"2523"
+],
+"official_s": 11508,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 2446 / 19682 2306 / 12061 98 / 2523 3:11:48 ",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "2778",
+"name": "Reed, Stephen D. M.D.",
+"age": 59,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4239",
+"20348"
+],
+"gender": [
+"3739",
+"12373"
+],
+"division": [
+"266",
+"2606"
+],
+"official_s": 12276,
+"net_s": 12276,
+"raw": " Overall Gender Division Official Time Net Time 4239 / 20348 3739 / 12373 266 / 2606 3:24:36 3:24:36",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "5622",
+"name": "Reed, Stephen D. M.D.",
+"age": 60,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2564",
+"21948"
+],
+"gender": [
+"2393",
+"13019"
+],
+"division": [
+"5",
+"800"
+],
+"official_s": 11455,
+"net_s": 11455,
+"raw": " Overall Gender Division Official Time Net Time 2564 / 21948 2393 / 13019 5 / 800 3:10:55 3:10:55",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "5709",
+"name": "Reed, Stephen D. M.D.",
+"age": 61,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"5776",
+"22849"
+],
+"gender": [
+"5021",
+"13547"
+],
+"division": [
+"24",
+"636"
+],
+"official_s": 12287,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 5776 / 22849 5021 / 13547 24 / 636 3:24:47 ",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "7232",
+"name": "Reed, Stephen D. M.D.",
+"age": 62,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"6159",
+"22672"
+],
+"gender": [
+"5198",
+"13120"
+],
+"division": [
+"29",
+"633"
+],
+"official_s": 12410,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 6159 / 22672 5198 / 13120 29 / 633 3:26:50 ",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "6812",
+"name": "Reed, Stephen D. M.D.",
+"age": 63,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"18154",
+"23879"
+],
+"gender": [
+"11119",
+"13806"
+],
+"division": [
+"375",
+"713"
+],
+"official_s": 15073,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 18154 / 23879 11119 / 13806 375 / 713 4:11:13 ",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "9848",
+"name": "Reed, Stephen D.",
+"age": 64,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"19118",
+"21616"
+],
+"gender": [
+"11367",
+"12621"
+],
+"division": [
+"551",
+"688"
+],
+"official_s": 19252,
+"net_s": 19252,
+"raw": " Overall Gender Division Official Time Net Time 19118 / 21616 11367 / 12621 551 / 688 5:20:52 5:20:52",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "21834",
+"name": "Reed, Stephen",
+"age": 66,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"30479",
+"31925"
+],
+"gender": [
+"16951",
+"17582"
+],
+"division": [
+"489",
+"537"
+],
+"official_s": 20968,
+"net_s": 20821,
+"raw": " Overall Gender Division Official Time Net Time 30479 / 31925 16951 / 17582 489 / 537 5:49:28 5:47:01",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "15575",
+"name": "Reed, Stephen D.",
+"age": 68,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"26600",
+"26629"
+],
+"gender": [
+"14450",
+"14463"
+],
+"division": [
+"420",
+"421"
+],
+"official_s": 22434,
+"net_s": 22108,
+"raw": " Overall Gender Division Official Time Net Time 26600 / 26629 14450 / 14463 420 / 421 6:13:54 6:08:28",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "23109",
+"name": "Reed, Stephen L",
+"age": 60,
+"sex": "M",
+"city": "Brentwood",
+"state": "TN",
+"country": "USA",
+"overall": [
+"22641",
+"26629"
+],
+"gender": [
+"12693",
+"14463"
+],
+"division": [
+"817",
+"993"
+],
+"official_s": 17066,
+"net_s": 16677,
+"raw": " Overall Gender Division Official Time Net Time 22641 / 26629 12693 / 14463 817 / 993 4:44:26 4:37:57",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "15582",
+"name": "Reed, Stephen D.",
+"age": 69,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"23849",
+"26400"
+],
+"gender": [
+"13300",
+"14431"
+],
+"division": [
+"346",
+"426"
+],
+"official_s": 18274,
+"net_s": 17933,
+"raw": " Overall Gender Division Official Time Net Time 23849 / 26400 13300 / 14431 346 / 426 5:04:34 4:58:53",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "15541",
+"name": "Reed, Stephen",
+"age": 70,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"24825",
+"25831"
+],
+"gender": [
+"13752",
+"14203"
+],
+"division": [
+"118",
+"134"
+],
+"official_s": 20722,
+"net_s": 20345,
+"raw": " Overall Gender Division Official Time Net Time 24825 / 25831 13752 / 14203 118 / 134 5:45:22 5:39:05",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "15557",
+"name": "Reed, Stephen",
+"age": 71,
+"sex": "M",
+"city": "Wiscasset",
+"state": "ME",
+"country": "USA",
+"overall": [
+"24930",
+"26657"
+],
+"gender": [
+"13901",
+"14675"
+],
+"division": [
+"98",
+"132"
+],
+"official_s": 19136,
+"net_s": 18825,
+"raw": " Overall Gender Division Official Time Net Time 24930 / 26657 13901 / 14675 98 / 132 5:18:56 5:13:45",
+"inductee_id": 503,
+"inductee": "Steve Reed",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "18404",
+"name": "Brown, Kelly",
+"age": 46,
+"sex": "F",
+"city": "Beach Haven",
+"state": "NJ",
+"country": "USA",
+"overall": [
+"15092",
+"31925"
+],
+"gender": [
+"5198",
+"14343"
+],
+"division": [
+"667",
+"2293"
+],
+"official_s": 13773,
+"net_s": 13755,
+"raw": " Overall Gender Division Official Time Net Time 15092 / 31925 5198 / 14343 667 / 2293 3:49:33 3:49:15",
+"inductee_id": 606,
+"inductee": "Kelly Bennett Brown",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "26035",
+"name": "McDonald, Kevin R.",
+"age": 33,
+"sex": "M",
+"city": "Etobicoke",
+"state": "ON",
+"country": "CAN",
+"overall": [
+"9734",
+"17600"
+],
+"gender": [
+"7203",
+"10649"
+],
+"division": [
+"3170",
+"3776"
+],
+"official_s": 13504,
+"net_s": 12877,
+"raw": " Overall Gender Division Official Time Net Time 9734 / 17600 7203 / 10649 3170 / 3776 3:45:04 3:34:37",
+"inductee_id": 611,
+"inductee": "Kevin McDonald",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "26497",
+"name": "McDonald, Kevin P.",
+"age": 39,
+"sex": "M",
+"city": "Abington",
+"state": "MA",
+"country": "USA",
+"overall": [
+"25035",
+"26400"
+],
+"gender": [
+"13836",
+"14431"
+],
+"division": [
+"4603",
+"4773"
+],
+"official_s": 19354,
+"net_s": 19198,
+"raw": " Overall Gender Division Official Time Net Time 25035 / 26400 13836 / 14431 4603 / 4773 5:22:34 5:19:58",
+"inductee_id": 611,
+"inductee": "Kevin McDonald",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "12720",
+"name": "Sproul, Maureen D.",
+"age": 55,
+"sex": "F",
+"city": "New Gloucester",
+"state": "ME",
+"country": "USA",
+"overall": [
+"9806",
+"23879"
+],
+"gender": [
+"2340",
+"10073"
+],
+"division": [
+"16",
+"396"
+],
+"official_s": 13044,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 9806 / 23879 2340 / 10073 16 / 396 3:37:24 ",
+"inductee_id": 621,
+"inductee": "Maureen Sproul",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "11957",
+"name": "Sproul, Maureen D",
+"age": 56,
+"sex": "F",
+"city": "New Gloucester",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2846",
+"21616"
+],
+"gender": [
+"349",
+"8995"
+],
+"division": [
+"3",
+"398"
+],
+"official_s": 12581,
+"net_s": 12501,
+"raw": " Overall Gender Division Official Time Net Time 2846 / 21616 349 / 8995 3 / 398 3:29:41 3:28:21",
+"inductee_id": 621,
+"inductee": "Maureen Sproul",
+"grounds": [
+"name",
+"Maine",
+"age fits birth year"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "1266",
+"name": "Lisee, Jeremy D.",
+"age": 32,
+"sex": "M",
+"city": "Milbridge",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1574",
+"17030"
+],
+"gender": [
+"1484",
+"10728"
+],
+"division": [
+"1010",
+"4130"
+],
+"official_s": 11612,
+"net_s": 11602,
+"raw": " Overall Gender Division Official Time Net Time 1574 / 17030 1484 / 10728 1010 / 4130 3:13:32 3:13:22",
+"inductee_id": 691,
+"inductee": "Jeremy Lisee",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2001,
+"bib": "2251",
+"name": "Newett, James H.",
+"age": 43,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"990",
+"13408"
+],
+"gender": [
+"938",
+"8594"
+],
+"division": [
+"222",
+"3064"
+],
+"official_s": 10914,
+"net_s": 10884,
+"raw": " Overall Gender Division Official Time Net Time 990 / 13408 938 / 8594 222 / 3064 3:01:54 3:01:24",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2002,
+"bib": "2046",
+"name": "Newett, James H.",
+"age": 44,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1513",
+"14573"
+],
+"gender": [
+"1443",
+"9234"
+],
+"division": [
+"361",
+"3377"
+],
+"official_s": 11118,
+"net_s": 11085,
+"raw": " Overall Gender Division Official Time Net Time 1513 / 14573 1443 / 9234 361 / 3377 3:05:18 3:04:45",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "2125",
+"name": "Newett, James H.",
+"age": 45,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2180",
+"17030"
+],
+"gender": [
+"2022",
+"10728"
+],
+"division": [
+"611",
+"3956"
+],
+"official_s": 11951,
+"net_s": 11918,
+"raw": " Overall Gender Division Official Time Net Time 2180 / 17030 2022 / 10728 611 / 3956 3:19:11 3:18:38",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "2865",
+"name": "Newett, James H.",
+"age": 46,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"1449",
+"16743"
+],
+"gender": [
+"1349",
+"10504"
+],
+"division": [
+"386",
+"3877"
+],
+"official_s": 12302,
+"net_s": 12266,
+"raw": " Overall Gender Division Official Time Net Time 1449 / 16743 1349 / 10504 386 / 3877 3:25:02 3:24:26",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "2586",
+"name": "Newett, James H.",
+"age": 47,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"904",
+"17528"
+],
+"gender": [
+"846",
+"10884"
+],
+"division": [
+"199",
+"4047"
+],
+"official_s": 11137,
+"net_s": 11101,
+"raw": " Overall Gender Division Official Time Net Time 904 / 17528 846 / 10884 199 / 4047 3:05:37 3:05:01",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "2671",
+"name": "Newett, James H.",
+"age": 48,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"2047",
+"19682"
+],
+"gender": [
+"1941",
+"12061"
+],
+"division": [
+"543",
+"4456"
+],
+"official_s": 11347,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 2047 / 19682 1941 / 12061 543 / 4456 3:09:07 ",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "4757",
+"name": "Newett, James H.",
+"age": 49,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"13808",
+"20348"
+],
+"gender": [
+"9188",
+"12373"
+],
+"division": [
+"3594",
+"4520"
+],
+"official_s": 14680,
+"net_s": 14680,
+"raw": " Overall Gender Division Official Time Net Time 13808 / 20348 9188 / 12373 3594 / 4520 4:04:40 4:04:40",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2008,
+"bib": "6872",
+"name": "Newett, James H.",
+"age": 50,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4770",
+"21948"
+],
+"gender": [
+"4199",
+"13019"
+],
+"division": [
+"334",
+"2796"
+],
+"official_s": 12147,
+"net_s": 12147,
+"raw": " Overall Gender Division Official Time Net Time 4770 / 21948 4199 / 13019 334 / 2796 3:22:27 3:22:27",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2009,
+"bib": "7002",
+"name": "Newett, James H.",
+"age": 51,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"4752",
+"22849"
+],
+"gender": [
+"4266",
+"13547"
+],
+"division": [
+"265",
+"1838"
+],
+"official_s": 12023,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 4752 / 22849 4266 / 13547 265 / 1838 3:20:23 ",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2010,
+"bib": "7139",
+"name": "Newett, James H.",
+"age": 52,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"3469",
+"22672"
+],
+"gender": [
+"3138",
+"13120"
+],
+"division": [
+"179",
+"1870"
+],
+"official_s": 11676,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 3469 / 22672 3138 / 13120 179 / 1870 3:14:36 ",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2011,
+"bib": "6337",
+"name": "Newett, James H",
+"age": 53,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"15845",
+"23879"
+],
+"gender": [
+"10168",
+"13806"
+],
+"division": [
+"1391",
+"1924"
+],
+"official_s": 14312,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 15845 / 23879 10168 / 13806 1391 / 1924 3:58:32 ",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "9290",
+"name": "Newett, James",
+"age": 54,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"5073",
+"21616"
+],
+"gender": [
+"4058",
+"12621"
+],
+"division": [
+"335",
+"1881"
+],
+"official_s": 13379,
+"net_s": 13371,
+"raw": " Overall Gender Division Official Time Net Time 5073 / 21616 4058 / 12621 335 / 1881 3:42:59 3:42:51",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2013,
+"bib": "9502",
+"name": "Newett, James H.",
+"age": 55,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"9166",
+"17600"
+],
+"gender": [
+"6934",
+"10649"
+],
+"division": [
+"313",
+"1000"
+],
+"official_s": 12765,
+"net_s": 12758,
+"raw": " Overall Gender Division Official Time Net Time 9166 / 17600 6934 / 10649 313 / 1000 3:32:45 3:32:38",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2014,
+"bib": "13767",
+"name": "Newett, James H.",
+"age": 56,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"8091",
+"31925"
+],
+"gender": [
+"6537",
+"17582"
+],
+"division": [
+"221",
+"1780"
+],
+"official_s": 12555,
+"net_s": 12361,
+"raw": " Overall Gender Division Official Time Net Time 8091 / 31925 6537 / 17582 221 / 1780 3:29:15 3:26:01",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2015,
+"bib": "12329",
+"name": "Newett, James H.",
+"age": 57,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"7603",
+"26598"
+],
+"gender": [
+"6318",
+"14580"
+],
+"division": [
+"188",
+"1497"
+],
+"official_s": 12314,
+"net_s": 12136,
+"raw": " Overall Gender Division Official Time Net Time 7603 / 26598 6318 / 14580 188 / 1497 3:25:14 3:22:16",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "12623",
+"name": "Newett, James",
+"age": 58,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"19982",
+"26629"
+],
+"gender": [
+"11508",
+"14463"
+],
+"division": [
+"1182",
+"1563"
+],
+"official_s": 15611,
+"net_s": 15406,
+"raw": " Overall Gender Division Official Time Net Time 19982 / 26629 11508 / 14463 1182 / 1563 4:20:11 4:16:46",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2017,
+"bib": "12800",
+"name": "Newett, James H",
+"age": 59,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"9411",
+"26400"
+],
+"gender": [
+"6851",
+"14431"
+],
+"division": [
+"386",
+"1537"
+],
+"official_s": 13350,
+"net_s": 13132,
+"raw": " Overall Gender Division Official Time Net Time 9411 / 26400 6851 / 14431 386 / 1537 3:42:30 3:38:52",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2018,
+"bib": "19970",
+"name": "Newett, James",
+"age": 60,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"17385",
+"25831"
+],
+"gender": [
+"10373",
+"14203"
+],
+"division": [
+"483",
+"1021"
+],
+"official_s": 15046,
+"net_s": 14888,
+"raw": " Overall Gender Division Official Time Net Time 17385 / 25831 10373 / 14203 483 / 1021 4:10:46 4:08:08",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "21047",
+"name": "Newett, James",
+"age": 61,
+"sex": "M",
+"city": "Ellsworth",
+"state": "ME",
+"country": "USA",
+"overall": [
+"17448",
+"26657"
+],
+"gender": [
+"10609",
+"14675"
+],
+"division": [
+"486",
+"1086"
+],
+"official_s": 14833,
+"net_s": 14606,
+"raw": " Overall Gender Division Official Time Net Time 17448 / 26657 10609 / 14675 486 / 1086 4:07:13 4:03:26",
+"inductee_id": 694,
+"inductee": "Jim Newett",
+"grounds": [
+"name",
+"Maine"
+],
+"confident": true,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2012,
+"bib": "24011",
+"name": "Turner, Stephen C.",
+"age": 43,
+"sex": "M",
+"city": "Columbia",
+"state": "MD",
+"country": "USA",
+"overall": [
+"19968",
+"21616"
+],
+"gender": [
+"11802",
+"12621"
+],
+"division": [
+"1909",
+"2019"
+],
+"official_s": 20943,
+"net_s": 20280,
+"raw": " Overall Gender Division Official Time Net Time 19968 / 21616 11802 / 12621 1909 / 2019 5:49:03 5:38:00",
+"inductee_id": 706,
+"inductee": "Stephen Turner",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "10902",
+"name": "Turner, Steven E.",
+"age": 54,
+"sex": "M",
+"city": "Naples",
+"state": "FL",
+"country": "USA",
+"overall": [
+"12254",
+"19682"
+],
+"gender": [
+"8435",
+"12061"
+],
+"division": [
+"1551",
+"2523"
+],
+"official_s": 14115,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 12254 / 19682 8435 / 12061 1551 / 2523 3:55:15 ",
+"inductee_id": 706,
+"inductee": "Stephen Turner",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2007,
+"bib": "11714",
+"name": "Turner, Steven",
+"age": 55,
+"sex": "M",
+"city": "Naples",
+"state": "FL",
+"country": "USA",
+"overall": [
+"16927",
+"20348"
+],
+"gender": [
+"10619",
+"12373"
+],
+"division": [
+"2202",
+"2606"
+],
+"official_s": 16146,
+"net_s": 16146,
+"raw": " Overall Gender Division Official Time Net Time 16927 / 20348 10619 / 12373 2202 / 2606 4:29:06 4:29:06",
+"inductee_id": 706,
+"inductee": "Stephen Turner",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2016,
+"bib": "30328",
+"name": "Turner, Steve R.",
+"age": 48,
+"sex": "M",
+"city": "Rye",
+"state": "NH",
+"country": "USA",
+"overall": [
+"15648",
+"26629"
+],
+"gender": [
+"9737",
+"14463"
+],
+"division": [
+"1855",
+"2502"
+],
+"official_s": 14634,
+"net_s": 14150,
+"raw": " Overall Gender Division Official Time Net Time 15648 / 26629 9737 / 14463 1855 / 2502 4:03:54 3:55:50",
+"inductee_id": 706,
+"inductee": "Stephen Turner",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2019,
+"bib": "11454",
+"name": "Turner, Steven",
+"age": 51,
+"sex": "M",
+"city": "Rye",
+"state": "NH",
+"country": "USA",
+"overall": [
+"8626",
+"26657"
+],
+"gender": [
+"6701",
+"14675"
+],
+"division": [
+"645",
+"1858"
+],
+"official_s": 12613,
+"net_s": 12475,
+"raw": " Overall Gender Division Official Time Net Time 8626 / 26657 6701 / 14675 645 / 1858 3:30:13 3:27:55",
+"inductee_id": 706,
+"inductee": "Stephen Turner",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "10659",
+"name": "Rogers, John D.",
+"age": 57,
+"sex": "M",
+"city": "Fort Collins",
+"state": "CO",
+"country": "USA",
+"overall": [
+"5149",
+"17030"
+],
+"gender": [
+"4393",
+"10728"
+],
+"division": [
+"425",
+"2083"
+],
+"official_s": 13185,
+"net_s": 12763,
+"raw": " Overall Gender Division Official Time Net Time 5149 / 17030 4393 / 10728 425 / 2083 3:39:45 3:32:43",
+"inductee_id": 900007,
+"inductee": "John Rogers",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "8740",
+"name": "Rogers, John M.",
+"age": 45,
+"sex": "M",
+"city": "Halifax",
+"state": "NS",
+"country": "CAN",
+"overall": [
+"8498",
+"17030"
+],
+"gender": [
+"6401",
+"10728"
+],
+"division": [
+"2614",
+"3956"
+],
+"official_s": 14315,
+"net_s": 14017,
+"raw": " Overall Gender Division Official Time Net Time 8498 / 17030 6401 / 10728 2614 / 3956 3:58:35 3:53:37",
+"inductee_id": 900007,
+"inductee": "John Rogers",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2003,
+"bib": "12139",
+"name": "Rogers, John N.",
+"age": 52,
+"sex": "M",
+"city": "Clifton Park",
+"state": "NY",
+"country": "USA",
+"overall": [
+"11790",
+"17030"
+],
+"gender": [
+"7961",
+"10728"
+],
+"division": [
+"1432",
+"2083"
+],
+"official_s": 15586,
+"net_s": 14985,
+"raw": " Overall Gender Division Official Time Net Time 11790 / 17030 7961 / 10728 1432 / 2083 4:19:46 4:09:45",
+"inductee_id": 900007,
+"inductee": "John Rogers",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2004,
+"bib": "8732",
+"name": "Rogers, John Macleod",
+"age": 46,
+"sex": "M",
+"city": "Halifax",
+"state": "NS",
+"country": "CAN",
+"overall": [
+"5546",
+"16743"
+],
+"gender": [
+"4446",
+"10504"
+],
+"division": [
+"1759",
+"3877"
+],
+"official_s": 14425,
+"net_s": 14075,
+"raw": " Overall Gender Division Official Time Net Time 5546 / 16743 4446 / 10504 1759 / 3877 4:00:25 3:54:35",
+"inductee_id": 900007,
+"inductee": "John Rogers",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2005,
+"bib": "21324",
+"name": "Rogers, John H.",
+"age": 40,
+"sex": "M",
+"city": "Norwood",
+"state": "MA",
+"country": "USA",
+"overall": [
+"15657",
+"17528"
+],
+"gender": [
+"9878",
+"10884"
+],
+"division": [
+"3779",
+"4047"
+],
+"official_s": 18528,
+"net_s": 16756,
+"raw": " Overall Gender Division Official Time Net Time 15657 / 17528 9878 / 10884 3779 / 4047 5:08:48 4:39:16",
+"inductee_id": 900007,
+"inductee": "John Rogers",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+},
+{
+"year": 2006,
+"bib": "11349",
+"name": "Rogers, John",
+"age": 60,
+"sex": "M",
+"city": "Fort Collins",
+"state": "CO",
+"country": "USA",
+"overall": [
+"9481",
+"19682"
+],
+"gender": [
+"7087",
+"12061"
+],
+"division": [
+"87",
+"620"
+],
+"official_s": 13396,
+"net_s": null,
+"raw": " Overall Gender Division Official Time Net Time 9481 / 19682 7087 / 12061 87 / 620 3:43:16 ",
+"inductee_id": 900007,
+"inductee": "John Rogers",
+"grounds": [
+"name"
+],
+"confident": false,
+"source": "B.A.A. results archive",
+"source_url": "https://registration.baa.org/cfm_Archive/iframe_ArchiveSearch.cfm"
+}
+]
