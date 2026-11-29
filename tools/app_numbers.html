@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numbers, Maine Running Hall of Fame</title>
+<style>
+/* VOICE: a race's official results board, read slowly.
+   IDEA: the timer's tent: big race clocks for the totals, a results board by distance, a weather board beside it.
+   PICTURE: the race-type board, each row a lane, results wearing the result heat by z against the other inductees.
+   COLOUR and TYPE: dashboard tokens; heat GYOR on results only; Georgia titles, Bahnschrift numbers.
+   LAYOUT: totals strip, board on the left, dedication and bio bests on the right, one line of sources; no scroll. */
+:root{--hall:#2384BD;--sand:#DDC4A5;--parch:#E9DDC8;--ink:#F5F1EA;--ink2:#E6DCCB;--wood:#C9B08A;
+  --display:Georgia,"Times New Roman",serif;--num:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;--sans:"Segoe UI",system-ui,sans-serif;--gap:14px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden}
+body{color:var(--ink);font:600 24px/1.3 var(--sans);
+  background:radial-gradient(900px 600px at 8% 0%,rgba(47,90,67,.55),transparent 70%),radial-gradient(900px 700px at 100% 100%,rgba(44,74,94,.55),transparent 70%),linear-gradient(160deg,#121A17,#16201D 45%,#1A2329)}
+.app{height:100vh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:var(--gap);padding:14px 18px}
+.top{display:flex;gap:var(--gap);align-items:stretch;flex-wrap:wrap}
+.who{display:grid;align-content:center;padding:6px 18px;min-width:260px}
+.who h1{margin:0;font:700 46px/1 var(--display);text-shadow:0 3px 0 rgba(0,0,0,.5)}
+.who span{color:var(--sand)}
+.stat{display:grid;align-content:center;gap:4px;padding:8px 14px;border-radius:16px;background:linear-gradient(#0B110F,#131C19);
+  box-shadow:inset 0 3px 8px rgba(0,0,0,.65),0 0 0 1px rgba(201,176,138,.24)}
+.stat .sl{color:var(--sand);font-size:22px;white-space:nowrap}
+.clk{display:inline-block;padding:0 12px;border-radius:8px;background:linear-gradient(#050807,#0C1210);box-shadow:0 0 0 2px #070B09,inset 0 3px 7px rgba(0,0,0,.9);
+  font:700 48px/58px var(--num);font-variant-numeric:tabular-nums;color:#FFD98A;text-shadow:0 0 10px rgba(255,190,80,.55);white-space:nowrap}
+.clk.sm{font-size:34px;line-height:46px}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,420px);grid-template-rows:minmax(0,1fr);gap:var(--gap);min-height:0}
+.panel{position:relative;border-radius:16px;padding:12px 16px 12px 24px;min-height:0;overflow:hidden;
+  background:linear-gradient(180deg,rgba(58,78,71,.55),rgba(30,43,38,.78));box-shadow:0 0 0 1px rgba(221,196,165,.22),inset 0 1px 0 rgba(255,255,255,.14),0 10px 22px rgba(0,0,0,.45)}
+.panel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:var(--hue,var(--hall));box-shadow:0 0 12px var(--hue,var(--hall))}
+.panel h2{margin:0 0 8px;font:700 30px var(--display)}
+.panel h2 small{font:600 22px var(--sans);color:var(--ink2);margin-left:10px}
+table{width:100%;border-collapse:separate;border-spacing:0 6px;font-variant-numeric:tabular-nums}
+th{font:700 22px/1.15 var(--sans);color:var(--sand);text-align:right;padding:0 8px;white-space:normal;vertical-align:bottom}
+th:first-child,td:first-child{text-align:left}
+td{padding:6px 8px;text-align:right;white-space:nowrap;background:linear-gradient(#0E1512,#141D1A);font-family:var(--num);font-size:24px}
+td:first-child{border-radius:10px 0 0 10px;font-family:var(--sans);font-weight:700}td:last-child{border-radius:0 10px 10px 0}
+td small{display:block;font:600 22px var(--sans);color:var(--ink2)}
+.heat{display:inline-block;min-width:76px;padding:2px 10px;border-radius:10px;color:#14201B;font-weight:700;text-align:center;box-shadow:0 0 0 2px #070B09,inset 0 1px 0 rgba(255,255,255,.5)}
+.key{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:22px;color:var(--ink2);margin-top:6px}
+.key .heat{min-width:0}
+.side{display:grid;grid-template-rows:auto minmax(0,1fr);gap:var(--gap);min-height:0}
+.kinds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.kind{display:grid;justify-items:center;gap:2px;padding:8px 4px;border-radius:12px;background:linear-gradient(#0E1512,#141D1A);box-shadow:inset 0 2px 6px rgba(0,0,0,.6)}
+.kind svg{width:40px;height:40px}
+.kind b{font:700 34px var(--num)}
+.kind span{font-size:22px;color:var(--ink2)}
+.tough{margin-top:10px;color:var(--ink2)}
+.tough b{color:var(--ink)}
+.bests{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-content:start}
+.best{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 12px;border-radius:10px;background:linear-gradient(#0E1512,#141D1A)}
+.best b{font:700 30px var(--num);color:#FFD98A}
+.foot{display:flex;gap:16px;align-items:center;flex-wrap:wrap;color:var(--ink2);font-size:22px}
+.cap{position:relative;min-height:56px;padding:0 18px;border:0;border-radius:28px;font:700 24px var(--sans);color:var(--ink);cursor:pointer;
+  background:linear-gradient(180deg,#3A4E47,#1E2B26);box-shadow:0 0 0 2px #070B09,inset 0 1px 0 rgba(255,255,255,.28)}
+.cap:disabled{opacity:.4}
+.cap:focus-visible{outline:4px solid var(--hall);outline-offset:3px}
+.empty{display:grid;place-items:center;height:calc(100% - 60px);text-align:center;color:var(--ink2);font-size:28px}
+@media (max-width:1300px){main{grid-template-columns:minmax(0,1fr)}.side{display:none}}
+</style></head><body>
+<div class="app">
+  <div class="top" id="top"></div>
+  <main><section class="panel" id="board"></section><div class="side"><section class="panel" id="ded" style="--hue:#5FA8A0"></section><section class="panel" id="bio" style="--hue:#C9B08A"></section></div></main>
+  <div class="foot" id="foot"></div>
+</div>
+<script>
+{
+const M = @@METRICS@@;
+const $ = s => document.querySelector(s);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+const clock = s => { if (s == null) return ""; s = Math.round(s); return s >= 3600 ? `${Math.floor(s/3600)}:${String(Math.floor(s%3600/60)).padStart(2,"0")}:${String(s%60).padStart(2,"0")}` : `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`; };
+const pct = x => x == null ? "" : Math.round(x * 100) + "%";
+const fmt = n => n == null ? "" : Number(n).toLocaleString("en-US");
+const HEAT = [[-1.5,"#E8574F","well below the inductees"],[-0.5,"#F2A65A","below"],[0.5,"#E9C85B","near the middle"],[1.5,"#8CC56B","above"],[99,"#4FA582","well above"]];
+const heatOf = z => HEAT.find(h => z < h[0]);
+const ORDER = M.types;
+/* z of a result against every inductee at the same race type */
+function zOf(type, key, v){ if (v == null) return null; const xs = Object.values(M.people).map(p => (p.by_type[type] || {})[key]).filter(x => x != null && (p => true));
+  if (xs.length < 3) return null; const m = xs.reduce((a,b) => a + b, 0) / xs.length, sd = Math.sqrt(xs.reduce((a,b) => a + (b - m) ** 2, 0) / (xs.length - 1)); return sd ? (v - m) / sd : null; }
+function heatCell(type, key, v){ const td = el("td"); if (v == null){ td.textContent = ""; return td; }
+  const z = zOf(type, key, v), s = el("span","heat", pct(v)); if (z != null){ const h = heatOf(z); s.style.background = h[1]; s.title = `${h[2]} (z ${z.toFixed(2)})`; } else { s.style.background = "#C9D3DA"; s.title = "too few inductees at this distance to compare"; }
+  td.append(s); return td; }
+const ICON = {
+  Heat:'<svg viewBox="0 0 32 32"><path d="M13 4a3 3 0 0 1 6 0v14a6 6 0 1 1-6 0z" fill="#F2A65A"/><circle cx="16" cy="23" r="4" fill="#E8574F"/></svg>',
+  Cold:'<svg viewBox="0 0 32 32"><g stroke="#9FD8FF" stroke-width="2.5" stroke-linecap="round"><path d="M16 3v26M5 9l22 14M5 23l22-14"/></g></svg>',
+  Rain:'<svg viewBox="0 0 32 32"><path d="M9 19h15a6 6 0 0 0 0-12 8 8 0 0 0-15 2 5 5 0 0 0 0 10z" fill="#AEBCC6"/><g stroke="#7CC4F2" stroke-width="2.5" stroke-linecap="round"><path d="M11 23l-2 5M17 23l-2 5M23 23l-2 5"/></g></svg>',
+  Snow:'<svg viewBox="0 0 32 32"><path d="M9 18h15a6 6 0 0 0 0-12 8 8 0 0 0-15 2 5 5 0 0 0 0 10z" fill="#C9D3DA"/><g fill="#fff"><circle cx="11" cy="24" r="2"/><circle cx="17" cy="27" r="2"/><circle cx="23" cy="24" r="2"/></g></svg>',
+  Wind:'<svg viewBox="0 0 32 32"><g fill="none" stroke="#CFE3EC" stroke-width="2.5" stroke-linecap="round"><path d="M3 12h17a4 4 0 1 0-4-4M3 18h23a4 4 0 1 1-4 4M3 24h10"/></g></svg>'};
+let start = 0, per = 8;
+function draw(){
+  const pid = location.hash.slice(1), p = M.people[pid];
+  const top = $("#top"), B = $("#board"), D = $("#ded"), Bi = $("#bio"), F = $("#foot");
+  [top, B, D, Bi, F].forEach(x => x.textContent = "");
+  if (!p){ B.append(el("div","empty","Choose a runner above.")); return; }
+  const t = p.total;
+  F.append(el("span", null, M.coverage + (t.set_aside ? ` ${t.set_aside} finishes set aside as misread or another runner of the same name.` : "") + " Age grades: 2025 road standards (Jones and Bernhard). Weather: Open-Meteo, 7 to 11 a.m."));
+  const who = el("div","who"); who.append(el("h1", null, p.name)); who.append(el("span", null, t.first_year ? `Raced ${t.first_year} to ${t.last_year}` : "No counted races yet")); top.append(who);
+  const stat = (label, val, sm) => { const s = el("div","stat"); s.append(el("span","sl", label)); s.append(el("span","clk" + (sm ? " sm" : ""), val)); top.append(s); };
+  stat("Race miles", fmt(Math.round(t.miles))); stat("Finishes", fmt(t.finishes), true);
+  if (t.age_group_wins) stat("Age-group wins", fmt(t.age_group_wins), true);
+  if (t.age_grade_median) stat("Typical age grade", pct(t.age_grade_median), true);
+  if (p.dedication && p.dedication.with_weather) stat("Hard weather", `${p.dedication.hard_weather_finishes}`, true);
+  /* the board */
+  const types = ORDER.filter(k => p.by_type[k] && p.by_type[k].finishes);
+  const h2 = el("h2", null, "By race type"); h2.append(el("small", null, "results wear the heat against the other inductees at that distance")); B.append(h2);
+  if (!types.length){ B.append(el("div","empty","No counted finishes in the results volumes or at Boston yet.")); }
+  else {
+    const tb = el("table"), head = el("tr");
+    for (const c of ["Race type","Finishes","Miles","Best","Best pace a mile","Typical pace a mile","Beat, typical","Age grade, best","Age grade, typical","Age-group wins"]) head.append(el("th", null, c));
+    const th = el("thead"); th.append(head); tb.append(th); const body = el("tbody"); tb.append(body); B.append(tb);
+    const fill = n => { body.textContent = ""; for (const k of types.slice(start, start + n)){ const r = p.by_type[k], tr = el("tr");
+        tr.append(el("td", null, k));
+        tr.append(el("td", null, fmt(r.finishes)));
+        tr.append(el("td", null, r.miles ? fmt(r.miles) : ""));
+        const best = el("td", null, clock(r.best_s)); if (r.best_year) best.append(el("small", null, `${r.best_year}${r.best_age ? ", age " + r.best_age : ""}`)); tr.append(best);
+        tr.append(el("td", null, r.best_pace_s ? clock(r.best_pace_s) : ""));
+        const typ = el("td", null, r.median_pace_s ? clock(r.median_pace_s) : ""); if (r.pace_spread_s) typ.append(el("small", null, `steady within ${r.pace_spread_s} s`)); tr.append(typ);
+        tr.append(heatCell(k, "share_beaten_median", r.share_beaten_median));
+        tr.append(heatCell(k, "age_grade_best", r.age_grade_best));
+        tr.append(heatCell(k, "age_grade_median", r.age_grade_median));
+        tr.append(el("td", null, r.age_group_wins ? `${r.age_group_wins} of ${r.finishes}` : ""));
+        body.append(tr); } };
+    const key = el("div","key"); key.append(el("span", null, "Key:")); for (const h of HEAT){ const s = el("span","heat", h[2]); s.style.background = h[1]; key.append(s); }
+    const nav = el("div","key"), a = el("button","cap","Earlier"), b = el("button","cap","Later"), lab = el("span");
+    a.onclick = () => { start = Math.max(0, start - per); draw(); }; b.onclick = () => { start += per; draw(); };
+    nav.append(a, lab, b); B.append(nav, key);
+    const setNav = () => { nav.hidden = types.length <= per && start === 0; a.disabled = start === 0; b.disabled = start + per >= types.length;
+      lab.textContent = `${start + 1} to ${Math.min(types.length, start + per)} of ${types.length} race types`; };
+    per = types.length; fill(per); setNav();
+    const over = () => { const l = B.lastElementChild; return l.offsetTop + l.offsetHeight > B.clientHeight - 10; };
+    while (per > 1 && over()){ per--; fill(per); setNav(); }   // the key and the pager are on the board while it fits
+  }
+  /* dedication */
+  const d = p.dedication || {};
+  const h3 = el("h2", null, "All weather"); h3.append(el("small", null, d.with_weather ? `${d.hard_weather_finishes} of ${d.with_weather} race mornings` : "")); D.append(h3);
+  if (!d.with_weather) D.append(el("div","w","No race-morning weather yet: no counted finishes with a town."));
+  else { const g = el("div","kinds"); for (const k of ["Heat","Cold","Rain","Snow","Wind"]){ const c = el("div","kind"); const tmp = document.createElement("div"); tmp.innerHTML = ICON[k]; c.append(tmp.firstChild, el("b", null, String(d.by_kind[k] || 0)), el("span", null, k)); g.append(c); } D.append(g);
+    if (d.toughest){ const tt = d.toughest, q = el("div","tough"); q.append(document.createTextNode("Toughest morning: ")); q.append(el("b", null, `${tt.event}, ${tt.year}`));
+      q.append(document.createTextNode(`. ${Math.round(tt.temp_f)}°F, feels ${Math.round(tt.kinds.includes("Cold") ? tt.feels_min_f : tt.feels_max_f)}°F, ${tt.sky || "fair"}, wind ${Math.round(tt.wind_mph)} mph.`)); D.append(q); } }
+  /* bio bests */
+  const bb = Object.entries(p.bio_bests || {}).filter(([k]) => k !== "Other" && k !== "Unknown distance").sort((a,b) => ORDER.indexOf(a[0]) - ORDER.indexOf(b[0]));
+  Bi.append(el("h2", null, "Lifetime bests, from the bio"));
+  if (!bb.length) Bi.append(el("div","w","The bio states no times."));
+  const g2 = el("div","bests"); for (const [k, v] of bb){ const c = el("div","best"); c.title = v.sentence || ""; c.append(el("span", null, k === "Half marathon" ? "Half" : k), el("b", null, clock(v.time_s))); g2.append(c); } Bi.append(g2);
+  while (g2.children.length > 2 && Bi.scrollHeight > Bi.clientHeight + 2) g2.lastChild.remove();
+}
+addEventListener("hashchange", () => { start = 0; draw(); });
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
+draw();
+let lastH = 0;                                                      // fit again whenever the board's own height changes
+const ro = new ResizeObserver(() => { const h = $("#board").clientHeight; if (Math.abs(h - lastH) > 1){ lastH = h; draw(); } });
+ro.observe($("#board"));
+}
+</script></body></html>
