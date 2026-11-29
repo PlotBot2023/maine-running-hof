@@ -166,6 +166,65 @@ def ocr(img: Path, cache_key: str, upscale: bool = True) -> list[tuple[int, int,
     return out
 
 
+def ocr_batch(images: list[Path]) -> dict[str, list[tuple[int, int, str]]]:
+    """Windows OCR on many images in one process (tools/winocr.ps1 takes a list); {path: [(x, y, text)]}."""
+    out: dict[str, list[tuple[int, int, str]]] = {}
+    for k in range(0, len(images), 40):
+        chunk = [str(p) for p in images[k:k + 40]]
+        res = subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", str(ROOT / "tools" / "winocr.ps1"), *chunk],
+                             capture_output=True, text=True, encoding="utf-8", timeout=3600)
+        cur = None
+        for line in res.stdout.splitlines():
+            if line.startswith("==FILE "):
+                cur = line[7:].strip()
+                out[cur] = []
+            elif cur and "	" in line:
+                pos, text = line.split("	", 1)
+                try:
+                    x, y = (int(v) for v in pos.split()[:2])
+                except ValueError:
+                    x, y = 0, 0
+                out[cur].append((x, y, text.strip()))
+    return out
+
+
+HEAD_WORDS = re.compile(r"(?i)sport|boston|marathon|runn|road race|results|finish")
+
+
+def triage(sess, iss: dict) -> list[dict]:
+    """The pages worth reading: every page fetched (six at a time), the top fifth of each read in one OCR batch, and
+    kept when its headlines name sports, Boston, the marathon, running or results; then those pages read whole."""
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(6) as ex:
+        imgs = list(ex.map(lambda p: (p, page_image(sess, iss, p["pid"])), iss["pages"]))
+    heads, keep = [], []
+    for p, img in imgs:
+        if img is None:
+            continue
+        hf = img.with_name(img.stem + "_head.png")
+        if not hf.exists():
+            im = Image.open(img)
+            im.crop((0, 0, im.width, int(im.height * 0.2))).save(hf)
+        heads.append((p, img, hf))
+    cache = CACHE / "ocr" / f"{iss['id']}_heads.json"
+    if cache.exists():
+        hres = {k: [tuple(x) for x in v] for k, v in json.loads(cache.read_text(encoding="utf-8")).items()}
+    else:
+        hres = ocr_batch([hf for _, _, hf in heads])
+        cache.write_text(json.dumps(hres), encoding="utf-8")
+    cand = [(p, img) for p, img, hf in heads if HEAD_WORDS.search(" ".join(t for _, _, t in hres.get(str(hf), [])))]
+    whole_cache = CACHE / "ocr" / f"{iss['id']}_whole.json"
+    whole = {k: [tuple(x) for x in v] for k, v in json.loads(whole_cache.read_text(encoding="utf-8")).items()} if whole_cache.exists() else {}
+    todo = [img for _, img in cand if str(img) not in whole]
+    if todo:
+        whole.update(ocr_batch(todo))
+        whole_cache.write_text(json.dumps(whole), encoding="utf-8")
+    for p, img in cand:
+        if looks_like_boston_list(whole.get(str(img), [])):
+            keep.append(p)
+    return keep
+
+
 def looks_like_boston_list(lines: list[tuple[int, int, str]]) -> bool:
     """A page worth reading at full detail: it names the Boston Marathon (a headline reads at 2000 px even where the
     results type does not: the 1984 Lewiston Daily Sun test), or it names Boston and already shows marathon times."""
@@ -220,16 +279,10 @@ def main(argv=None) -> int:
                 if not iss:
                     continue
                 log(f"{year} {key} {day} issue {iss['id']} pages {len(iss['pages'])}")
-                for p in iss["pages"]:
-                    img = page_image(sess, iss, p["pid"])
-                    if img is None:
-                        continue
-                    lines = ocr(img, f"{iss['id']}_{p['pid'].replace(',', '_')}_h2000", upscale=False)   # headlines read at 1x: the quick pass
-                    if not looks_like_boston_list(lines):
-                        continue
+                for p in triage(sess, iss):
                     log(f"  page {p['n']} looks like Boston results: reading it at full detail")
                     full = page_full(sess, iss, p["pid"])
-                    flines = ocr(full, f"{iss['id']}_{p['pid'].replace(',', '_')}_full") if full else lines
+                    flines = ocr(full, f"{iss['id']}_{p['pid'].replace(',', '_')}_full") if full else []
                     for li, (x, y, text) in enumerate(flines):
                         # a time may wrap onto the next line of the column: read the line with the two after it
                         window = " ".join(t2 for _, _, t2 in flines[li:li + 3])
