@@ -7320,6 +7320,15 @@
 "evidence": [
 "writer"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"3 hard-weather finishes",
+"faced cold, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -13861,6 +13870,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"75 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -17539,6 +17557,15 @@
 "evidence": [
 "12 recorded finishes"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"5 hard-weather finishes",
+"faced heat, cold, rain, wind"
+]
 }
 ],
 "photos": [],
@@ -20661,6 +20688,15 @@
 "rule": "served the sport as a board member, race director, official or camp director",
 "evidence": [
 "board"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"20 hard-weather finishes",
+"faced heat, cold, rain, wind"
 ]
 }
 ],
@@ -29255,6 +29291,23 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"18 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
+},
+{
+"name": "Hill Climber",
+"hue": "green",
+"rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+"evidence": [
+"SEA to SUMMIT ROAD RACE & WALKATHON 2003"
+]
 }
 ],
 "photos": [
@@ -34958,6 +35011,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"29 hard-weather finishes",
+"faced heat, cold, rain, wind"
+]
 }
 ],
 "photos": [
@@ -39833,6 +39895,15 @@
 "evidence": [
 "writer"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"7 hard-weather finishes",
+"faced heat, cold, rain"
+]
 }
 ],
 "photos": [],
@@ -41173,6 +41244,15 @@
 "evidence": [
 "board",
 "race_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"6 hard-weather finishes",
+"faced heat, rain, wind"
 ]
 }
 ],
@@ -42776,6 +42856,15 @@
 "evidence": [
 "board",
 "race_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"2 hard-weather finishes",
+"faced cold, rain, wind"
 ]
 }
 ],
@@ -49524,6 +49613,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"30 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -55247,6 +55345,23 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"33 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
+},
+{
+"name": "Hill Climber",
+"hue": "green",
+"rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+"evidence": [
+"SEA to SUMMIT ROAD RACE & WALKATHON 2002"
+]
 }
 ],
 "photos": [],
@@ -58048,6 +58163,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"33 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -60523,6 +60647,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"31 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -62925,6 +63058,15 @@
 "age_group_wins",
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"7 hard-weather finishes",
+"faced heat, cold, rain, wind"
+]
 }
 ],
 "photos": [],
@@ -64592,6 +64734,15 @@
 "rule": "most of their recorded finishes were in Maine towns",
 "evidence": [
 "17 recorded finishes"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"10 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
 ]
 }
 ],
@@ -68538,6 +68689,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"47 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -71520,6 +71680,15 @@
 "rule": "age-group or masters wins named in their bio",
 "evidence": [
 "age_group_wins"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"32 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
 ]
 }
 ],
@@ -74958,6 +75127,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"31 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -76033,6 +76211,15 @@
 "rule": "most of their recorded finishes were in Maine towns",
 "evidence": [
 "10 recorded finishes"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"7 hard-weather finishes",
+"faced cold, rain, snow, wind"
 ]
 }
 ],
@@ -79110,6 +79297,15 @@
 "rule": "age-group or masters wins named in their bio",
 "evidence": [
 "age_group_wins"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"40 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
 ]
 }
 ],
@@ -84859,6 +85055,15 @@
 "official",
 "race_director",
 "volunteer"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"51 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
 ]
 }
 ],
@@ -91225,6 +91430,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"65 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -93922,6 +94136,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"38 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -95156,6 +95379,15 @@
 "rule": "most of their recorded finishes were in Maine towns",
 "evidence": [
 "12 recorded finishes"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"5 hard-weather finishes",
+"faced heat, cold, rain"
 ]
 }
 ],
@@ -100816,6 +101048,15 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"85 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [],
@@ -103265,6 +103506,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"24 hard-weather finishes",
+"faced heat, cold, rain, wind"
+]
 }
 ],
 "photos": [],
@@ -104410,6 +104660,15 @@
 "rule": "most of their recorded finishes were in Maine towns",
 "evidence": [
 "13 recorded finishes"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"8 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
 ]
 }
 ],
@@ -106561,6 +106820,15 @@
 "age_group_wins",
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"25 hard-weather finishes",
+"faced heat, rain, wind"
+]
 }
 ],
 "photos": [
@@ -107319,6 +107587,15 @@
 "evidence": [
 "official",
 "race_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"3 hard-weather finishes",
+"faced heat, rain, wind"
 ]
 }
 ],
@@ -108098,6 +108375,15 @@
 "rule": "age-group or masters wins named in their bio",
 "evidence": [
 "age_group_wins"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"1 hard-weather finishes",
+"faced cold, rain, wind"
 ]
 }
 ],
@@ -112720,6 +113006,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"79 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [
@@ -115575,6 +115870,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"29 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [
@@ -116440,6 +116744,15 @@
 "rule": "served the sport as a board member, race director, official or camp director",
 "evidence": [
 "race_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"5 hard-weather finishes",
+"faced heat, cold, rain, snow"
 ]
 }
 ],
@@ -120247,6 +120560,24 @@
 "evidence": [
 "race_director"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"55 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
+},
+{
+"name": "Hill Climber",
+"hue": "green",
+"rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+"evidence": [
+"MT. AGAMENTICUS CHALLENGE 2003",
+"SEA to SUMMIT ROAD RACE & WALKATHON 2002"
+]
 }
 ],
 "photos": [
@@ -121422,6 +121753,14 @@
 "rule": "their fastest standardised time came at the mile, two mile or 5K",
 "evidence": [
 "best short-distance pace 4:26 a mile"
+]
+},
+{
+"name": "Hill Climber",
+"hue": "green",
+"rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+"evidence": [
+"SEA to SUMMIT ROAD RACE & WALKATHON 2002"
 ]
 }
 ],
@@ -124015,6 +124354,15 @@
 "age_group_wins",
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"24 hard-weather finishes",
+"faced heat, rain"
+]
 }
 ],
 "photos": [
@@ -125056,6 +125404,15 @@
 "rule": "served the sport as a board member, race director, official or camp director",
 "evidence": [
 "race_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"11 hard-weather finishes",
+"faced heat, rain, wind"
 ]
 }
 ],
@@ -128388,6 +128745,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"45 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [
@@ -131594,6 +131960,15 @@
 "rule": "age-group or masters wins named in their bio",
 "evidence": [
 "age_group_wins"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"31 hard-weather finishes",
+"faced heat, cold, rain, wind"
 ]
 }
 ],
@@ -135157,6 +135532,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"35 hard-weather finishes",
+"faced heat, cold, rain, wind"
+]
 }
 ],
 "photos": [
@@ -136480,6 +136864,15 @@
 "evidence": [
 "official",
 "race_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"3 hard-weather finishes",
+"faced heat, cold, rain, wind"
 ]
 }
 ],
@@ -138633,6 +139026,15 @@
 "age_group_wins",
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"26 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [
@@ -139923,6 +140325,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"10 hard-weather finishes",
+"faced heat, rain"
+]
 }
 ],
 "photos": [
@@ -141137,6 +141548,15 @@
 "rule": "served the sport as a board member, race director, official or camp director",
 "evidence": [
 "camp_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"9 hard-weather finishes",
+"faced heat, cold, rain, wind"
 ]
 }
 ],
@@ -143655,6 +144075,15 @@
 "age_group_wins",
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"27 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [
@@ -145641,6 +146070,15 @@
 "evidence": [
 "best short-distance pace 4:03 a mile"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"4 hard-weather finishes",
+"faced heat, cold, rain, wind"
+]
 }
 ],
 "photos": [
@@ -146903,6 +147341,15 @@
 "rule": "served the sport as a board member, race director, official or camp director",
 "evidence": [
 "race_director"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"4 hard-weather finishes",
+"faced heat, cold, wind"
 ]
 }
 ],
@@ -148342,6 +148789,15 @@
 "rule": "age-group or masters wins named in their bio",
 "evidence": [
 "age_group_wins"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"15 hard-weather finishes",
+"faced heat, cold, rain, wind"
 ]
 }
 ],
@@ -152285,6 +152741,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"42 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [
@@ -153663,6 +154128,15 @@
 "rule": "age-group or masters wins named in their bio",
 "evidence": [
 "age_group_wins"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"8 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
 ]
 }
 ],
@@ -159243,6 +159717,23 @@
 "evidence": [
 "age_group_wins"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"49 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
+},
+{
+"name": "Hill Climber",
+"hue": "green",
+"rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+"evidence": [
+"SEA to SUMMIT ROAD RACE & WALKATHON 2002"
+]
 }
 ],
 "photos": [
@@ -160317,6 +160808,15 @@
 "rule": "served the sport as a board member, race director, official or camp director",
 "evidence": [
 "official"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"7 hard-weather finishes",
+"faced heat, cold, rain"
 ]
 }
 ],
@@ -162807,6 +163307,15 @@
 "official",
 "race_director"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"26 hard-weather finishes",
+"faced heat, cold, rain, snow, wind"
+]
 }
 ],
 "photos": [
@@ -163726,6 +164235,15 @@
 "rule": "most of their recorded finishes were in Maine towns",
 "evidence": [
 "7 recorded finishes"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"4 hard-weather finishes",
+"faced cold, rain, snow"
 ]
 }
 ],
@@ -166116,6 +166634,15 @@
 "evidence": [
 "55 recorded finishes"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"28 hard-weather finishes",
+"faced heat, cold, rain, wind"
+]
 }
 ],
 "photos": [],
@@ -167782,6 +168309,15 @@
 "rule": "most of their recorded finishes were in Maine towns",
 "evidence": [
 "20 recorded finishes"
+]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"evidence": [
+"8 hard-weather finishes",
+"faced cold, rain, snow, wind"
 ]
 }
 ],
