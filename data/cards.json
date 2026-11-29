@@ -3937,6 +3937,22 @@
 "stories": [],
 "boston": [
 {
+"race_year": 1975,
+"official_s": 8610,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 92",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1975 M 2:23:30 Ralph Thomas Maine",
+"bib": null,
+"sex": "M"
+},
+{
 "race_year": 1976,
 "official_s": 9586,
 "net_s": null,
@@ -14109,7 +14125,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"62 hard-weather races",
+"63 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -22500,6 +22516,15 @@
 "evidence": [
 "masters_champion"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+"evidence": [
+"3 hard-weather races",
+"faced heat, cold, wind"
+]
 }
 ],
 "photos": [],
@@ -22511,6 +22536,22 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1975,
+"official_s": 10294,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 104",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1975 M 2:51:34 David J. Farley Rhode Island",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 1976,
 "official_s": 10532,
@@ -25383,6 +25424,22 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1975,
+"official_s": 8629,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 92",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1975 M 2:23:49 Bernd Heinrich California",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 1980,
 "official_s": 8725,
@@ -35712,7 +35769,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"24 hard-weather races",
+"26 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -40876,7 +40933,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"6 hard-weather races",
+"7 hard-weather races",
 "faced heat, cold, rain"
 ]
 }
@@ -52051,6 +52108,15 @@
 "race_director",
 "volunteer"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+"evidence": [
+"3 hard-weather races",
+"faced cold, rain, snow"
+]
 }
 ],
 "photos": [],
@@ -59329,7 +59395,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"20 hard-weather races",
+"21 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -64371,7 +64437,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"6 hard-weather races",
+"8 hard-weather races",
 "faced heat, rain, wind"
 ]
 }
@@ -70203,7 +70269,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"39 hard-weather races",
+"40 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -76755,7 +76821,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"28 hard-weather races",
+"30 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -96096,7 +96162,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"35 hard-weather races",
+"36 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -109685,6 +109751,15 @@
 "official",
 "race_director"
 ]
+},
+{
+"name": "All-Weather",
+"hue": "sky",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+"evidence": [
+"3 hard-weather races",
+"faced heat, rain, wind"
+]
 }
 ],
 "photos": [
@@ -115160,7 +115235,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"67 hard-weather races",
+"69 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -126848,7 +126923,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"19 hard-weather races",
+"20 hard-weather races",
 "faced heat, rain"
 ]
 }
@@ -127948,7 +128023,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"12 hard-weather races",
+"16 hard-weather races",
 "faced heat, rain, wind"
 ]
 }
@@ -134730,7 +134805,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"25 hard-weather races",
+"26 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -143321,7 +143396,7 @@
 "hue": "sky",
 "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"10 hard-weather races",
+"11 hard-weather races",
 "faced heat, rain"
 ]
 }

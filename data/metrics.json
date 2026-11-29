@@ -21,7 +21,7 @@
  ],
  "inductees": 140,
  "with_finishes": 94,
- "total_race_miles_all": 21889.0,
+ "total_race_miles_all": 21967.6,
  "people": [
   {
    "page_id": 53,
@@ -74,7 +74,7 @@
      "median_pace_s": 375,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2136,
-     "best_pace_z": 0.499,
+     "best_pace_z": 0.484,
      "inductees_at_type": 65
     }
    },
@@ -152,7 +152,7 @@
      "median_pace_s": 318,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1812,
-     "best_pace_z": 1.287,
+     "best_pace_z": 1.265,
      "inductees_at_type": 65
     }
    },
@@ -285,7 +285,7 @@
      "median_pace_s": 355,
      "pace_spread_s": 15,
      "best_10k_equiv_s": 1861,
-     "best_pace_z": 1.162,
+     "best_pace_z": 1.142,
      "inductees_at_type": 65
     }
    },
@@ -511,7 +511,7 @@
      "median_pace_s": 378,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2153,
-     "best_pace_z": 0.458,
+     "best_pace_z": 0.443,
      "inductees_at_type": 65
     }
    },
@@ -580,26 +580,26 @@
    "name": "Ralph Thomas",
    "sex": "M",
    "total": {
-    "finishes": 2,
+    "finishes": 3,
     "set_aside": 0,
     "set_aside_why": [],
     "unknown_distance": 0,
-    "miles": 31.2,
-    "first_year": 1976,
+    "miles": 57.4,
+    "first_year": 1975,
     "last_year": 2010,
-    "years_raced": 2,
-    "age_grade_best": 0.7714,
-    "age_grade_best_year": 1976,
+    "years_raced": 3,
+    "age_grade_best": 0.8518,
+    "age_grade_best_year": 1975,
     "age_grade_best_event": "Boston Marathon",
-    "age_grade_median": 0.7217,
-    "age_graded": 2,
+    "age_grade_median": 0.7714,
+    "age_graded": 3,
     "age_group_wins": 1,
     "age_group_top3": 1,
     "share_beaten_median": 0.3243,
     "share_beaten_best": 0.3243,
     "z_vs_field_mean": -0.456,
     "runners_beaten": 12,
-    "best_10k_equiv_s": 2084,
+    "best_10k_equiv_s": 1872,
     "race_types": 2
    },
    "by_type": {
@@ -636,35 +636,35 @@
      "inductees_at_type": 26
     },
     "Marathon": {
-     "finishes": 1,
+     "finishes": 2,
      "set_aside": 0,
      "set_aside_why": [],
      "unknown_distance": 0,
-     "miles": 26.2,
-     "first_year": 1976,
+     "miles": 52.4,
+     "first_year": 1975,
      "last_year": 1976,
-     "years_raced": 1,
-     "age_grade_best": 0.7714,
-     "age_grade_best_year": 1976,
+     "years_raced": 2,
+     "age_grade_best": 0.8518,
+     "age_grade_best_year": 1975,
      "age_grade_best_event": "Boston Marathon",
-     "age_grade_median": 0.7714,
-     "age_graded": 1,
+     "age_grade_median": 0.8116,
+     "age_graded": 2,
      "age_group_wins": 0,
      "age_group_top3": 0,
      "share_beaten_median": null,
      "share_beaten_best": null,
      "z_vs_field_mean": null,
      "runners_beaten": 0,
-     "best_s": 9586,
-     "best_year": 1976,
+     "best_s": 8610,
+     "best_year": 1975,
      "best_age": null,
      "best_event": "Boston Marathon",
-     "median_s": 9586,
-     "best_pace_s": 366,
-     "median_pace_s": 366,
+     "median_s": 9098,
+     "best_pace_s": 328,
+     "median_pace_s": 347,
      "pace_spread_s": null,
-     "best_10k_equiv_s": 2084,
-     "best_pace_z": 0.623,
+     "best_10k_equiv_s": 1872,
+     "best_pace_z": 1.128,
      "inductees_at_type": 65
     }
    },
@@ -703,21 +703,22 @@
     }
    },
    "dedication": {
-    "with_conditions": 1,
-    "hard_weather_finishes": 1,
+    "with_conditions": 2,
+    "hard_weather_finishes": 2,
     "hard_share": 1.0,
     "kinds_faced": [
-     "Heat"
+     "Heat",
+     "Wind"
     ],
     "by_kind": {
      "Heat": 1,
      "Cold": 0,
      "Rain": 0,
      "Snow": 0,
-     "Wind": 0
+     "Wind": 1
     },
     "biggest_temp_swing": -3.5,
-    "starts_printed": 1,
+    "starts_printed": 2,
     "toughest": {
      "event": "Boston Marathon",
      "year": 1976,
@@ -889,7 +890,7 @@
      "median_pace_s": 484,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2756,
-     "best_pace_z": -1.007,
+     "best_pace_z": -1.01,
      "inductees_at_type": 65
     }
    },
@@ -1193,7 +1194,7 @@
      "median_pace_s": 382,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2088,
-     "best_pace_z": 0.623,
+     "best_pace_z": 0.607,
      "inductees_at_type": 65
     }
    },
@@ -1415,7 +1416,7 @@
      "median_pace_s": 580,
      "pace_spread_s": null,
      "best_10k_equiv_s": 3306,
-     "best_pace_z": -2.334,
+     "best_pace_z": -2.325,
      "inductees_at_type": 65
     }
    },
@@ -1820,7 +1821,7 @@
      "median_pace_s": 648,
      "pace_spread_s": 120,
      "best_10k_equiv_s": 2929,
-     "best_pace_z": -1.422,
+     "best_pace_z": -1.421,
      "inductees_at_type": 65
     },
     "5 mile": {
@@ -2107,7 +2108,7 @@
      "median_pace_s": 367,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1937,
-     "best_pace_z": 0.983,
+     "best_pace_z": 0.964,
      "inductees_at_type": 65
     }
    },
@@ -2315,7 +2316,7 @@
      "median_pace_s": 385,
      "pace_spread_s": 17,
      "best_10k_equiv_s": 2178,
-     "best_pace_z": 0.402,
+     "best_pace_z": 0.388,
      "inductees_at_type": 65
     }
    },
@@ -2621,7 +2622,7 @@
      "median_pace_s": 475,
      "pace_spread_s": 63,
      "best_10k_equiv_s": 2176,
-     "best_pace_z": 0.402,
+     "best_pace_z": 0.388,
      "inductees_at_type": 65
     }
    },
@@ -3062,7 +3063,7 @@
      "median_pace_s": 385,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2194,
-     "best_pace_z": 0.361,
+     "best_pace_z": 0.347,
      "inductees_at_type": 65
     },
     "Half marathon": {
@@ -3193,26 +3194,26 @@
    "name": "Dave Farley",
    "sex": "M",
    "total": {
-    "finishes": 7,
+    "finishes": 8,
     "set_aside": 0,
     "set_aside_why": [],
     "unknown_distance": 1,
-    "miles": 68.7,
-    "first_year": 1976,
+    "miles": 94.9,
+    "first_year": 1975,
     "last_year": 2014,
-    "years_raced": 7,
+    "years_raced": 8,
     "age_grade_best": 0.7039,
     "age_grade_best_year": 2000,
     "age_grade_best_event": "Turkey Trot 5K",
-    "age_grade_median": 0.654,
-    "age_graded": 6,
+    "age_grade_median": 0.6758,
+    "age_graded": 7,
     "age_group_wins": 0,
     "age_group_top3": 0,
     "share_beaten_median": 0.3214,
     "share_beaten_best": 0.6766,
     "z_vs_field_mean": -0.343,
     "runners_beaten": 782,
-    "best_10k_equiv_s": 2289,
+    "best_10k_equiv_s": 2238,
     "race_types": 3
    },
    "by_type": {
@@ -3297,35 +3298,35 @@
      "runners_beaten": 187
     },
     "Marathon": {
-     "finishes": 2,
+     "finishes": 3,
      "set_aside": 0,
      "set_aside_why": [],
      "unknown_distance": 0,
-     "miles": 52.4,
-     "first_year": 1976,
+     "miles": 78.7,
+     "first_year": 1975,
      "last_year": 1977,
-     "years_raced": 2,
-     "age_grade_best": 0.687,
-     "age_grade_best_year": 1976,
+     "years_raced": 3,
+     "age_grade_best": 0.7028,
+     "age_grade_best_year": 1975,
      "age_grade_best_event": "Boston Marathon",
-     "age_grade_median": 0.6814,
-     "age_graded": 2,
+     "age_grade_median": 0.687,
+     "age_graded": 3,
      "age_group_wins": 0,
      "age_group_top3": 0,
      "share_beaten_median": null,
      "share_beaten_best": null,
      "z_vs_field_mean": null,
      "runners_beaten": 0,
-     "best_s": 10532,
-     "best_year": 1976,
+     "best_s": 10294,
+     "best_year": 1975,
      "best_age": null,
      "best_event": "Boston Marathon",
-     "median_s": 10620,
-     "best_pace_s": 402,
-     "median_pace_s": 405,
-     "pace_spread_s": null,
-     "best_10k_equiv_s": 2289,
-     "best_pace_z": 0.126,
+     "median_s": 10532,
+     "best_pace_s": 393,
+     "median_pace_s": 402,
+     "pace_spread_s": 8,
+     "best_10k_equiv_s": 2238,
+     "best_pace_z": 0.237,
      "inductees_at_type": 65
     }
    },
@@ -3344,9 +3345,9 @@
     }
    },
    "dedication": {
-    "with_conditions": 6,
-    "hard_weather_finishes": 3,
-    "hard_share": 0.5,
+    "with_conditions": 7,
+    "hard_weather_finishes": 4,
+    "hard_share": 0.5714,
     "kinds_faced": [
      "Heat",
      "Cold",
@@ -3357,10 +3358,10 @@
      "Cold": 1,
      "Rain": 0,
      "Snow": 0,
-     "Wind": 1
+     "Wind": 2
     },
     "biggest_temp_swing": 3.0,
-    "starts_printed": 2,
+    "starts_printed": 3,
     "toughest": {
      "event": "Boston Marathon",
      "year": 1976,
@@ -3387,7 +3388,7 @@
      "hue": "sky",
      "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
      "evidence": [
-      "3 hard-weather races",
+      "4 hard-weather races",
       "faced heat, cold, wind"
      ]
     }
@@ -3731,62 +3732,62 @@
    "name": "Bernd Heinrich",
    "sex": "M",
    "total": {
-    "finishes": 5,
+    "finishes": 6,
     "set_aside": 2,
     "set_aside_why": [
      "faster than the lifetime best the bio states",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 1,
-    "miles": 89.7,
-    "first_year": 1980,
+    "miles": 115.9,
+    "first_year": 1975,
     "last_year": 2012,
-    "years_raced": 5,
+    "years_raced": 6,
     "age_grade_best": 0.8476,
     "age_grade_best_year": 1980,
     "age_grade_best_event": "Boston Marathon",
-    "age_grade_median": 0.8229,
-    "age_graded": 4,
+    "age_grade_median": 0.8306,
+    "age_graded": 5,
     "age_group_wins": 4,
     "age_group_top3": 4,
     "share_beaten_median": 0.8275,
     "share_beaten_best": 0.9725,
     "z_vs_field_mean": 1.105,
     "runners_beaten": 2145,
-    "best_10k_equiv_s": 1897,
+    "best_10k_equiv_s": 1876,
     "race_types": 3
    },
    "by_type": {
     "Marathon": {
-     "finishes": 2,
+     "finishes": 3,
      "set_aside": 0,
      "set_aside_why": [],
      "unknown_distance": 0,
-     "miles": 52.4,
-     "first_year": 1980,
+     "miles": 78.7,
+     "first_year": 1975,
      "last_year": 2000,
-     "years_raced": 2,
+     "years_raced": 3,
      "age_grade_best": 0.8476,
      "age_grade_best_year": 1980,
      "age_grade_best_event": "Boston Marathon",
-     "age_grade_median": 0.8314,
-     "age_graded": 2,
+     "age_grade_median": 0.8385,
+     "age_graded": 3,
      "age_group_wins": 1,
      "age_group_top3": 1,
      "share_beaten_median": 0.9725,
      "share_beaten_best": 0.9725,
      "z_vs_field_mean": 1.918,
      "runners_beaten": 459,
-     "best_s": 8725,
-     "best_year": 1980,
+     "best_s": 8629,
+     "best_year": 1975,
      "best_age": null,
      "best_event": "Boston Marathon",
-     "median_s": 9812,
-     "best_pace_s": 333,
-     "median_pace_s": 374,
-     "pace_spread_s": null,
-     "best_10k_equiv_s": 1897,
-     "best_pace_z": 1.079,
+     "median_s": 8725,
+     "best_pace_s": 329,
+     "median_pace_s": 333,
+     "pace_spread_s": 49,
+     "best_10k_equiv_s": 1876,
+     "best_pace_z": 1.114,
      "inductees_at_type": 65
     },
     "Other": {
@@ -3884,19 +3885,40 @@
     }
    },
    "dedication": {
-    "with_conditions": 4,
-    "hard_weather_finishes": 0,
-    "hard_share": 0.0,
-    "kinds_faced": [],
+    "with_conditions": 5,
+    "hard_weather_finishes": 1,
+    "hard_share": 0.2,
+    "kinds_faced": [
+     "Wind"
+    ],
     "by_kind": {
      "Heat": 0,
      "Cold": 0,
      "Rain": 0,
      "Snow": 0,
-     "Wind": 0
+     "Wind": 1
     },
     "biggest_temp_swing": 5.7,
-    "starts_printed": 1
+    "starts_printed": 2,
+    "toughest": {
+     "event": "Boston Marathon",
+     "year": 1975,
+     "kinds": [
+      "Wind"
+     ],
+     "temp_start": 46.9,
+     "temp_finish": 48.0,
+     "feels_max": 36.7,
+     "feels_min": 35.0,
+     "hum_start": 33.0,
+     "hum_finish": 25.4,
+     "wind_max": 19.2,
+     "gust_max": 38.0,
+     "rain_during": 0.0,
+     "snow_during": 0.0,
+     "sky": "partly cloudy",
+     "start_how": "noon start"
+    }
    },
    "earned": []
   },
@@ -3999,7 +4021,7 @@
      "median_pace_s": 410,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2337,
-     "best_pace_z": 0.015,
+     "best_pace_z": 0.004,
      "inductees_at_type": 65
     }
    },
@@ -4433,7 +4455,7 @@
      "median_pace_s": 333,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1887,
-     "best_pace_z": 1.107,
+     "best_pace_z": 1.087,
      "inductees_at_type": 65
     }
    },
@@ -4617,7 +4639,7 @@
      "median_pace_s": 491,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2758,
-     "best_pace_z": -1.007,
+     "best_pace_z": -1.01,
      "inductees_at_type": 65
     },
     "Half marathon": {
@@ -5234,7 +5256,7 @@
      "median_pace_s": 435,
      "pace_spread_s": 30,
      "best_10k_equiv_s": 2317,
-     "best_pace_z": 0.057,
+     "best_pace_z": 0.046,
      "inductees_at_type": 65
     }
    },
@@ -5449,7 +5471,7 @@
      "median_pace_s": 339,
      "pace_spread_s": 89,
      "best_10k_equiv_s": 1851,
-     "best_pace_z": 1.19,
+     "best_pace_z": 1.169,
      "inductees_at_type": 65
     }
    },
@@ -5837,7 +5859,7 @@
      "median_pace_s": 343,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1953,
-     "best_pace_z": 0.941,
+     "best_pace_z": 0.922,
      "inductees_at_type": 65
     }
    },
@@ -6053,7 +6075,7 @@
      "median_pace_s": 474,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2350,
-     "best_pace_z": -0.012,
+     "best_pace_z": -0.023,
      "inductees_at_type": 65
     }
    },
@@ -6374,7 +6396,7 @@
      "median_pace_s": 626,
      "pace_spread_s": null,
      "best_10k_equiv_s": 3566,
-     "best_pace_z": -2.97,
+     "best_pace_z": -2.955,
      "inductees_at_type": 65
     }
    },
@@ -7267,7 +7289,7 @@
      "median_pace_s": 348,
      "pace_spread_s": 17,
      "best_10k_equiv_s": 1897,
-     "best_pace_z": 1.079,
+     "best_pace_z": 1.06,
      "inductees_at_type": 65
     }
    },
@@ -7834,7 +7856,7 @@
      "median_pace_s": 378,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2156,
-     "best_pace_z": 0.458,
+     "best_pace_z": 0.443,
      "inductees_at_type": 65
     }
    },
@@ -8225,7 +8247,7 @@
      "median_pace_s": 394,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2246,
-     "best_pace_z": 0.236,
+     "best_pace_z": 0.224,
      "inductees_at_type": 65
     }
    },
@@ -8942,7 +8964,7 @@
      "median_pace_s": 352,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1918,
-     "best_pace_z": 1.024,
+     "best_pace_z": 1.005,
      "inductees_at_type": 65
     },
     "10 mile": {
@@ -9125,7 +9147,7 @@
      "median_pace_s": 405,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2308,
-     "best_pace_z": 0.084,
+     "best_pace_z": 0.073,
      "inductees_at_type": 65
     },
     "5K": {
@@ -9541,7 +9563,7 @@
      "median_pace_s": 391,
      "pace_spread_s": 15,
      "best_10k_equiv_s": 2100,
-     "best_pace_z": 0.596,
+     "best_pace_z": 0.58,
      "inductees_at_type": 65
     }
    },
@@ -10531,7 +10553,7 @@
      "median_pace_s": 366,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2084,
-     "best_pace_z": 0.623,
+     "best_pace_z": 0.607,
      "inductees_at_type": 65
     }
    },
@@ -10902,7 +10924,7 @@
      "median_pace_s": 439,
      "pace_spread_s": 59,
      "best_10k_equiv_s": 2003,
-     "best_pace_z": 0.831,
+     "best_pace_z": 0.813,
      "inductees_at_type": 65
     }
    },
@@ -11405,7 +11427,7 @@
      "median_pace_s": 476,
      "pace_spread_s": 48,
      "best_10k_equiv_s": 2236,
-     "best_pace_z": 0.264,
+     "best_pace_z": 0.251,
      "inductees_at_type": 65
     }
    },
@@ -11771,7 +11793,7 @@
      "median_pace_s": 439,
      "pace_spread_s": 54,
      "best_10k_equiv_s": 2271,
-     "best_pace_z": 0.181,
+     "best_pace_z": 0.169,
      "inductees_at_type": 65
     },
     "5K": {
@@ -12566,7 +12588,7 @@
      "median_pace_s": 462,
      "pace_spread_s": 13,
      "best_10k_equiv_s": 2555,
-     "best_pace_z": -0.51,
+     "best_pace_z": -0.516,
      "inductees_at_type": 65
     }
    },
@@ -12738,7 +12760,7 @@
      "median_pace_s": 347,
      "pace_spread_s": 18,
      "best_10k_equiv_s": 1843,
-     "best_pace_z": 1.218,
+     "best_pace_z": 1.197,
      "inductees_at_type": 65
     }
    },
@@ -13084,7 +13106,7 @@
      "median_pace_s": 543,
      "pace_spread_s": 98,
      "best_10k_equiv_s": 2774,
-     "best_pace_z": -1.049,
+     "best_pace_z": -1.051,
      "inductees_at_type": 65
     },
     "Other": {
@@ -13609,7 +13631,7 @@
      "median_pace_s": 493,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2810,
-     "best_pace_z": -1.132,
+     "best_pace_z": -1.133,
      "inductees_at_type": 65
     },
     "2 mile": {
@@ -13857,7 +13879,7 @@
      "median_pace_s": 423,
      "pace_spread_s": 47,
      "best_10k_equiv_s": 2059,
-     "best_pace_z": 0.692,
+     "best_pace_z": 0.676,
      "inductees_at_type": 65
     },
     "Unknown distance": {
@@ -14521,7 +14543,7 @@
      "median_pace_s": 690,
      "pace_spread_s": 56,
      "best_10k_equiv_s": 3373,
-     "best_pace_z": -2.5,
+     "best_pace_z": -2.489,
      "inductees_at_type": 65
     },
     "5 mile": {
@@ -14845,7 +14867,7 @@
      "median_pace_s": 371,
      "pace_spread_s": 43,
      "best_10k_equiv_s": 2049,
-     "best_pace_z": 0.72,
+     "best_pace_z": 0.703,
      "inductees_at_type": 65
     },
     "5K": {
@@ -15816,7 +15838,7 @@
      "median_pace_s": 429,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2446,
-     "best_pace_z": -0.247,
+     "best_pace_z": -0.256,
      "inductees_at_type": 65
     }
    },
@@ -16027,7 +16049,7 @@
      "median_pace_s": 372,
      "pace_spread_s": 115,
      "best_10k_equiv_s": 1962,
-     "best_pace_z": 0.927,
+     "best_pace_z": 0.909,
      "inductees_at_type": 65
     }
    },
@@ -16266,7 +16288,7 @@
      "median_pace_s": 495,
      "pace_spread_s": 111,
      "best_10k_equiv_s": 2336,
-     "best_pace_z": 0.015,
+     "best_pace_z": 0.004,
      "inductees_at_type": 65
     },
     "4 mile": {
@@ -16693,7 +16715,7 @@
      "median_pace_s": 373,
      "pace_spread_s": 19,
      "best_10k_equiv_s": 2068,
-     "best_pace_z": 0.665,
+     "best_pace_z": 0.648,
      "inductees_at_type": 65
     },
     "5K": {
@@ -17215,7 +17237,7 @@
      "median_pace_s": 323,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1841,
-     "best_pace_z": 1.218,
+     "best_pace_z": 1.197,
      "inductees_at_type": 65
     }
    },
@@ -17623,7 +17645,7 @@
      "median_pace_s": 703,
      "pace_spread_s": 105,
      "best_10k_equiv_s": 3020,
-     "best_pace_z": -1.643,
+     "best_pace_z": -1.64,
      "inductees_at_type": 65
     }
    },
@@ -18130,7 +18152,7 @@
      "median_pace_s": 575,
      "pace_spread_s": 133,
      "best_10k_equiv_s": 2902,
-     "best_pace_z": -1.353,
+     "best_pace_z": -1.352,
      "inductees_at_type": 65
     }
    },
@@ -18404,7 +18426,7 @@
      "median_pace_s": 522,
      "pace_spread_s": 30,
      "best_10k_equiv_s": 2904,
-     "best_pace_z": -1.367,
+     "best_pace_z": -1.366,
      "inductees_at_type": 65
     }
    },
@@ -18576,7 +18598,7 @@
      "median_pace_s": 408,
      "pace_spread_s": 71,
      "best_10k_equiv_s": 2088,
-     "best_pace_z": 0.623,
+     "best_pace_z": 0.607,
      "inductees_at_type": 65
     },
     "10K": {
@@ -19143,7 +19165,7 @@
      "median_pace_s": 462,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2635,
-     "best_pace_z": -0.703,
+     "best_pace_z": -0.708,
      "inductees_at_type": 65
     }
    },
@@ -19285,7 +19307,7 @@
      "median_pace_s": 355,
      "pace_spread_s": 91,
      "best_10k_equiv_s": 1901,
-     "best_pace_z": 1.066,
+     "best_pace_z": 1.046,
      "inductees_at_type": 65
     }
    },
@@ -19641,7 +19663,7 @@
      "median_pace_s": 438,
      "pace_spread_s": 150,
      "best_10k_equiv_s": 2201,
-     "best_pace_z": 0.347,
+     "best_pace_z": 0.333,
      "inductees_at_type": 65
     },
     "Half marathon": {
@@ -20538,7 +20560,7 @@
      "median_pace_s": 461,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2289,
-     "best_pace_z": 0.126,
+     "best_pace_z": 0.114,
      "inductees_at_type": 65
     }
    },
@@ -21082,7 +21104,7 @@
      "median_pace_s": 423,
      "pace_spread_s": 32,
      "best_10k_equiv_s": 2261,
-     "best_pace_z": 0.195,
+     "best_pace_z": 0.183,
      "inductees_at_type": 65
     }
    },
@@ -21689,7 +21711,7 @@
      "median_pace_s": 480,
      "pace_spread_s": 13,
      "best_10k_equiv_s": 2691,
-     "best_pace_z": -0.841,
+     "best_pace_z": -0.845,
      "inductees_at_type": 65
     },
     "5 mile": {
@@ -22569,7 +22591,7 @@
      "median_pace_s": 443,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2524,
-     "best_pace_z": -0.441,
+     "best_pace_z": -0.448,
      "inductees_at_type": 65
     }
    },
@@ -22755,7 +22777,7 @@
      "median_pace_s": 457,
      "pace_spread_s": 57,
      "best_10k_equiv_s": 2295,
-     "best_pace_z": 0.112,
+     "best_pace_z": 0.1,
      "inductees_at_type": 65
     },
     "Other": {
@@ -23350,7 +23372,7 @@
      "median_pace_s": 407,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2253,
-     "best_pace_z": 0.223,
+     "best_pace_z": 0.21,
      "inductees_at_type": 65
     },
     "8K": {
@@ -24770,7 +24792,7 @@
      "median_pace_s": 405,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2308,
-     "best_pace_z": 0.084,
+     "best_pace_z": 0.073,
      "inductees_at_type": 65
     }
    },
@@ -25152,7 +25174,7 @@
      "median_pace_s": 512,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2917,
-     "best_pace_z": -1.394,
+     "best_pace_z": -1.393,
      "inductees_at_type": 65
     }
    },
@@ -25661,7 +25683,7 @@
      "median_pace_s": 357,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2037,
-     "best_pace_z": 0.748,
+     "best_pace_z": 0.731,
      "inductees_at_type": 65
     }
    },
@@ -25992,7 +26014,7 @@
      "median_pace_s": 465,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2291,
-     "best_pace_z": 0.126,
+     "best_pace_z": 0.114,
      "inductees_at_type": 65
     }
    },

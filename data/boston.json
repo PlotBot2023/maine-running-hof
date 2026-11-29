@@ -3524,6 +3524,32 @@
 ]
 },
 {
+"inductee_id": 100,
+"race_year": 1975,
+"name_printed": "David J. Farley",
+"age": null,
+"sex": "M",
+"town": null,
+"state": "Rhode Island",
+"age_group": null,
+"age_group_place": null,
+"overall_place": null,
+"overall_field": null,
+"official_s": 10294,
+"net_s": null,
+"bib": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 104",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1975 M 2:51:34 David J. Farley Rhode Island",
+"grounds": [
+"name",
+"residence Rhode Island",
+"year 1975 fits",
+"birth year"
+],
+"confident": true
+},
+{
 "inductee_id": 40,
 "race_year": 1986,
 "name_printed": "Bruce R Ellis",
@@ -8816,6 +8842,58 @@
 "line": "29. Robert Payne Sr............... ....Raymond............... .2:59:05"
 }
 ]
+},
+{
+"inductee_id": 16,
+"race_year": 1975,
+"name_printed": "Ralph Thomas",
+"age": null,
+"sex": "M",
+"town": null,
+"state": "Maine",
+"age_group": null,
+"age_group_place": null,
+"overall_place": null,
+"overall_field": null,
+"official_s": 8610,
+"net_s": null,
+"bib": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 92",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1975 M 2:23:30 Ralph Thomas Maine",
+"grounds": [
+"name",
+"residence Maine",
+"year 1975 fits",
+"birth year"
+],
+"confident": true
+},
+{
+"inductee_id": 134,
+"race_year": 1975,
+"name_printed": "Bernd Heinrich",
+"age": null,
+"sex": "M",
+"town": null,
+"state": "California",
+"age_group": null,
+"age_group_place": null,
+"overall_place": null,
+"overall_field": null,
+"official_s": 8629,
+"net_s": null,
+"bib": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 92",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1975 M 2:23:49 Bernd Heinrich California",
+"grounds": [
+"name",
+"residence California",
+"year 1975 fits",
+"birth year"
+],
+"confident": true
 },
 {
 "inductee_id": 68,

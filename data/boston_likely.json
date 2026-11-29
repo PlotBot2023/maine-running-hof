@@ -1,31 +1,5 @@
 [
 {
-"inductee_id": 16,
-"race_year": 1975,
-"name_printed": "Ralph Thomas",
-"age": null,
-"sex": "M",
-"town": null,
-"state": "ME",
-"age_group": null,
-"age_group_place": null,
-"overall_place": null,
-"overall_field": null,
-"official_s": 8610,
-"net_s": null,
-"bib": null,
-"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 92",
-"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
-"line": "1975 M 2:23:30 Ralph Thomas ME",
-"grounds": [
-"name",
-"residence ME, the only Ralph Thomas that year, time near the bio's best",
-"year 1975 fits",
-"birth year"
-],
-"confident": false
-},
-{
 "inductee_id": 23,
 "race_year": 1981,
 "name_printed": "Joan Benoit",
@@ -47,58 +21,6 @@
 "name",
 "residence New Hampshire, the only Joan Benoit that year, time near the bio's best",
 "year 1981 fits",
-"birth year"
-],
-"confident": false
-},
-{
-"inductee_id": 100,
-"race_year": 1975,
-"name_printed": "David J. Farley",
-"age": null,
-"sex": "M",
-"town": null,
-"state": "RI",
-"age_group": null,
-"age_group_place": null,
-"overall_place": null,
-"overall_field": null,
-"official_s": 10294,
-"net_s": null,
-"bib": null,
-"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 104",
-"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
-"line": "1975 M 2:51:34 David J. Farley RI",
-"grounds": [
-"name",
-"residence RI, the only David J. Farley that year, time near the bio's best",
-"year 1975 fits",
-"birth year"
-],
-"confident": false
-},
-{
-"inductee_id": 134,
-"race_year": 1975,
-"name_printed": "Bernd Heinrich",
-"age": null,
-"sex": "M",
-"town": null,
-"state": "CA",
-"age_group": null,
-"age_group_place": null,
-"overall_place": null,
-"overall_field": null,
-"official_s": 8629,
-"net_s": null,
-"bib": null,
-"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 92",
-"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
-"line": "1975 M 2:23:49 Bernd Heinrich CA",
-"grounds": [
-"name",
-"residence CA, the only Bernd Heinrich that year, time near the bio's best",
-"year 1975 fits",
 "birth year"
 ],
 "confident": false

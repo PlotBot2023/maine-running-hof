@@ -70,6 +70,9 @@ def main(argv=None) -> int:
     from mrhof import db
     from mrhof.match import canon, inductee_names
     rows = parse()
+    for r in rows:                                    # a few years print a state code ("ME", "Me"): read it as the state
+        code = r["residence"].strip(" .")
+        r["residence"] = STATES.get(code.upper(), r["residence"]) if len(code) == 2 else r["residence"]
     print(f"parsed {len(rows):,} finishers, {rows[0]['year']} to {rows[-1]['year']}")
     by_year = collections.Counter(int(r["year"]) for r in rows)
     maine = collections.Counter(int(r["year"]) for r in rows if r["residence"].strip().lower() == "maine")

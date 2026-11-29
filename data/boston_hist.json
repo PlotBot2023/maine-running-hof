@@ -27,21 +27,21 @@
 "race_year": 1975,
 "name_printed": "Ralph Thomas",
 "sex": "M",
-"state": "ME",
+"state": "Maine",
 "official_s": 8610,
 "time": "2:23:30",
 "source": "B.A.A. Boston Marathon historical results, 1897 to 2000",
 "source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
 "page": 92,
-"line": "1975 M 2:23:30 Ralph Thomas ME",
+"line": "1975 M 2:23:30 Ralph Thomas Maine",
 "grounds": [
 "name",
-"residence ME, the only Ralph Thomas that year, time near the bio's best",
+"residence Maine",
 "year 1975 fits",
 "birth year"
 ],
-"likely": true,
-"confident": false
+"likely": false,
+"confident": true
 },
 {
 "inductee_id": 16,
@@ -1303,21 +1303,21 @@
 "race_year": 1975,
 "name_printed": "David J. Farley",
 "sex": "M",
-"state": "RI",
+"state": "Rhode Island",
 "official_s": 10294,
 "time": "2:51:34",
 "source": "B.A.A. Boston Marathon historical results, 1897 to 2000",
 "source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
 "page": 104,
-"line": "1975 M 2:51:34 David J. Farley RI",
+"line": "1975 M 2:51:34 David J. Farley Rhode Island",
 "grounds": [
 "name",
-"residence RI, the only David J. Farley that year, time near the bio's best",
+"residence Rhode Island",
 "year 1975 fits",
 "birth year"
 ],
-"likely": true,
-"confident": false
+"likely": false,
+"confident": true
 },
 {
 "inductee_id": 100,
@@ -1369,21 +1369,21 @@
 "race_year": 1975,
 "name_printed": "Bernd Heinrich",
 "sex": "M",
-"state": "CA",
+"state": "California",
 "official_s": 8629,
 "time": "2:23:49",
 "source": "B.A.A. Boston Marathon historical results, 1897 to 2000",
 "source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
 "page": 92,
-"line": "1975 M 2:23:49 Bernd Heinrich CA",
+"line": "1975 M 2:23:49 Bernd Heinrich California",
 "grounds": [
 "name",
-"residence CA, the only Bernd Heinrich that year, time near the bio's best",
+"residence California",
 "year 1975 fits",
 "birth year"
 ],
-"likely": true,
-"confident": false
+"likely": false,
+"confident": true
 },
 {
 "inductee_id": 134,
