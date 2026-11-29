@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Environment
+.env
+.env.local
+
+# Raw downloads live under %LOCALAPPDATA%\SportsAnalytics\mrhof; never here
+raw/
+*.pdf
+photos/
+
+# Built pages and screenshots that a loader regenerates
+build/
+shots/
+*.log
