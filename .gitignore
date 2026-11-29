@@ -27,11 +27,3 @@ data/results/rows_*.jsonl
 data/media/*_page.png
 
 # design variant pages are rebuilt by their scripts; the scripts and pictures are committed
-
-# photos stay on the PC, never on GitHub (issue #9; the owner, 2026-11-29: "Move them to the PC"): the inductees' photos,
-# Bob Payne's torch photo versions, the induction programme's photos, and design screenshots, which show those photos
-data/media/**/*.jpg
-data/media/**/*.jpeg
-data/media/**/*.png
-data/media/**/*.webp
-build/variants/**/*.png
