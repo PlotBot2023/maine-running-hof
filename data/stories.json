@@ -24,7 +24,12 @@
     {
      "label": "Touched up",
      "src": "media/torch_1984_photo_toned.jpg",
-     "note": "descreened, denoised, sharpened and warm-toned from a 400 dpi render of the scan; the colours are a print tone, not the scene's"
+     "note": "descreened, denoised, face lifted and warm-toned from a 400 dpi render of the scan; the tone is a print tone, not the scene's colours"
+    },
+    {
+     "label": "Black and white",
+     "src": "media/torch_1984_photo_bw.jpg",
+     "note": "the same clean-up without the tone"
     },
     {
      "label": "Original scan",
