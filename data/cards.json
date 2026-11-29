@@ -30588,7 +30588,7 @@
 "title": "Carried the Olympic torch, 1984",
 "kind": "olympic_torch",
 "year": 1984,
-"summary": "Bob carried the Olympic flame for one kilometre of the 1984 Los Angeles Olympic Torch Relay, then helped light the opening of the Special Olympics at Colby College in June with the torch he had carried.",
+"summary": "Bob carried the Olympic flame for one kilometre of the 1984 Los Angeles Olympic Torch Relay, sponsored by AT&T, then helped light the opening of the Special Olympics at Colby College in June with the torch he had carried.",
 "quote": "As excited as I was running my kilometer in Boston, being able to help these people have their special day meant the most to me.",
 "where_source": "Boston (the magazine, quoting Bob)",
 "where_family": "Seattle (the family, 2026-11-29)",
@@ -30608,7 +30608,12 @@
 {
 "label": "Touched up",
 "src": "media/torch_1984_photo_toned.jpg",
-"note": "descreened, denoised, face lifted and warm-toned from a 400 dpi render of the scan; the tone is a print tone, not the scene's colours"
+"note": "descreened, denoised, face lifted and warm-toned from a 400 dpi render of the scan; the tone is a print tone"
+},
+{
+"label": "Colourised",
+"src": "media/torch_1984_photo_colour.jpg",
+"note": "coloured by the DDColor model (912 MB, Apache 2.0) from the clean black and white; the colours are the model's guess, except the AT&T logo, set to AT&T's 1983 blue"
 },
 {
 "label": "Black and white",

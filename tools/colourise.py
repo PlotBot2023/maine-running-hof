@@ -31,17 +31,22 @@ def main(argv=None) -> int:
     ap.add_argument("src")
     ap.add_argument("dst")
     ap.add_argument("--size", type=int, default=512)
+    ap.add_argument("--model", choices=["tiny", "large"], default="tiny", help="large: ddcolor_modelscope.pth (912 MB)")
     ap.add_argument("--strength", type=float, default=1.0, help="scale the predicted colour (1.0 as predicted)")
     ap.add_argument("--smooth", type=float, default=0.0, help="blur the colour layer by this many pixels")
     ap.add_argument("--warm", type=float, default=0.0, help="0 to 1: how far to pull a blue cast toward neutral")
+    ap.add_argument("--calm-shadows", action="store_true", help="fade the colour out in the deepest shadows")
     ap.add_argument("--grey", default="", help="feed the model this softer grey picture instead of src (the output keeps src's lightness)")
     a = ap.parse_args(argv)
     sys.path.insert(0, str(REPO))
     from ddcolor.model import DDColor  # noqa: E402
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    model = DDColor(encoder_name="convnext-t", decoder_name="MultiScaleColorDecoder", input_size=[a.size, a.size],
-                    num_output_channels=2, last_norm="Spectral", do_normalize=False, num_queries=100, num_scales=3, dec_layers=9)
-    ckpt = torch.load(str(WEIGHTS), map_location="cpu", weights_only=True)
+    large = a.model == "large"
+    weights = TOOLS / "models" / ("ddcolor_modelscope.pth" if large else "ddcolor_paper_tiny.pth")
+    model = DDColor(encoder_name="convnext-l" if large else "convnext-t", decoder_name="MultiScaleColorDecoder",
+                    input_size=[a.size, a.size], num_output_channels=2, last_norm="Spectral", do_normalize=False,
+                    num_queries=100, num_scales=3, dec_layers=9)
+    ckpt = torch.load(str(weights), map_location="cpu", weights_only=True)
     state = ckpt["params"] if isinstance(ckpt, dict) and "params" in ckpt else ckpt
     missing, unexpected = model.load_state_dict(state, strict=False)
     print(f"weights loaded: missing {len(missing)}, unexpected {len(unexpected)}, device {device}")
@@ -72,6 +77,10 @@ def main(argv=None) -> int:
         ab[..., k] = ch
     ab[..., 1] = ab[..., 1] - a.warm * np.minimum(ab[..., 1], 0)        # b below zero is blue: pull it toward neutral
     ab = ab * a.strength
+    if a.calm_shadows:
+        # deep shadows carry no real colour in a print this worn: fade the colour out below lightness 35
+        fade = np.clip((orig_l - 15.0) / 20.0, 0, 1)
+        ab = ab * fade
     lab = np.concatenate([orig_l, ab], -1)
     out = (np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2BGR), 0, 1) * 255).round().astype(np.uint8)
     cv2.imwrite(a.dst, out, [cv2.IMWRITE_JPEG_QUALITY, 93])
