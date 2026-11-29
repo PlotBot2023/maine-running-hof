@@ -159,8 +159,13 @@ function shapeFor(km){
   if (km < 22) return "diamond"; return "star";
 }
 function distLabel(r){ const d = (r.dist||"").replace(/\s*mile/i," mi").replace("Half marathon","Half").replace("Marathon","26.2"); return d.length > 6 ? d.slice(0,6) : d || "Race"; }
+function shade(hex, f){ const n = parseInt(hex.slice(1), 16); const r = (n >> 16) * f, g = (n >> 8 & 255) * f, b = (n & 255) * f;
+  return "#" + [r, g, b].map(v => Math.round(v).toString(16).padStart(2, "0")).join(""); }
 function emblem(race){
-  const [a,b] = HUES[hash(race.town || race.name) % HUES.length], sh = shapeFor(race.km), lab = esc(distLabel(race));
+  // the race's own logo colours when its logo was found (data/race_logos.json); otherwise the town's colour
+  const rc = race.rc && race.rc.length ? race.rc : null;
+  const [a,b] = rc ? [rc[0], shade(rc[0], .45)] : HUES[hash(race.town || race.name) % HUES.length], sh = shapeFor(race.km), lab = esc(distLabel(race));
+  const ring = rc && rc[1] ? rc[1] : "#F4ECDD";
   const paths = {
     circle:'<circle cx="50" cy="50" r="46"/>', hex:'<path d="M50 3 91 26v48L50 97 9 74V26z"/>',
     shield:'<path d="M50 3 92 14v34c0 26-18 42-42 49C26 90 8 74 8 48V14z"/>', diamond:'<path d="M50 2 98 50 50 98 2 50z"/>',
@@ -169,7 +174,7 @@ function emblem(race){
   const fs = lab.length > 4 ? 20 : 26;
   return `<svg class="em" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g${hash(race.key)}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs>
   <g fill="url(#g${hash(race.key)})" stroke="#070B09" stroke-width="3">${p}</g>
-  <g fill="none" stroke="#F4ECDD" stroke-opacity=".55" stroke-width="2" transform="translate(50 50) scale(.8) translate(-50 -50)">${p}</g>
+  <g fill="none" stroke="${ring}" stroke-opacity=".8" stroke-width="3" transform="translate(50 50) scale(.8) translate(-50 -50)">${p}</g>
   <path d="M22 30h56" stroke="#F4ECDD" stroke-opacity=".35" stroke-width="2"/>
   <text x="50" y="${sh==="star"?60:58}" text-anchor="middle" font-family="Bahnschrift,Segoe UI,sans-serif" font-weight="700" font-size="${fs}" fill="#fff" stroke="#070B09" stroke-width="3" paint-order="stroke">${lab}</text>
   <path d="M20 74h60" stroke="#F4ECDD" stroke-opacity=".35" stroke-width="2"/></svg>`;
@@ -230,7 +235,7 @@ function acts(i){
 const cls = i => (ans[i.id] || {}).verdict === "approve" ? " ok" : (ans[i.id] || {}).verdict === "reject" ? " no" : "";
 /* ---- races grouped ---- */
 const RACES = (() => { const m = new Map();
-  for (const i of ITEMS.filter(i => i.tab === "Races")){ if (!m.has(i.race_key)) m.set(i.race_key, { key:i.race_key, name:i.race_name, town:i.town, dist:i.dist, km:i.km, years:[] });
+  for (const i of ITEMS.filter(i => i.tab === "Races")){ if (!m.has(i.race_key)) m.set(i.race_key, { key:i.race_key, name:i.race_name, town:i.town, dist:i.dist, km:i.km, rc:i.rc, years:[] });
     const r = m.get(i.race_key); r.years.push(i); if ((i.date||"") >= (r.last||"")) { r.last = i.date; r.name = i.race_name; if (i.town) r.town = i.town; } }
   for (const r of m.values()) r.years.sort((a,b) => (a.date||"").localeCompare(b.date||""));
   return [...m.values()].sort((a,b) => b.years.length - a.years.length || a.name.localeCompare(b.name)); })();

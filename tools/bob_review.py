@@ -52,6 +52,15 @@ import re
 ORD = re.compile(r"\b(\d{1,2}(st|nd|rd|th)|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|annual|ann\.?)\b", re.I)
 
 
+def race_colours(title: str) -> list[str]:
+    """The race's own logo colours (data/race_logos.json, tools/race_logos.py), lightened where a colour would not read
+    on the dark ground; [] when no logo was found, and the page keeps the town's colour."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    import race_logos
+    c = race_logos.colours_for(title) or {}
+    return [(v.get("lightened") or v["hex"]) for k, v in c.items() if k in ("primary", "secondary", "accent") and v.get("hex")]
+
+
 def race_key(name: str) -> str:
     """One key per race across the years: no year, no edition number, no 'annual', no punctuation."""
     n = ORD.sub(" ", re.sub(r"\b(19|20)\d\d\b", " ", name))
@@ -65,14 +74,25 @@ def race_key(name: str) -> str:
 CORES = ["beach to beacon", "midwinter classic", "back bay", "maine marathon", "sea to summit", "turkey trot", "patriots day"]
 
 
+LEAD = re.compile(r"^(?:(?:19|20)\d\d\s+)?(?:\d{1,2}(?:st|nd|rd|th)\.?\s+)?(?:annual\s+)?", re.I)
+SMALL = {"a", "an", "and", "at", "by", "for", "in", "of", "on", "or", "the", "to"}
+
+
 def race_name(name: str) -> str:
-    n = " ".join(ORD.sub(" ", re.sub(r"\b(19|20)\d\d\b", " ", name)).split()).strip(" -,.'")
+    """The race's name without a leading year, edition or "annual"; words inside the name stay ("on the Fourth")."""
+    n = LEAD.sub("", " ".join(name.split())).strip(" -,.'")
     return tidy(n) if n else tidy(name)
 
 
 def tidy(name: str) -> str:
+    """All-capital names in title case, small words lower, an apostrophe never starting a capital ("Mother's")."""
     n = " ".join(name.split())
-    return n.title() if n.isupper() else n
+    if not n.isupper():
+        return n
+    words = []
+    for i, w in enumerate(n.lower().split()):
+        words.append(w if i and w in SMALL else (w[:1].upper() + w[1:]))
+    return " ".join(words).replace("5k", "5K").replace("10k", "10K").replace("8k", "8K")
 
 
 def items() -> list[dict]:
@@ -101,7 +121,7 @@ def items() -> list[dict]:
                     "time": clock(f["time_s"]), "age": f.get("age"), "beat": f.get("beat"), "field": f.get("field"),
                     "agp": f.get("age_group_place"), "agf": f.get("age_group_field"),
                     "band": (f.get("age_group") or "").split(" to ")[0], "grade": f.get("age_grade"),
-                    "rid": f["result_id"], "ok": f["plausible"]})
+                    "rid": f["result_id"], "ok": f["plausible"], "rc": race_colours(f["race"])})
     for b in t["boston"]:
         out.append({"id": f"boston-{b['race_year']}", "tab": "Boston", "title": f"Boston Marathon {b['race_year']}",
                     "when": f"Patriots' Day {b['race_year']}", "claim": clock(b.get("official_s") or b.get("net_s")),

@@ -1,0 +1,1072 @@
+[
+ {
+  "key": "beach to beacon",
+  "race_name": "Beach to Beacon 10K",
+  "match_words": [
+   "beach",
+   "beacon"
+  ],
+  "inductee_finishes": 383,
+  "found": true,
+  "file": "beach_to_beacon.svg",
+  "logo_of": "race",
+  "source_page": "https://www.beach2beacon.org/",
+  "image_url": "https://www.beach2beacon.org/wp-content/uploads/2026/06/logo__TD-B2B.svg",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#005687",
+    "share": 0.934,
+    "contrast": 2.13,
+    "lightened": "#006EAD",
+    "lightened_contrast": 3.05
+   }
+  }
+ },
+ {
+  "key": "turkey trot",
+  "race_name": "Turkey Trot 5K",
+  "match_words": [
+   "turkey",
+   "trot"
+  ],
+  "inductee_finishes": 126,
+  "found": true,
+  "file": "turkey_trot.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/CapeElizabeth/MaineTrackClubTurkeyTrot5K",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-83277-1716231178.307-0.bMs5Wk.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#8A5D3B",
+    "share": 0.418,
+    "contrast": 2.96,
+    "lightened": "#8C5F3C",
+    "lightened_contrast": 3.02
+   },
+   "secondary": {
+    "hex": "#BF1E2D",
+    "share": 0.248,
+    "contrast": 2.73,
+    "lightened": "#CC2030",
+    "lightened_contrast": 3.04
+   },
+   "accent": {
+    "hex": "#FED01F",
+    "share": 0.176,
+    "contrast": 11.3
+   }
+  },
+  "note": "Logo of the Maine Track Club Turkey Trot 5K in Cape Elizabeth, where 94 of these finishes were run; 14 finishes in York share the name but are a different race."
+ },
+ {
+  "key": "portland sea dogs mother s day 5k",
+  "race_name": "Portland Sea Dogs Mother's Day 5K",
+  "match_words": [
+   "sea",
+   "dogs",
+   "mother"
+  ],
+  "inductee_finishes": 116,
+  "found": true,
+  "file": "portland_sea_dogs_mother_s_day_5k.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/Portland/PortlandSeaDogsMothersDay5K",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race89536-logo-0.bEFKAy.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#C2BEBD",
+    "share": 0.325,
+    "contrast": 9.09
+   },
+   "secondary": {
+    "hex": "#D63B14",
+    "share": 0.274,
+    "contrast": 3.58
+   },
+   "accent": {
+    "hex": "#878587",
+    "share": 0.267,
+    "contrast": 4.55
+   }
+  },
+  "plate_dropped": "#FDFDFD"
+ },
+ {
+  "key": "bridgton 4 on the road race",
+  "race_name": "Bridgton 4 on the Fourth Road Race",
+  "match_words": [
+   "bridgton",
+   "4"
+  ],
+  "inductee_finishes": 85,
+  "found": true,
+  "file": "bridgton_4_on_the_road_race.jpg",
+  "logo_of": "race",
+  "source_page": "https://fouronthefourth.com/",
+  "image_url": "https://fouronthefourth.com/wp-content/uploads/2023/10/cropped-cropped-bridgton-logos-1.jpg",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#D6272C",
+    "share": 0.866,
+    "contrast": 3.33
+   },
+   "secondary": {
+    "hex": "#E8D2D2",
+    "share": 0.084,
+    "contrast": 11.57
+   }
+  }
+ },
+ {
+  "key": "patriots day",
+  "race_name": "Patriots Day 5-Miler",
+  "match_words": [
+   "patriots",
+   "day"
+  ],
+  "inductee_finishes": 70,
+  "found": true,
+  "file": "patriots_day.png",
+  "logo_of": "organiser",
+  "source_page": "https://raceroster.com/events/2026/114542/95th-annual-boys-and-girls-clubs-of-southern-maine-5k-road-race",
+  "image_url": "https://cdn.raceroster.com/event-logo/nshbkpsu5pnqkyrw._original.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#0281C6",
+    "share": 1.0,
+    "contrast": 3.94
+   }
+  },
+  "note": "The race has no logo of its own; this is the Boys and Girls Clubs of Southern Maine logo, the club that puts on the race."
+ },
+ {
+  "key": "l a 5k bridge run",
+  "race_name": "L-A 5K Bridge Run",
+  "match_words": [
+   "l",
+   "a",
+   "bridge",
+   "run"
+  ],
+  "inductee_finishes": 57,
+  "found": true,
+  "file": "l_a_5k_bridge_run.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/Auburn/LABridgeRun2",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race125550-logo-0.bIb97z.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#58585A",
+    "share": 0.591,
+    "contrast": 2.36,
+    "lightened": "#69696B",
+    "lightened_contrast": 3.03
+   },
+   "secondary": {
+    "hex": "#92A93E",
+    "share": 0.374,
+    "contrast": 6.33
+   }
+  }
+ },
+ {
+  "key": "pat s pizza clam festival classic",
+  "race_name": "Pat's Pizza Clam Festival Classic",
+  "match_words": [
+   "pizza",
+   "clam",
+   "festival"
+  ],
+  "inductee_finishes": 54,
+  "found": true,
+  "same_race_as": "clam festival classic",
+  "file": "clam_festival_classic.svg",
+  "logo_of": "organiser",
+  "source_page": "https://www.clamfestival.com/event/pats-pizza-5-mile-road-race/",
+  "image_url": "https://www.clamfestival.com/wp-content/themes/ycf/library/images/logo.svg",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#01558B",
+    "share": 0.758,
+    "contrast": 2.12,
+    "lightened": "#026CB1",
+    "lightened_contrast": 3.01
+   },
+   "secondary": {
+    "hex": "#7BB0CD",
+    "share": 0.083,
+    "contrast": 7.08
+   },
+   "accent": {
+    "hex": "#C4DBE8",
+    "share": 0.081,
+    "contrast": 11.67
+   }
+  },
+  "note": "Same race as the Clam Festival Classic: the Yarmouth Clam Festival logo; the race pages have no race logo of their own."
+ },
+ {
+  "key": "thanksgiving day 4 miler",
+  "race_name": "Thanksgiving Day 4-Miler",
+  "match_words": [
+   "thanksgiving",
+   "day",
+   "4",
+   "miler"
+  ],
+  "inductee_finishes": 53,
+  "found": true,
+  "file": "thanksgiving_day_4_miler.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/Info/ME/Portland/PortlandThanksgivingDay4Miler",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-269388-1774969045.8566-0.bPY-dv.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#EFD1CA",
+    "share": 0.454,
+    "contrast": 11.68
+   },
+   "secondary": {
+    "hex": "#CA9588",
+    "share": 0.288,
+    "contrast": 6.51
+   },
+   "accent": {
+    "hex": "#34322F",
+    "share": 0.133,
+    "contrast": 1.3,
+    "lightened": "#6E6963",
+    "lightened_contrast": 3.05
+   }
+  },
+  "plate_dropped": "#FFFFFF"
+ },
+ {
+  "key": "eliot festival day",
+  "race_name": "Eliot Festival Day",
+  "match_words": [
+   "eliot",
+   "festival"
+  ],
+  "inductee_finishes": 53,
+  "found": true,
+  "file": "eliot_festival_day.jpg",
+  "logo_of": "race",
+  "source_page": "https://raceroster.com/events/2026/118023/eliot-festival-5k-road-race",
+  "image_url": "https://cdn.raceroster.com/event-logo/atm4fyg6sbncrmmc._original.jpg",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#D1252B",
+    "share": 0.376,
+    "contrast": 3.19
+   },
+   "secondary": {
+    "hex": "#FABA60",
+    "share": 0.334,
+    "contrast": 9.76
+   },
+   "accent": {
+    "hex": "#1B51A3",
+    "share": 0.227,
+    "contrast": 2.2,
+    "lightened": "#2165CB",
+    "lightened_contrast": 3.01
+   }
+  }
+ },
+ {
+  "key": "maine marathon",
+  "race_name": "Maine Marathon",
+  "match_words": [
+   "maine",
+   "marathon"
+  ],
+  "inductee_finishes": 51,
+  "found": true,
+  "except_words": [
+   "coast"
+  ],
+  "file": "maine_marathon.png",
+  "logo_of": "race",
+  "source_page": "https://www.mainemarathon.com/",
+  "image_url": "https://mainemarathon.com/wp-content/themes/mainemarathon-video-Maine-Community-Bank/images/maine-marathon-maine-community-bank-logo.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#8AA8D8",
+    "share": 0.791,
+    "contrast": 6.91
+   },
+   "secondary": {
+    "hex": "#49753A",
+    "share": 0.11,
+    "contrast": 3.11
+   }
+  }
+ },
+ {
+  "key": "mid winter 10 mile classic",
+  "race_name": "Mid-Winter 10 Mile Classic",
+  "match_words": [
+   "mid",
+   "winter",
+   "classic"
+  ],
+  "inductee_finishes": 51,
+  "found": true,
+  "same_race_as": "midwinter classic",
+  "file": "midwinter_classic.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/CapeElizabeth/MTCmidwinterclassic",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race27098-scaled-logo-0.bys1Jk.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#27201F",
+    "share": 0.341,
+    "contrast": 1.04,
+    "lightened": "#7A6362",
+    "lightened_contrast": 3.03
+   },
+   "secondary": {
+    "hex": "#DB354D",
+    "share": 0.321,
+    "contrast": 3.69
+   },
+   "accent": {
+    "hex": "#BB3042",
+    "share": 0.255,
+    "contrast": 2.87,
+    "lightened": "#C13245",
+    "lightened_contrast": 3.02
+   }
+  },
+  "note": "The race's picture on its RunSignup page is a close crop of a race shirt (red with black print); the race's own site shows only a calendar icon."
+ },
+ {
+  "key": "breakaway 5k",
+  "race_name": "Breakaway 5K",
+  "match_words": [
+   "breakaway"
+  ],
+  "inductee_finishes": 50,
+  "found": true,
+  "file": "breakaway_5k.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/OldOrchardBeach/Breakaway5K3",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-30954-1783441606.1424-0.bQtsJg.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#9A9A97",
+    "share": 0.574,
+    "contrast": 5.92
+   },
+   "secondary": {
+    "hex": "#2F3037",
+    "share": 0.255,
+    "contrast": 1.27,
+    "lightened": "#676877",
+    "lightened_contrast": 3.04
+   },
+   "accent": {
+    "hex": "#9B8842",
+    "share": 0.104,
+    "contrast": 4.75
+   }
+  }
+ },
+ {
+  "key": "physical therapy 8k",
+  "race_name": "Physical Therapy 8K",
+  "match_words": [
+   "physical",
+   "therapy",
+   "8k"
+  ],
+  "inductee_finishes": 40,
+  "found": false,
+  "checked": "No race website, organiser page or registration page found; the only trace online is an undated race report on news.runtowin.com (a blog, not the organiser). The race appears to be no longer held."
+ },
+ {
+  "key": "clam festival classic",
+  "race_name": "Clam Festival Classic",
+  "match_words": [
+   "clam",
+   "festival",
+   "classic"
+  ],
+  "inductee_finishes": 36,
+  "found": true,
+  "file": "clam_festival_classic.svg",
+  "logo_of": "organiser",
+  "source_page": "https://www.clamfestival.com/event/pats-pizza-5-mile-road-race/",
+  "image_url": "https://www.clamfestival.com/wp-content/themes/ycf/library/images/logo.svg",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#01558B",
+    "share": 0.758,
+    "contrast": 2.12,
+    "lightened": "#026CB1",
+    "lightened_contrast": 3.01
+   },
+   "secondary": {
+    "hex": "#7BB0CD",
+    "share": 0.083,
+    "contrast": 7.08
+   },
+   "accent": {
+    "hex": "#C4DBE8",
+    "share": 0.081,
+    "contrast": 11.67
+   }
+  },
+  "note": "The Yarmouth Clam Festival logo; the race is the festival's road race and has no logo of its own on its pages."
+ },
+ {
+  "key": "irish road rover 5k",
+  "race_name": "Irish Road Rover 5K",
+  "match_words": [
+   "irish",
+   "road",
+   "rover"
+  ],
+  "inductee_finishes": 36,
+  "found": true,
+  "file": "irish_road_rover_5k.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/Info/ME/Portland/irishroadrover",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race42292-logo-0.bJng_y.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#23B04D",
+    "share": 0.559,
+    "contrast": 5.86
+   },
+   "secondary": {
+    "hex": "#D3D4D6",
+    "share": 0.215,
+    "contrast": 11.21
+   },
+   "accent": {
+    "hex": "#8B8C8F",
+    "share": 0.119,
+    "contrast": 4.95
+   }
+  },
+  "plate_dropped": "#FFFFFF"
+ },
+ {
+  "key": "great pumpkin 10k",
+  "race_name": "Great Pumpkin 10K",
+  "match_words": [
+   "great",
+   "pumpkin"
+  ],
+  "inductee_finishes": 35,
+  "found": false,
+  "checked": "RunSignup race page runsignup.com/Race/ME/Saco/GreatPumpkin10K shows only RunSignup's stock running-shoe picture, not a race logo; no race website of its own found."
+ },
+ {
+  "key": "l l bean 10k road race",
+  "race_name": "L.L.Bean 10K Road Race",
+  "match_words": [
+   "bean",
+   "10k"
+  ],
+  "inductee_finishes": 34,
+  "found": true,
+  "file": "l_l_bean_10k_road_race.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/Freeport/LLBean4thofJuly10Kand1MileFamilyFunRunWalk",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race84424-logo-0.bEdKSC.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#0B5741",
+    "share": 0.68,
+    "contrast": 1.95,
+    "lightened": "#0F7759",
+    "lightened_contrast": 3.02
+   },
+   "secondary": {
+    "hex": "#B6C8C4",
+    "share": 0.131,
+    "contrast": 9.55
+   },
+   "accent": {
+    "hex": "#3D7867",
+    "share": 0.104,
+    "contrast": 3.24
+   }
+  },
+  "plate_dropped": "#E6E7E8"
+ },
+ {
+  "key": "kennebunk rotary s",
+  "race_name": "Kennebunk Rotary 5-Miler",
+  "match_words": [
+   "kennebunk",
+   "rotary"
+  ],
+  "inductee_finishes": 32,
+  "found": false,
+  "checked": "No current race found. A 2005 Sun Journal notice names it the Kennebunk Rotary Club's 5-mile Presidential Road Race; no race or Rotary race page with a logo found. Appears to be no longer held."
+ },
+ {
+  "key": "dan cardillo memorial 5k",
+  "race_name": "Dan Cardillo Memorial 5K",
+  "match_words": [
+   "cardillo"
+  ],
+  "inductee_finishes": 31,
+  "found": false,
+  "checked": "RunSignup race page runsignup.com/Race/ME/Falmouth/DanCardilloMemorial5K has no race logo (last listed 2017); no other race website found."
+ },
+ {
+  "key": "kerrymen pub 5k road race",
+  "race_name": "Kerrymen Pub 5k Road Race",
+  "match_words": [
+   "kerrymen"
+  ],
+  "inductee_finishes": 28,
+  "found": false,
+  "checked": "Only a Facebook page (not allowed) and the Maine Cancer Foundation news page mainecancer.org/news/marys-walk-and-kerrymen-pub-5k, which shows the Foundation's own logo and a crowd photo, not a race logo."
+ },
+ {
+  "key": "pond cove 5k challenge",
+  "race_name": "Pond Cove 5K Challenge",
+  "match_words": [
+   "pond",
+   "cove"
+  ],
+  "inductee_finishes": 28,
+  "found": false,
+  "checked": "No race page found; a Press Herald notice says the Pond Cove Elementary parents ran it. A Cape Challenge 5K run by the Cape Elizabeth parent groups may succeed it, but nothing confirms they are the same race, so its picture was not used."
+ },
+ {
+  "key": "portland thanksgiving day race",
+  "race_name": "Portland Thanksgiving Day Race",
+  "match_words": [
+   "portland",
+   "thanksgiving",
+   "day",
+   "race"
+  ],
+  "inductee_finishes": 27,
+  "found": true,
+  "same_race_as": "thanksgiving day 4 miler",
+  "file": "thanksgiving_day_4_miler.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/Info/ME/Portland/PortlandThanksgivingDay4Miler",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-269388-1774969045.8566-0.bPY-dv.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#EFD1CA",
+    "share": 0.454,
+    "contrast": 11.68
+   },
+   "secondary": {
+    "hex": "#CA9588",
+    "share": 0.288,
+    "contrast": 6.51
+   },
+   "accent": {
+    "hex": "#34322F",
+    "share": 0.133,
+    "contrast": 1.3,
+    "lightened": "#6E6963",
+    "lightened_contrast": 3.05
+   }
+  },
+  "plate_dropped": "#FFFFFF",
+  "note": "Same race as the Thanksgiving Day 4-Miler."
+ },
+ {
+  "key": "sportshoe center maine half marathon",
+  "race_name": "Sportshoe Center Maine Half Marathon",
+  "match_words": [
+   "sportshoe",
+   "maine",
+   "half"
+  ],
+  "inductee_finishes": 25,
+  "found": true,
+  "except_words": [
+   "coast"
+  ],
+  "same_race_as": "maine marathon",
+  "file": "maine_marathon.png",
+  "logo_of": "race",
+  "source_page": "https://www.mainemarathon.com/",
+  "image_url": "https://mainemarathon.com/wp-content/themes/mainemarathon-video-Maine-Community-Bank/images/maine-marathon-maine-community-bank-logo.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#8AA8D8",
+    "share": 0.791,
+    "contrast": 6.91
+   },
+   "secondary": {
+    "hex": "#49753A",
+    "share": 0.11,
+    "contrast": 3.11
+   }
+  },
+  "note": "The half marathon of the Maine Marathon."
+ },
+ {
+  "key": "sea dogs mother s day 5k",
+  "race_name": "Sea Dogs Mother's Day 5K",
+  "match_words": [
+   "sea",
+   "dogs",
+   "mother"
+  ],
+  "inductee_finishes": 24,
+  "found": true,
+  "same_race_as": "portland sea dogs mother s day 5k",
+  "file": "portland_sea_dogs_mother_s_day_5k.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/Portland/PortlandSeaDogsMothersDay5K",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race89536-logo-0.bEFKAy.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#C2BEBD",
+    "share": 0.325,
+    "contrast": 9.09
+   },
+   "secondary": {
+    "hex": "#D63B14",
+    "share": 0.274,
+    "contrast": 3.58
+   },
+   "accent": {
+    "hex": "#878587",
+    "share": 0.267,
+    "contrast": 4.55
+   }
+  },
+  "plate_dropped": "#FDFDFD",
+  "note": "Same race as the Portland Sea Dogs Mother's Day 5K."
+ },
+ {
+  "key": "the library race",
+  "race_name": "The Library Race",
+  "match_words": [
+   "library",
+   "race"
+  ],
+  "inductee_finishes": 22,
+  "found": true,
+  "file": "the_library_race.png",
+  "logo_of": "race",
+  "source_page": "https://raceroster.com/events/2026/115855/kennebunk-free-library-29th-edition-5k",
+  "image_url": "https://cdn.raceroster.com/event-logo/p5rugbpcyxvevunx._original.png",
+  "fetched": "2026-11-29",
+  "colours": null,
+  "plate_dropped": "#FFFFFF",
+  "note": "The Kennebunk Free Library road race. Black-and-white logo: no colour to take."
+ },
+ {
+  "key": "portland sea dogs father s day 5k",
+  "race_name": "Portland Sea Dogs Father's Day 5K",
+  "match_words": [
+   "sea",
+   "dogs",
+   "father"
+  ],
+  "inductee_finishes": 21,
+  "found": true,
+  "file": "portland_sea_dogs_father_s_day_5k.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/Portland/PortlandSeaDogsMothersDayandFathersDay5K",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race28653-scaled-logo-0.bys2b3.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#D3D3D5",
+    "share": 0.601,
+    "contrast": 11.18
+   },
+   "secondary": {
+    "hex": "#35353A",
+    "share": 0.203,
+    "contrast": 1.37,
+    "lightened": "#686871",
+    "lightened_contrast": 3.03
+   },
+   "accent": {
+    "hex": "#878688",
+    "share": 0.149,
+    "contrast": 4.62
+   }
+  },
+  "plate_dropped": "#FFFFFF",
+  "note": "From the Sea Dogs' joint Mother's Day and Father's Day 5K page on RunSignup."
+ },
+ {
+  "key": "record 27 27 7 by gilbert okari of kenya in",
+  "race_name": "Beach to Beacon 10K (misread heading)",
+  "match_words": [
+   "gilbert",
+   "okari"
+  ],
+  "inductee_finishes": 21,
+  "found": true,
+  "same_race_as": "beach to beacon",
+  "file": "beach_to_beacon.svg",
+  "logo_of": "race",
+  "source_page": "https://www.beach2beacon.org/",
+  "image_url": "https://www.beach2beacon.org/wp-content/uploads/2026/06/logo__TD-B2B.svg",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#005687",
+    "share": 0.934,
+    "contrast": 2.13,
+    "lightened": "#006EAD",
+    "lightened_contrast": 3.05
+   }
+  },
+  "note": "A results heading misread as the race name; these are Beach to Beacon finishes (Cape Elizabeth, 10K, August)."
+ },
+ {
+  "key": "snowy egret 5k",
+  "race_name": "Snowy Egret 5K",
+  "match_words": [
+   "snowy",
+   "egret"
+  ],
+  "inductee_finishes": 21,
+  "found": false,
+  "checked": "The race site snowyegret5krun.com no longer answers; Maine Audubon's Snowy Egret 5K pages (maineaudubon.org/news/tag/snowy-egret-5k, /news/snowy-egret-5k-results) carry photos only, no race logo."
+ },
+ {
+  "key": "kittery fire department association 5k walk",
+  "race_name": "Kittery Fire Department Association 5K/Walk",
+  "match_words": [
+   "kittery",
+   "fire"
+  ],
+  "inductee_finishes": 21,
+  "found": false,
+  "checked": "No race website or registration page found; only undated Patch news articles. No logo found."
+ },
+ {
+  "key": "captain christopher scott cash 5k",
+  "race_name": "Captain Christopher Scott Cash 5K",
+  "match_words": [
+   "christopher",
+   "cash"
+  ],
+  "inductee_finishes": 21,
+  "found": true,
+  "file": "captain_christopher_scott_cash_5k.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/OldOrchardBeach/RunForCashMemorial5K",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race67245-logo-0.bEzQRt.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#907D66",
+    "share": 0.428,
+    "contrast": 4.24
+   },
+   "secondary": {
+    "hex": "#262223",
+    "share": 0.309,
+    "contrast": 1.06,
+    "lightened": "#706669",
+    "lightened_contrast": 3.03
+   },
+   "accent": {
+    "hex": "#6B637E",
+    "share": 0.205,
+    "contrast": 2.95,
+    "lightened": "#6D647F",
+    "lightened_contrast": 3.01
+   }
+  },
+  "note": "The Run for Cash Memorial 5K."
+ },
+ {
+  "key": "ocean park 5k race",
+  "race_name": "Ocean Park 5K Race",
+  "match_words": [
+   "ocean",
+   "park"
+  ],
+  "inductee_finishes": 20,
+  "found": true,
+  "file": "ocean_park_5k_race.svg",
+  "logo_of": "organiser",
+  "source_page": "https://oceanpark.org/5k-road-race-fun-race-for-kids/",
+  "image_url": "https://oceanpark.org/wp-content/uploads/2023/05/OPAlogo.svg",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#02599C",
+    "share": 0.58,
+    "contrast": 2.32,
+    "lightened": "#026BBB",
+    "lightened_contrast": 3.02
+   },
+   "secondary": {
+    "hex": "#D8CBD8",
+    "share": 0.217,
+    "contrast": 10.67
+   },
+   "accent": {
+    "hex": "#256D59",
+    "share": 0.124,
+    "contrast": 2.7,
+    "lightened": "#287661",
+    "lightened_contrast": 3.07
+   }
+  },
+  "note": "The race has no logo of its own; this is the Ocean Park Association logo, the association that puts on the race."
+ },
+ {
+  "key": "doc s tiger 3 miler",
+  "race_name": "Doc's Tiger 3-Miler",
+  "match_words": [
+   "tiger"
+  ],
+  "inductee_finishes": 20,
+  "found": false,
+  "checked": "RunSignup race page runsignup.com/Race/ME/Biddeford/DocsTiger3Miler (last listed 2019) has no race logo; no other race website found."
+ },
+ {
+  "key": "back bay",
+  "race_name": "Back Bay 5K",
+  "match_words": [
+   "back",
+   "bay"
+  ],
+  "inductee_finishes": 19,
+  "found": false,
+  "checked": "No current page for the Cumberland County YMCA Back Bay 5K; only an undated Sun Journal notice. The YMCA of Southern Maine site has no page for it. Appears to be no longer held."
+ },
+ {
+  "key": "results sorted on nettime",
+  "race_name": "Mid-Winter 10 Mile Classic (misread heading)",
+  "match_words": [
+   "sorted",
+   "nettime"
+  ],
+  "inductee_finishes": 19,
+  "found": true,
+  "same_race_as": "midwinter classic",
+  "file": "midwinter_classic.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/CapeElizabeth/MTCmidwinterclassic",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race27098-scaled-logo-0.bys1Jk.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#27201F",
+    "share": 0.341,
+    "contrast": 1.04,
+    "lightened": "#7A6362",
+    "lightened_contrast": 3.03
+   },
+   "secondary": {
+    "hex": "#DB354D",
+    "share": 0.321,
+    "contrast": 3.69
+   },
+   "accent": {
+    "hex": "#BB3042",
+    "share": 0.255,
+    "contrast": 2.87,
+    "lightened": "#C13245",
+    "lightened_contrast": 3.02
+   }
+  },
+  "note": "A results heading misread as the race name; these are Mid-Winter Classic finishes (Cape Elizabeth, 10 miles, February)."
+ },
+ {
+  "key": "portland thanksgiving day 4miler",
+  "race_name": "Portland Thanksgiving Day 4miler",
+  "match_words": [
+   "thanksgiving",
+   "4miler"
+  ],
+  "inductee_finishes": 18,
+  "found": true,
+  "same_race_as": "thanksgiving day 4 miler",
+  "file": "thanksgiving_day_4_miler.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/Info/ME/Portland/PortlandThanksgivingDay4Miler",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-269388-1774969045.8566-0.bPY-dv.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#EFD1CA",
+    "share": 0.454,
+    "contrast": 11.68
+   },
+   "secondary": {
+    "hex": "#CA9588",
+    "share": 0.288,
+    "contrast": 6.51
+   },
+   "accent": {
+    "hex": "#34322F",
+    "share": 0.133,
+    "contrast": 1.3,
+    "lightened": "#6E6963",
+    "lightened_contrast": 3.05
+   }
+  },
+  "plate_dropped": "#FFFFFF",
+  "note": "Same race as the Thanksgiving Day 4-Miler."
+ },
+ {
+  "key": "great osprey ocean run",
+  "race_name": "Great Osprey Ocean Run",
+  "match_words": [
+   "osprey"
+  ],
+  "inductee_finishes": 17,
+  "found": false,
+  "checked": "Organiser RSU5 Community Programs (freeportme.myrec.com) shows no race logo; the Maine Sports Commission event page is not the organiser's and shows a photo only."
+ },
+ {
+  "key": "cape elizabeth me february 6",
+  "race_name": "Mid-Winter 10 Mile Classic (misread heading)",
+  "match_words": [
+   "cape",
+   "elizabeth",
+   "february"
+  ],
+  "inductee_finishes": 16,
+  "found": true,
+  "same_race_as": "midwinter classic",
+  "file": "midwinter_classic.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/CapeElizabeth/MTCmidwinterclassic",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race27098-scaled-logo-0.bys1Jk.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#27201F",
+    "share": 0.341,
+    "contrast": 1.04,
+    "lightened": "#7A6362",
+    "lightened_contrast": 3.03
+   },
+   "secondary": {
+    "hex": "#DB354D",
+    "share": 0.321,
+    "contrast": 3.69
+   },
+   "accent": {
+    "hex": "#BB3042",
+    "share": 0.255,
+    "contrast": 2.87,
+    "lightened": "#C13245",
+    "lightened_contrast": 3.02
+   }
+  },
+  "note": "A results heading misread as the race name; these are Mid-Winter Classic finishes (Cape Elizabeth, 10 miles, February)."
+ },
+ {
+  "key": "sea dogs father s day 5k",
+  "race_name": "Sea Dogs Father's Day 5K",
+  "match_words": [
+   "sea",
+   "dogs",
+   "father"
+  ],
+  "inductee_finishes": 16,
+  "found": true,
+  "same_race_as": "portland sea dogs father s day 5k",
+  "file": "portland_sea_dogs_father_s_day_5k.png",
+  "logo_of": "race",
+  "source_page": "https://runsignup.com/Race/ME/Portland/PortlandSeaDogsMothersDayandFathersDay5K",
+  "image_url": "https://d368g9lw5ileu7.cloudfront.net/races/race28653-scaled-logo-0.bys2b3.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#D3D3D5",
+    "share": 0.601,
+    "contrast": 11.18
+   },
+   "secondary": {
+    "hex": "#35353A",
+    "share": 0.203,
+    "contrast": 1.37,
+    "lightened": "#686871",
+    "lightened_contrast": 3.03
+   },
+   "accent": {
+    "hex": "#878688",
+    "share": 0.149,
+    "contrast": 4.62
+   }
+  },
+  "plate_dropped": "#FFFFFF",
+  "note": "Same race as the Portland Sea Dogs Father's Day 5K."
+ },
+ {
+  "key": "peaks island road race",
+  "race_name": "Peaks Island Road Race",
+  "match_words": [
+   "peaks",
+   "island"
+  ],
+  "inductee_finishes": 15,
+  "found": false,
+  "checked": "RunSignup race page runsignup.com/Race/ME/PeaksIsland/PeaksIslandRoadRace shows only RunSignup's stock running-shoe picture; no race website of its own found."
+ },
+ {
+  "key": "kennebunkport s",
+  "race_name": "Kennebunkport 5-Miler",
+  "match_words": [
+   "kennebunkport"
+  ],
+  "inductee_finishes": 15,
+  "found": false,
+  "same_race_as": "kennebunk rotary s",
+  "checked": "No current race found. A 2005 Sun Journal notice names it the Kennebunk Rotary Club's 5-mile Presidential Road Race; no race or Rotary race page with a logo found. Appears to be no longer held.",
+  "note": "Same race as Kennebunk Rotary's (an April 5-miler in Kennebunkport)."
+ },
+ {
+  "key": "boston marathon",
+  "race_name": "Boston Marathon",
+  "match_words": [
+   "boston",
+   "marathon"
+  ],
+  "inductee_finishes": 347,
+  "found": true,
+  "file": "boston_marathon.png",
+  "logo_of": "organiser",
+  "source_page": "https://www.baa.org/races/boston-marathon",
+  "image_url": "https://www.baa.org/wp-content/uploads/2025/10/BAALogo-1.png",
+  "fetched": "2026-11-29",
+  "colours": {
+   "primary": {
+    "hex": "#FFD204",
+    "share": 1.0,
+    "contrast": 11.5
+   }
+  },
+  "note": "The B.A.A. unicorn, the Boston Athletic Association's emblem that the Boston Marathon carries; the race page shows no separate marathon logo."
+ }
+]
