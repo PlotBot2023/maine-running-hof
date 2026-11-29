@@ -139,6 +139,9 @@ GLYPHS = {
 def two_lines(name: str) -> list[str]:
     w = name.split()
     if len(w) < 2:
+        if "-" in name:
+            a, b = name.split("-", 1)
+            return [a + "-", b]
         return [name]
     best = None
     for i in range(1, len(w)):
@@ -333,12 +336,12 @@ button{font:inherit;color:inherit;cursor:pointer}
   box-shadow:0 4px 10px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(0,0,0,.25)}
 .tape::after{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px dashed rgba(20,32,27,.45)}
 
-main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 410px;gap:24px;padding:22px 26px 24px}
+main{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;padding:22px 26px 24px}
 body.nokey main{grid-template-columns:minmax(0,1fr)}
 .plates{display:grid;gap:var(--gap);min-height:0;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));grid-template-rows:repeat(var(--rows,2),minmax(0,1fr))}
 
 /* the plate: glass above the ground, a top light, a thin edge, HUD brackets */
-.plate{position:relative;display:grid;grid-template-rows:minmax(0,61fr) minmax(0,39fr);min-height:0;border-radius:18px;isolation:isolate;
+.plate{position:relative;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,61fr) minmax(0,39fr);min-width:0;min-height:0;border-radius:18px;isolation:isolate;
   background:repeating-linear-gradient(118deg,rgba(245,241,234,.035) 0 2px,transparent 2px 14px),linear-gradient(165deg,#24402F,#1C2E2B 55%,#192634);
   border:1px solid rgba(245,241,234,.18);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 24px 38px -18px rgba(0,0,0,.85),0 0 0 1px rgba(0,0,0,.4)}
@@ -352,7 +355,7 @@ body.nokey main{grid-template-columns:minmax(0,1fr)}
   box-shadow:inset 0 -1px 0 rgba(245,241,234,.15)}
 .ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .ph.logo{background:var(--paper)}
-.ph.logo img{object-fit:contain;padding:18px 18px 64px}
+.ph.logo img{object-fit:contain;object-position:50% 50%;padding:20px 20px 20px clamp(150px,40%,200px)}
 .ph::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
   background:linear-gradient(180deg,transparent 62%,rgba(8,12,11,.55)),linear-gradient(0deg,rgba(255,255,255,.05),transparent 40%)}
 
@@ -367,13 +370,20 @@ body.nokey main{grid-template-columns:minmax(0,1fr)}
 .pins::before{left:2px;transform:rotate(-14deg)}
 .pins::after{right:2px;transform:rotate(14deg) scaleX(-1)}
 
-/* the class bib on a photo */
-.cb{position:absolute;left:14px;bottom:14px;z-index:3;padding:12px 22px 8px;border-radius:9px;background:var(--paper);color:var(--pink);
-  display:flex;flex-direction:column;align-items:center;gap:2px;
-  box-shadow:0 0 0 2px #070B0A,inset 0 1px 0 rgba(255,255,255,.8),0 10px 16px -6px rgba(0,0,0,.85)}
-.cb .k{font:700 22px/1 var(--num);color:#2C3A33}
-.cb .y{font:700 48px/1 var(--num);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-.cb .chip{width:100%;height:8px;margin-top:4px;border-radius:2px;background:repeating-linear-gradient(90deg,#7E878F 0 2px,#C9CFD4 2px 3px,#7E878F 3px 5px,#DDE2E6 5px 7px)}
+/* the class bib: on the name band, left of the name, never on the photo */
+.cb{position:relative;flex:none;align-self:center;height:56px;padding:3px 18px 2px;border-radius:9px;background:var(--paper);color:var(--pink);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  box-shadow:0 0 0 2px #050807,inset 0 1px 0 rgba(255,255,255,.85),inset 0 -3px 0 rgba(120,100,70,.18),0 7px 10px -4px rgba(0,0,0,.85)}
+.cb .k{font:700 22px/1 var(--cond);font-stretch:condensed;letter-spacing:.01em;color:#2C3A33;white-space:nowrap}
+.cb .y{font:700 29px/1 var(--num);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.cb .pins{background:
+  radial-gradient(circle at 8px 9px,#3A3F44 0 2.8px,transparent 3.4px),
+  radial-gradient(circle at calc(100% - 8px) 9px,#3A3F44 0 2.8px,transparent 3.4px),
+  radial-gradient(circle at 8px calc(100% - 9px),#3A3F44 0 2.8px,transparent 3.4px),
+  radial-gradient(circle at calc(100% - 8px) calc(100% - 9px),#3A3F44 0 2.8px,transparent 3.4px)}
+.cb .pins::before,.cb .pins::after{width:30px;height:11px;top:-5px}
+.cb .pins::before{left:-3px}
+.cb .pins::after{right:-3px}
 
 /* the big bib, when there is no photo: the class year and the initials, the same size as a photo */
 .big{position:absolute;inset:14px 14px 12px;border-radius:12px;background:var(--paper);color:var(--pink);display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;
@@ -383,6 +393,7 @@ body.nokey main{grid-template-columns:minmax(0,1fr)}
   box-shadow:inset 0 -2px 0 rgba(0,0,0,.25)}
 .big .ini{display:flex;align-items:center;justify-content:center;font:700 var(--inis,110px)/1 var(--disp);color:#1F3D2E;letter-spacing:-.02em;min-height:0;white-space:nowrap}
 .has-top .big .ini{justify-content:flex-start;padding-left:26px}
+.has-top .big .yr{justify-content:flex-start;padding-left:26px}
 .big .yr{display:flex;align-items:baseline;justify-content:center;gap:12px;padding:0 16px 8px}
 .big .yr .k{font:700 24px/1 var(--num);color:#2C3A33}
 .big .yr .y{font:700 var(--yrs,56px)/1 var(--num);font-variant-numeric:tabular-nums}
@@ -410,40 +421,42 @@ body.nokey main{grid-template-columns:minmax(0,1fr)}
   clip-path:polygon(0 0,100% 0,calc(100% - 12px) 50%,100% 100%,0 100%,12px 50%)}
 
 /* the band under the photo: the name and the tray of patches */
-.band{display:flex;flex-direction:column;gap:8px;padding:10px 16px 16px;min-height:0}
-.band h3{margin:0;font:700 34px/1.14 var(--disp);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:none;
+.band{display:flex;flex-direction:column;gap:8px;padding:10px 16px 16px;min-height:0;min-width:0}
+.nrow{display:flex;align-items:center;gap:12px;min-width:0;flex:none;min-height:56px}
+.nrow .more[hidden]{display:none}
+.band h3{margin:0;font:700 34px/1.14 var(--disp);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0;
   text-shadow:0 2px 8px rgba(0,0,0,.5)}
 .band h3.cond{font:700 34px/1.12 var(--cond);font-stretch:condensed;letter-spacing:.005em}
 .band h3.wrap{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.tray{flex:1;min-height:0;display:flex;flex-wrap:wrap;align-content:center;align-items:center;gap:12px 12px;padding:10px;border-radius:14px;overflow:hidden;
+.tray{flex:1;min-height:0;display:flex;flex-wrap:wrap;align-content:center;align-items:center;justify-content:center;gap:12px 12px;padding:7px 8px;border-radius:14px;overflow:hidden;
   background:linear-gradient(180deg,#0B1110,#101917);
   box-shadow:inset 0 3px 12px rgba(0,0,0,.7),inset 0 0 0 1px rgba(0,0,0,.45),0 1px 0 rgba(255,255,255,.07)}
 .tray .none{font:600 24px/1.2 var(--num);color:var(--ink2);padding:0 8px}
 
 /* a running style: an embroidered club patch (merrowed edge, a stitch line, a woven face) */
-.pt{--th:#67B7D1;position:relative;display:inline-flex;align-items:center;gap:10px;height:var(--ph,72px);padding:0 18px 0 10px;border-radius:16px;flex:none;
+.pt{--th:#67B7D1;position:relative;display:inline-flex;align-items:center;gap:10px;height:var(--ph,72px);padding:0 16px 0 9px;border-radius:16px;flex:none;
   background:repeating-linear-gradient(45deg,rgba(255,255,255,.05) 0 1.5px,transparent 1.5px 4px),repeating-linear-gradient(-45deg,rgba(0,0,0,.2) 0 1.5px,transparent 1.5px 4px),
     linear-gradient(180deg,color-mix(in srgb,var(--th) 24%,#141C19),color-mix(in srgb,var(--th) 12%,#0C1210));
   border:3.5px solid color-mix(in srgb,var(--th) 78%,#0C1210);
   box-shadow:0 0 0 2px #050807,inset 0 1px 0 rgba(255,255,255,.25),inset 0 -2px 0 rgba(0,0,0,.35),0 7px 10px -4px rgba(0,0,0,.85)}
 .pt::before{content:"";position:absolute;inset:3px;border-radius:11px;border:2px dashed color-mix(in srgb,var(--th) 85%,#fff);opacity:.62;pointer-events:none}
-.pt .gl{flex:none;width:calc(var(--ph,72px) * .6);height:calc(var(--ph,72px) * .6);color:var(--th);filter:drop-shadow(0 1.5px 0 rgba(0,0,0,.75))}
-.pt .nm{font:700 24px/1 var(--cond);font-stretch:condensed;letter-spacing:.035em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
+.pt .gl{flex:none;width:calc(var(--ph,72px) * .56);height:calc(var(--ph,72px) * .56);color:var(--th);filter:drop-shadow(0 1.5px 0 rgba(0,0,0,.75))}
+.pt .nm{font:700 24px/1 var(--cond);font-stretch:condensed;letter-spacing:.01em;text-transform:uppercase;color:var(--ink);white-space:nowrap}
 .pt.nc .nm,.bb.nc .nm{text-transform:none;letter-spacing:.01em}
 /* an honour: a race bib (paper, a colour block, four pin holes, two safety pins) */
 .bb{--th:#5FA884;position:relative;display:inline-flex;align-items:stretch;height:var(--ph,72px);border-radius:9px;flex:none;background:var(--paper);
   box-shadow:0 0 0 2px #050807,inset 0 1px 0 rgba(255,255,255,.85),0 7px 10px -4px rgba(0,0,0,.85)}
-.bb .blk{flex:none;width:calc(var(--ph,72px) * .92);display:grid;place-items:center;border-radius:9px 0 0 9px;
+.bb .blk{flex:none;width:calc(var(--ph,72px) * .78);display:grid;place-items:center;border-radius:9px 0 0 9px;
   background:linear-gradient(180deg,color-mix(in srgb,var(--th) 100%,#fff 18%),var(--th));box-shadow:inset -2px 0 0 rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.4)}
 .bb .blk .gl{width:58%;height:58%;color:var(--fink)}
-.bb .nm{display:flex;align-items:center;padding:0 20px 0 14px;font:700 24px/1 var(--cond);font-stretch:condensed;letter-spacing:.035em;text-transform:uppercase;color:var(--pink);white-space:nowrap}
+.bb .nm{display:flex;align-items:center;padding:0 16px 0 11px;font:700 24px/1 var(--cond);font-stretch:condensed;letter-spacing:.01em;text-transform:uppercase;color:var(--pink);white-space:nowrap}
 .bb .pins{background:
   radial-gradient(circle at calc(100% - 9px) 9px,#3A3F44 0 2.8px,transparent 3.4px),
   radial-gradient(circle at calc(100% - 9px) calc(100% - 9px),#3A3F44 0 2.8px,transparent 3.4px)}
 .bb .pins::before{display:none}
 .bb .pins::after{width:30px;height:11px;top:-5px;right:-3px}
 .bb.gold .blk{background:linear-gradient(135deg,#F4E7C9,#D9BC7E 45%,#B8964F)}
-.more{flex:none;min-height:56px;padding:0 20px;border-radius:999px;border:0;font:700 24px/1 var(--num);color:var(--ink);white-space:nowrap;
+.more{flex:none;min-height:56px;padding:0 16px;border-radius:999px;border:0;font:700 24px/1 var(--num);color:var(--ink);white-space:nowrap;
   background:linear-gradient(180deg,#22384A,#172736);
   box-shadow:0 0 0 2px #050807,0 0 0 3.5px rgba(79,163,214,.8),inset 0 1px 0 rgba(255,255,255,.25),0 6px 10px -4px rgba(0,0,0,.85)}
 
@@ -469,7 +482,7 @@ body.nokey main{grid-template-columns:minmax(0,1fr)}
 .legend .ramp{flex:1;height:14px;border-radius:7px;background:linear-gradient(90deg,#00BFB2,#22D3EE,#67E8F9,#A5F3FC,#BFC5D2,#FBCFE8,#F9A8D4,#F57DBF,#F5559C);
   box-shadow:0 0 0 2px #050807}
 .lanes{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px}
-.lane{--tc:#BFC5D2;position:relative;min-height:60px;flex:none;display:grid;grid-template-columns:44px 46px minmax(0,1fr) auto;align-items:center;gap:10px;
+.lane{--tc:#BFC5D2;position:relative;min-height:60px;max-height:78px;flex:1 1 0;display:grid;grid-template-columns:44px 46px minmax(0,1fr) auto;align-items:center;gap:10px;
   padding:0 10px 6px 8px;border:0;text-align:left;border-radius:6px;
   background:linear-gradient(180deg,#1A2A30,#14211F);
   box-shadow:inset 0 2px 0 rgba(245,241,234,.55),inset 0 -2px 0 rgba(245,241,234,.25),0 0 0 1px rgba(0,0,0,.5)}
@@ -477,13 +490,14 @@ body.nokey main{grid-template-columns:minmax(0,1fr)}
 .lane[aria-pressed="true"]{background:linear-gradient(180deg,#1B4766,#133246);box-shadow:inset 0 2px 0 #F5F1EA,0 0 0 3px rgba(79,163,214,.9),0 0 18px -4px rgba(35,132,189,.9)}
 .lane .no{width:40px;height:40px;display:grid;place-items:center;border-radius:6px;border:2.5px solid rgba(245,241,234,.8);font:700 26px/1 var(--num);color:var(--ink)}
 .lane .gl{width:42px;height:42px;color:var(--th)}
-.lane .nm{font:700 24px/1.05 var(--num);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lane .nm{font:700 25px/1 var(--cond);font-stretch:condensed;letter-spacing:.01em;color:var(--ink)}
 .lane .ct{min-width:72px;padding:3px 12px;border-radius:999px;text-align:right;font:700 32px/1.1 var(--num);font-variant-numeric:tabular-nums;color:var(--ink);
   background:#080C0B;box-shadow:0 0 0 3px var(--tc),inset 0 2px 6px rgba(0,0,0,.8)}
 .lane .bar{position:absolute;left:8px;bottom:3px;height:7px;width:calc((100% - 16px) * var(--w));border-radius:4px;background:var(--tc);
   box-shadow:0 0 8px -1px var(--tc)}
 .kfoot{display:flex;gap:10px}
-.kfoot .btn{flex:1;min-height:56px;padding:0 12px;font-size:24px}
+.kfoot .btn{flex:none;min-height:56px;padding:0 16px;font-size:24px;white-space:nowrap}
+.kfoot #twin{flex:1}
 .ktable{flex:1;min-height:0;display:none}
 .key.tbl .lanes{display:none}
 .key.tbl .ktable{display:block}
@@ -500,11 +514,12 @@ body.nokey.keyopen .key{display:flex}
 body.nokey .key .x{display:inline-flex;align-items:center;min-height:56px}
 
 /* the sizes of a laptop window */
-body.small .ttl h1{font-size:48px}
+body.small .ttl h1{font-size:44px}
+body.small .pw{display:none}
 body.small .ttl .sub{font-size:22px}
 body.small .top{gap:18px;padding:10px 22px 10px}
 body.small .clock{padding:8px 14px;gap:10px}
-body.small .clock svg.seg{height:44px}
+body.small .clock svg.seg{height:40px}
 body.small .clock .lab span{display:none}
 body.small .btn{min-height:58px;padding:0 20px;font-size:24px}
 body.small .pgno{min-height:58px}
@@ -593,14 +608,15 @@ function layout(){
   const box = $('plates').getBoundingClientRect();
   const g = 22;
   let rows = H >= 900 ? 2 : 1;
-  const minW = rows === 2 ? 400 : 300;
+  const minW = rows === 2 ? 400 : 380;
   let cols = Math.max(1, Math.floor((box.width + g) / (minW + g)));
   const pw = (box.width - g*(cols-1)) / cols;
   const ph = (box.height - g*(rows-1)) / rows;
   const pl = $('plates');
   pl.style.setProperty('--cols', cols); pl.style.setProperty('--rows', rows);
   pl.classList.toggle('tall', rows === 1);
-  const first = S.page * S.per;
+  const first = S.at != null ? S.at : S.page * S.per;
+  S.at = null;
   S.per = cols * rows;
   S.page = Math.floor(first / S.per);
   S.pw = pw; S.ph = ph;
@@ -622,8 +638,7 @@ function plateHTML(p, i){
   const kindWord = p.kind === 'person' ? 'Hall of Fame' : `Hall of Fame ${p.kind}`;
   let face;
   if (p.photo){
-    face = `<div class="ph${p.kind==='race'?' logo':''}"><img src="${esc(p.photo.src)}" alt="${esc(p.photo.alt)}" loading="eager" onerror="this.closest('.plate').classList.add('nophoto')">
-      <div class="cb"><span class="k">Class of</span><span class="y">${p.year}</span><span class="chip"></span><span class="pins"></span></div></div>`;
+    face = `<div class="ph${p.kind==='race'?' logo':''}"><img src="${esc(p.photo.src)}" alt="${esc(p.photo.alt)}" loading="eager" onerror="this.closest('.plate').classList.add('nophoto')"></div>`;
   } else {
     face = `<div class="ph"><div class="big"><div class="strip">${esc(kindWord)}</div><div class="ini" aria-hidden="true">${esc(p.ini)}</div>
       <div class="yr"><span class="k">Class of</span><span class="y">${p.year}</span></div><div class="chip"></div><span class="pins"></span></div></div>`;
@@ -631,52 +646,91 @@ function plateHTML(p, i){
   const tp = top ? `<div class="tp anim" style="--th:${top.th};--d:${60+i*60}ms" role="img" aria-label="${esc(top.name+': '+top.why)}" title="${esc(top.name+': '+top.why)}">
       <div class="disc">${use(top.glyph)}<span class="holo"></span></div><div class="rib">${esc(top.name)}</div></div>` : '';
   const said = p.marks.map(id => M[id].name).join(', ');
+  const cb = p.photo ? `<div class="cb" role="img" aria-label="Class of ${p.year}"><span class="k">Class of</span><span class="y">${p.year}</span><span class="pins"></span></div>` : '';
   return `<article class="plate${top?' has-top':''}" data-i="${i}" aria-label="${esc(p.name)}, class of ${p.year}${said?', wears '+esc(said):''}">
     ${face}${tp}
-    <div class="band"><h3 title="${esc(p.name)}">${esc(p.name)}</h3><div class="tray"></div></div></article>`;
+    <div class="band"><div class="nrow">${cb}<h3 title="${esc(p.name)}">${esc(p.name)}</h3><button class="more" type="button" hidden></button></div><div class="tray"></div></div></article>`;
 }
 
+/* a name never loses a letter: the serif first, then the condensed face, then two lines */
+function textOver(h){
+  const r = document.createRange(); r.selectNodeContents(h);
+  const t = r.getBoundingClientRect(), b = h.getBoundingClientRect();
+  return t.width > b.width - 0.5 || h.scrollHeight > h.clientHeight + 2;
+}
 function fitName(h){
-  if (h.scrollWidth <= h.clientWidth + 1) return;
+  h.classList.remove('cond', 'wrap');
+  if (!textOver(h)) return;
   h.classList.add('cond');
-  if (h.scrollWidth <= h.clientWidth + 1) return;
+  if (!textOver(h)) return;
   h.classList.add('wrap');
 }
 
-function fillTray(el, p){
-  const tray = el.querySelector('.tray');
-  const ids = p.marks.filter(id => id !== p.top);
-  tray.innerHTML = '';
-  if (!ids.length){
-    tray.innerHTML = `<span class="none">${p.top ? 'Their honour is the patch above' : (p.kind === 'race' ? 'A Maine race in the Hall' : 'In the Hall since ' + p.year)}</span>`;
-    return;
+/* the tray's pages: each page takes, in order, every patch that still fits, so no row is left half empty */
+function trayPages(tray, ids){
+  const over = () => tray.scrollHeight > tray.clientHeight + 1 || tray.scrollWidth > tray.clientWidth + 1;
+  const pages = []; let rest = ids.slice();
+  while (rest.length){
+    tray.innerHTML = tray.dataset.bib || ''; const page = [], left = [];
+    for (const id of rest){
+      const tmp = document.createElement('span'); tmp.innerHTML = patchHTML(M[id], page.length);
+      const node = tmp.firstChild; tray.appendChild(node);
+      if (over()){ node.remove(); left.push(id); } else page.push(id);
+    }
+    if (!page.length) page.push(left.shift());
+    pages.push(page); rest = left;
   }
+  return pages;
+}
+
+function sizeTray(tray){
   const cs = getComputedStyle(tray);
   const inner = tray.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
   const gap = 12;
   const rows = Math.max(1, Math.floor((inner + gap) / (64 + gap)));
-  const ph = Math.max(64, Math.min(92, Math.floor((inner - gap*(rows-1)) / rows)));
+  const ph = Math.max(64, Math.min(88, Math.floor((inner - gap*(rows-1)) / rows)));
   tray.style.setProperty('--ph', ph + 'px');
-  const start = (S.off[p.id] || 0) % ids.length;
-  const more = document.createElement('button');
-  more.type = 'button'; more.className = 'more';
-  tray.appendChild(more);
-  const over = () => tray.scrollHeight > tray.clientHeight + 1 || tray.scrollWidth > tray.clientWidth + 1;
-  more.textContent = (ids.length) + ' more';
-  let shown = 0;
-  for (let i = start; i < ids.length; i++){
-    const tmp = document.createElement('span'); tmp.innerHTML = patchHTML(M[ids[i]], shown);
-    const node = tmp.firstChild; tray.insertBefore(node, more);
-    more.textContent = (ids.length - shown - 1) + ' more';
-    if (over()){ node.remove(); more.textContent = (ids.length - shown) + ' more'; break; }
-    shown++;
+}
+
+/* the class bib sits left of the name; when that pushes the name onto a second line, it goes first in the tray instead
+   (a name that needs two lines anyway keeps the bib beside it, in the taller name row) */
+function placeBib(el, tray, h){
+  fitName(h);
+  const cb = el.querySelector('.nrow .cb');
+  if (!cb || !h.classList.contains('wrap')) return;
+  const nx = cb.nextSibling; cb.remove(); fitName(h);
+  if (h.classList.contains('wrap')){ h.parentElement.insertBefore(cb, nx); fitName(h); return; }
+  tray.dataset.bib = cb.outerHTML;
+}
+
+function fillTray(el, p){
+  const tray = el.querySelector('.tray');
+  const more = el.querySelector('.more');
+  const h = el.querySelector('h3');
+  const ids = p.marks.filter(id => id !== p.top);
+  tray.innerHTML = '';
+  if (!ids.length){
+    more.hidden = true; placeBib(el, tray, h);
+    tray.innerHTML = (tray.dataset.bib || '') + `<span class="none">${p.top ? 'Their honour is the patch above' : (p.kind === 'race' ? 'A Maine race in the Hall' : 'In the Hall since ' + p.year)}</span>`;
+    return;
   }
-  if (start === 0 && shown === ids.length){ more.remove(); return; }
-  if (start + shown >= ids.length) more.textContent = 'From the first';
-  else more.textContent = (ids.length - shown) + ' more';
-  if (over() && shown > 1){ tray.querySelectorAll('.bb,.pt')[shown-1].remove(); shown--; more.textContent = (ids.length - shown) + ' more'; }
-  more.setAttribute('aria-label', `Show the next patches of ${p.name}`);
-  more.onclick = () => { S.off[p.id] = (start + shown >= ids.length) ? 0 : start + shown; fillTray(el, p); };
+  more.hidden = false; more.textContent = ids.length + ' more';
+  placeBib(el, tray, h);
+  sizeTray(tray);
+  let pages = trayPages(tray, ids);
+  if (pages.length === 1){
+    more.hidden = true; const bibAt = () => h.className + (tray.dataset.bib || '');
+    const was = bibAt(); placeBib(el, tray, h);
+    if (bibAt() !== was){ sizeTray(tray); pages = trayPages(tray, ids); }
+  }
+  const k = (S.off[p.id] || 0) % pages.length;
+  tray.innerHTML = (tray.dataset.bib || '') + pages[k].map((id, i) => patchHTML(M[id], i)).join('');
+  if (pages.length === 1){ more.hidden = true; return; }
+  const after = pages.slice(k + 1).reduce((a, pg) => a + pg.length, 0);
+  more.textContent = after ? after + ' more' : 'From the first';
+  more.setAttribute('aria-label', after ? `Show ${after} more patches of ${p.name}` : `Show the first patches of ${p.name} again`);
+  fitName(h);
+  more.onclick = () => { S.off[p.id] = after ? k + 1 : 0; fillTray(el, p); };
 }
 
 function render(){
@@ -696,13 +750,14 @@ function render(){
     const big = el.querySelector('.big');
     if (big){
       const bh = fh - 26;
-      el.style.setProperty('--inis', Math.round(Math.max(64, Math.min(bh * 0.42, fw * (p.ini.length > 3 ? 0.16 : 0.27)))) + 'px');
+      const ts = parseFloat(getComputedStyle(el).getPropertyValue('--ts')) || 120;
+      const avail = fw - 28 - (p.top ? ts * 1.15 : 0) - 52;
+      el.style.setProperty('--inis', Math.round(Math.max(64, Math.min(bh * 0.42, avail / (p.ini.length * 0.74)))) + 'px');
       el.style.setProperty('--yrs', Math.round(Math.max(48, Math.min(72, bh * 0.2))) + 'px');
     }
-    fitName(el.querySelector('h3'));
     fillTray(el, p);
   });
-  $('pgno').innerHTML = `Page <b>${S.page+1}</b> of <b>${pages}</b>`;
+  $('pgno').innerHTML = `<span class="pw">Page</span> <b>${S.page+1}</b> of <b>${pages}</b>`;
   const ys = slice.map(p => p.year);
   const a = Math.min(...ys), b = Math.max(...ys);
   $('clockdigits').innerHTML = a === b ? clock(String(a)) : clock(String(a)) + '<span class="to">to</span>' + clock(String(b));
@@ -757,6 +812,7 @@ document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { S.page
 let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(render, 120); });
 const q = new URLSearchParams(location.search);
 if (q.get('page')) S.page = Math.max(0, parseInt(q.get('page'), 10) - 1);
+if (q.get('at')) { S.at = parseInt(q.get('at'), 10); }
 if (q.get('wear')) S.filter = q.get('wear');
 if (q.get('key') === 'open') document.body.classList.add('keyopen');
 document.fonts && document.fonts.ready ? document.fonts.ready.then(render) : render();
@@ -791,7 +847,13 @@ MEASURE_JS = r"""() => {
   const plates = [...document.querySelectorAll('.plate')].map(p => { const a = p.getBoundingClientRect(); const f = p.querySelector('.ph').getBoundingClientRect();
     return Math.round(100 * f.width * f.height / (a.width * a.height)); });
   const marks = [...document.querySelectorAll('.bb,.pt,.tp .disc')].filter(vis).map(e => Math.round(e.getBoundingClientRect().height));
-  return {scroll, inner, minFont, minEl, minCtl: Math.round(minCtl*10)/10, ctlEl, emptyBandPx: best, emptyBandPct: Math.round(1000*best/H)/10,
+  let clipped = 0;
+  document.querySelectorAll('.band h3,.lane .nm,.more,.bb .nm,.pt .nm,.rib').forEach(e => { if (!vis(e)) return; const r = document.createRange(); r.selectNodeContents(e); if (r.getBoundingClientRect().width > e.getBoundingClientRect().width + 0.5 || e.scrollWidth > e.clientWidth + 1 || e.scrollHeight > e.clientHeight + 2) clipped++; });
+  let outside = 0;
+  document.querySelectorAll('.plate').forEach(p => { const a = p.getBoundingClientRect(); p.querySelectorAll('.band *').forEach(e => { const r = e.getBoundingClientRect();
+    if (r.width && (r.right > a.right + 1 || r.left < a.left - 1)) outside++; }); });
+  const hscroll = Math.max(0, document.documentElement.scrollWidth - innerWidth);
+  return {scroll, hscroll, clipped, outside, inner, minFont, minEl, minCtl: Math.round(minCtl*10)/10, ctlEl, emptyBandPx: best, emptyBandPct: Math.round(1000*best/H)/10,
           photoPct: plates, minMark: Math.min(...marks), nMarks: marks.length};
 }"""
 
@@ -823,7 +885,7 @@ if __name__ == "__main__":
     out = build()
     print("wrote", out)
     if "--shoot" in sys.argv:
-        extra = [("?page=7", "founder"), ("?page=19", "photos"), ("?key=open&page=19", "key")]
+        extra = [("?at=41", "founder"), ("?at=113", "photos"), ("?key=open&at=95", "key")]
         r = shoot(out, extra)
         for k, v in r.items():
             print(k, json.dumps(v))

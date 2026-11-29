@@ -435,7 +435,6 @@ def build() -> str:
   <div class="d-top"><div class="mm"><span class="mm-t">{label}</span></div>
     <div class="d-count"><span class="d-n" title="Inductees">{len(members)}</span>
     <span class="d-cls" title="{len(cls_years)} class{'es' if len(cls_years) != 1 else ''}: {', '.join(map(str, cls_years))}">inductees</span></div></div>
-  <div class="faces">{faces}</div>
   <div class="well factwell">{sp}<span class="fw-a" title="{fact_t}">{fact_a}</span><span class="fw-n">{fact_n}</span></div>
 </div>''')
         brows = []
@@ -699,14 +698,14 @@ background:linear-gradient(180deg,#2F5A43,#1F3D2E);box-shadow:0 0 0 3px var(--dr
 
 /* decade plates: lanes of a track, a mile-marker sign on each */
 .r-decs::before{{content:"";position:absolute;inset:{v(-4)} 0 0;pointer-events:none}}
-.dec{{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr;gap:{v(7)};padding:{v(18)} {v(18)} {v(18)} {v(26)}}}
+.dec{{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:{v(7)};padding:{v(18)} {v(18)} {v(18)} {v(26)}}}
 .lane-n{{position:absolute;right:{v(8)};bottom:{v(-20)};font:700 {v(140)}/1 var(--num);color:transparent;-webkit-text-stroke:2px rgba(233,221,200,.12);pointer-events:none}}
 .d-top{{display:flex;flex-direction:column;align-items:center;gap:{v(3)};position:relative;z-index:1}}
 .d-count{{display:flex;align-items:baseline;justify-content:center;gap:{v(10)}}}
 .mm{{display:inline-flex;align-items:center;padding:{v(4)} {v(10)};border-radius:{v(9)};background:linear-gradient(180deg,color-mix(in srgb,var(--hue,#2B6A4C) 22%,#2B6A4C),#1F4F38);
 box-shadow:inset 0 0 0 {v(3)} #F5F1EA,inset 0 0 0 {v(5)} #1F4F38,0 0 0 2px #0A0F0D,0 6px 12px rgba(0,0,0,.6)}}
 .mm-t{{font:700 {v(28)}/1.05 var(--disp);color:#FFFFFF;padding:{v(1)} {v(2)}}}
-.d-n{{font:700 {v(46)}/.92 var(--num);font-variant-numeric:tabular-nums;color:var(--ink);text-shadow:0 0 16px color-mix(in srgb,var(--hue) 70%,transparent)}}
+.d-n{{font:700 {v(84)}/.92 var(--num);font-variant-numeric:tabular-nums;color:var(--ink);text-shadow:0 0 16px color-mix(in srgb,var(--hue) 70%,transparent)}}
 .d-cls{{font:700 {v(22)}/1.1 var(--disp);color:var(--drift);white-space:nowrap}}
 .dec .faces{{position:relative;z-index:1;height:{v(52)};justify-content:center}}
 .dec .face{{width:{v(48)};height:{v(48)}}}

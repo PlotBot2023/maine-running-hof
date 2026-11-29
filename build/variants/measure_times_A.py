@@ -29,8 +29,10 @@ JS = r"""
   for (const el of document.querySelectorAll('button,[role=tab],a,input,select')) { if (!vis(el)) continue;
     const h = el.getBoundingClientRect().height; if (h < minCtl) { minCtl = h; minCtlEl = el.textContent.trim().slice(0, 20); } }
   const plates = document.querySelectorAll('.plate').length;
+  const ph = document.querySelector('.portrait .ph') || document.getElementById('photo'); const pt = document.getElementById('portrait');
+  const photoShare = Math.round(100 * ph.getBoundingClientRect().height * ph.getBoundingClientRect().width / (pt.getBoundingClientRect().height * pt.getBoundingClientRect().width));
   return { scroll: Math.max(document.documentElement.scrollHeight - innerHeight, document.documentElement.scrollWidth - innerWidth),
-    inner, minFont, minEl, minCtl, minCtlEl, clipped, plates, page: document.getElementById('pageof').textContent };
+    inner, minFont, minEl, minCtl, minCtlEl, clipped, plates, photoShare, page: document.getElementById('pageof').textContent };
 }
 """
 

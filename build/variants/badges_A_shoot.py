@@ -50,7 +50,7 @@ MEASURE = r"""
   });
   const heroTop = document.querySelector('.hcard .top').getBoundingClientRect(), hc = document.querySelector('.hcard').getBoundingClientRect();
   const crestMin = Math.min(...[...document.querySelectorAll('.plate .crest, .case .crest')].map(e => e.getBoundingClientRect().width));
-  const bandOverflow = [...document.querySelectorAll('.plate')].filter(b => b.scrollHeight > b.clientHeight + 1).length;
+  const bandOverflow = [...document.querySelectorAll('.plate, .hcard, .case, .case-b, .clock, .band, .twin.open')].filter(b => b.scrollHeight > b.clientHeight + 1).map(b => b.className);
   // DOM empty band: the largest vertical gap not covered by a content box
   const boxes = [...document.querySelectorAll('header, .road, .panel')].map(e => e.getBoundingClientRect()).filter(r => r.height > 0);
   const cov = new Uint8Array(vh);
@@ -95,10 +95,12 @@ def main():
                 pg.wait_for_timeout(300)
                 pg.screenshot(path=str(HERE / f"badges_A_{w}_list.png"))
                 out[f"{w}_list"] = pg.evaluate(MEASURE)
+                pg.click("#listbtn")
             if "--other" in sys.argv:
-                pg.click(".plate:nth-of-type(3)")
+                pg.locator(".plate").nth(2).click()
                 pg.wait_for_timeout(1200)
                 pg.screenshot(path=str(HERE / f"badges_A_{w}_other.png"))
+                out[f"{w}_other"] = pg.evaluate(MEASURE)
             pg.close()
         br.close()
     print(json.dumps(out, indent=1))

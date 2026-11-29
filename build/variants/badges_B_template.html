@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pins and medals of the Maine Running Hall of Fame</title>
+<style>
+:root{
+  --ever:#1F3D2E; --ever2:#2F5A43; --ever3:#3E8E6E; --slate:#2C4A5E; --slate2:#4A7891; --hall:#2384BD;
+  --g1:#3A3F44; --g2:#5B636B; --g3:#8B949C; --wood:#C9B08A; --sand:#DDC4A5; --parch:#E9DDC8; --ink:#F5F1EA;
+  --ink2:#E6DCCB; --deep:#0E1512;
+  --cols:3; --rows:2; --pin:64px; --medal:70px; --panel:400px; --gap:18px; --pad:20px; --name:32px;
+  --title:46px; --laneH:78px; --step:54px; --lname:24px; --bibw:96px;
+  --display:Georgia,"Times New Roman",serif;
+  --num:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;
+  --sans:"Segoe UI",system-ui,sans-serif;
+}
+@media (min-width:1600px){
+  :root{ --cols:4; --rows:2; --pin:72px; --medal:88px; --panel:560px; --gap:24px; --pad:28px; --name:34px;
+         --title:62px; --laneH:84px; --step:62px; --lname:26px; }
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{
+  color:var(--ink); font-family:var(--sans); font-weight:600; font-size:24px;
+  background:
+    radial-gradient(900px 600px at 8% 0%, rgba(47,90,67,.55), transparent 70%),
+    radial-gradient(900px 700px at 100% 100%, rgba(44,74,94,.55), transparent 70%),
+    radial-gradient(700px 400px at 55% 105%, rgba(201,176,138,.10), transparent 70%),
+    @@GROUND@@,
+    linear-gradient(160deg,#121A17 0%,#16201D 45%,#1A2329 100%);
+  background-size:auto,auto,auto,cover,auto;
+}
+body::before{ /* granite grain */
+  content:""; position:fixed; inset:0; pointer-events:none; opacity:.09; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.app{position:relative; height:100vh; display:grid; grid-template-rows:auto auto minmax(0,1fr); padding:0 var(--pad) var(--pad);}
+
+/* ---------- header ---------- */
+header{display:grid; grid-template-columns:auto minmax(0,1fr) auto; grid-template-areas:"t . c" "s s s"; align-items:center; column-gap:28px; row-gap:4px; padding:12px 0 12px;}
+.ttl{display:contents}
+h1{grid-area:t; white-space:nowrap}
+.sub{grid-area:s; white-space:nowrap}
+h1{margin:0; font-family:var(--display); font-weight:700; font-size:var(--title); line-height:1.02; letter-spacing:-.5px;
+   color:var(--ink); text-shadow:0 2px 0 rgba(0,0,0,.45)}
+h1 .sp{display:block; height:3px; width:100%; margin-top:6px;
+   background:linear-gradient(90deg,var(--hall) 0 50%, var(--wood) 50% 100%); border-radius:2px; opacity:.9}
+.sub{font-size:24px; color:var(--ink2); line-height:1.2}
+.legend{grid-area:l; display:none; align-items:center; justify-content:flex-end; gap:22px}
+@media (min-width:1600px){ .legend{display:flex} header{grid-template-areas:"t . c" "s l l"} }
+.lg{display:flex; align-items:center; gap:8px; font-size:24px; color:var(--ink2); white-space:nowrap}
+.lg .pin{--pin:56px}
+.ctrls{grid-area:c; display:flex; align-items:center; gap:14px}
+
+.seg{display:flex; padding:6px; gap:6px; border-radius:40px; background:linear-gradient(#0B110F,#121A17);
+     box-shadow:inset 0 3px 8px rgba(0,0,0,.6), inset 0 -1px 0 rgba(255,255,255,.06), 0 0 0 1px rgba(201,176,138,.22)}
+button{font:inherit; color:inherit; cursor:pointer}
+.cap{min-height:58px; padding:0 24px; border-radius:30px; border:0; font-size:24px; font-weight:700; color:var(--ink);
+     background:linear-gradient(180deg,#3A4E47 0%,#26352F 55%,#1E2B26 100%);
+     box-shadow:0 0 0 2px #070B09, inset 0 1px 0 rgba(255,255,255,.28), inset 0 -2px 3px rgba(0,0,0,.35), 0 4px 10px rgba(0,0,0,.45);
+     position:relative; overflow:hidden; white-space:nowrap}
+.cap::after{content:""; position:absolute; left:10%; right:10%; top:3px; height:42%; border-radius:30px;
+     background:linear-gradient(rgba(255,255,255,.20),rgba(255,255,255,0)); pointer-events:none}
+.cap:hover{box-shadow:0 0 0 2px #070B09, 0 0 0 4px rgba(35,132,189,.55), inset 0 1px 0 rgba(255,255,255,.3), 0 4px 12px rgba(0,0,0,.5)}
+.cap:focus-visible{outline:4px solid var(--hall); outline-offset:3px}
+.cap[aria-pressed="true"], .cap[aria-selected="true"]{
+     background:linear-gradient(180deg,#145A86 0%,#12507A 50%,#0E446A 100%); color:#fff;
+     box-shadow:0 0 0 2px #06121B, 0 0 16px rgba(35,132,189,.55), inset 0 1px 0 rgba(255,255,255,.45)}
+.cap:disabled{cursor:default; color:#D9D2C6; background:linear-gradient(180deg,#26302D,#1A221F)}
+.mile{ /* the page counter as a mile-marker sign */
+  min-height:58px; display:flex; align-items:center; gap:10px; padding:0 20px; border-radius:8px;
+  background:linear-gradient(#2A5440,#1C3A2B); color:var(--ink); font-family:var(--num); font-size:26px; font-weight:700;
+  box-shadow:0 0 0 2px #0A140F, inset 0 0 0 3px var(--parch), inset 0 0 0 5px #1F3D2E, 0 4px 10px rgba(0,0,0,.45);
+  font-variant-numeric:tabular-nums; white-space:nowrap}
+
+/* finish tape */
+.tape{height:16px; border-radius:3px; margin-bottom:var(--gap);
+  background:
+    linear-gradient(90deg, transparent 0 49.7%, rgba(10,18,34,.55) 49.7% 50.3%, transparent 50.3%),
+    repeating-linear-gradient(90deg, var(--parch) 0 26px, #F3EBDC 26px 52px);
+  box-shadow:inset 0 3px 0 var(--hall), inset 0 -3px 0 var(--hall), 0 3px 8px rgba(0,0,0,.5);
+  clip-path:inset(0 100% 0 0); animation:drawx 1s .1s ease-out forwards}
+
+/* ---------- main ---------- */
+main{display:grid; grid-template-columns:minmax(0,1fr) var(--panel); gap:var(--gap); min-height:0}
+.grid{display:grid; grid-template-columns:repeat(var(--cols),minmax(0,1fr)); grid-template-rows:repeat(var(--rows),minmax(0,1fr));
+      gap:var(--gap); min-height:0}
+
+/* the plate: glass a level above the ground */
+.plate{position:relative; display:block; padding:0; border:0; text-align:left; color:inherit;
+  border-radius:16px; min-height:0; min-width:0; overflow:visible;
+  background:linear-gradient(180deg,#25362F 0%,#1B2824 60%,#18231F 100%);
+  box-shadow:0 0 0 1px rgba(221,196,165,.30), inset 0 1px 0 rgba(255,255,255,.16), 0 14px 28px rgba(0,0,0,.55), 0 2px 0 rgba(0,0,0,.4);}
+.pi{position:absolute; inset:0; display:grid; grid-template-rows:minmax(0,1fr) auto; border-radius:16px}
+.plate:focus-visible{outline:4px solid var(--hall); outline-offset:4px}
+.plate[aria-pressed="true"]{box-shadow:0 0 0 2px var(--hall), 0 0 26px rgba(35,132,189,.45), inset 0 1px 0 rgba(255,255,255,.2), 0 14px 28px rgba(0,0,0,.55)}
+.plate .br{position:absolute; width:22px; height:22px; pointer-events:none; z-index:6; display:none}
+.plate[aria-pressed="true"] .br{display:block}
+.br.tl{left:-7px; top:-7px; border-left:3px solid var(--hall); border-top:3px solid var(--hall); border-radius:6px 0 0 0}
+.br.tr{right:-7px; top:-7px; border-right:3px solid var(--hall); border-top:3px solid var(--hall); border-radius:0 6px 0 0}
+.br.bl{left:-7px; bottom:-7px; border-left:3px solid var(--wood); border-bottom:3px solid var(--wood); border-radius:0 0 0 6px}
+.br.brr{right:-7px; bottom:-7px; border-right:3px solid var(--wood); border-bottom:3px solid var(--wood); border-radius:0 0 6px 0}
+
+.ph{position:relative; display:block; min-height:0; border-radius:16px 16px 0 0; overflow:hidden; background:#0E1512}
+.ph img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 22%;
+        filter:saturate(.92) contrast(1.04)}
+.ph::after{content:""; position:absolute; inset:0; pointer-events:none;
+        background:linear-gradient(180deg,rgba(0,0,0,0) 60%,rgba(10,16,14,.5) 100%); box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+/* the class-year race bib, pinned on the name band beneath the photo (left of the name, below the pins), never on the photo */
+.cbib{position:absolute; left:12px; bottom:8px; z-index:2; padding:6px 10px 6px; border-radius:7px; text-align:center; min-width:var(--bibw);
+  background:linear-gradient(#F3EBDC,#E3D5BD); color:#14201B; line-height:1;
+  box-shadow:0 0 0 1px rgba(0,0,0,.35), 0 4px 10px rgba(0,0,0,.5); border-top:6px solid var(--hall)}
+.cbib b{display:block; font-family:var(--num); font-size:34px; font-weight:700; font-variant-numeric:tabular-nums; letter-spacing:.5px}
+.cbib i{display:block; font-style:normal; font-size:22px; font-weight:700; margin-top:2px; color:#22302A}
+.hole{position:absolute; width:8px; height:8px; border-radius:50%; background:#141A18; box-shadow:inset 0 1px 1px rgba(0,0,0,.8), 0 1px 0 rgba(255,255,255,.5)}
+.hole.a{left:5px; top:5px}.hole.b{right:5px; top:5px}.hole.c{left:5px; bottom:5px}.hole.d{right:5px; bottom:5px}
+
+/* a tile without a photo: a whole race bib */
+.bibt{position:absolute; inset:14px 14px 26px; border-radius:12px; display:flex; flex-direction:column; align-items:center;
+  justify-content:center; gap:6px; text-align:center; color:#14201B; padding:22px 18px 18px;
+  background:
+    repeating-linear-gradient(0deg, rgba(120,95,60,.05) 0 2px, transparent 2px 5px),
+    linear-gradient(#F4ECDD,#E2D3BA);
+  border-top:14px solid var(--hall); box-shadow:0 0 0 1px rgba(0,0,0,.4), 0 8px 18px rgba(0,0,0,.55), inset 0 -3px 0 rgba(0,0,0,.08)}
+.bibt .hole{width:12px; height:12px}
+.bibt .hole.a,.bibt .hole.b{top:8px}
+.bibt .big{font-family:var(--display); font-weight:700; font-size:clamp(60px,7.6vh,104px); line-height:.95; color:#1F3D2E; letter-spacing:1px}
+.bibt .fn{font-family:var(--display); font-weight:700; font-size:26px; line-height:1.12; color:#1F3D2E}
+.bibt .yr{font-family:var(--num); font-weight:700; font-size:30px; color:#22302A; font-variant-numeric:tabular-nums}
+.bibt.race{border-top-color:#2F5A43}
+.bibt.m1,.bibt.m2{align-items:flex-start; text-align:left; justify-content:flex-end; padding-left:22px}
+.bibt.m1{padding:6px calc(var(--medal) + 22px) 10px 20px; gap:2px}
+.bibt.m1 .big{font-size:clamp(52px,7vh,96px)}
+.bibt .yr i{display:block; font-style:normal; font-family:var(--sans); font-size:22px; line-height:1.1}
+
+/* medals hang from the top edge over the photo */
+.medals{position:absolute; right:10px; top:-6px; z-index:4; display:flex; gap:4px; pointer-events:none}
+.medal{position:relative; display:block; width:var(--medal); pointer-events:auto}
+.medal svg{display:block; width:100%; height:auto; overflow:visible; filter:drop-shadow(0 6px 6px rgba(0,0,0,.6));
+  clip-path:inset(0 0 100% 0); animation:drop .9s ease-out forwards}
+.medal .shine{position:absolute; left:2%; width:96%; aspect-ratio:1; bottom:1%; border-radius:50%; pointer-events:none;
+  mix-blend-mode:screen; background:linear-gradient(115deg,transparent 30%,rgba(255,246,214,0) 38%,rgba(255,246,214,.55) 47%,
+  rgba(190,226,255,.38) 53%,transparent 62%); background-size:300% 100%; background-position:120% 0;
+  animation:sweep 7s 1.2s linear infinite}
+
+/* band: the lanyard, the pins, the name */
+.band{position:relative; display:block; padding:calc(var(--pin) / 2 + 4px) 12px 8px; min-height:0}
+.lany{position:absolute; left:0; right:0; top:-11px; height:22px; z-index:1;
+  background:linear-gradient(180deg, rgba(255,255,255,.22), rgba(0,0,0,.18)), linear-gradient(90deg,#17669A,#2384BD 50%,#17669A);
+  box-shadow:inset 0 3px 0 var(--parch), inset 0 -3px 0 var(--parch), 0 3px 6px rgba(0,0,0,.5)}
+.pins{position:absolute; left:10px; right:10px; top:calc(var(--pin) / -2); z-index:3; display:flex; justify-content:center}
+.pins > *{margin-left:calc(var(--step) - var(--pin))}
+.pins > *:first-child{margin-left:0}
+.nm{position:relative; font-family:var(--display); font-weight:700; font-size:var(--name); line-height:1.04; color:var(--ink);
+  text-align:center; height:calc(var(--name) * 1.04 * 2); display:flex; align-items:center; justify-content:center; text-wrap:balance}
+.nm span{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.band.wb .nm{margin-left:calc(var(--bibw) + 8px)}
+
+/* the enamel pin */
+.pin{position:relative; display:block; width:var(--pin); height:var(--pin); flex:none; border-radius:50%}
+.pin svg{display:block; width:100%; height:100%; overflow:visible; filter:drop-shadow(0 3px 3px rgba(0,0,0,.65));
+  clip-path:circle(0% at 50% 50%); animation:pinin .55s ease-out forwards}
+.more{display:flex; align-items:center; justify-content:center; width:var(--pin); height:var(--pin); border-radius:50%; flex:none;
+  font-family:var(--num); font-weight:700; font-size:26px; color:#14201B; font-variant-numeric:tabular-nums;
+  background:radial-gradient(circle at 35% 30%,#FFFDF7,#E9DDC8 55%,#C9B08A);
+  box-shadow:0 0 0 2px #0A0F0C, 0 0 0 5px #8B949C, 0 0 0 7px #0A0F0C, 0 3px 6px rgba(0,0,0,.6)}
+
+/* ---------- the pin case (panel) ---------- */
+.case{position:relative; display:grid; grid-template-rows:auto auto minmax(0,1fr) auto; gap:14px; min-height:0; min-width:0;
+  padding:20px 20px 18px; border-radius:18px;
+  background:linear-gradient(180deg,#22332D 0%,#1A2723 100%);
+  box-shadow:0 0 0 1px rgba(221,196,165,.32), inset 0 1px 0 rgba(255,255,255,.16), 0 18px 34px rgba(0,0,0,.55)}
+.case::before,.case::after{content:""; position:absolute; width:26px; height:26px; pointer-events:none}
+.case::before{left:-6px; top:-6px; border-left:3px solid var(--hall); border-top:3px solid var(--hall); border-radius:7px 0 0 0}
+.case::after{right:-6px; bottom:-6px; border-right:3px solid var(--wood); border-bottom:3px solid var(--wood); border-radius:0 0 7px 0}
+.chead{display:grid; grid-template-columns:minmax(0,1fr) auto; gap:14px; align-items:center}
+.cname{font-family:var(--display); font-weight:700; font-size:34px; line-height:1.08; color:var(--ink);
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
+.ccls{font-size:24px; color:var(--sand); margin-top:4px}
+.clock{position:relative; padding:4px 16px 6px; border-radius:12px; text-align:center;
+  background:linear-gradient(#070B0A,#0E1513); box-shadow:inset 0 4px 10px rgba(0,0,0,.8), 0 0 0 2px #2B3A34, 0 0 0 4px #0A0F0C}
+.clock .dg{position:relative; font-family:var(--num); font-weight:700; font-size:76px; line-height:1; font-variant-numeric:tabular-nums;
+  color:#F7EFD8; text-shadow:0 0 12px rgba(247,239,216,.35)}
+.clock .gh{position:absolute; inset:0; color:rgba(247,239,216,.07); text-shadow:none}
+.clock .cl{font-size:22px; color:var(--sand); white-space:nowrap}
+.tabs{display:flex; gap:10px; flex-wrap:nowrap}
+.tabs .cap{padding:0 16px; flex:1 1 auto}
+.tabs .tw{flex:0 0 auto}
+/* the recessed well: track lanes */
+.well{position:relative; min-height:0; overflow:hidden; border-radius:12px; padding:6px 10px;
+  background:linear-gradient(180deg,#22394A 0%,#1C3040 100%);
+  box-shadow:inset 0 5px 14px rgba(0,0,0,.7), inset 0 -1px 0 rgba(255,255,255,.07), 0 0 0 1px rgba(0,0,0,.5)}
+.lane{display:grid; grid-template-columns:48px var(--pin) minmax(0,1fr); align-items:center; gap:14px; height:var(--laneH);
+  border-bottom:2px solid rgba(233,221,200,.55); padding:0 4px}
+.lane:last-child{border-bottom:0}
+.ln{font-family:var(--num); font-weight:700; font-size:28px; color:#14201B; text-align:center; line-height:44px; height:44px;
+  border-radius:6px; background:linear-gradient(#F3EBDC,#DCCCB1); box-shadow:0 0 0 1px rgba(0,0,0,.5), inset 0 1px 0 #fff;
+  font-variant-numeric:tabular-nums}
+.lt{min-width:0}
+.lt b{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; font-size:var(--lname); font-weight:700; line-height:1.05; color:var(--ink)}
+.lt i{display:block; font-style:normal; font-size:22px; color:var(--sand); line-height:1.2}
+.bar{position:relative; height:34px; margin-top:4px; border-radius:17px; background:linear-gradient(#0D1820,#132330);
+  box-shadow:inset 0 2px 5px rgba(0,0,0,.7)}
+.bar span{position:absolute; left:0; top:0; bottom:0; border-radius:17px; display:flex; align-items:center; justify-content:flex-end;
+  padding:0 12px; min-width:60px; color:#0A1222; font-family:var(--num); font-weight:700; font-size:24px; font-variant-numeric:tabular-nums;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6), 0 0 0 1px rgba(0,0,0,.4);
+  clip-path:inset(0 100% 0 0); animation:drawx .8s ease-out forwards}
+table.twin{width:100%; border-collapse:collapse; font-size:24px}
+.twin th{font-size:22px; color:var(--sand); text-align:left; padding:8px 8px; border-bottom:2px solid rgba(233,221,200,.55); font-weight:700}
+.twin td{padding:0 8px; height:var(--laneH); border-bottom:1px solid rgba(233,221,200,.25); color:var(--ink)}
+.twin td.n{font-family:var(--num); font-variant-numeric:tabular-nums; text-align:right; font-size:28px}
+.twin th.n{text-align:right}
+.twin .tn{display:block; font-size:var(--lname); line-height:1.1}
+.twin .tk{display:block; font-style:normal; font-size:22px; color:var(--sand); line-height:1.15}
+.pager{display:flex; gap:12px; align-items:center; justify-content:space-between}
+.pager .mile{flex:1; justify-content:center}
+
+/* the note behind a hover */
+#tip{position:fixed; z-index:50; max-width:460px; padding:14px 18px; border-radius:12px; pointer-events:none; display:none;
+  background:linear-gradient(#24362F,#18231F); color:var(--ink); font-size:24px; line-height:1.25;
+  box-shadow:0 0 0 1px rgba(221,196,165,.45), 0 0 0 3px #0A0F0C, 0 14px 30px rgba(0,0,0,.6)}
+#tip b{display:block; font-family:var(--display); font-size:28px; margin-bottom:4px}
+#tip i{display:block; font-style:normal; color:var(--sand); font-size:22px; margin-bottom:4px}
+
+@keyframes pinin{to{clip-path:circle(75% at 50% 50%)}}
+@keyframes drop{to{clip-path:inset(-10% -10% -10% -10%)}}
+@keyframes drawx{to{clip-path:inset(0 0 0 0)}}
+@keyframes sweep{0%{background-position:120% 0} 40%,100%{background-position:-20% 0}}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none !important; transition:none !important}
+  .pin svg,.medal svg,.bar span,.tape{clip-path:none}
+  .medal .shine{display:none}
+}
+.sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <linearGradient id="rim-gold" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#FFF3C4"/><stop offset=".22" stop-color="#E8C35E"/><stop offset=".5" stop-color="#A97B22"/>
+   <stop offset=".72" stop-color="#F2D27A"/><stop offset="1" stop-color="#6B4A12"/></linearGradient>
+  <linearGradient id="rim-silver" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#FFFFFF"/><stop offset=".25" stop-color="#D3DAE0"/><stop offset=".5" stop-color="#8B949C"/>
+   <stop offset=".75" stop-color="#E6EBEF"/><stop offset="1" stop-color="#4A5157"/></linearGradient>
+  <linearGradient id="rim-bronze" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#FAD7AE"/><stop offset=".25" stop-color="#CF8F58"/><stop offset=".52" stop-color="#8A5128"/>
+   <stop offset=".75" stop-color="#E0A774"/><stop offset="1" stop-color="#4A2A12"/></linearGradient>
+  <linearGradient id="rim-pewter" x1="0" y1="0" x2="1" y2="1">
+   <stop offset="0" stop-color="#E4E8EA"/><stop offset=".3" stop-color="#A3ABB1"/><stop offset=".55" stop-color="#666E75"/>
+   <stop offset=".8" stop-color="#B9C0C5"/><stop offset="1" stop-color="#3A3F44"/></linearGradient>
+  <radialGradient id="enamel" cx=".36" cy=".3" r=".8">
+   <stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/>
+   <stop offset="1" stop-color="#000" stop-opacity=".42"/></radialGradient>
+  <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+   <stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="rib" x1="0" y1="0" x2="1" y2="0">
+   <stop offset="0" stop-color="#145A88"/><stop offset=".5" stop-color="#2E92CF"/><stop offset="1" stop-color="#145A88"/></linearGradient>
+ </defs>
+</svg>
+<div class="app">
+ <header>
+  <div class="ttl">
+   <h1>Pins and medals<span class="sp" aria-hidden="true"></span></h1>
+   <div class="sub">@@N@@ inductees wear @@TOTAL@@ honours and running marks</div>
+  </div>
+  <div class="legend" id="legend" aria-label="Rim key"></div>
+  <div class="ctrls">
+   <div class="seg" role="group" aria-label="Show">
+    <button class="cap" id="fAll" aria-pressed="true">Everyone</button>
+    <button class="cap" id="fMed" aria-pressed="false">Medal holders</button>
+   </div>
+   <button class="cap" id="gPrev">Previous</button>
+   <div class="mile" id="gPage" aria-live="polite">Page 1 of 1</div>
+   <button class="cap" id="gNext">Next</button>
+  </div>
+ </header>
+ <div class="tape" aria-hidden="true"></div>
+ <main>
+  <section class="grid" id="grid" aria-label="Inductee plates"></section>
+  <aside class="case" aria-label="The pin case">
+   <div class="chead">
+    <div><div class="cname" id="cName"></div><div class="ccls" id="cCls"></div></div>
+    <div class="clock"><div class="dg"><span class="gh" aria-hidden="true">88</span><span id="cN">0</span></div><div class="cl">pins and medals</div></div>
+   </div>
+   <div class="tabs" role="tablist">
+    <button class="cap" role="tab" id="tTheirs" aria-selected="true">Their pins</button>
+    <button class="cap" role="tab" id="tAll" aria-selected="false">Every pin</button>
+    <button class="cap tw" id="tTable" aria-pressed="false" hidden>Table</button>
+   </div>
+   <div class="well" id="well"></div>
+   <div class="pager">
+    <button class="cap" id="pPrev">Previous</button>
+    <div class="mile" id="pPage">1 of 1</div>
+    <button class="cap" id="pNext">Next</button>
+   </div>
+  </aside>
+ </main>
+</div>
+<div id="tip" role="tooltip"></div>
+<script>
+const D = /*DATA*/;
+const TEND = ["#00BFB2","#22D3EE","#67E8F9","#A5F3FC","#BFC5D2","#FBCFE8","#F9A8D4","#F57DBF","#F5559C"];
+function tendColour(z){ const c=[-2,-1.25,-.75,-.25,.25,.75,1.25,2]; let i=0; while(i<c.length && z>=c[i]) i++; return TEND[i]; }
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const css = n => parseFloat(getComputedStyle(document.documentElement).getPropertyValue(n));
+
+function disc(m, reeded){
+  const g=D.glyphs[m.glyph]||"";
+  return `<circle cx="50" cy="50" r="49.5" fill="#070B09"/>`+
+   `<circle cx="50" cy="50" r="47.5" fill="url(#rim-${m.tier})"/>`+
+   (reeded?`<circle cx="50" cy="50" r="45" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="3.4" stroke-dasharray="1.4 2.2"/>`:"")+
+   `<circle cx="50" cy="50" r="47" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>`+
+   `<circle cx="50" cy="50" r="38.6" fill="#070B09"/>`+
+   `<circle cx="50" cy="50" r="37" fill="${m.enamel}"/>`+
+   `<circle cx="50" cy="50" r="37" fill="url(#enamel)"/>`+
+   `<g transform="translate(24 24) scale(1.083)" style="filter:drop-shadow(0 1.2px 0 rgba(0,0,0,.55))">${g}</g>`+
+   `<path d="M20 34 A33 33 0 0 1 66 16 A40 28 0 0 0 20 34Z" fill="url(#gloss)" opacity=".75"/>`;
+}
+function pinHTML(k, i){
+  const m=D.marks[k];
+  return `<span class="pin" data-k="${esc(k)}" role="img" aria-label="${esc(m.word+": "+m.name)}">`+
+    `<svg viewBox="0 0 100 100" style="animation-delay:${(0.25+i*0.07).toFixed(2)}s">${disc(m, m.tier!=="pewter")}</svg></span>`;
+}
+function medalHTML(k, i){
+  const m=D.marks[k];
+  const rib = `<path d="M22 0H48L58 58H40Z" fill="url(#rib)"/><path d="M52 0H78L60 58H42Z" fill="url(#rib)"/>`+
+   `<path d="M31 0H37L46 50H42Z M63 0H69L58 50H54Z" fill="#E9DDC8"/>`+
+   `<path d="M40 58H60L57 66H43Z" fill="#0E3A57"/>`;
+  return `<span class="medal" data-k="${esc(k)}" role="img" aria-label="${esc("Gold medal: "+m.name)}">`+
+   `<svg viewBox="0 0 100 160" style="animation-delay:${(0.2+i*0.15).toFixed(2)}s">${rib}<g transform="translate(0 60)">${disc(m,true)}</g></svg>`+
+   `<span class="shine" aria-hidden="true"></span></span>`;
+}
+
+const S = {filter:"all", page:0, sel:D.plates[0].id, tab:"theirs", table:false, pp:0};
+const list = () => S.filter==="all" ? D.plates : D.plates.filter(p=>p.medal);
+const perPage = () => Math.round(css("--cols"))*Math.round(css("--rows"));
+
+function plateHTML(p){
+  const gold = p.marks.filter(m=>D.marks[m.k].tier==="gold").slice(0, p.photo ? 2 : 1);
+  const rest = p.marks.filter(m=>!gold.includes(m));
+  const n = p.marks.length;
+  const label = `${p.name}, class of ${p.cls}, ${n} ${n===1?"mark":"marks"}`;
+  let top, bib = "";
+  if (p.photo){
+    top = `<img src="${esc(p.photo)}" alt="${esc(p.alt||p.name)}">`;
+    bib = `<span class="cbib" aria-hidden="true"><span class="hole a"></span><span class="hole b"></span><i>Class of</i><b>${p.cls}</b></span>`;
+  } else {
+    const long = p.name.length>24;
+    const mc = gold.length ? (" m"+gold.length) : "";
+    top = `<span class="bibt ${p.kind!=="person"?"race":""}${mc}" aria-hidden="true"><span class="hole a"></span><span class="hole b"></span>`+
+      `<span class="hole c"></span><span class="hole d"></span>`+
+      (long&&!mc?`<span class="fn">${esc(p.name)}</span>`:`<span class="big">${esc(p.ini)}</span>`)+
+      (mc?`<span class="yr"><i>Class of</i>${p.cls}</span>`:`<span class="yr">Class of ${p.cls}</span>`)+`</span>`;
+  }
+  return `<button class="plate" data-id="${p.id}" aria-pressed="${p.id===S.sel}" aria-label="${esc(label)}">`+
+    `<span class="br tl"></span><span class="br tr"></span><span class="br bl"></span><span class="br brr"></span>`+
+    `<span class="pi"><span class="ph">${top}</span>`+
+    `<span class="medals">${gold.map((m,i)=>medalHTML(m.k,i)).join("")}</span>`+
+    `<span class="band${bib?" wb":""}"><span class="lany" aria-hidden="true"></span><span class="pins" data-rest="${esc(JSON.stringify(rest.map(m=>m.k)))}"></span>${bib}`+
+    `<span class="nm"><span>${esc(p.name)}</span></span></span></span></button>`;
+}
+// a name beside the class bib: the largest size (never under 22 px) at which the whole name shows, in two lines or,
+// for the longest names, three
+function fitNames(){
+  document.querySelectorAll(".band.wb .nm > span").forEach(el=>{
+    el.style.cssText=""; const h=el.parentElement.clientHeight; let f=parseFloat(getComputedStyle(el).fontSize);
+    const fits=()=>el.scrollHeight<=el.clientHeight+2 && el.scrollWidth<=el.clientWidth+1;
+    for (; f>=22; f--){
+      for (const [n,lh] of [[2,1.04],[3,1]]){
+        if (n*f*lh>h+.5) continue;
+        el.style.cssText=`font-size:${f}px;line-height:${lh};-webkit-line-clamp:${n}`;
+        if (fits()) return;
+      }
+    }
+  });
+}
+function fitPins(){
+  const pin=css("--pin"), step=css("--step");
+  document.querySelectorAll(".pins").forEach(el=>{
+    const rest=JSON.parse(el.dataset.rest); const w=el.clientWidth;
+    const fit=Math.max(1, Math.floor((w-pin)/step)+1);
+    let html="";
+    if (rest.length<=fit) html=rest.map((k,i)=>pinHTML(k,i)).join("");
+    else { const more=rest.length-fit+1;
+      html=rest.slice(0,fit-1).map((k,i)=>pinHTML(k,i)).join("")+`<span class="more" role="img" aria-label="${more} more in the pin case">+${more}</span>`; }
+    el.innerHTML=html;
+  });
+}
+function renderGrid(){
+  const L=list(), per=perPage(), pages=Math.max(1,Math.ceil(L.length/per));
+  S.page=Math.max(0,Math.min(S.page,pages-1));
+  const slice=L.slice(S.page*per,(S.page+1)*per);
+  const g=document.getElementById("grid");
+  g.innerHTML=slice.map(plateHTML).join("");
+  fitPins(); fitNames();
+  document.getElementById("gPage").textContent=`Page ${S.page+1} of ${pages}`;
+  document.getElementById("gPrev").disabled=S.page===0;
+  document.getElementById("gNext").disabled=S.page>=pages-1;
+  g.querySelectorAll(".plate").forEach(b=>b.addEventListener("click",()=>{S.sel=+b.dataset.id; S.tab="theirs"; S.pp=0; S.table=false;
+    g.querySelectorAll(".plate").forEach(x=>x.setAttribute("aria-pressed", x===b)); renderCase();}));
+}
+function lanesPer(){ const w=document.getElementById("well"); const h=w.clientHeight-12; const lh=css("--laneH"); return Math.max(1,Math.floor(h/lh)); }
+function renderCase(){
+  const p=D.plates.find(x=>x.id===S.sel);
+  document.getElementById("cName").textContent=p.name;
+  document.getElementById("cCls").textContent=`Class of ${p.cls}`;
+  document.getElementById("cN").textContent=p.marks.length;
+  document.getElementById("tTheirs").setAttribute("aria-selected",S.tab==="theirs");
+  document.getElementById("tAll").setAttribute("aria-selected",S.tab==="all");
+  const tt=document.getElementById("tTable"); tt.hidden=S.tab!=="all"; tt.setAttribute("aria-pressed",S.table);
+  tt.textContent=S.table?"Chart":"Table";
+  const well=document.getElementById("well");
+  let rows, per=lanesPer();
+  if (S.tab==="theirs") rows=p.marks.map(m=>({k:m.k, why:m.why}));
+  else rows=Object.keys(D.marks).map(k=>({k})).sort((a,b)=>D.marks[b.k].count-D.marks[a.k].count||D.marks[a.k].name.localeCompare(D.marks[b.k].name));
+  if (S.tab==="all" && S.table) per=Math.max(1,Math.floor((document.getElementById("well").clientHeight-12-52)/css("--laneH")));
+  const pages=Math.max(1,Math.ceil(rows.length/per)); S.pp=Math.max(0,Math.min(S.pp,pages-1));
+  const sl=rows.slice(S.pp*per,(S.pp+1)*per);
+  const max=Math.max(...Object.values(D.marks).map(m=>m.count));
+  if (S.tab==="all" && S.table){
+    well.innerHTML=`<table class="twin"><caption class="sr">How many inductees wear each pin</caption><thead><tr><th>Pin and kind</th><th class="n">Inductees</th></tr></thead><tbody>`+
+      sl.map(r=>{const m=D.marks[r.k];return `<tr><td><b class="tn">${esc(m.name)}</b><i class="tk">${esc(m.word)}</i></td><td class="n">${m.count}</td></tr>`}).join("")+`</tbody></table>`;
+  } else if (!sl.length) {
+    well.innerHTML=`<div class="lane"><div class="lt" style="grid-column:1/-1"><b>Honoured by the Hall</b><i>Their story is in the archive</i></div></div>`;
+  } else {
+    well.innerHTML=sl.map((r,i)=>{
+      const m=D.marks[r.k], lane=S.pp*per+i+1;
+      const tip = S.tab==="theirs" ? r.why : `${m.count} of ${D.plates.length} inductees wear it`;
+      let txt;
+      if (S.tab==="theirs") txt=`<b>${esc(m.name)}</b><i>${esc(m.word)}</i>`;
+      else { const pct=Math.max(14,m.count/max*100);
+        txt=`<b>${esc(m.name)}</b><div class="bar"><span style="width:${pct}%;background:${tendColour(m.z)};animation-delay:${(0.15+i*0.06).toFixed(2)}s">${m.count}</span></div>`; }
+      return `<div class="lane" data-k="${esc(r.k)}" data-tip="${esc(tip)}"><span class="ln" aria-hidden="true">${lane}</span>${pinHTML(r.k,i)}<div class="lt">${txt}</div></div>`;
+    }).join("");
+  }
+  document.getElementById("pPage").textContent=`${S.pp+1} of ${pages}`;
+  document.getElementById("pPrev").disabled=S.pp===0;
+  document.getElementById("pNext").disabled=S.pp>=pages-1;
+}
+function legend(){
+  const L=[["h:National Champion","Gold"],["h:Hall of Famer","Silver"],["h:State Champion","Bronze"],["s:Trailblazer","Pewter: how they ran"]];
+  document.getElementById("legend").innerHTML=L.map(([k,w],i)=>`<span class="lg">${pinHTML(k,i)}<span>${w}</span></span>`).join("");
+}
+// notes behind a hover
+const tip=document.getElementById("tip");
+document.addEventListener("pointerover",e=>{
+  const t=e.target.closest("[data-k]"); if(!t){tip.style.display="none";return;}
+  const m=D.marks[t.dataset.k]; const plate=t.closest(".plate"); let why=t.dataset.tip||"";
+  if(!why && plate){ const p=D.plates.find(x=>x.id===+plate.dataset.id); const mm=p&&p.marks.find(x=>x.k===t.dataset.k); why=mm?mm.why:""; }
+  if(!why) why=`${m.count} of ${D.plates.length} inductees wear it`;
+  tip.innerHTML=`<b>${esc(m.name)}</b><i>${esc(m.word)}</i>${esc(why)}`; tip.style.display="block";
+});
+document.addEventListener("pointermove",e=>{ if(tip.style.display!=="block")return;
+  const r=tip.getBoundingClientRect(); let x=e.clientX+18, y=e.clientY+18;
+  if(x+r.width>innerWidth-8) x=e.clientX-r.width-18; if(y+r.height>innerHeight-8) y=e.clientY-r.height-18;
+  tip.style.left=x+"px"; tip.style.top=y+"px"; });
+const $=id=>document.getElementById(id);
+$("fAll").onclick=()=>{S.filter="all";S.page=0;$("fAll").setAttribute("aria-pressed",true);$("fMed").setAttribute("aria-pressed",false);renderGrid();};
+$("fMed").onclick=()=>{S.filter="med";S.page=0;$("fAll").setAttribute("aria-pressed",false);$("fMed").setAttribute("aria-pressed",true);renderGrid();};
+$("gPrev").onclick=()=>{S.page--;renderGrid();};
+$("gNext").onclick=()=>{S.page++;renderGrid();};
+$("tTheirs").onclick=()=>{S.tab="theirs";S.pp=0;S.table=false;renderCase();};
+$("tAll").onclick=()=>{S.tab="all";S.pp=0;renderCase();};
+$("tTable").onclick=()=>{S.table=!S.table;S.pp=0;renderCase();};
+$("pPrev").onclick=()=>{S.pp--;renderCase();};
+$("pNext").onclick=()=>{S.pp++;renderCase();};
+let rt; addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{renderGrid();renderCase();},120);});
+legend(); renderGrid(); renderCase();
+</script>
+</body>
+</html>

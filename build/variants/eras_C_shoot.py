@@ -42,13 +42,13 @@ MEASURE = r"""
   for (const el of document.querySelectorAll('button,a,[role=button],select,input')) if (vis(el)) { const h = el.getBoundingClientRect().height; if (h < minC) { minC = h; minCEl = el.id || el.className; } }
   out.minControl = minC; out.minControlEl = minCEl;
   // overflow of clipped content in lists/grid (content cut off)
-  let cut = []; for (const el of document.querySelectorAll('.list,.grid,.nm,.rn,.hero,.ph')) if (el.scrollHeight > el.clientHeight + 2 && !el.classList.contains('nm')) cut.push(el.id || el.className);
+  let cut = []; for (const el of document.querySelectorAll('.list,.grid,.hero,.ph,.lanes,.caps,.cap2 .in,.road')) if (el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 2) cut.push((el.id || el.className) + ' ' + el.scrollWidth + '>' + el.clientWidth + ' ' + el.scrollHeight + '>' + el.clientHeight);
   for (const el of document.querySelectorAll('.cap')) if (el.scrollWidth > el.clientWidth + 1) cut.push('cap-ellipsis:' + el.textContent);
   out.cut = cut;
   // photo share of tile
   let minPhoto = 1; for (const fp of document.querySelectorAll('.fp')) { const m = fp.querySelector('.media').getBoundingClientRect(), r = fp.getBoundingClientRect(); minPhoto = Math.min(minPhoto, (m.width*m.height)/(r.width*r.height)); }
   out.minMediaShare = minPhoto;
-  out.pages = {f: document.getElementById('fpg').textContent, r: document.getElementById('rpg').textContent, n: document.getElementById('npg').textContent};
+  out.pages = {f: document.getElementById('fpg').textContent, s: document.getElementById('spg').textContent};
   return out;
 }
 """
@@ -66,7 +66,10 @@ def main():
                 if d == 2010:
                     pg.screenshot(path=str(HERE / f"eras_C_{w}.png"))
                 # walk every page of every panel
-                for panel in "frn":
+                for panel in ("f", "s:races", "s:honours", "s:founder"):
+                    if ":" in panel:
+                        seg = panel.split(":")[1]; panel = "s"
+                        pg.goto(PAGE.as_uri() + f"?d={d}&s={seg}"); pg.wait_for_timeout(900)
                     k = 0
                     while True:
                         m = pg.evaluate(MEASURE)

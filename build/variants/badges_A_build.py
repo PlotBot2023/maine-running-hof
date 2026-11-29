@@ -215,7 +215,7 @@ def crest_svg(fam, tier, g, accent):
         out.append(f'<circle cx="{cx}" cy="{cy}" r="30.5" fill="url(#e-hon)" stroke="#0b1712" stroke-width="1.6"/>')
         out.append(f'<circle cx="{cx}" cy="{cy}" r="27.5" fill="none" stroke="{accent}" stroke-opacity=".55" stroke-width="1"/>')
         out.append(f'<path d="M{cx - 26} {cy - 6}A27 27 0 0 1 {cx + 26} {cy - 6}Q{cx} {cy - 16} {cx - 26} {cy - 6}Z" fill="#fff" fill-opacity=".10"/>')
-        out.append(glyph(g, cx, cy + 1, 36))
+        out.append(glyph(g, cx, cy + 1, 40))
     elif fam == "role":
         c = [50, 48]
         poly = SHIELD
@@ -231,29 +231,31 @@ def crest_svg(fam, tier, g, accent):
         for x, y in ((24, 15), (76, 15)):
             out.append(f'<circle cx="{x}" cy="{y}" r="3" fill="#1c2329" opacity=".55"/><circle cx="{x - .6}" cy="{y - .6}" r="1.4" fill="#fff" opacity=".6"/>')
         out.append(f'<polygon points="{pts(inset(poly, c, 0.86))}" fill="none" stroke="{accent}" stroke-opacity=".5" stroke-width="1"/>')
-        out.append(glyph(g, 50, 56, 40))
+        out.append(glyph(g, 50, 57, 44))
     else:
         c = [50, 53]
         poly = GEM
         shp = lambda a, k=1.1: f'<polygon points="{pts(inset(poly, c, k))}" fill="none" stroke-linejoin="round" {a}/>'  # noqa: E731
         out.append(f'<polygon points="{pts(poly)}" class="cr-glow" style="stroke:{accent}"/>')
-        inn = inset(poly, c, 0.78)
+        inn = inset(poly, c, 0.84)
+        ar, ag_, ab = int(accent[1:3], 16), int(accent[3:5], 16), int(accent[5:7], 16)
         n = len(poly)
         for i in range(n):
             p, q = poly[i], poly[(i + 1) % n]
             mx, my = (p[0] + q[0]) / 2 - c[0], (p[1] + q[1]) / 2 - c[1]
             L = math.hypot(mx, my) or 1
             t = ((mx / L) * LIGHT[0] + (my / L) * LIGHT[1] + 1) / 2
-            lum = int(40 + 175 * t)
-            col = f"rgb({lum},{min(255, lum + 6)},{min(255, lum + 10)})"
+            lum = 40 + 175 * t
+            col = (f"rgb({int(lum * .72 + ar * .28 * (.35 + .65 * t))},{int(lum * .72 + ag_ * .28 * (.35 + .65 * t))},"
+                   f"{int(lum * .72 + ab * .28 * (.35 + .65 * t))})")
             out.append(f'<polygon points="{pts([p, q, inn[(i + 1) % n], inn[i]])}" fill="{col}"/>')
         seams = "".join(f"M{poly[i][0]} {poly[i][1]}L{inn[i][0]:.1f} {inn[i][1]:.1f}" for i in range(n))
         out.append(f'<path d="{seams}" stroke="#fff" stroke-opacity=".25" stroke-width=".8"/>')
         out.append(f'<polygon points="{pts(inn)}" fill="url(#e-sty)"/>')
-        out.append(f'<polygon points="{pts(inset(poly, c, 0.55))}" class="cr-bloom" style="fill:{accent}"/>')
+        out.append(f'<polygon points="{pts(inset(poly, c, 0.6))}" class="cr-bloom" style="fill:{accent}"/>')
         out.append(f'<polygon points="{pts(inn)}" fill="none" stroke="{accent}" stroke-opacity=".75" stroke-width="1.4"/>')
         out.append(f'<polygon points="{pts(poly)}" fill="none" stroke="#0c1013" stroke-width="1.4" stroke-linejoin="round"/>')
-        out.append(glyph(g, 50, 53, 44))
+        out.append(glyph(g, 50, 53, 52))
     out.append("</svg>")
     return "".join(out)
 
@@ -445,8 +447,8 @@ def main():
         people.append({
             "id": c["page_id"], "name": clean(c["name"]), "cls": c["class_year"], "kind": c["kind"],
             "photo": photo, "ini": initials(c["name"], c["kind"]), "marks": mk, "clock": clock,
-            "why": (top_why[:1].upper() + top_why[1:]) if top_why else "",
-            "ncls": n_cls,
+            "why": (top_why[:1].upper() + top_why[1:]).split(" (")[0] if top_why else "",
+            "ncls": n_cls, "dup": [a["name"] for a in c["archetypes"] if a["name"] in badge_names],
         })
 
     data = {"marks": {k: {kk: vv for kk, vv in v.items()} for k, v in marks.items()}, "people": people,

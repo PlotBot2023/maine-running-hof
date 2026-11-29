@@ -307,7 +307,7 @@ def main() -> None:
     table_rows = [{k: r.get(k) for k in ("year", "lane", "race", "time", "field", "beat", "heat", "ag", "doy")}
                   for r in sorted(rows, key=lambda r: ((r["year"] or 9999), r["doy"]))]
     for t in table_rows:
-        t["lane"] = dict(LANES).get(t["lane"], "Not printed") if t["lane"] else "Not printed"
+        t["lane"] = dict(LANES).get(t["lane"], "Unlisted") if t["lane"] else "Unlisted"
 
     # photos: resized copies for the page
     ASSETS.mkdir(parents=True, exist_ok=True)
@@ -390,14 +390,14 @@ TEMPLATE = r"""<!DOCTYPE html>
   --gr1:#3A3F44; --gr2:#5B636B; --gr3:#8B949C; --wood:#C9B08A; --sand:#DDC4A5; --drift:#E9DDC8;
   --ink:#F5F1EA; --ink2:#E6D9C4; --dk:#0A1222; --ground1:#121A17; --ground2:#1A2329;
   --gap:16px; --pad:14px; --lw:clamp(370px, 26vw, 520px);
-  --hw:150px; --cw:244px; --clockh:34px; --rmax:27px;
-  --fs:24px; --fs-s:22px; --name:42px; --title:40px; --hero:72px;
+  --hw:160px; --cw:250px; --clockh:34px; --rmax:27px;
+  --fs:24px; --fs-s:24px; --name:42px; --title:40px; --hero:72px;
   --num:"Bahnschrift Condensed","Bahnschrift",system-ui,sans-serif;
   --serif:Georgia,"Times New Roman",serif;
   --sans:"Segoe UI",system-ui,sans-serif;
 }
 @media (min-width:1600px) and (min-height:900px){
-  :root{ --gap:20px; --pad:18px; --hw:190px; --cw:300px; --clockh:44px; --rmax:36px; --fs:26px; --fs-s:24px; --name:56px; --title:52px; --hero:84px; }
+  :root{ --gap:20px; --pad:18px; --hw:190px; --cw:300px; --clockh:44px; --rmax:36px; --fs:26px; --fs-s:24px; --name:60px; --title:52px; --hero:84px; }
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
@@ -491,7 +491,7 @@ body{
   font:700 22px/1 var(--num);border:2px solid #0A1222;box-shadow:0 0 12px -2px #90E199}
 .legend .wide{display:none;margin-left:12px;padding-left:16px;border-left:2px solid rgba(221,196,165,.3)}
 @media (min-width:1600px){ .legend .wide{display:inline} }
-.lanes{position:relative;display:flex;flex-direction:column;min-height:0;border-radius:12px;overflow:clip;
+.lanes{position:relative;isolation:isolate;z-index:0;display:flex;flex-direction:column;min-height:0;border-radius:12px;overflow:clip;
   background:linear-gradient(180deg,#0C1411,#0F1815);box-shadow:inset 0 4px 14px rgba(0,0,0,.75), inset 0 -1px 0 rgba(245,241,234,.06)}
 .lane{flex:1 1 0;min-height:0;display:grid;grid-template-columns:var(--hw) minmax(0,1fr) 16px var(--cw);align-items:stretch;position:relative}
 .lane + .lane{border-top:2px solid rgba(245,241,234,.30)}
@@ -528,7 +528,9 @@ body{
 .axis .bt{font-size:var(--fs-s);color:var(--sand);text-align:center}
 
 /* the dots: one finish each, the heat by z, the size by runners beaten, the percent beaten written on it */
-.dot{position:absolute;height:56px;padding:0;margin:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:1}
+.dot{position:absolute;height:56px;padding:0;margin:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:1;pointer-events:none}
+.dot .d{pointer-events:auto;position:relative}
+.dot .d::after{content:"";position:absolute;left:50%;top:50%;width:max(100%, 56px);height:max(100%, 56px);translate:-50% -50%;border-radius:50%}
 .dot .d{display:flex;align-items:center;justify-content:center;border-radius:50%;background:radial-gradient(circle at 38% 30%, rgba(255,255,255,.55), transparent 42%), var(--c);
   color:#0A1222;font:700 22px/1 var(--num);font-variant-numeric:tabular-nums;border:2px solid #0A1222;
   box-shadow:0 0 0 1px rgba(255,255,255,.3), 0 0 16px -2px var(--c), 0 0 30px -10px var(--c), 0 4px 6px rgba(0,0,0,.6);
@@ -537,18 +539,18 @@ body{
 @keyframes pop{to{clip-path:circle(150% at 50% 50%)}}
 .dot.best .d{box-shadow:0 0 0 3px #0A1222, 0 0 0 6px var(--sand), 0 0 22px 0 rgba(221,196,165,.6), 0 4px 6px rgba(0,0,0,.6)}
 .dot.sel .d{box-shadow:0 0 0 3px #0A1222, 0 0 0 7px #FFFFFF, 0 0 26px 2px rgba(255,255,255,.7)}
-.dot.best{z-index:2}
-.dot:hover{z-index:4}
+.dot:hover{z-index:80 !important}
 .tip{position:fixed;z-index:30;pointer-events:none;padding:10px 16px;border-radius:12px;max-width:520px;font-size:var(--fs-s);line-height:1.25;
   background:rgba(12,20,17,.97);border:1px solid rgba(221,196,165,.6);box-shadow:0 12px 24px rgba(0,0,0,.6);display:none}
 .tip b{display:block;font:700 var(--fs)/1.15 var(--serif)}
 
 /* the overlays: the race plate (a bib) and the table twin, over the lanes */
+.race > *{grid-column:1}
 .race > .head{grid-row:1}.race > .legend{grid-row:2}.race > .lanes{grid-row:3}.race > .axis{grid-row:4}
 .ov{grid-row:2 / 5;grid-column:1;z-index:10;display:none;align-items:stretch;justify-content:center;min-height:0;border-radius:12px;
   background:rgba(8,13,11,.78);backdrop-filter:blur(3px);padding:10px}
 .ov.open{display:flex}
-.plate{position:relative;width:min(1180px,100%);display:grid;grid-template-rows:auto minmax(0,1fr) auto;border-radius:14px;color:#13201A;
+.plate{position:relative;width:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;border-radius:14px;color:#13201A;
   background:linear-gradient(180deg,#F4ECDF,#E6D8C2);box-shadow:0 0 0 3px #0B120F,0 30px 60px -10px rgba(0,0,0,.85), inset 0 -3px 0 rgba(0,0,0,.1);
   clip-path:inset(0 0 100% 0 round 14px);animation:unroll .45s ease-out forwards}
 @keyframes unroll{to{clip-path:inset(0 0 0 0 round 14px)}}
@@ -556,25 +558,25 @@ body{
 .plate .pin.a{left:14px;top:auto;bottom:auto}
 .p-top{display:flex;align-items:center;gap:16px;padding:12px 22px 12px 44px;background:linear-gradient(180deg,var(--ever2),var(--ever));color:var(--ink);border-radius:14px 14px 0 0;
   border-bottom:4px solid #0B120F;position:relative}
-.p-top h2{margin:0;flex:1;min-width:0;font:700 calc(var(--fs) + 10px)/1.1 var(--serif)}
+.p-top h2{margin:0;flex:1;min-width:0;font:700 clamp(34px, 4.2vh, 46px)/1.1 var(--serif)}
 .p-top .dist{flex:none;padding:6px 16px;border-radius:8px;background:#0B120F;color:#FFFFFF;font:700 var(--fs)/1 var(--sans);box-shadow:inset 0 0 0 2px #F5F1EA}
 .tape{position:absolute;left:0;right:0;bottom:-14px;height:10px;background:repeating-linear-gradient(90deg,#F5F1EA 0 18px,var(--link) 18px 36px);opacity:.9}
-.p-body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:18px;padding:26px 30px 10px 30px;min-height:0;align-items:center}
-.clockwell{border-radius:14px;padding:18px 18px 14px;background:linear-gradient(180deg,#0C1210,#18211E);box-shadow:inset 0 4px 14px rgba(0,0,0,.9),0 0 0 3px #3A3F44,0 0 0 5px #0B120F;
+.p-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(18px,3vw,48px);padding:clamp(24px,4vh,56px) clamp(28px,3vw,56px) 10px;min-height:0;align-items:center}
+.clockwell{border-radius:14px;padding:clamp(14px,3vh,34px) 22px clamp(12px,2.4vh,28px);background:linear-gradient(180deg,#0C1210,#18211E);box-shadow:inset 0 4px 14px rgba(0,0,0,.9),0 0 0 3px #3A3F44,0 0 0 5px #0B120F;
   display:flex;flex-direction:column;align-items:center;gap:10px}
-.clockwell .clk{height:clamp(80px, 15vh, 150px)}
+.clockwell .clk{height:clamp(90px, 26vh, 290px);max-width:100%}
 .clockwell .clk .on{fill:#FFF8EA;filter:drop-shadow(0 0 6px rgba(255,248,234,.8))}
 .clockwell .lbl{color:var(--sand);font-size:var(--fs-s)}
 .clockwell .mat{width:100%;height:16px;border-radius:4px;background:repeating-linear-gradient(90deg,#2A3030 0 10px,#3A4242 10px 12px);box-shadow:inset 0 2px 3px rgba(0,0,0,.8)}
-.pf{display:flex;flex-direction:column;gap:14px;min-width:0}
-.fbar{position:relative;height:30px;border-radius:999px;background:#2A3030;box-shadow:inset 0 3px 6px rgba(0,0,0,.8),0 0 0 2px #0B120F;overflow:hidden}
+.pf{display:flex;flex-direction:column;gap:clamp(12px,2.2vh,26px);min-width:0}
+.fbar{position:relative;height:clamp(30px,4vh,44px);border-radius:999px;background:#2A3030;box-shadow:inset 0 3px 6px rgba(0,0,0,.8),0 0 0 2px #0B120F;overflow:hidden}
 .fbar i{position:absolute;left:0;top:0;bottom:0;width:var(--w);background:linear-gradient(180deg,rgba(255,255,255,.45),transparent 60%),var(--c);border-right:4px solid #0A1222;clip-path:inset(0 100% 0 0);animation:lay .8s .2s ease-out forwards}
 .fbar b{position:absolute;right:12px;top:50%;translate:0 -50%;font:700 22px/1 var(--sans);color:#F5F1EA}
-.fbar-k{display:flex;justify-content:space-between;font:600 var(--fs-s)/1 var(--sans);color:#3B4A42}
-.beat{align-self:flex-start;padding:10px 20px;border-radius:999px;background:var(--c);color:#0A1222;font:700 calc(var(--fs) + 12px)/1.05 var(--num);
+.fbar-k{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;white-space:nowrap;font:600 var(--fs)/1.1 var(--sans);color:#33423A}
+.beat{align-self:flex-start;padding:10px 24px;border-radius:999px;background:var(--c);color:#0A1222;font:700 clamp(40px, 5.2vh, 60px)/1.05 var(--num);
   border:2px solid #0A1222;box-shadow:0 0 0 2px rgba(10,18,34,.25),0 6px 12px -6px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.55)}
-.pf .row{font:700 calc(var(--fs) + 4px)/1.2 var(--sans);color:#13201A}
-.pf .row span{display:block;font:600 var(--fs-s)/1.2 var(--sans);color:#3B4A42}
+.pf .row{font:700 clamp(28px, 3.4vh, 38px)/1.2 var(--sans);color:#13201A}
+.pf .row span{display:block;font:600 var(--fs)/1.25 var(--sans);color:#33423A}
 .p-foot{display:flex;gap:12px;justify-content:flex-end;padding:10px 22px 16px}
 .plate .btn{color:var(--ink)}
 /* the table twin */
@@ -583,9 +585,9 @@ body{
   clip-path:inset(0 0 100% 0 round 14px);animation:unroll .4s ease-out forwards}
 .tbl h2{margin:0;font:700 calc(var(--fs) + 8px)/1.1 var(--serif)}
 .tbl h2 span{font:600 var(--fs-s)/1 var(--sans);color:var(--sand);margin-left:12px}
-.tbl table{width:100%;border-collapse:separate;border-spacing:0 4px;table-layout:fixed;font-size:var(--fs-s)}
-.tbl th{text-align:left;color:var(--sand);font-weight:700;padding:4px 10px}
-.tbl td{padding:6px 10px;background:rgba(6,10,9,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tbl table{width:100%;border-collapse:separate;border-spacing:0 4px;table-layout:fixed;font-size:var(--fs)}
+.tbl th{text-align:left;color:var(--sand);font-weight:700;padding:4px 8px;white-space:nowrap}
+.tbl td{padding:7px 8px;background:rgba(6,10,9,.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tbl td.h{color:#0A1222;font-weight:700;text-align:center}
 .tbl .num{font-family:var(--num);font-variant-numeric:tabular-nums}
 .tbl .tf{display:flex;align-items:center;gap:12px}
@@ -593,9 +595,12 @@ body{
 /* the story, over the whole page */
 .sov{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;background:rgba(10,15,13,.97);padding:var(--gap)}
 .sov.open{display:flex}
-.sbox{width:min(1560px,100%);height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--gap);
+.sbox{width:100%;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:var(--gap);
   clip-path:inset(0 0 100% 0 round 16px);animation:unroll .45s ease-out forwards}
 .sbox .photo{height:100%}
+.sbox .glass{background-color:#141D1A}
+.stext{justify-content:center}
+@media (min-height:900px){ .stext p{font-size:32px !important} .stext blockquote{font-size:36px !important} .stext h2{font-size:60px !important} }
 .sbox .vs{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 .stext{display:flex;flex-direction:column;gap:16px;min-height:0}
 .stext h2{margin:0;font:700 calc(var(--title) - 4px)/1.05 var(--serif)}
@@ -646,7 +651,7 @@ body{
       <span class="w">Further back</span>
       <span class="tray" aria-hidden="true" id="tray"></span>
       <span class="w">Far ahead</span>
-      <span class="eg" aria-hidden="true">96</span><span class="w">percent of the field he beat</span>
+      <span class="eg" aria-hidden="true">96</span><span class="w">percent he beat</span>
       <span class="w wide">Bigger dot, more runners beaten</span>
     </div>
     <div class="lanes" id="lanes">@@LANES@@</div>
@@ -721,7 +726,7 @@ function drawDots(){
   for (const lane of document.querySelectorAll(".lane")){
     const tr = lane.querySelector(".tr"); tr.querySelectorAll(".dot").forEach(e => e.remove());
     const W = tr.clientWidth, H = tr.clientHeight;
-    const yw = W / span, rmax = Math.max(19, Math.min(rmaxVar, H * 0.46, yw * 0.62)), rmin = Math.max(17, rmax * 0.66);
+    const yw = W / span, rmax = Math.max(17, Math.min(rmaxVar, H * 0.46, yw * 0.58)), rmin = Math.max(15, rmax * 0.66);
     const dots = D.dots.filter(d => d.lane === lane.dataset.lane);
     const placed = [];
     for (const d of dots){
@@ -732,9 +737,9 @@ function drawDots(){
       let best = null;
       for (let iy = 0; iy <= 8; iy++){
         const dy = o * (iy === 0 ? 0 : (iy % 2 ? 1 : -1) * Math.ceil(iy / 2) / 4);
-        for (let ix = -4; ix <= 4; ix++){
+        for (let ix = -10; ix <= 10; ix++){
           const x = Math.max(r + 2, Math.min(W - r - 2, x0 + ix * r * 0.3));
-          const c = cost(x, H / 2 + dy) * 10 + Math.abs(x - x0) * 0.6 + Math.abs(dy) * 0.08;
+          const c = cost(x, H / 2 + dy) * 14 + Math.abs(x - x0) * 0.5 + Math.abs(dy) * 0.08;
           if (!best || c < best.c) best = {x, y: H / 2 + dy, c};
         }
       }
@@ -743,7 +748,7 @@ function drawDots(){
       const b = document.createElement("button");
       b.type = "button"; b.className = "dot" + (d.best ? " best" : "") + (r > 24 ? " big" : "");
       b.dataset.i = d.i;
-      b.style.cssText = `left:${(x - Math.max(r, 20)).toFixed(1)}px;top:${(y - 28).toFixed(1)}px;width:${(Math.max(r, 20) * 2).toFixed(1)}px;--c:${D.heat[d.heat]};--dl:${(250 + xf(d.year, d.doy) * 900 + (+lane.style.getPropertyValue("--li")) * 40).toFixed(0)}ms`;
+      b.style.cssText = `z-index:${d.best ? 70 : Math.round(60 - r)};left:${(x - Math.max(r, 20)).toFixed(1)}px;top:${(y - 28).toFixed(1)}px;width:${(Math.max(r, 20) * 2).toFixed(1)}px;--c:${D.heat[d.heat]};--dl:${(250 + xf(d.year, d.doy) * 900 + (+lane.style.getPropertyValue("--li")) * 40).toFixed(0)}ms`;
       b.setAttribute("aria-label", `${laneLabel[d.lane]}, ${d.year}, ${d.race}, ${d.time}, beat ${fmt(d.beat)} of ${fmt(d.field)}`);
       b.innerHTML = `<span class="d" style="width:${(2 * r).toFixed(1)}px;height:${(2 * r).toFixed(1)}px">${d.pct}</span>`;
       b.addEventListener("click", () => openPlate(d.i));
@@ -777,8 +782,8 @@ function openPlate(i){
         <span class="beat">Beat ${fmt(d.beat)} of ${fmt(d.field)}</span>
         <div class="fbar" role="img" aria-label="ahead of ${d.pct} percent of the field" style="--w:${d.pct}%"><i></i></div>
         <div class="fbar-k"><span>Runners he beat, ${d.pct} percent</span>${d.best ? "<span>His best in this lane</span>" : ""}</div>
-        <div class="row">${d.ag ? esc(d.ag) : "Age group place not printed"}<span>Age group place</span></div>
-        <div class="row">${esc(d.date || d.year)}${d.town ? ", " + esc(d.town) : ""}<span>Age ${d.age}</span></div>
+        <div class="row">${d.ag ? esc(d.ag) : "Not printed"}<span>Age group place</span></div>
+        <div class="row">${esc(d.date || d.year)}${d.town ? ", " + esc(d.town) : ""}<span>${d.age ? "Age " + d.age : "Race day"}</span></div>
       </div>
     </div>
     <footer class="p-foot">
@@ -802,13 +807,17 @@ function drawTable(){
   const ov = $("#tableOv");
   ov.innerHTML = `<div class="tbl"><h2 id="tTitle">Every finish<span>${D.table.length} finishes. ${D.setAside} printed times set aside</span></h2><div id="tWrap" style="min-height:0;overflow:hidden"></div>
     <div class="tf"><span class="pg" id="tPg"></span><button class="btn" id="tPrev" type="button">Previous page</button><button class="btn" id="tNext" type="button">Next page</button><button class="btn" id="tClose" type="button">Close table</button></div></div>`;
-  const wrap = $("#tWrap"), rowH = 48, per = Math.max(3, Math.floor((wrap.clientHeight - 44) / rowH));
+  const wrap = $("#tWrap");
+  const render = (rows) => `<table><colgroup><col style="width:8%"><col style="width:14%"><col><col style="width:10%"><col style="width:18%"><col style="width:15%"></colgroup>
+    <thead><tr><th scope="col">Year</th><th scope="col">Distance</th><th scope="col">Race</th><th scope="col">Time</th><th scope="col">Beat</th><th scope="col">In his age</th></tr></thead><tbody>` +
+    rows.map(r => `<tr><td class="num">${r.year || "Unlisted"}</td><td>${esc(r.lane)}</td><td title="${esc(r.race)}">${esc(r.race)}</td><td class="num">${esc(r.time)}</td>
+      <td class="h num" style="background:${D.heat[r.heat]}">${fmt(r.beat)} of ${fmt(r.field)}</td><td>${esc((r.ag || "").replace(/ in his .*/, "")) || "Unlisted"}</td></tr>`).join("") + `</tbody></table>`;
+  wrap.innerHTML = render(D.table.slice(0, 2));
+  const trs = wrap.querySelectorAll("tbody tr"), th = wrap.querySelector("thead").getBoundingClientRect().height;
+  const rowH = trs[1].getBoundingClientRect().top - trs[0].getBoundingClientRect().top;
+  const per = Math.max(3, Math.floor((wrap.clientHeight - th - 8) / rowH));
   const pages = Math.ceil(D.table.length / per); page = Math.min(page, pages - 1);
-  const rows = D.table.slice(page * per, page * per + per);
-  wrap.innerHTML = `<table><colgroup><col style="width:7%"><col style="width:15%"><col><col style="width:10%"><col style="width:18%"><col style="width:13%"></colgroup>
-    <thead><tr><th scope="col">Year</th><th scope="col">Distance</th><th scope="col">Race</th><th scope="col">Time</th><th scope="col">Beat</th><th scope="col">Age group</th></tr></thead><tbody>` +
-    rows.map(r => `<tr><td class="num">${r.year || "Not printed"}</td><td>${esc(r.lane)}</td><td title="${esc(r.race)}">${esc(r.race)}</td><td class="num">${esc(r.time)}</td>
-      <td class="h num" style="background:${D.heat[r.heat]}">${fmt(r.beat)} of ${fmt(r.field)}</td><td>${esc((r.ag || "").replace(/ in his .*/, "")) || "Not printed"}</td></tr>`).join("") + `</tbody></table>`;
+  wrap.innerHTML = render(D.table.slice(page * per, page * per + per));
   $("#tPg").textContent = `Page ${page + 1} of ${pages}`;
   $("#tPrev").disabled = page === 0; $("#tNext").disabled = page >= pages - 1;
   $("#tPrev").onclick = () => { page--; drawTable(); }; $("#tNext").onclick = () => { page++; drawTable(); };
@@ -823,7 +832,7 @@ function openStory(){
   ov.innerHTML = `<div class="sbox"><div class="glass sleft"><div class="photo"><img id="sImg" src="${D.versions[0].src}" alt="Bob Payne carrying the Olympic torch, 1984"></div>
     <div class="vs" role="group" aria-label="Photo version">${D.versions.map((v, i) => `<button class="btn" type="button" data-v="${i}" aria-pressed="${i === 0}" title="${esc(v.note)}">${esc(v.label)}</button>`).join("")}</div></div>
     <div class="glass stext"><h2 id="sTitle">${esc(s.title)}</h2><p>${esc(s.summary)}</p><blockquote>"${esc(s.quote)}"<br><span class="src">Bob Payne, in Maine Running, October 1984</span></blockquote>
-    <span class="src">${esc(s.source)}</span><div style="flex:1"></div><div><button class="btn" type="button" id="sClose">Close the story</button></div></div></div>`;
+    <span class="src">${esc(s.source)}</span><div><button class="btn" type="button" id="sClose">Close the story</button></div></div></div>`;
   ov.classList.add("open");
   ov.querySelectorAll("[data-v]").forEach(b => b.onclick = () => { $("#sImg").src = D.versions[+b.dataset.v].src;
     ov.querySelectorAll("[data-v]").forEach(x => x.setAttribute("aria-pressed", x === b)); });

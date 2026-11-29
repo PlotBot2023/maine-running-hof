@@ -106,12 +106,12 @@ def sevenseg(text: str, label: str) -> str:
     for ch in text:
         if ch == ":":
             on.append(f'<rect x="{x+1:.1f}" y="15" width="6" height="6" rx="1"/><rect x="{x+1:.1f}" y="35" width="6" height="6" rx="1"/>')
-            x += 12
+            x += 11
             continue
         segs = seg_paths(x)
         for k, d in segs.items():
             (on if k in SEG[ch] else off).append(f'<path d="{d}"/>')
-        x += 38
+        x += 35
     wv = x
     return (f'<svg class="clk" viewBox="0 -3 {wv:.0f} 60" role="img" aria-label="{esc(label)}">'
             f'<g class="off">{"".join(off)}</g><g class="on">{"".join(on)}</g></svg>')
@@ -292,7 +292,7 @@ def build_decade(d, cards, series, bob):
         tiles.append({
             "name": plain(c["name"]), "cy": c["class_year"], "kind": c["kind"], "ini": initials(c),
             "photo": photo_src(c), "alt": plain((c["photos"][0].get("alt") or c["name"])) if c.get("photos") else "",
-            "crests": [b["name"] for b in bl[:2]], "more": max(0, len(bl) - 2),
+            "crests": [b["name"] for b in bl[:1]], "more": max(0, len(bl) - 1),
             "note": ". ".join(note),
         })
 
@@ -389,9 +389,10 @@ CSS = r"""
 :root{
   --pine:#1F3D2E; --pine2:#2F5A43; --pine3:#3E8E6E; --slate:#2C4A5E; --ocean:#4A7891; --link:#2384BD;
   --g1:#3A3F44; --g2:#5B636B; --g3:#8B949C; --wood:#C9B08A; --sand:#DDC4A5; --drift:#E9DDC8; --ink:#F5F1EA;
-  --inkd:#0A1222; --night1:#121A17; --night2:#1A2329; --deep:#0D1311;
-  --gap:clamp(12px, 1.75vh, 22px); --ctl:clamp(56px, 6vh, 66px); --rad:18px;
+  --inkd:#0A1222; --night1:#121A17; --night2:#1A2329;
+  --gap:clamp(12px, 1.6vh, 20px); --ctl:clamp(56px, 6vh, 64px); --rad:18px;
   --disp:Georgia, "Times New Roman", serif; --num:Bahnschrift, "DIN Alternate", system-ui, sans-serif;
+  --cond:"Bahnschrift Condensed", "Bahnschrift SemiCondensed", Bahnschrift, "Arial Narrow", system-ui, sans-serif;
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
@@ -406,26 +407,28 @@ body{color:var(--ink);font:600 24px/1.25 var(--num);background:var(--night1);
   background-size:260px 260px, 900px 600px, auto, auto, auto, auto}
 button{font:inherit;color:inherit;cursor:pointer}
 button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
-.app{height:100vh;display:grid;grid-template-rows:auto auto minmax(0,1fr);gap:var(--gap);padding:var(--gap)}
+.app{height:100vh;display:grid;grid-template-rows:auto auto minmax(0,1fr);grid-template-columns:minmax(0,1fr);gap:var(--gap);padding:var(--gap)}
 
 /* the road: decade mile markers on a road with a centre line */
-.road{position:relative;display:flex;align-items:center;gap:14px;padding:8px 10px;border-radius:999px;
+.road{position:relative;display:flex;align-items:center;gap:14px;padding:6px 8px;border-radius:999px;
   background:linear-gradient(180deg,#2A2F33,#22272B);
   box-shadow:inset 0 2px 10px rgba(0,0,0,.6), inset 0 0 0 1px rgba(0,0,0,.5), 0 1px 0 rgba(245,241,234,.08)}
 .road::before{content:"";position:absolute;left:24px;right:24px;top:50%;height:5px;margin-top:-2.5px;
-  background:repeating-linear-gradient(90deg, rgba(221,196,165,.55) 0 34px, transparent 34px 60px);border-radius:3px}
-.mk{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:var(--ctl);
+  background:repeating-linear-gradient(90deg, rgba(221,196,165,.6) 0 34px, transparent 34px 60px);border-radius:3px}
+.mk{position:relative;flex:1;display:flex;align-items:center;justify-content:center;gap:14px;min-height:var(--ctl);padding:0 10px;
   border-radius:12px;border:3px solid var(--ink);background:linear-gradient(180deg,#2B5A43,#1F3D2E);
   box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(245,241,234,.22), 0 8px 14px -6px rgba(0,0,0,.8);
-  font:700 30px/1 var(--num);letter-spacing:.01em;font-variant-numeric:tabular-nums}
-.mk small{font:700 22px/1 var(--num);color:var(--drift);margin-top:3px}
-.mk[aria-current="page"]{background:linear-gradient(180deg,#F3EADB,#E2D2B6);color:var(--pine);border-color:var(--link);
-  box-shadow:0 0 0 2px #0B100E, 0 0 0 5px rgba(35,132,189,.55), 0 0 22px 2px rgba(35,132,189,.55), inset 0 2px 0 #fff}
-.mk[aria-current="page"] small{color:#24442F}
-.nav{flex:none;display:inline-flex;align-items:center;gap:12px;min-height:var(--ctl);padding:0 26px;border-radius:999px;
+  font:700 32px/1 var(--num);font-variant-numeric:tabular-nums}
+.mk small{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:40px;padding:0 8px;border-radius:999px;
+  font:700 24px/1 var(--num);color:var(--pine);background:var(--drift);box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 #fff}
+.mk[aria-current="page"]{background:linear-gradient(180deg,#F3EADB,#E2D2B6);color:var(--pine);border-color:#2384BD;
+  box-shadow:0 0 0 2px #0B100E, 0 0 0 5px rgba(35,132,189,.6), 0 0 22px 2px rgba(35,132,189,.6), inset 0 2px 0 #fff}
+.mk[aria-current="page"] small{background:var(--pine);color:var(--ink);box-shadow:0 0 0 2px #0B100E}
+.nav{position:relative;z-index:1;flex:none;display:inline-flex;align-items:center;gap:12px;min-height:var(--ctl);padding:0 24px;border-radius:999px;
   font:700 26px/1 var(--num);background:linear-gradient(180deg,#46505A,#2E353B);border:2px solid #0B100E;
-  box-shadow:0 0 0 2px rgba(35,132,189,.7), inset 0 2px 0 rgba(245,241,234,.25), inset 0 -3px 0 rgba(0,0,0,.35), 0 0 16px -4px rgba(35,132,189,.8)}
-.nav:disabled{opacity:1;color:var(--g3);box-shadow:0 0 0 2px var(--g2), inset 0 2px 0 rgba(245,241,234,.12);cursor:default}
+  box-shadow:0 0 0 2px rgba(35,132,189,.75), inset 0 2px 0 rgba(245,241,234,.25), inset 0 -3px 0 rgba(0,0,0,.35), 0 0 16px -4px rgba(35,132,189,.8)}
+.nav:disabled,.pbtn:disabled{color:#AEB5BC;background:linear-gradient(180deg,#353B40,#2A2F33);box-shadow:0 0 0 2px var(--g2);cursor:default}
+@media (max-width: 1600px){ .wide{display:none} }
 .chev{width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent}
 .chev.l{border-right:15px solid currentColor}.chev.r{border-left:15px solid currentColor}
 
@@ -444,9 +447,9 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
    linear-gradient(var(--b),var(--b)) bottom left/var(--l) var(--w) no-repeat, linear-gradient(var(--b),var(--b)) bottom left/var(--w) var(--l) no-repeat,
    linear-gradient(var(--b),var(--b)) bottom right/var(--l) var(--w) no-repeat, linear-gradient(var(--b),var(--b)) bottom right/var(--w) var(--l) no-repeat}
 
-/* hero banner */
-.hero{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(18px,2.4vw,44px);
-  padding:clamp(12px,1.9vh,24px) clamp(22px,2.4vw,40px) clamp(24px,3vh,36px) clamp(30px,2.8vw,48px);overflow:hidden;
+/* hero banner: the decade, its classes and its numbers */
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(18px,2.2vw,40px);
+  padding:clamp(12px,1.6vh,20px) clamp(20px,2vw,32px) clamp(26px,3vh,34px) clamp(30px,2.6vw,46px);overflow:hidden;
   background:
     repeating-linear-gradient(135deg, rgba(245,241,234,.05) 0 3px, transparent 3px 18px),
     radial-gradient(60% 140% at 0% 50%, rgba(62,142,110,.45), transparent 70%),
@@ -454,87 +457,113 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
     linear-gradient(165deg, rgba(47,90,67,.80), rgba(28,40,48,.92))}
 .hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:12px;background:linear-gradient(180deg,#3E8E6E,#2384BD 60%,#C9B08A);
   box-shadow:0 0 18px rgba(35,132,189,.6)}
-.tape{position:absolute;left:12px;right:0;bottom:0;height:14px;
-  background:repeating-linear-gradient(90deg,#E9DDC8 0 14px,#1A2329 14px 28px),#1A2329;
-  opacity:.9}
+.tape{position:absolute;left:12px;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,#E9DDC8 0 14px,#1A2329 14px 28px);opacity:.9}
 .tape::after{content:"";position:absolute;inset:7px 0 0 0;background:repeating-linear-gradient(90deg,#1A2329 0 14px,#E9DDC8 14px 28px)}
-.eyebrow{font:700 24px/1.1 var(--num);color:var(--sand);letter-spacing:.02em}
-.ttl{margin:2px 0 0;font:700 clamp(72px,10.2vh,112px)/0.95 var(--disp);letter-spacing:-.02em;color:var(--ink);
-  background:linear-gradient(180deg,#FFFFFF 0 54%,#F5F1EA 54% 56%,#E9DDC8 56%);-webkit-background-clip:text;background-clip:text;
+.eyebrow{font:700 24px/1.1 var(--num);color:var(--sand)}
+.ttl{margin:4px 0 0;font:700 clamp(72px,9.6vh,108px)/0.95 var(--disp);letter-spacing:-.02em;white-space:nowrap;
+  background:linear-gradient(180deg,#FFFFFF 0 54%,#E9DDC8 56%);-webkit-background-clip:text;background-clip:text;
   -webkit-text-fill-color:transparent;filter:drop-shadow(0 3px 10px rgba(0,0,0,.6))}
-.sub{display:flex;align-items:baseline;gap:12px;margin-top:6px;font:700 26px/1.1 var(--num);color:var(--drift)}
-.sub b{font:700 56px/1 var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
-
-/* the timing mat: one chip per class year */
-.mat{display:grid;grid-template-rows:auto minmax(0,1fr);gap:10px;min-width:0}
-.mathead{display:flex;align-items:center;gap:16px}
-.mathead .lbl{font:700 26px/1.1 var(--num);color:var(--sand)}
-.mathead .cap{font:600 22px/1.1 var(--num);color:var(--drift)}
-.twin{margin-left:auto;min-height:56px;padding:0 22px;border-radius:999px;font:700 24px/1 var(--num);
+.sub{display:flex;align-items:baseline;gap:12px;margin-top:8px;font:700 26px/1.1 var(--num);color:var(--drift)}
+.sub b{font:700 clamp(56px,6.4vh,72px)/0.9 var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
+.hrows{display:grid;grid-template-rows:auto auto;gap:clamp(10px,1.3vh,14px);min-width:0}
+.hrow{display:grid;grid-template-columns:clamp(120px,9vw,160px) minmax(0,1fr) auto;align-items:center;gap:14px;min-width:0}
+.hrow.two{grid-template-columns:clamp(120px,9vw,160px) minmax(0,1fr)}
+.hrow > .lbl{display:flex;flex-direction:column;align-items:flex-start;gap:6px;font:700 26px/1.05 var(--num);color:var(--sand)}
+.hrow > .lbl span{font:600 22px/1.1 var(--num);color:var(--drift)}
+.twin{min-height:56px;padding:0 18px;border-radius:999px;font:700 24px/1 var(--num);white-space:nowrap;
   background:linear-gradient(180deg,#3A4A55,#26323A);border:2px solid #0B100E;
-  box-shadow:0 0 0 2px rgba(221,196,165,.65), inset 0 2px 0 rgba(245,241,234,.22)}
-.lanes{display:flex;gap:10px;padding:10px;border-radius:16px;background:rgba(10,14,13,.55);
+  box-shadow:0 0 0 2px rgba(221,196,165,.7), inset 0 2px 0 rgba(245,241,234,.22)}
+/* the timing mat: one chip per class year */
+.lanes{display:flex;gap:10px;padding:9px;border-radius:16px;background:rgba(10,14,13,.55);min-width:0;
   box-shadow:inset 0 3px 12px rgba(0,0,0,.65), inset 0 0 0 1px rgba(0,0,0,.4);
-  background-image:repeating-linear-gradient(90deg, rgba(245,241,234,.06) 0 2px, transparent 2px 10px)}
-.cls{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px 8px 16px;border-radius:999px;
+  background-image:repeating-linear-gradient(90deg, rgba(245,241,234,.05) 0 2px, transparent 2px 10px)}
+.cls{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 8px 6px 14px;border-radius:999px;
   background:linear-gradient(180deg,#3A444C,#283037);border:2px solid #0B100E;
   box-shadow:inset 0 2px 0 rgba(245,241,234,.18), 0 6px 12px -6px rgba(0,0,0,.9);
   clip-path:inset(0 100% 0 0 round 999px);animation:wipe .7s cubic-bezier(.2,.7,.2,1) forwards}
+.lanes.stack .cls{flex-direction:column;justify-content:center;gap:4px;padding:6px 4px;border-radius:14px}
 .cls .y{font:700 26px/1 var(--num);font-variant-numeric:tabular-nums}
-.cls .n{min-width:52px;text-align:center;padding:6px 10px;border-radius:999px;color:var(--inkd);font:700 30px/1 var(--num);
+.lanes.stack .cls .y{font-size:24px}
+.cls .n{min-width:50px;text-align:center;padding:6px 10px;border-radius:999px;color:var(--inkd);font:700 30px/1 var(--num);
   font-variant-numeric:tabular-nums;box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(255,255,255,.6), inset 0 -3px 0 rgba(0,0,0,.18)}
 @keyframes wipe{to{clip-path:inset(0 0 0 0 round 999px)}}
+/* stat capsules: a label stack left, the big number in a raised capsule right */
+.caps{display:grid;grid-template-columns:repeat(var(--nc,4),minmax(0,1fr));gap:12px;min-width:0}
+.cap2{container-type:inline-size;min-width:0;border-radius:16px;background:rgba(9,13,12,.5);
+  box-shadow:inset 0 2px 10px rgba(0,0,0,.65), inset 0 0 0 1px rgba(0,0,0,.4);
+  clip-path:inset(0 100% 0 0 round 16px);animation:wipe3 .8s .15s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes wipe3{to{clip-path:inset(0 0 0 0 round 16px)}}
+.cap2 .in{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 10px 8px 14px;height:100%}
+.cap2 .ls{display:flex;flex-direction:column;gap:2px;min-width:0}
+.cap2 .ls b{font:700 26px/1.05 var(--num);color:var(--sand);white-space:nowrap}
+.cap2 .ls span{font:600 22px/1.1 var(--num);color:var(--drift);white-space:nowrap}
+.cap2 .v{flex:none;padding:6px 14px;border-radius:999px;font:700 clamp(48px,5.2vh,56px)/1 var(--cond);font-variant-numeric:tabular-nums;
+  background:linear-gradient(180deg,#4A5862,#2E383F);border:2px solid #0B100E;
+  box-shadow:0 0 0 2px rgba(35,132,189,.6), inset 0 2px 0 rgba(245,241,234,.3), inset 0 -3px 0 rgba(0,0,0,.3)}
+.cap2 .v.clock{padding:8px 12px;border-radius:12px;background:#141B1F;box-shadow:inset 0 2px 8px rgba(0,0,0,.9), 0 0 0 2px #0B100E, 0 0 0 4px #3A3F44}
+.cap2 .v.clock .clk{height:clamp(48px,5.2vh,56px)}
+.cap2 .v.cnt{color:var(--inkd);box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(255,255,255,.6)}
+.cap2 .cr{width:58px;flex:none}
+.cap2 .in.hrw{display:grid !important;grid-template-columns:auto 1fr;grid-template-rows:auto auto;gap:4px 10px;align-items:center !important;padding:8px 12px}
+.cap2 .in.hrw .cr{grid-row:1}
+.cap2 .in.hrw .v{grid-row:1;justify-self:end}
+.cap2 .in.hrw b{grid-column:1/-1;font:700 24px/1.05 var(--cond);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cap2 .hn{display:flex;align-items:center;gap:8px;min-width:0}
+.cap2 .hn b{font:700 26px/1.05 var(--disp);color:var(--ink)}
+@container (max-width: 330px){ .cap2 .in{flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding:8px 8px 8px 12px} .cap2 .ls{flex-direction:row;gap:10px;align-items:baseline} .cap2 .hn b{font-size:24px} }
 
 /* body */
-.body{display:grid;grid-template-columns:minmax(0,1.78fr) minmax(0,1fr);gap:var(--gap);min-height:0}
-.side{display:grid;grid-template-rows:minmax(0,1.12fr) minmax(0,1fr);gap:var(--gap);min-height:0}
-.pnl{display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0;overflow:hidden}
-.ph{position:relative;display:flex;align-items:center;gap:14px;padding:12px 16px 12px 30px;
+.body{display:grid;grid-template-columns:minmax(0,2fr) minmax(440px,1fr);gap:var(--gap);min-height:0}
+.pnl{display:grid;grid-template-rows:auto minmax(0,1fr);grid-template-columns:minmax(0,1fr);min-height:0;overflow:hidden}
+.pnl.foot{grid-template-rows:auto minmax(0,1fr) auto}
+.ph{position:relative;display:flex;align-items:center;gap:14px;padding:10px 14px 10px 30px;min-width:0;
   border-bottom:1px solid rgba(74,120,145,.5);
-  background:linear-gradient(90deg, rgba(221,196,165,.18), transparent 60%), rgba(16,26,24,.35);
-  border-radius:var(--rad) var(--rad) 0 0}
-.ph::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:9px;border-radius:0 6px 6px 0;background:var(--rail,#C9B08A);
-  box-shadow:0 0 14px var(--rail,#C9B08A)}
-.ph h2{margin:0;font:700 clamp(30px,3.4vh,38px)/1.05 var(--disp);white-space:nowrap}
-.ph .cap{font:600 22px/1.1 var(--num);color:var(--drift);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  background:linear-gradient(90deg, rgba(221,196,165,.18), transparent 60%), rgba(16,26,24,.35);border-radius:var(--rad) var(--rad) 0 0}
+.ph::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:9px;border-radius:0 6px 6px 0;background:var(--rail,#C9B08A);box-shadow:0 0 14px var(--rail,#C9B08A)}
+.ph h2{margin:0;font:700 clamp(32px,3.6vh,40px)/1.05 var(--disp);white-space:nowrap}
+.ph .cap{font:600 24px/1.1 var(--num);color:var(--drift);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pf{display:flex;align-items:center;padding:0 14px 12px}
 .pager{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
-.pager .pg{font:700 24px/1 var(--num);color:var(--drift);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pf .pager{margin:0;width:100%;justify-content:space-between}
+.pg{font:700 24px/1 var(--num);color:var(--drift);font-variant-numeric:tabular-nums;white-space:nowrap}
 .pbtn{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 20px;border-radius:999px;font:700 24px/1 var(--num);
   background:linear-gradient(180deg,#46505A,#2E353B);border:2px solid #0B100E;
-  box-shadow:0 0 0 2px rgba(35,132,189,.7), inset 0 2px 0 rgba(245,241,234,.25), inset 0 -3px 0 rgba(0,0,0,.35)}
-.pbtn:disabled{color:var(--g3);box-shadow:0 0 0 2px var(--g2);cursor:default}
+  box-shadow:0 0 0 2px rgba(35,132,189,.75), inset 0 2px 0 rgba(245,241,234,.25), inset 0 -3px 0 rgba(0,0,0,.35)}
 .pbtn .chev{border-top-width:9px;border-bottom-width:9px}.pbtn .chev.l{border-right-width:12px}.pbtn .chev.r{border-left-width:12px}
-.well{margin:14px;min-height:0;border-radius:14px;background:rgba(9,13,12,.5);
+.well{margin:12px;min-height:0;border-radius:14px;background:rgba(9,13,12,.5);
   box-shadow:inset 0 3px 14px rgba(0,0,0,.7), inset 0 0 0 1px rgba(0,0,0,.45);overflow:hidden}
+/* segmented tabs: Races, Honours, Founder */
+.seg{display:flex;gap:8px;padding:6px;border-radius:999px;background:rgba(9,13,12,.6);box-shadow:inset 0 2px 8px rgba(0,0,0,.7);min-width:0;flex:1}
+.seg button{flex:1 1 auto;min-height:56px;padding:0 8px;border-radius:999px;border:2px solid transparent;background:transparent;font:700 clamp(24px,2.6vh,28px)/1 var(--disp);color:var(--drift);white-space:nowrap}
+.seg button[aria-selected="true"]{color:var(--pine);background:linear-gradient(180deg,#F3EADB,#E2D2B6);border-color:#0B100E;
+  box-shadow:0 0 0 2px rgba(35,132,189,.8), 0 0 16px -2px rgba(35,132,189,.8), inset 0 2px 0 #fff}
 
 /* face plates */
 .grid{height:100%;display:grid;gap:18px;padding:16px}
-.fp{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:0;border-radius:16px;overflow:hidden;isolation:isolate;
+.fp{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:0;min-width:0;border-radius:16px;overflow:hidden;isolation:isolate;
   border:1.5px solid transparent;
   background:linear-gradient(170deg,#2B4A3D,#1C2C2A 60%,#17232A) padding-box,
     linear-gradient(140deg, rgba(221,196,165,.95), rgba(74,120,145,.8) 50%, rgba(35,132,189,.9)) border-box;
   box-shadow:inset 0 1px 0 rgba(245,241,234,.25), 0 16px 26px -14px rgba(0,0,0,.95);
   clip-path:inset(0 0 100% 0 round 16px);animation:draw .8s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes draw{to{clip-path:inset(0 0 0 0 round 16px)}}
-.fp .media{position:relative;min-height:0;overflow:hidden}
-.fp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;
-  filter:saturate(.92) contrast(1.04)}
-.fp .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 62%,rgba(10,16,14,.55));pointer-events:none}
-.fp .band{position:relative;padding:10px 14px 12px;background:linear-gradient(180deg,#22352E,#18242A);
+.fp .media{position:relative;min-height:0;overflow:hidden;container-type:size}
+.fp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:saturate(.92) contrast(1.04)}
+.fp .media.ph-on::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,16,14,.6));pointer-events:none}
+.fp .band{position:relative;padding:8px 14px 10px;background:linear-gradient(180deg,#22352E,#18242A);
   border-top:3px solid #C9B08A;box-shadow:inset 0 1px 0 rgba(245,241,234,.18)}
-.fp .nm{font:700 32px/1.08 var(--disp);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
-  min-height:2.16em;text-wrap:balance}
+.fp .nm{font:700 34px/1.05 var(--cond);letter-spacing:.005em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.1em}
 .tag{position:absolute;left:12px;top:12px;z-index:2;padding:12px 14px 7px;border-radius:7px;color:var(--pine);
   font:700 28px/1 var(--num);font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#F6EEDF,#E2D2B6);
   box-shadow:0 0 0 2px #0B100E, 0 6px 12px -4px rgba(0,0,0,.9), inset 0 -2px 0 rgba(0,0,0,.12)}
 .tag::before,.tag::after{content:"";position:absolute;top:4px;width:6px;height:6px;border-radius:50%;background:#5B636B;box-shadow:inset 0 1px 1px rgba(0,0,0,.7)}
 .tag::before{left:6px}.tag::after{right:6px}
-.crs{position:absolute;right:10px;top:8px;z-index:2;display:flex;gap:4px;align-items:flex-start}
-.cr{width:clamp(50px,5.4vh,64px);height:auto;filter:drop-shadow(0 4px 6px rgba(0,0,0,.8))}
-.more{align-self:center;min-width:44px;padding:6px 8px;border-radius:999px;text-align:center;font:700 22px/1 var(--num);color:var(--ink);
-  background:rgba(13,19,17,.88);box-shadow:0 0 0 2px #C9B08A}
+.crs{position:absolute;right:8px;top:6px;z-index:3;display:flex;flex-direction:column;gap:2px;align-items:center}
+.cr{width:clamp(56px,6vh,68px);height:auto;filter:drop-shadow(0 4px 6px rgba(0,0,0,.8))}
+.more{min-width:46px;padding:6px 8px;border-radius:999px;text-align:center;font:700 22px/1 var(--num);color:var(--ink);
+  background:rgba(13,19,17,.92);box-shadow:0 0 0 2px #C9B08A}
 /* the bib: a monogram tile with safety-pin holes */
-.bib{position:absolute;inset:clamp(10px,1.4vh,16px);display:grid;grid-template-rows:auto minmax(0,1fr);border-radius:10px;overflow:hidden;color:var(--pine);
+.bib{position:absolute;inset:clamp(10px,1.3vh,14px);display:grid;grid-template-rows:auto minmax(0,1fr);border-radius:10px;overflow:hidden;color:var(--pine);
   background:
     radial-gradient(circle at 14px 14px, #1A2329 0 5px, #8B949C 5px 6.5px, transparent 7px),
     radial-gradient(circle at calc(100% - 14px) 14px, #1A2329 0 5px, #8B949C 5px 6.5px, transparent 7px),
@@ -543,81 +572,72 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
     repeating-linear-gradient(0deg, rgba(31,61,46,.035) 0 2px, transparent 2px 6px),
     linear-gradient(180deg,#F4EBDC,#E4D4B9);
   box-shadow:0 0 0 2px #0B100E, 0 10px 18px -8px rgba(0,0,0,.9), inset 0 2px 0 #fff, inset 0 -3px 0 rgba(0,0,0,.08)}
-.bib .strip{margin:0 26px;margin-top:22px;padding:6px 8px;border-radius:6px;background:linear-gradient(180deg,#2C4A5E,#223B4C);color:var(--ink);
-  text-align:center;font:700 24px/1 var(--num);font-variant-numeric:tabular-nums}
-.bib .ini{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;font:700 clamp(72px,10vh,112px)/0.92 var(--disp);
+.bib .strip{justify-self:start;margin:18px 0 0 24px;padding:6px 14px;border-radius:6px;background:linear-gradient(180deg,#2C4A5E,#223B4C);color:var(--ink);
+  text-align:left;font:700 24px/1 var(--num);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden}
+.bib .ini{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding-bottom:4%;font:700 min(44cqh,38cqw,112px)/0.9 var(--disp);
   letter-spacing:-.02em;text-shadow:0 1px 0 rgba(255,255,255,.7)}
-.bib .ini.two{font-size:clamp(50px,6.4vh,72px)}
+.bib .ini.two{font-size:min(26cqh,24cqw,72px)}
 .bib .ini small{font:700 26px/1 var(--num);letter-spacing:0;margin-top:4px}
 .fin{grid-column:span var(--span,1);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;border-radius:16px;text-align:center;
-  padding:16px;background:rgba(16,26,24,.4);border:2px dashed rgba(221,196,165,.5);position:relative;overflow:hidden}
-.fin .ftape{position:absolute;left:0;right:0;top:50%;height:22px;margin-top:-11px;transform:none;
-  background:repeating-linear-gradient(90deg,#E9DDC8 0 22px,#1A2329 22px 44px);opacity:.16}
-.fin b{position:relative;font:700 clamp(36px,4.4vh,48px)/1 var(--disp);color:var(--ink)}
+  padding:16px;background:rgba(16,26,24,.45);border:2px dashed rgba(221,196,165,.55);position:relative;overflow:hidden}
+.fin .ftape{position:absolute;left:0;right:0;top:50%;height:26px;margin-top:-13px;background:repeating-linear-gradient(90deg,#E9DDC8 0 26px,#1A2329 26px 52px);opacity:.18}
+.fin b{position:relative;font:700 clamp(40px,4.6vh,52px)/1 var(--disp);color:var(--ink)}
 .fin span{position:relative;font:700 24px/1.2 var(--num);color:var(--drift)}
 
-/* lists (races, numbers) */
-.list{height:100%;display:flex;flex-direction:column;gap:14px;padding:14px;overflow:hidden}
+/* lists (races, honours, founder) */
+.list{height:100%;display:flex;flex-direction:column;gap:12px;padding:12px;overflow:hidden}
 .list > *{flex:none}
-.list.fill > *{flex:1 1 auto}
-.race{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:stretch;gap:0;border-radius:12px;overflow:hidden;
+.list.fill > .race{flex:1 1 auto;max-height:300px}
+.race .rb{align-content:center}
+.race{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);border-radius:12px;overflow:hidden;
   background:linear-gradient(180deg,#2E5870,#244659);box-shadow:0 0 0 2px #0B100E, inset 0 1px 0 rgba(245,241,234,.25), 0 10px 16px -10px rgba(0,0,0,.9);
   clip-path:inset(0 100% 0 0 round 12px);animation:wipe2 .8s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes wipe2{to{clip-path:inset(0 0 0 0 round 12px)}}
-.race::before{content:"";position:absolute;inset:0;pointer-events:none;
-  background:repeating-linear-gradient(180deg, transparent 0 calc(50% - 1px), rgba(245,241,234,.35) calc(50% - 1px) calc(50% + 1px), transparent calc(50% + 1px) 100%)}
-.lane{display:flex;align-items:center;justify-content:center;width:72px;background:linear-gradient(180deg,#1E3443,#18303F);
-  border-right:3px solid rgba(245,241,234,.75);font:700 48px/1 var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
-.rb{position:relative;margin:10px 12px 10px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;
-  padding:14px 18px 12px 22px;border-radius:9px;color:var(--pine);
+.lane{display:flex;align-items:center;justify-content:center;width:56px;background:linear-gradient(180deg,#1E3443,#18303F);
+  border-right:3px solid rgba(245,241,234,.8);font:700 48px/1 var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
+.rb{position:relative;margin:8px 8px 8px 10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;
+  padding:10px 14px 8px 22px;border-radius:9px;color:var(--pine);
   background:
     radial-gradient(circle at 10px 10px, #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     radial-gradient(circle at calc(100% - 10px) 10px, #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     radial-gradient(circle at 10px calc(100% - 10px), #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     radial-gradient(circle at calc(100% - 10px) calc(100% - 10px), #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     linear-gradient(180deg,#F4EBDC,#E4D4B9);box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 #fff}
-.rb .rn{grid-column:1/-1;font:700 30px/1.1 var(--disp);color:#16301F;text-wrap:balance}
-.rb .rw{font:700 24px/1.15 var(--num);color:#2A3B33}
-.rb .rec{display:flex;align-items:center;gap:10px;justify-self:end;padding:6px 12px;border-radius:10px;background:#141B1F;
+.rb .rn{grid-column:1/-1;font:700 32px/1.08 var(--disp);color:#16301F}
+.rb .rw{font:700 24px/1.15 var(--num);color:#24372D}
+.rb .rec{display:flex;align-items:center;gap:10px;justify-self:end;padding:6px 10px;border-radius:10px;background:#141B1F;
   box-shadow:inset 0 2px 8px rgba(0,0,0,.8), 0 0 0 2px #0B100E}
 .rb .rec span{font:700 22px/1.05 var(--num);color:var(--drift);text-align:right}
-.rb .rec .clk{height:44px}
+.rb .rec .clk{height:48px}
 .clk{display:block;width:auto}
 .clk .off{fill:rgba(245,241,234,.07)}
 .clk .on{fill:#F8EAC8;filter:drop-shadow(0 0 3px rgba(248,234,200,.75))}
-
-/* stat capsules: a label stack left, the big number in a raised capsule right */
-.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.cap2{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 18px;border-radius:16px;
-  background:rgba(9,13,12,.45);box-shadow:inset 0 2px 10px rgba(0,0,0,.65), inset 0 0 0 1px rgba(0,0,0,.4)}
-.cap2 .ls{display:flex;flex-direction:column;gap:2px;min-width:0}
-.cap2 .ls b{font:700 26px/1.1 var(--num);color:var(--sand)}
-.cap2 .ls span{font:600 22px/1.1 var(--num);color:var(--drift)}
-.cap2 .v{padding:8px 18px;border-radius:999px;font:700 clamp(44px,5vh,56px)/1 var(--num);font-variant-numeric:tabular-nums;
-  background:linear-gradient(180deg,#4A5862,#2E383F);border:2px solid #0B100E;
-  box-shadow:0 0 0 2px rgba(35,132,189,.55), inset 0 2px 0 rgba(245,241,234,.3), inset 0 -3px 0 rgba(0,0,0,.3)}
-.cap2 .v.clock{padding:10px 16px;border-radius:12px;background:#141B1F;box-shadow:inset 0 2px 8px rgba(0,0,0,.9), 0 0 0 2px #0B100E, 0 0 0 4px #3A3F44}
-.cap2 .v.clock .clk{height:clamp(48px,5.6vh,60px)}
-.full{grid-column:1/-1}
-.founder{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;align-items:center;padding:12px 16px;border-radius:16px;
-  background:linear-gradient(90deg, rgba(201,176,138,.16), transparent 70%), rgba(9,13,12,.45);
-  box-shadow:inset 0 2px 10px rgba(0,0,0,.65), inset 0 0 0 1px rgba(0,0,0,.4)}
-.founder .cr{width:64px;grid-row:span 2}
-.founder .who{font:700 28px/1.1 var(--disp)}
-.founder .who span{font:600 22px/1 var(--num);color:var(--drift);margin-left:8px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.hchip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border-radius:999px;color:var(--inkd);font:700 24px/1.05 var(--num);
+.hon{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:6px 14px 6px 10px;border-radius:16px;
+  background:linear-gradient(90deg, rgba(221,196,165,.10), transparent 70%), rgba(20,30,28,.6);
+  box-shadow:0 0 0 1px rgba(0,0,0,.5), inset 0 1px 0 rgba(245,241,234,.12);
+  clip-path:inset(0 100% 0 0 round 16px);animation:wipe3 .7s cubic-bezier(.2,.7,.2,1) forwards}
+.hon .cr{width:60px}
+.hon b{font:700 30px/1.08 var(--disp)}
+.cnt{min-width:64px;text-align:center;padding:8px 14px;border-radius:999px;color:var(--inkd);font:700 32px/1 var(--num);
+  font-variant-numeric:tabular-nums;box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(255,255,255,.6), inset 0 -3px 0 rgba(0,0,0,.15)}
+.fhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:stretch;min-height:clamp(120px,13vh,150px)}
+.fphoto{position:relative;width:clamp(120px,9vw,170px);border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px #0B100E, 0 0 0 4px #C9B08A}
+.fphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.fwho{display:flex;flex-direction:column;justify-content:center;gap:8px}
+.fwho b{font:700 36px/1.05 var(--disp)}
+.fwho span{font:600 24px/1.2 var(--num);color:var(--drift)}
+.frun{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:10px 14px;border-radius:14px;
+  background:rgba(20,30,28,.6);box-shadow:0 0 0 1px rgba(0,0,0,.5), inset 0 1px 0 rgba(245,241,234,.12);
+  clip-path:inset(0 100% 0 0 round 14px);animation:wipe3 .7s cubic-bezier(.2,.7,.2,1) forwards}
+.frun .rn{font:700 28px/1.1 var(--disp)}
+.frun .rw{font:600 24px/1.15 var(--num);color:var(--drift)}
+.frun .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.hchip{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;color:var(--inkd);font:700 24px/1.05 var(--num);
   font-variant-numeric:tabular-nums;box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(255,255,255,.65), inset 0 -3px 0 rgba(0,0,0,.18), 0 6px 10px -6px rgba(0,0,0,.9)}
 .agchip{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;color:var(--pine);font:700 24px/1.05 var(--num);
   background:linear-gradient(180deg,#F3EADB,#E2D2B6);box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 #fff}
-.hon{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:8px 14px 8px 10px;border-radius:16px;
-  background:rgba(9,13,12,.45);box-shadow:inset 0 2px 10px rgba(0,0,0,.6), inset 0 0 0 1px rgba(0,0,0,.4)}
-.hon .cr{width:58px}
-.hon b{font:700 28px/1.1 var(--disp)}
-.hon .cnt{min-width:64px;text-align:center;padding:8px 14px;border-radius:999px;color:var(--inkd);font:700 30px/1 var(--num);
-  font-variant-numeric:tabular-nums;box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(255,255,255,.6)}
-.hons{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.note{font:600 24px/1.25 var(--num);color:var(--drift);padding:4px 6px}
+.frun .clk{height:48px}
+.ftime{padding:5px 10px;border-radius:10px;background:#141B1F;box-shadow:inset 0 2px 8px rgba(0,0,0,.8), 0 0 0 2px #0B100E}
 
 /* the table twin */
 dialog{border:none;padding:0;border-radius:20px;color:var(--ink);background:linear-gradient(165deg,#24403A,#1A2329);
@@ -629,10 +649,9 @@ table{border-collapse:collapse;font:600 24px/1.2 var(--num)}
 th,td{padding:10px 18px;text-align:left;border-bottom:1px solid rgba(221,196,165,.3)}
 th{color:var(--sand);font-weight:700}
 td.r{text-align:right;font-variant-numeric:tabular-nums}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none !important;transition:none !important}
-  .fp,.cls,.race{clip-path:none}
+  .fp,.cls,.race,.cap2,.hon,.frun{clip-path:none}
 }
 """
 
@@ -640,58 +659,73 @@ JS = r"""
 const D = window.__DATA__;
 const byDec = Object.fromEntries(D.decades.map(d => [d.d, d]));
 const order = D.decades.map(d => d.d);
-const st = {d: D.start, fp: 0, rp: 0, np: 0};
+const st = {d: D.start, fp: 0, sp: 0, seg: 'races'};
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt = n => Number(n).toLocaleString('en-US');
-function chev(dir){ return `<span class="chev ${dir}" aria-hidden="true"></span>`; }
-
 function crest(name, cls='cr'){ const id='cr-'+name.toLowerCase().replace(/[^a-z]/g,''); return `<svg class="${cls}" viewBox="-8 -8 116 126" aria-hidden="true"><use href="#${id}"/></svg>`; }
+function clockSVG(t, label){ return D.clocks[t] ? D.clocks[t].replace('__L__', esc(label)) : `<b>${esc(t)}</b>`; }
 
 function road(){
   const i = order.indexOf(st.d);
   $('#prev').disabled = i === 0; $('#next').disabled = i === order.length - 1;
   $('#prev').setAttribute('aria-label', i ? `Previous decade, the ${byDec[order[i-1]].label}` : 'Previous decade');
   $('#next').setAttribute('aria-label', i < order.length-1 ? `Next decade, the ${byDec[order[i+1]].label}` : 'Next decade');
-  document.querySelectorAll('.mk').forEach(b => b.toggleAttribute('aria-current', +b.dataset.d === st.d) || b.removeAttribute('aria-current'));
   document.querySelectorAll('.mk').forEach(b => { if (+b.dataset.d === st.d) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current'); });
 }
 
 function hero(){
   const d = byDec[st.d];
   $('#ttl').textContent = `The ${d.label}`;
-  const parts = [];
-  if (d.n_races) parts.push(`${d.n_races} of them races`);
-  $('#sub').innerHTML = `<b>${d.n}</b><span>inductees${parts.length ? ', ' + parts.join(', ') : ''}</span>`;
-  $('#matcap').textContent = d.classes.length === 1 ? `one class, ${d.classes[0].year}` : `${d.classes.length} classes, ${d.classes[0].year} to ${d.classes[d.classes.length-1].year}`;
-  $('#lanes').innerHTML = d.classes.map((c, k) => `<div class="cls" style="animation-delay:${k*60}ms" title="Class of ${c.year}: ${c.n} inductees, ${c.word} for the decade" aria-label="Class of ${c.year}, ${c.n} inductees"><span class="y">${c.year}</span><span class="n" style="background:${c.fill}">${c.n}</span></div>`).join('');
+  $('#sub').innerHTML = `<b>${d.n}</b><span>inductees${d.n_races ? `, ${d.n_races} of them races` : ''}</span>`;
+  $('#matlbl').parentElement.innerHTML = `<b id="matlbl">By class</b><button class="twin" id="twin" aria-haspopup="dialog" aria-label="Show inductees by class as a table">Table</button>`; $('#twin').onclick = () => $('#tw').showModal();
+  const lanes = $('#lanes');
+  lanes.innerHTML = d.classes.map((c, k) => `<div class="cls" style="animation-delay:${k*60}ms" title="Class of ${c.year}: ${c.n} inductees, ${c.word} for the decade" aria-label="Class of ${c.year}, ${c.n} inductees"><span class="y">${c.year}</span><span class="n" style="background:${c.fill}">${c.n}</span></div>`).join('');
+  lanes.classList.toggle('stack', lanes.clientWidth / d.classes.length < 150);
   $('#twbody').innerHTML = d.classes.map(c => `<tr><td>Class of ${c.year}</td><td class="r">${c.n}</td><td>${c.word}</td></tr>`).join('');
   $('#twtitle').textContent = `Inductees by class, the ${d.label}`;
+  // the second row: the volumes where they cover the decade, its honours where they do not
+  const caps = $('#caps'); let h = '';
+  if (d.vol) {
+    const v = d.vol, span = v.n_years > 1 ? v.span : `${v.span} only`;
+    $('#caplbl').innerHTML = `On the roads<span>${span}</span>`;
+    h += `<div class="cap2" title="Finishers in the Results Project volumes, ${v.span}${v.partial.length ? '; ' + v.partial.join(', ') + ' partly covered' : ''}"><div class="in"><div class="ls"><b>Finishers</b></div><div class="v">${fmt(v.finishers)}</div></div></div>`;
+    h += `<div class="cap2" title="Races in the volumes, ${v.span}"><div class="in"><div class="ls"><b>Races</b></div><div class="v">${fmt(v.races)}</div></div></div>`;
+    if (v.m5t) h += `<div class="cap2" title="The middle of the yearly median 5K times, ${v.span}, from ${fmt(v.n5)} 5K finishes"><div class="in"><div class="ls"><b>Median 5K</b></div><div class="v clock">${clockSVG(v.m5t, 'median 5K, ' + v.m5w)}</div></div></div>`;
+    if (v.m10t) h += `<div class="cap2" title="The middle of the yearly median 10K times, ${v.span}, from ${fmt(v.n10)} 10K finishes"><div class="in"><div class="ls"><b>Median 10K</b></div><div class="v clock">${clockSVG(v.m10t, 'median 10K, ' + v.m10w)}</div></div></div>`;
+    caps.style.setProperty('--nc', 4);
+  } else {
+    $('#caplbl').innerHTML = `Honours<span>volumes start 1999</span>`;
+    const top = d.honours.slice(0, 4);
+    h = top.map(x => `<div class="cap2" title="${x.n} of the decade's inductees hold this honour"><div class="in hrw">${crest(x.name)}<div class="v cnt" style="background:${x.fill}">${x.n}</div><b>${esc(x.name)}</b></div></div>`).join('');
+    caps.style.setProperty('--nc', Math.max(top.length, 1));
+  }
+  caps.innerHTML = h;
 }
 
 /* face plates: the grid picks its columns and rows from the room it has */
 function layoutGrid(n, W, H){
-  const gap = 18, minW = 228, minH = Math.max(270, Math.min(330, H*0.46));
+  const gap = 18, minW = 190, minH = 250;
   const maxC = Math.max(1, Math.floor((W + gap) / (minW + gap)));
   const maxR = Math.max(1, Math.floor((H + gap) / (minH + gap)));
   let best = null;
   for (let r = 1; r <= maxR; r++) for (let c = 1; c <= maxC; c++) {
     const cap = r*c, pages = Math.ceil(n / cap), empty = pages*cap - n;
     const asp = ((W - gap*(c-1))/c) / ((H - gap*(r-1))/r);
-    const score = pages*12 + empty*1.2 + Math.abs(Math.log(asp/0.78))*6;
+    const score = pages*12 + empty*1.0 + Math.abs(Math.log(asp/0.8))*8;
     if (!best || score < best.score) best = {r, c, cap, pages, score};
   }
   return best;
 }
 function tileHTML(t, k){
-  const crs = t.crests.map(n => crest(n)).join('') + (t.more ? `<span class="more" aria-hidden="true">+${t.more}</span>` : '');
+  const crs = `<div class="crs">${t.crests.map(n => crest(n)).join('')}</div>`;
   let media;
   if (t.photo) {
-    media = `<div class="media"><img src="${esc(t.photo)}" alt="${esc(t.alt || t.name)}" loading="eager"><span class="tag" aria-hidden="true">${t.cy}</span><div class="crs">${crs}</div></div>`;
+    media = `<div class="media ph-on"><img src="${esc(t.photo)}" alt="${esc(t.alt || t.name)}"><span class="tag" aria-hidden="true">${t.cy}</span>${crs}</div>`;
   } else {
     const two = t.ini.length > 1 || t.ini[0].length > 2;
     const ini = t.kind === 'team' ? `${esc(t.ini[0])}<small>Team</small>` : t.ini.map(esc).join('<br>');
-    media = `<div class="media"><div class="bib" aria-hidden="true"><div class="strip">Class of ${t.cy}</div><div class="ini${two ? ' two' : ''}">${ini}</div></div><div class="crs">${crs}</div></div>`;
+    media = `<div class="media"><div class="bib" aria-hidden="true"><div class="strip">${t.cy}</div><div class="ini${two ? ' two' : ''}">${ini}</div></div>${crs}</div>`;
   }
   return `<article class="fp" style="animation-delay:${k*55}ms" title="${esc(t.note)}" aria-label="${esc(t.note)}">${media}<div class="band"><div class="nm">${esc(t.name)}</div></div></article>`;
 }
@@ -707,25 +741,25 @@ function faces(){
   let h = items.map(tileHTML).join('');
   const empty = L.cap - items.length;
   if (empty > 0) {
-    const lastRow = items.length % L.c === 0 ? 0 : L.c - (items.length % L.c);
-    if (lastRow) h += `<div class="fin" style="--span:${lastRow}"><span class="ftape"></span><b>Finish</b><span>${d.n_people} inductees of the ${d.label}</span></div>`;
-    const rest = empty - lastRow;
-    if (rest > 0) h += `<div class="fin" style="grid-column:1/-1;grid-row:span ${Math.round(rest / L.c)}"><span class="ftape"></span><b>Finish</b><span>${d.n_people} inductees of the ${d.label}</span></div>`;
+    const inRow = items.length % L.c ? L.c - (items.length % L.c) : 0;
+    const rowsLeft = Math.round((empty - inRow) / L.c);
+    const fin = `<span class="ftape"></span><b>Finish</b><span>${d.n_people} inductees of the ${d.label}</span>`;
+    if (inRow) h += `<div class="fin" style="--span:${inRow}">${fin}</div>`;
+    if (rowsLeft) h += `<div class="fin" style="grid-column:1/-1;grid-row:span ${rowsLeft}">${inRow ? '<span class="ftape"></span>' : fin}</div>`;
   }
   g.innerHTML = h;
-  $('#fcap').textContent = `${d.n_people} people and teams, ${d.n_photo} with photos`;
+  g.querySelectorAll('.nm').forEach(n => { if (n.scrollHeight > n.clientHeight + 1) { n.style.fontSize = '32px'; if (n.scrollHeight > n.clientHeight + 1) n.style.webkitLineClamp = '3'; } });
+  $('#fcap').textContent = `${d.n_people} in all, ${d.n_photo} with photos`;
   pagerSet('f', st.fp, L.pages);
 }
 function pagerSet(p, i, n){
-  $('#'+p+'pg').textContent = n > 1 ? `Page ${i+1} of ${n}` : 'All on one page';
+  $('#'+p+'pg').textContent = n > 1 ? `Page ${i+1} of ${n}` : 'All shown';
   $('#'+p+'back').disabled = i <= 0; $('#'+p+'more').disabled = i >= n - 1;
-  $('#'+p+'pager').style.visibility = 'visible';
 }
 
 /* lists page by measure: add items until the next one would overflow */
 function paginate(box, items){
   const pages = []; let s = 0;
-  box.classList.remove('fill');
   while (s < items.length) {
     box.innerHTML = ''; let n = 0;
     for (let i = s; i < items.length; i++) {
@@ -735,87 +769,63 @@ function paginate(box, items){
     }
     pages.push([s, s+n]); s += n;
   }
+  if (!pages.length) pages.push([0, 0]);
   return pages;
-}
-function showPage(box, items, pages, i, fillMax){
-  const [a, b] = pages[i];
-  box.innerHTML = items.slice(a, b).join('');
-  box.classList.toggle('fill', (b - a) <= (fillMax || 2) && pages.length === 1);
 }
 
 function raceHTML(r, k){
   const rec = r.rec ? `<div class="rec"><span>Record<br>${esc(r.rec_year || '')}</span>${clockSVG(r.rec, 'record ' + r.rec + (r.rec_year ? ' in ' + r.rec_year : ''))}</div>` : '';
-  return `<div class="race" style="animation-delay:${k*90}ms" title="${esc(r.note)}"><div class="lane" aria-hidden="true">${k+1}</div><div class="rb"><div class="rn">${esc(r.name)}</div><div class="rw">${esc(r.town)}, ${esc(r.why)}${r.why.startsWith('Inducted') ? '' : ', inducted ' + r.cy}</div>${rec}</div></div>`;
+  const why = r.why.startsWith('Inducted') ? r.why : `${r.why}, inducted ${r.cy}`;
+  return `<div class="race" style="animation-delay:${k*90}ms" title="${esc(r.note)}"><div class="lane" aria-hidden="true">${k+1}</div><div class="rb"><div class="rn">${esc(r.name)}</div><div class="rw">${esc(r.town)}, ${esc(why.charAt(0).toLowerCase() + why.slice(1))}</div>${rec}</div></div>`;
 }
-function races(){
-  const d = byDec[st.d], box = $('#rlist');
-  const items = d.races.map(raceHTML);
-  st.rpages = paginate(box, items); st.rp = Math.min(st.rp, st.rpages.length - 1);
-  showPage(box, items, st.rpages, st.rp, 1);
-  $('#rcap').textContent = d.n_races ? `${d.n_races} inducted this decade` : `inducted later, run in the ${d.label}`;
-  pagerSet('r', st.rp, st.rpages.length);
+function segItems(d){
+  if (st.seg === 'races') return d.races.map(raceHTML);
+  if (st.seg === 'honours') return d.honours.map((h, k) => `<div class="hon" style="animation-delay:${k*50}ms" title="${h.n} of the decade's inductees hold this honour">${crest(h.name)}<b>${esc(h.name)}</b><span class="cnt" style="background:${h.fill}">${h.n}</span></div>`);
+  const f = d.founder; if (!f) return [];
+  const items = [`<div class="fhead">${D.founder_photo ? `<div class="fphoto"><img src="${esc(D.founder_photo)}" alt="${esc(D.founder_alt)}"></div>` : ''}<div class="fwho"><b>Bob Payne</b><span>Our founder</span><span>${f.n} finishes this decade${f.n > 6 ? ', his best 6 here' : ''}${f.set_aside ? `, ${f.set_aside} more set aside` : ''}</span></div></div>`];
+  f.fins.slice(0, 6).forEach((r, k) => items.push(`<div class="frun" style="animation-delay:${k*60}ms" title="z ${r.z.toFixed(2)} against the field"><div><div class="rn">${esc(r.race)}</div><div class="rw">${r.year}${r.dist ? ', ' + esc(r.dist) : ''}</div></div><div class="ftime">${clockSVG(r.time, r.time)}</div><div class="chips"><span class="hchip" style="background:${r.fill}">Beat ${fmt(r.beat)} of ${fmt(r.field)}</span>${r.ag ? `<span class="agchip">${esc(r.ag)}</span>` : ''}</div></div>`));
+  return items;
+}
+function side(){
+  const d = byDec[st.d];
+  const segs = [['races','Races'],['honours','Honours']].concat(d.founder ? [['founder','Founder']] : []);
+  if (!segs.some(s => s[0] === st.seg)) st.seg = 'races';
+  $('#seg').innerHTML = segs.map(([k, l]) => `<button role="tab" aria-selected="${k === st.seg}" data-k="${k}">${l}</button>`).join('');
+  $('#seg').querySelectorAll('button').forEach(b => b.onclick = () => { st.seg = b.dataset.k; st.sp = 0; side(); });
+  const box = $('#slist'), items = segItems(d); box.classList.remove('fill');
+  st.spages = paginate(box, items); st.sp = Math.min(st.sp, st.spages.length - 1);
+  const [a, b] = st.spages[st.sp]; box.innerHTML = items.slice(a, b).join(''); box.classList.add('fill');
+  pagerSet('s', st.sp, st.spages.length);
 }
 
-function clockSVG(t, label){ return D.clocks[t] ? D.clocks[t].replace('__L__', esc(label)) : `<b>${esc(t)}</b>`; }
-function numbers(){
-  const d = byDec[st.d], box = $('#nlist'), items = [];
-  if (d.vol) {
-    const v = d.vol;
-    const span = v.n_years > 1 ? `${v.span}, ${v.n_years} years` : `${v.span} only`;
-    let g = `<div class="nums">`;
-    g += `<div class="cap2" title="Finishers in the Results Project volumes, ${v.span}"><div class="ls"><b>Finishers</b><span>${span}</span></div><div class="v">${fmt(v.finishers)}</div></div>`;
-    g += `<div class="cap2" title="Races in the volumes, ${v.span}"><div class="ls"><b>Races</b><span>in the volumes</span></div><div class="v">${fmt(v.races)}</div></div>`;
-    if (v.m5) g += `<div class="cap2" title="The middle of the yearly median 5K times, ${v.span}, from ${fmt(v.n5)} 5K finishes"><div class="ls"><b>Median 5K</b><span>${fmt(v.n5)} finishes</span></div><div class="v clock">${clockSVG(v.m5t, 'median 5K ' + v.m5t)}</div></div>`;
-    if (v.m10) g += `<div class="cap2" title="The middle of the yearly median 10K times, ${v.span}, from ${fmt(v.n10)} 10K finishes"><div class="ls"><b>Median 10K</b><span>${fmt(v.n10)} finishes</span></div><div class="v clock">${clockSVG(v.m10t, 'median 10K ' + v.m10t)}</div></div>`;
-    g += `</div>`;
-    items.push(g);
-  } else {
-    items.push(`<div class="note">The race results volumes run from 1999 to 2015, so this decade is told by its honours.</div>`);
-  }
-  if (d.founder) {
-    const f = d.founder;
-    const ag = f.ag ? `<span class="agchip" title="${esc(f.ag.race)}, ${f.ag.year}">${ordinal(f.ag.place)} of ${f.ag.of}, ages ${esc(f.ag.grp)}</span>` : '';
-    items.push(`<div class="founder"><span>${crest('Founder')}</span><div class="who">Bob Payne<span>our founder, ${f.n} finishes${f.set_aside ? ', ' + f.set_aside + ' set aside' : ''}</span></div>
-      <div class="chips"><span class="hchip" style="background:${f.fill}" title="${esc(f.race)}, ${f.year}, ${esc(f.time)}; z ${f.z.toFixed(2)} against the field">Beat ${fmt(f.beat)} of ${fmt(f.field)}</span>${ag}</div></div>`);
-  }
-  const hons = d.honours.map(h => `<div class="hon" title="${h.n} of the decade's inductees hold this honour">${crest(h.name)}<b>${esc(h.name)}</b><span class="cnt" style="background:${h.fill}">${h.n}</span></div>`);
-  // honours go in rows of the hons grid, chunked so the measure pager can break between rows
-  const per = $('#nwell').clientWidth > 640 ? 2 : 1;
-  for (let i = 0; i < hons.length; i += per) items.push(`<div class="hons">${hons.slice(i, i+per).join('')}</div>`);
-  st.npages = paginate(box, items); st.np = Math.min(st.np, st.npages.length - 1);
-  showPage(box, items, st.npages, st.np, 0);
-  $('#ncap').textContent = d.vol ? `volumes ${d.vol.span}` : 'honours of the decade';
-  pagerSet('n', st.np, st.npages.length);
-  st.nitems = items;
-}
-function ordinal(n){ const s = (n%100>=11 && n%100<=13) ? 'th' : ({1:'st',2:'nd',3:'rd'}[n%10] || 'th'); return n + s; }
-
-function render(){ road(); hero(); faces(); races(); numbers(); }
-function go(d){ st.d = d; st.fp = st.rp = st.np = 0; render(); history.replaceState(null, '', '?d=' + d); }
+function render(){ road(); hero(); faces(); side(); }
+function go(d){ st.d = d; st.fp = st.sp = 0; render(); history.replaceState(null, '', '?d=' + d); }
 document.addEventListener('DOMContentLoaded', () => {
-  const q = +(new URLSearchParams(location.search).get('d')); if (byDec[q]) st.d = q;
+  const qs = new URLSearchParams(location.search);
+  const q = +qs.get('d'); if (byDec[q]) st.d = q;
+  if (qs.get('s')) st.seg = qs.get('s');
   document.querySelectorAll('.mk').forEach(b => b.addEventListener('click', () => go(+b.dataset.d)));
   $('#prev').onclick = () => { const i = order.indexOf(st.d); if (i > 0) go(order[i-1]); };
   $('#next').onclick = () => { const i = order.indexOf(st.d); if (i < order.length-1) go(order[i+1]); };
   $('#fback').onclick = () => { st.fp = Math.max(0, st.fp-1); faces(); };
   $('#fmore').onclick = () => { st.fp = Math.min(st.fpages-1, st.fp+1); faces(); };
-  $('#rback').onclick = () => { st.rp = Math.max(0, st.rp-1); races(); };
-  $('#rmore').onclick = () => { st.rp = Math.min(st.rpages.length-1, st.rp+1); races(); };
-  $('#nback').onclick = () => { st.np = Math.max(0, st.np-1); numbers(); };
-  $('#nmore').onclick = () => { st.np = Math.min(st.npages.length-1, st.np+1); numbers(); };
-  $('#twin').onclick = () => $('#tw').showModal();
+  $('#sback').onclick = () => { st.sp = Math.max(0, st.sp-1); side(); };
+  $('#smore').onclick = () => { st.sp = Math.min(st.spages.length-1, st.sp+1); side(); };
   $('#twclose').onclick = () => $('#tw').close();
-  document.addEventListener('keydown', e => { if (e.key === 'ArrowRight' && !$('#tw').open) $('#next').click(); if (e.key === 'ArrowLeft' && !$('#tw').open) $('#prev').click(); });
   let t; window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(render, 150); });
   render();
 });
 """
 
 
-def page(decades, clocks) -> str:
+def chev_html(d):
+    return f'<span class="chev {d}" aria-hidden="true"></span>'
+
+
+def page(decades, clocks, founder_photo, founder_alt) -> str:
     marks = "".join(
         f'<button class="mk" data-d="{d["d"]}" aria-label="The {d["label"]}, {d["n"]} inductees">{d["label"]}'
-        f'<small>{d["n"]} inductees</small></button>' for d in decades)
+        f'<small>{d["n"]}</small></button>' for d in decades)
     symbols = "".join(crest_symbol(n) for n in BADGES)
     defs = ('<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>'
             '<linearGradient id="crest-shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".30"/>'
@@ -826,10 +836,10 @@ def page(decades, clocks) -> str:
             f'</defs>{symbols}</svg>')
 
     def pager(p, what):
-        return (f'<div class="pager" id="{p}pager"><button class="pbtn" id="{p}back" aria-label="Previous page of {what}">{chev_html("l")}Back</button>'
+        return (f'<div class="pager"><button class="pbtn" id="{p}back" aria-label="Previous page of {what}">{chev_html("l")}Back</button>'
                 f'<span class="pg" id="{p}pg" aria-live="polite"></span>'
                 f'<button class="pbtn" id="{p}more" aria-label="Next page of {what}">More{chev_html("r")}</button></div>')
-    data = {"decades": decades, "start": DEFAULT, "clocks": clocks}
+    data = {"decades": decades, "start": DEFAULT, "clocks": clocks, "founder_photo": founder_photo, "founder_alt": founder_alt}
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maine Running Hall of Fame, the decade book</title>
@@ -837,20 +847,19 @@ def page(decades, clocks) -> str:
 <body>{defs}
 <div class="app">
   <nav class="road" aria-label="Decades">
-    <button class="nav" id="prev">{chev_html("l")}Previous decade</button>
+    <button class="nav" id="prev">{chev_html("l")}Previous<span class="wide"> decade</span></button>
     {marks}
-    <button class="nav" id="next">Next decade{chev_html("r")}</button>
+    <button class="nav" id="next">Next<span class="wide"> decade</span>{chev_html("r")}</button>
   </nav>
   <header class="hero glass hud">
     <div>
-      <div class="eyebrow">Maine Running Hall of Fame, the decade book</div>
+      <div class="eyebrow">Maine Running Hall of Fame</div>
       <h1 class="ttl" id="ttl"></h1>
       <div class="sub" id="sub"></div>
     </div>
-    <div class="mat">
-      <div class="mathead"><span class="lbl">Inductees by class</span><span class="cap" id="matcap"></span>
-        <button class="twin" id="twin" aria-haspopup="dialog">Show as a table</button></div>
-      <div class="lanes" id="lanes"></div>
+    <div class="hrows">
+      <div class="hrow two"><div class="lbl"><b id="matlbl"></b></div><div class="lanes" id="lanes"></div></div>
+      <div class="hrow two"><div class="lbl" id="caplbl"></div><div class="caps" id="caps"></div></div>
     </div>
     <span class="tape" aria-hidden="true"></span>
   </header>
@@ -859,16 +868,11 @@ def page(decades, clocks) -> str:
       <div class="ph"><h2>Inductees</h2><span class="cap" id="fcap"></span>{pager("f", "inductees")}</div>
       <div class="well" id="fwell"><div class="grid" id="fgrid"></div></div>
     </section>
-    <div class="side">
-      <section class="pnl glass hud" style="--rail:#4A7891" aria-label="Signature races">
-        <div class="ph"><h2>Signature races</h2><span class="cap" id="rcap"></span>{pager("r", "races")}</div>
-        <div class="well"><div class="list" id="rlist"></div></div>
-      </section>
-      <section class="pnl glass hud" style="--rail:#3E8E6E" aria-label="The decade in numbers">
-        <div class="ph"><h2>In numbers</h2><span class="cap" id="ncap"></span>{pager("n", "numbers")}</div>
-        <div class="well" id="nwell"><div class="list" id="nlist"></div></div>
-      </section>
-    </div>
+    <section class="pnl foot glass hud" style="--rail:#4A7891" aria-label="Races, honours and founder">
+      <div class="ph"><div class="seg" id="seg" role="tablist" aria-label="Show"></div></div>
+      <div class="well"><div class="list" id="slist"></div></div>
+      <div class="pf">{pager("s", "this list")}</div>
+    </section>
   </main>
 </div>
 <dialog id="tw" aria-labelledby="twtitle"><div class="dlg"><h3 id="twtitle"></h3>
@@ -877,10 +881,6 @@ def page(decades, clocks) -> str:
 <script>window.__DATA__={json.dumps(data, ensure_ascii=False)};</script>
 <script>{JS}</script>
 </body></html>"""
-
-
-def chev_html(d):
-    return f'<span class="chev {d}" aria-hidden="true"></span>'
 
 
 def main():
@@ -893,17 +893,24 @@ def main():
         if v:
             v["m5t"] = clock(v["m5"]) if v["m5"] else None
             v["m10t"] = clock(v["m10"]) if v["m10"] else None
+            v["m5w"] = clock_words(v["m5"]) if v["m5"] else ""
+            v["m10w"] = clock_words(v["m10"]) if v["m10"] else ""
             for t in (v["m5t"], v["m10t"]):
                 if t:
                     clocks[t] = sevenseg(t, "__L__")
         for r in d["races"]:
             if r["rec"]:
                 clocks[r["rec"]] = sevenseg(r["rec"], "__L__")
+        if d["founder"]:
+            for r in d["founder"]["fins"]:
+                clocks[r["time"]] = sevenseg(r["time"], "__L__")
+    bp = next(c for c in cards["cards"] if c["name"] == "Bob Payne")
     out = OUT / "eras_C.html"
-    out.write_text(page(decades, clocks), encoding="utf8")
+    out.write_text(page(decades, clocks, photo_src(bp), plain(bp["photos"][0].get("alt") or "Bob Payne")), encoding="utf8")
     for d in decades:
         print(d["label"], d["n"], "tiles", len(d["tiles"]), "photos", d["n_photo"], "races", len(d["races"]),
-              "vol", bool(d["vol"]), "founder", bool(d["founder"]), "honours", len(d["honours"]))
+              "vol", d["vol"] and {k: d["vol"][k] for k in ("span", "finishers", "races", "m5t", "m10t")},
+              "founder", d["founder"] and (d["founder"]["n"], d["founder"]["set_aside"]), "honours", len(d["honours"]))
     print("wrote", out)
 
 
