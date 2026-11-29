@@ -12,8 +12,9 @@ Decision (written before the code):
   impossible are kept in the record and left out of bests and miles.
 - Set aside as well (kept in the record, counted in "set_aside"): a time faster than the inductee's own lifetime best at
   that distance as the bio states it (1 percent slack), or a pace under three quarters of their own usual pace (their
-  median pace over every counted finish), or one of several different times printed for the runner in one race (the
-  2014 Drakes Island book gives Bob Payne 4:40, 9:13 and 19:48). The cards' world-record check alone let through a
+  median pace over every counted finish), or, when one race prints the name more than once with different times, every
+  row but the one whose age fits the runner's birth year (a namesake: Ron Paquette at 51 and at 61 in one race); with
+  no age to decide, all of them (the 2014 Drakes Island book gives Bob Payne 4:40, 9:13 and 19:48). The cards' world-record check alone let through a
   4:39-a-mile 10K at age 70.
 - Rejected: age grading (needs the published age-grading tables, which are not on this PC yet); bio counts such as
   "31 marathons" in the miles (they would mix claims with counted races).
@@ -23,6 +24,7 @@ Decision (written before the code):
 
 from __future__ import annotations
 
+import collections
 import json
 import statistics as st
 import sys
@@ -83,9 +85,20 @@ def self_check(rows: list[dict], card: dict) -> None:
     for r in rows:
         if r["source"] == "results volume":
             seen.setdefault((r["event"], r["year"]), set()).add(r["time_s"])
-    for r in rows:                                 # one runner, one race, several times: the columns were misread
+    births = collections.Counter(r["year"] - r["age"] for r in rows if r.get("year") and r.get("age"))
+    born = births.most_common(1)[0][0] if births else None
+    groups: dict[tuple, list] = {}
+    for r in rows:
         if r["source"] == "results volume" and len(seen[(r["event"], r["year"])]) > 1:
-            r["ok"], r["why"] = False, "read more than once in one race, with different times"
+            groups.setdefault((r["event"], r["year"]), []).append(r)
+    for g in groups.values():                     # one name, one race, several times: a namesake, or misread columns
+        fits = [r for r in g if born and r.get("age") and r.get("year") and abs(r["year"] - r["age"] - born) <= 1]
+        for r in g:
+            if len(fits) == 1 and r is fits[0]:
+                continue
+            r["ok"] = False
+            r["why"] = ("another runner of the same name (the age does not fit)" if len(fits) == 1
+                        else "several different times under the name in one race, none sure to be theirs")
     paces = [r["time_s"] / (r["km"] / MILE_KM) for r in rows if r["ok"] and r["km"]]
     usual = st.median(paces) if len(paces) >= 5 else None
     for r in rows:
@@ -168,7 +181,13 @@ def main(argv=None) -> int:
     out = {"types": [n for n, _ in TYPES] + ["Other", "Unknown distance"],
            "inductees": len(people), "with_finishes": sum(1 for p in people if p["total"]["finishes"]),
            "total_race_miles_all": round(sum(miles), 1), "people": people}
+    out["coverage"] = ("Counted races: the Results Project volumes, 1999 to 2015, and Boston finishes from the B.A.A. archive "
+                       "(2001 to 2019), Maine Running magazine (1981 to 1989) and Maine newspapers. Miles raced before 1999 "
+                       "or outside these lists are not in the totals.")
     (DATA / "metrics.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    app = DATA.parent / "build" / "app"
+    if app.exists():                         # the dashboard reads it beside data.js
+        (app / "metrics.js").write_text("window.MRHOF_METRICS = " + json.dumps(out, ensure_ascii=False) + ";\n", encoding="utf-8")
     print(f"inductees {len(people)}, with counted finishes {out['with_finishes']}, race miles in all {out['total_race_miles_all']}")
     try:
         load(people)

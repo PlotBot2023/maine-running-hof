@@ -21,7 +21,7 @@
  ],
  "inductees": 140,
  "with_finishes": 86,
- "total_race_miles_all": 17079.1,
+ "total_race_miles_all": 17270.2,
  "people": [
   {
    "page_id": 53,
@@ -151,7 +151,7 @@
      "median_pace_s": 742,
      "pace_spread_s": null,
      "best_10k_equiv_s": 4808,
-     "best_pace_z": -2.274,
+     "best_pace_z": -2.273,
      "inductees_at_type": 75
     }
    },
@@ -286,7 +286,7 @@
      "median_pace_s": 371,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2402,
-     "best_pace_z": 0.338,
+     "best_pace_z": 0.336,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -514,7 +514,7 @@
      "median_pace_s": 473,
      "pace_spread_s": null,
      "best_10k_equiv_s": 3036,
-     "best_pace_z": -0.352,
+     "best_pace_z": -0.353,
      "inductees_at_type": 75
     }
    },
@@ -723,7 +723,7 @@
     "finishes": 12,
     "set_aside": 5,
     "set_aside_why": [
-     "read more than once in one race, with different times"
+     "several different times under the name in one race, none sure to be theirs"
     ],
     "unknown_distance": 4,
     "miles": 29.5,
@@ -771,7 +771,7 @@
      "finishes": 4,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 4,
      "miles": 0.0,
@@ -789,7 +789,7 @@
      "finishes": 5,
      "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 15.5,
@@ -811,7 +811,7 @@
      "median_pace_s": 616,
      "pace_spread_s": 137,
      "best_10k_equiv_s": 3749,
-     "best_pace_z": -1.126,
+     "best_pace_z": -1.127,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -942,25 +942,25 @@
    "page_id": 68,
    "name": "Carlton Mendell",
    "total": {
-    "finishes": 182,
-    "set_aside": 25,
+    "finishes": 188,
+    "set_aside": 19,
     "set_aside_why": [
+     "another runner of the same name (the age does not fit)",
      "far faster than the runner's usual pace",
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
      "the card's check: a pace no runner has run"
     ],
-    "unknown_distance": 33,
-    "miles": 743.3,
+    "unknown_distance": 35,
+    "miles": 763.8,
     "first_year": 1999,
     "last_year": 2007,
     "years_raced": 9,
-    "age_group_wins": 108,
-    "age_group_top3": 126,
+    "age_group_wins": 114,
+    "age_group_top3": 132,
     "share_beaten_median": 0.0957,
     "share_beaten_best": 0.9686,
-    "z_vs_field_mean": -1.332,
-    "runners_beaten": 14384,
+    "z_vs_field_mean": -1.337,
+    "runners_beaten": 15604,
     "best_10k_equiv_s": 3375,
     "race_types": 7
    },
@@ -991,76 +991,76 @@
      "median_pace_s": 797,
      "pace_spread_s": 120,
      "best_10k_equiv_s": 3615,
-     "best_pace_z": -1.915,
+     "best_pace_z": -1.918,
      "inductees_at_type": 39
     },
     "5K": {
-     "finishes": 85,
-     "set_aside": 5,
+     "finishes": 86,
+     "set_aside": 4,
      "set_aside_why": [
+      "another runner of the same name (the age does not fit)",
       "far faster than the runner's usual pace",
-      "read more than once in one race, with different times",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 264.1,
+     "miles": 267.2,
      "first_year": 1999,
      "last_year": 2007,
      "years_raced": 9,
-     "age_group_wins": 55,
-     "age_group_top3": 64,
-     "share_beaten_median": 0.1262,
+     "age_group_wins": 56,
+     "age_group_top3": 65,
+     "share_beaten_median": 0.129,
      "share_beaten_best": 0.6672,
-     "z_vs_field_mean": -1.202,
-     "runners_beaten": 4520,
+     "z_vs_field_mean": -1.191,
+     "runners_beaten": 4894,
      "best_s": 1632,
      "best_year": 2000,
      "best_age": 78,
      "best_event": "Breakaway 5K",
-     "median_s": 2163,
+     "median_s": 2156,
      "best_pace_s": 525,
-     "median_pace_s": 696,
-     "pace_spread_s": 103,
+     "median_pace_s": 694,
+     "pace_spread_s": 104,
      "best_10k_equiv_s": 3403,
-     "best_pace_z": -0.746,
+     "best_pace_z": -0.747,
      "inductees_at_type": 75
     },
     "Unknown distance": {
-     "finishes": 33,
-     "set_aside": 4,
+     "finishes": 35,
+     "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
-     "unknown_distance": 33,
+     "unknown_distance": 35,
      "miles": 0.0,
      "first_year": 1999,
      "last_year": 2007,
      "years_raced": 9,
-     "age_group_wins": 13,
-     "age_group_top3": 15,
-     "share_beaten_median": 0.0992,
+     "age_group_wins": 15,
+     "age_group_top3": 17,
+     "share_beaten_median": 0.0824,
      "share_beaten_best": 0.9686,
-     "z_vs_field_mean": -1.201,
-     "runners_beaten": 1430
+     "z_vs_field_mean": -1.27,
+     "runners_beaten": 1438
     },
     "10K": {
-     "finishes": 18,
-     "set_aside": 5,
+     "finishes": 20,
+     "set_aside": 3,
      "set_aside_why": [
-      "far faster than the runner's usual pace",
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)",
+      "far faster than the runner's usual pace"
      ],
      "unknown_distance": 0,
-     "miles": 111.8,
+     "miles": 124.3,
      "first_year": 1999,
      "last_year": 2007,
-     "years_raced": 8,
-     "age_group_wins": 8,
-     "age_group_top3": 12,
-     "share_beaten_median": 0.0175,
+     "years_raced": 9,
+     "age_group_wins": 10,
+     "age_group_top3": 14,
+     "share_beaten_median": 0.0294,
      "share_beaten_best": 0.2891,
-     "z_vs_field_mean": -1.727,
-     "runners_beaten": 3270,
+     "z_vs_field_mean": -1.698,
+     "runners_beaten": 4076,
      "best_s": 3375,
      "best_year": 1999,
      "best_age": 77,
@@ -1068,7 +1068,7 @@
      "median_s": 4574,
      "best_pace_s": 543,
      "median_pace_s": 736,
-     "pace_spread_s": 151,
+     "pace_spread_s": 146,
      "best_10k_equiv_s": 3375,
      "best_pace_z": -1.899,
      "inductees_at_type": 57
@@ -1131,30 +1131,30 @@
      "inductees_at_type": 31
     },
     "5 mile": {
-     "finishes": 4,
-     "set_aside": 2,
+     "finishes": 5,
+     "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
      "unknown_distance": 0,
-     "miles": 20.0,
+     "miles": 25.0,
      "first_year": 2000,
      "last_year": 2004,
-     "years_raced": 3,
-     "age_group_wins": 3,
-     "age_group_top3": 4,
-     "share_beaten_median": 0.0791,
+     "years_raced": 4,
+     "age_group_wins": 4,
+     "age_group_top3": 5,
+     "share_beaten_median": 0.1208,
      "share_beaten_best": 0.2743,
-     "z_vs_field_mean": -1.418,
-     "runners_beaten": 207,
+     "z_vs_field_mean": -1.369,
+     "runners_beaten": 239,
      "best_s": 2820,
      "best_year": 2000,
      "best_age": 78,
      "best_event": "KENNEBUNKPORT'S NINTH ANNUAL",
-     "median_s": 3148,
+     "median_s": 2899,
      "best_pace_s": 564,
-     "median_pace_s": 630,
-     "pace_spread_s": 90,
+     "median_pace_s": 580,
+     "pace_spread_s": 82,
      "best_10k_equiv_s": 3551,
      "best_pace_z": -1.899,
      "inductees_at_type": 43
@@ -1441,7 +1441,7 @@
     "set_aside": 13,
     "set_aside_why": [
      "far faster than the runner's usual pace",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 3,
@@ -1463,7 +1463,7 @@
      "finishes": 5,
      "set_aside": 11,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 15.5,
@@ -1485,7 +1485,7 @@
      "median_pace_s": 443,
      "pace_spread_s": 65,
      "best_10k_equiv_s": 2504,
-     "best_pace_z": 0.226,
+     "best_pace_z": 0.224,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -1711,23 +1711,23 @@
    "page_id": 108,
    "name": "Danny Paul",
    "total": {
-    "finishes": 56,
-    "set_aside": 6,
+    "finishes": 57,
+    "set_aside": 5,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "another runner of the same name (the age does not fit)",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 6,
-    "miles": 248.4,
+    "miles": 254.6,
     "first_year": 1991,
     "last_year": 2014,
     "years_raced": 16,
-    "age_group_wins": 16,
-    "age_group_top3": 24,
-    "share_beaten_median": 0.8061,
-    "share_beaten_best": 0.9932,
-    "z_vs_field_mean": 0.816,
-    "runners_beaten": 35582,
+    "age_group_wins": 17,
+    "age_group_top3": 25,
+    "share_beaten_median": 0.8137,
+    "share_beaten_best": 0.9967,
+    "z_vs_field_mean": 0.843,
+    "runners_beaten": 40429,
     "best_10k_equiv_s": 2035,
     "race_types": 8
    },
@@ -1756,7 +1756,7 @@
      "median_pace_s": 372,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2246,
-     "best_pace_z": 0.472,
+     "best_pace_z": 0.47,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -1776,29 +1776,29 @@
      "runners_beaten": 3462
     },
     "10K": {
-     "finishes": 13,
-     "set_aside": 2,
+     "finishes": 14,
+     "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
      "unknown_distance": 0,
-     "miles": 80.8,
+     "miles": 87.0,
      "first_year": 1999,
      "last_year": 2014,
-     "years_raced": 11,
-     "age_group_wins": 1,
-     "age_group_top3": 2,
-     "share_beaten_median": 0.5027,
-     "share_beaten_best": 0.9926,
-     "z_vs_field_mean": 0.319,
-     "runners_beaten": 20922,
+     "years_raced": 12,
+     "age_group_wins": 2,
+     "age_group_top3": 3,
+     "share_beaten_median": 0.5728,
+     "share_beaten_best": 0.9967,
+     "z_vs_field_mean": 0.463,
+     "runners_beaten": 25769,
      "best_s": 2035,
      "best_year": 1999,
      "best_age": 45,
      "best_event": "New record. Old record 28:18 by Johannes Mabitle",
-     "median_s": 2884,
+     "median_s": 2746,
      "best_pace_s": 328,
-     "median_pace_s": 464,
+     "median_pace_s": 442,
      "pace_spread_s": 101,
      "best_10k_equiv_s": 2035,
      "best_pace_z": 0.732,
@@ -1830,7 +1830,7 @@
      "median_pace_s": 347,
      "pace_spread_s": 193,
      "best_10k_equiv_s": 2068,
-     "best_pace_z": 0.704,
+     "best_pace_z": 0.702,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -2053,7 +2053,7 @@
      "median_pace_s": 510,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2802,
-     "best_pace_z": -0.098,
+     "best_pace_z": -0.1,
      "inductees_at_type": 75
     },
     "5 mile": {
@@ -2161,7 +2161,7 @@
      "median_pace_s": 1090,
      "pace_spread_s": null,
      "best_10k_equiv_s": 7057,
-     "best_pace_z": -4.724,
+     "best_pace_z": -4.72,
      "inductees_at_type": 75
     }
    },
@@ -2266,7 +2266,7 @@
      "median_pace_s": 414,
      "pace_spread_s": 6,
      "best_10k_equiv_s": 2606,
-     "best_pace_z": 0.12,
+     "best_pace_z": 0.118,
      "inductees_at_type": 75
     },
     "10K": {
@@ -2781,7 +2781,7 @@
      "median_pace_s": 318,
      "pace_spread_s": 99,
      "best_10k_equiv_s": 1885,
-     "best_pace_z": 0.901,
+     "best_pace_z": 0.899,
      "inductees_at_type": 75
     },
     "Other": {
@@ -3153,7 +3153,7 @@
     "set_aside": 12,
     "set_aside_why": [
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 6,
@@ -3175,7 +3175,7 @@
      "finishes": 22,
      "set_aside": 8,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -3198,7 +3198,7 @@
      "median_pace_s": 503,
      "pace_spread_s": 82,
      "best_10k_equiv_s": 2694,
-     "best_pace_z": 0.021,
+     "best_pace_z": 0.02,
      "inductees_at_type": 75
     },
     "10K": {
@@ -3298,7 +3298,7 @@
      "median_pace_s": 453,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2736,
-     "best_pace_z": -0.38,
+     "best_pace_z": -0.382,
      "inductees_at_type": 39
     },
     "5 mile": {
@@ -3603,7 +3603,7 @@
      "median_pace_s": 849,
      "pace_spread_s": null,
      "best_10k_equiv_s": 5500,
-     "best_pace_z": -3.027,
+     "best_pace_z": -3.025,
      "inductees_at_type": 75
     }
    },
@@ -3856,7 +3856,7 @@
      "median_pace_s": 476,
      "pace_spread_s": 63,
      "best_10k_equiv_s": 2681,
-     "best_pace_z": 0.035,
+     "best_pace_z": 0.034,
      "inductees_at_type": 75
     },
     "Half marathon": {
@@ -4119,7 +4119,7 @@
      "median_pace_s": 488,
      "pace_spread_s": null,
      "best_10k_equiv_s": 3163,
-     "best_pace_z": -0.486,
+     "best_pace_z": -0.487,
      "inductees_at_type": 75
     }
    },
@@ -4378,7 +4378,7 @@
      "median_pace_s": 334,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2019,
-     "best_pace_z": 0.871,
+     "best_pace_z": 0.87,
      "inductees_at_type": 39
     },
     "4 mile": {
@@ -4707,7 +4707,7 @@
      "median_pace_s": 307,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1977,
-     "best_pace_z": 0.803,
+     "best_pace_z": 0.8,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -4862,7 +4862,7 @@
      "median_pace_s": 433,
      "pace_spread_s": 44,
      "best_10k_equiv_s": 2617,
-     "best_pace_z": 0.106,
+     "best_pace_z": 0.104,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -5083,7 +5083,7 @@
      "median_pace_s": 648,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2836,
-     "best_pace_z": -0.133,
+     "best_pace_z": -0.135,
      "inductees_at_type": 75
     },
     "5 mile": {
@@ -5215,7 +5215,7 @@
      "median_pace_s": 463,
      "pace_spread_s": null,
      "best_10k_equiv_s": 3002,
-     "best_pace_z": -0.31,
+     "best_pace_z": -0.311,
      "inductees_at_type": 75
     }
    },
@@ -5286,7 +5286,7 @@
      "median_pace_s": 524,
      "pace_spread_s": 254,
      "best_10k_equiv_s": 3384,
-     "best_pace_z": -0.725,
+     "best_pace_z": -0.726,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -5417,7 +5417,7 @@
      "median_pace_s": 421,
      "pace_spread_s": 64,
      "best_10k_equiv_s": 2354,
-     "best_pace_z": 0.395,
+     "best_pace_z": 0.393,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -5612,23 +5612,24 @@
    "page_id": 226,
    "name": "Todd Coffin",
    "total": {
-    "finishes": 63,
-    "set_aside": 14,
+    "finishes": 64,
+    "set_aside": 13,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "another runner of the same name (the age does not fit)",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 6,
-    "miles": 259.1,
+    "miles": 262.2,
     "first_year": 1999,
     "last_year": 2014,
     "years_raced": 15,
     "age_group_wins": 32,
-    "age_group_top3": 43,
-    "share_beaten_median": 0.9618,
+    "age_group_top3": 44,
+    "share_beaten_median": 0.9643,
     "share_beaten_best": 1.0,
-    "z_vs_field_mean": 1.465,
-    "runners_beaten": 28761,
+    "z_vs_field_mean": 1.479,
+    "runners_beaten": 30234,
     "best_10k_equiv_s": 1880,
     "race_types": 9
    },
@@ -5717,33 +5718,34 @@
      "inductees_at_type": 45
     },
     "5K": {
-     "finishes": 27,
-     "set_aside": 10,
+     "finishes": 28,
+     "set_aside": 9,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 83.9,
+     "miles": 87.0,
      "first_year": 2000,
      "last_year": 2014,
      "years_raced": 12,
      "age_group_wins": 16,
-     "age_group_top3": 21,
-     "share_beaten_median": 0.9756,
+     "age_group_top3": 22,
+     "share_beaten_median": 0.9776,
      "share_beaten_best": 1.0,
-     "z_vs_field_mean": 1.544,
-     "runners_beaten": 6031,
+     "z_vs_field_mean": 1.574,
+     "runners_beaten": 7504,
      "best_s": 912,
      "best_year": 2000,
      "best_age": 39,
      "best_event": "85)Benji Kinsley,42,Somerville F 39:24",
-     "median_s": 1032,
+     "median_s": 1014,
      "best_pace_s": 294,
-     "median_pace_s": 332,
-     "pace_spread_s": 145,
+     "median_pace_s": 326,
+     "pace_spread_s": 143,
      "best_10k_equiv_s": 1901,
-     "best_pace_z": 0.88,
+     "best_pace_z": 0.878,
      "inductees_at_type": 75
     },
     "Half marathon": {
@@ -5876,7 +5878,7 @@
      "median_pace_s": 332,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2004,
-     "best_pace_z": 0.892,
+     "best_pace_z": 0.891,
      "inductees_at_type": 39
     }
    },
@@ -5918,7 +5920,7 @@
     "finishes": 59,
     "set_aside": 11,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 6,
@@ -5952,7 +5954,7 @@
      "finishes": 26,
      "set_aside": 8,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -5975,7 +5977,7 @@
      "median_pace_s": 367,
      "pace_spread_s": 51,
      "best_10k_equiv_s": 2100,
-     "best_pace_z": 0.669,
+     "best_pace_z": 0.667,
      "inductees_at_type": 75
     },
     "10K": {
@@ -6315,7 +6317,7 @@
      "median_pace_s": 452,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2925,
-     "best_pace_z": -0.232,
+     "best_pace_z": -0.233,
      "inductees_at_type": 75
     }
    },
@@ -6429,7 +6431,7 @@
      "median_pace_s": 603,
      "pace_spread_s": null,
      "best_10k_equiv_s": 3557,
-     "best_pace_z": -1.81,
+     "best_pace_z": -1.813,
      "inductees_at_type": 39
     },
     "Other": {
@@ -6643,7 +6645,7 @@
      "median_pace_s": 486,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1941,
-     "best_pace_z": 0.838,
+     "best_pace_z": 0.836,
      "inductees_at_type": 75
     },
     "10K": {
@@ -6760,7 +6762,7 @@
      "median_pace_s": 369,
      "pace_spread_s": 10,
      "best_10k_equiv_s": 2154,
-     "best_pace_z": 0.629,
+     "best_pace_z": 0.628,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -6832,7 +6834,7 @@
      "median_pace_s": 348,
      "pace_spread_s": 42,
      "best_10k_equiv_s": 2208,
-     "best_pace_z": 0.549,
+     "best_pace_z": 0.547,
      "inductees_at_type": 75
     },
     "Half marathon": {
@@ -6940,55 +6942,56 @@
    "page_id": 242,
    "name": "Scott Brown",
    "total": {
-    "finishes": 95,
-    "set_aside": 34,
+    "finishes": 107,
+    "set_aside": 22,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "another runner of the same name (the age does not fit)",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 13,
-    "miles": 476.1,
+    "miles": 540.7,
     "first_year": 1999,
     "last_year": 2014,
     "years_raced": 16,
-    "age_group_wins": 26,
-    "age_group_top3": 42,
-    "share_beaten_median": 0.9019,
+    "age_group_wins": 27,
+    "age_group_top3": 45,
+    "share_beaten_median": 0.898,
     "share_beaten_best": 1.0,
-    "z_vs_field_mean": 1.216,
-    "runners_beaten": 145721,
+    "z_vs_field_mean": 1.178,
+    "runners_beaten": 170427,
     "best_10k_equiv_s": 1960,
     "race_types": 7
    },
    "by_type": {
     "10 mile": {
-     "finishes": 4,
-     "set_aside": 3,
+     "finishes": 5,
+     "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 40.0,
+     "miles": 50.0,
      "first_year": 2002,
      "last_year": 2010,
-     "years_raced": 4,
+     "years_raced": 5,
      "age_group_wins": 1,
      "age_group_top3": 1,
-     "share_beaten_median": 0.6594,
+     "share_beaten_median": 0.8263,
      "share_beaten_best": 0.9017,
-     "z_vs_field_mean": 0.485,
-     "runners_beaten": 1596,
+     "z_vs_field_mean": 0.576,
+     "runners_beaten": 2257,
      "best_s": 3368,
      "best_year": 2002,
      "best_age": 43,
      "best_event": "32- PAUL ADAMS MALE 54 29:33",
-     "median_s": 4185,
+     "median_s": 3986,
      "best_pace_s": 337,
-     "median_pace_s": 418,
-     "pace_spread_s": 59,
+     "median_pace_s": 399,
+     "pace_spread_s": 53,
      "best_10k_equiv_s": 2034,
-     "best_pace_z": 0.84,
+     "best_pace_z": 0.839,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -7008,89 +7011,90 @@
      "runners_beaten": 5223
     },
     "10K": {
-     "finishes": 13,
-     "set_aside": 14,
+     "finishes": 19,
+     "set_aside": 8,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 80.8,
+     "miles": 118.1,
      "first_year": 1999,
      "last_year": 2014,
-     "years_raced": 11,
+     "years_raced": 16,
      "age_group_wins": 2,
-     "age_group_top3": 4,
-     "share_beaten_median": 0.8619,
+     "age_group_top3": 5,
+     "share_beaten_median": 0.8299,
      "share_beaten_best": 0.9951,
-     "z_vs_field_mean": 0.96,
-     "runners_beaten": 30511,
+     "z_vs_field_mean": 0.941,
+     "runners_beaten": 50430,
      "best_s": 1960,
      "best_year": 2002,
      "best_age": 44,
      "best_event": "5th PEOPLES BEACH TO BEACON 10K",
-     "median_s": 2336,
+     "median_s": 2451,
      "best_pace_s": 315,
-     "median_pace_s": 376,
-     "pace_spread_s": 52,
+     "median_pace_s": 394,
+     "pace_spread_s": 78,
      "best_10k_equiv_s": 1960,
      "best_pace_z": 0.891,
      "inductees_at_type": 57
     },
     "5K": {
-     "finishes": 39,
-     "set_aside": 6,
+     "finishes": 42,
+     "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
      "unknown_distance": 0,
-     "miles": 121.2,
-     "first_year": 2000,
+     "miles": 130.5,
+     "first_year": 1999,
      "last_year": 2014,
-     "years_raced": 13,
-     "age_group_wins": 14,
-     "age_group_top3": 23,
-     "share_beaten_median": 0.902,
+     "years_raced": 14,
+     "age_group_wins": 15,
+     "age_group_top3": 25,
+     "share_beaten_median": 0.899,
      "share_beaten_best": 1.0,
-     "z_vs_field_mean": 1.227,
-     "runners_beaten": 16570,
-     "best_s": 943,
-     "best_year": 2000,
-     "best_age": 42,
-     "best_event": "85)Benji Kinsley,42,Somerville F 39:24",
-     "median_s": 1081,
-     "best_pace_s": 304,
-     "median_pace_s": 348,
-     "pace_spread_s": 53,
-     "best_10k_equiv_s": 1966,
-     "best_pace_z": 0.81,
+     "z_vs_field_mean": 1.184,
+     "runners_beaten": 19332,
+     "best_s": 942,
+     "best_year": 1999,
+     "best_age": 41,
+     "best_event": "Shop 'n Save Turkey Trot 5K",
+     "median_s": 1091,
+     "best_pace_s": 303,
+     "median_pace_s": 351,
+     "pace_spread_s": 114,
+     "best_10k_equiv_s": 1964,
+     "best_pace_z": 0.815,
      "inductees_at_type": 75
     },
     "4 mile": {
-     "finishes": 13,
-     "set_aside": 6,
+     "finishes": 15,
+     "set_aside": 4,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)",
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
-     "miles": 52.0,
+     "miles": 60.0,
      "first_year": 1999,
      "last_year": 2014,
-     "years_raced": 10,
+     "years_raced": 12,
      "age_group_wins": 4,
      "age_group_top3": 4,
-     "share_beaten_median": 0.9559,
+     "share_beaten_median": 0.9473,
      "share_beaten_best": 0.9957,
-     "z_vs_field_mean": 1.518,
-     "runners_beaten": 8147,
+     "z_vs_field_mean": 1.509,
+     "runners_beaten": 9511,
      "best_s": 1243,
      "best_year": 1999,
      "best_age": 41,
      "best_event": "Portland Thanksgiving Day 4M",
-     "median_s": 1354,
+     "median_s": 1479,
      "best_pace_s": 311,
-     "median_pace_s": 338,
-     "pace_spread_s": 71,
+     "median_pace_s": 370,
+     "pace_spread_s": 72,
      "best_10k_equiv_s": 1983,
      "best_pace_z": 0.81,
      "inductees_at_type": 45
@@ -7173,7 +7177,8 @@
      "finishes": 5,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)",
+      "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
      "miles": 131.1,
@@ -7384,7 +7389,7 @@
      "median_pace_s": 398,
      "pace_spread_s": 111,
      "best_10k_equiv_s": 2325,
-     "best_pace_z": 0.423,
+     "best_pace_z": 0.421,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -7429,7 +7434,7 @@
      "median_pace_s": 471,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2844,
-     "best_pace_z": -0.569,
+     "best_pace_z": -0.571,
      "inductees_at_type": 39
     },
     "5 mile": {
@@ -7661,24 +7666,24 @@
    "page_id": 342,
    "name": "Bob Coughlin",
    "total": {
-    "finishes": 76,
-    "set_aside": 13,
+    "finishes": 79,
+    "set_aside": 10,
     "set_aside_why": [
+     "another runner of the same name (the age does not fit)",
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
      "the card's check: a pace no runner has run"
     ],
-    "unknown_distance": 13,
-    "miles": 478.4,
+    "unknown_distance": 14,
+    "miles": 490.9,
     "first_year": 1983,
     "last_year": 2015,
     "years_raced": 21,
     "age_group_wins": 11,
-    "age_group_top3": 26,
-    "share_beaten_median": 0.7692,
+    "age_group_top3": 27,
+    "share_beaten_median": 0.7713,
     "share_beaten_best": 0.9982,
-    "z_vs_field_mean": 0.695,
-    "runners_beaten": 80477,
+    "z_vs_field_mean": 0.698,
+    "runners_beaten": 88041,
     "best_10k_equiv_s": 2271,
     "race_types": 8
    },
@@ -7709,53 +7714,53 @@
      "median_pace_s": 489,
      "pace_spread_s": 35,
      "best_10k_equiv_s": 2574,
-     "best_pace_z": -0.096,
+     "best_pace_z": -0.098,
      "inductees_at_type": 39
     },
     "Unknown distance": {
-     "finishes": 13,
-     "set_aside": 2,
+     "finishes": 14,
+     "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
-     "unknown_distance": 13,
+     "unknown_distance": 14,
      "miles": 0.0,
      "first_year": 1999,
      "last_year": 2014,
      "years_raced": 8,
      "age_group_wins": 3,
-     "age_group_top3": 5,
-     "share_beaten_median": 0.8513,
+     "age_group_top3": 6,
+     "share_beaten_median": 0.8556,
      "share_beaten_best": 0.9982,
-     "z_vs_field_mean": 1.146,
-     "runners_beaten": 6661
+     "z_vs_field_mean": 1.139,
+     "runners_beaten": 7123
     },
     "10K": {
-     "finishes": 20,
-     "set_aside": 5,
+     "finishes": 22,
+     "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 124.3,
+     "miles": 136.7,
      "first_year": 1999,
      "last_year": 2014,
-     "years_raced": 14,
+     "years_raced": 15,
      "age_group_wins": 2,
      "age_group_top3": 6,
      "share_beaten_median": 0.6884,
      "share_beaten_best": 0.9351,
-     "z_vs_field_mean": 0.497,
-     "runners_beaten": 42348,
+     "z_vs_field_mean": 0.508,
+     "runners_beaten": 49450,
      "best_s": 2490,
      "best_year": 1999,
      "best_age": 60,
      "best_event": "PEOPLES BEACH TO BEACON 10K",
-     "median_s": 2726,
+     "median_s": 2760,
      "best_pace_s": 401,
-     "median_pace_s": 439,
-     "pace_spread_s": 61,
+     "median_pace_s": 444,
+     "pace_spread_s": 58,
      "best_10k_equiv_s": 2490,
      "best_pace_z": -0.161,
      "inductees_at_type": 57
@@ -7813,7 +7818,7 @@
      "median_pace_s": 405,
      "pace_spread_s": 126,
      "best_10k_equiv_s": 2523,
-     "best_pace_z": 0.212,
+     "best_pace_z": 0.21,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -8094,7 +8099,7 @@
      "median_pace_s": 378,
      "pace_spread_s": 145,
      "best_10k_equiv_s": 2139,
-     "best_pace_z": 0.627,
+     "best_pace_z": 0.625,
      "inductees_at_type": 75
     }
    },
@@ -8164,7 +8169,7 @@
      "median_pace_s": 389,
      "pace_spread_s": 52,
      "best_10k_equiv_s": 2323,
-     "best_pace_z": 0.423,
+     "best_pace_z": 0.421,
      "inductees_at_type": 75
     },
     "10K": {
@@ -8321,7 +8326,7 @@
      "median_pace_s": 426,
      "pace_spread_s": 26,
      "best_10k_equiv_s": 2491,
-     "best_pace_z": 0.051,
+     "best_pace_z": 0.05,
      "inductees_at_type": 39
     },
     "Mile": {
@@ -8456,7 +8461,7 @@
      "median_pace_s": 636,
      "pace_spread_s": null,
      "best_10k_equiv_s": 4122,
-     "best_pace_z": -1.528,
+     "best_pace_z": -1.527,
      "inductees_at_type": 75
     }
    },
@@ -8494,133 +8499,135 @@
    "page_id": 336,
    "name": "Ron Paquette",
    "total": {
-    "finishes": 135,
-    "set_aside": 43,
+    "finishes": 143,
+    "set_aside": 35,
     "set_aside_why": [
+     "another runner of the same name (the age does not fit)",
      "far faster than the runner's usual pace",
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
-    "unknown_distance": 23,
-    "miles": 763.8,
+    "unknown_distance": 25,
+    "miles": 811.3,
     "first_year": 1999,
     "last_year": 2015,
     "years_raced": 17,
     "age_group_wins": 6,
     "age_group_top3": 26,
-    "share_beaten_median": 0.5741,
+    "share_beaten_median": 0.585,
     "share_beaten_best": 0.9975,
-    "z_vs_field_mean": 0.151,
-    "runners_beaten": 134993,
+    "z_vs_field_mean": 0.173,
+    "runners_beaten": 143995,
     "best_10k_equiv_s": 2291,
     "race_types": 8
    },
    "by_type": {
     "10 mile": {
-     "finishes": 8,
-     "set_aside": 9,
+     "finishes": 10,
+     "set_aside": 7,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 80.0,
+     "miles": 100.0,
      "first_year": 1999,
      "last_year": 2015,
-     "years_raced": 7,
+     "years_raced": 9,
      "age_group_wins": 1,
      "age_group_top3": 1,
      "share_beaten_median": 0.5122,
      "share_beaten_best": 0.7625,
-     "z_vs_field_mean": -0.112,
-     "runners_beaten": 1991,
-     "best_s": 4577,
-     "best_year": 2014,
-     "best_age": 62,
-     "best_event": "Results sorted on NETTIME",
-     "median_s": 5086,
-     "best_pace_s": 458,
-     "median_pace_s": 509,
+     "z_vs_field_mean": -0.084,
+     "runners_beaten": 2953,
+     "best_s": 4527,
+     "best_year": 2008,
+     "best_age": 56,
+     "best_event": "27TH MID-WINTER 10-MILE CLASSIC",
+     "median_s": 5020,
+     "best_pace_s": 453,
+     "median_pace_s": 502,
      "pace_spread_s": 53,
-     "best_10k_equiv_s": 2764,
-     "best_pace_z": -0.433,
+     "best_10k_equiv_s": 2734,
+     "best_pace_z": -0.382,
      "inductees_at_type": 39
     },
     "Unknown distance": {
-     "finishes": 23,
-     "set_aside": 4,
+     "finishes": 25,
+     "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
-     "unknown_distance": 23,
+     "unknown_distance": 25,
      "miles": 0.0,
      "first_year": 2000,
      "last_year": 2013,
      "years_raced": 10,
      "age_group_wins": 0,
      "age_group_top3": 1,
-     "share_beaten_median": 0.421,
-     "share_beaten_best": 0.8378,
-     "z_vs_field_mean": -0.231,
-     "runners_beaten": 2770
+     "share_beaten_median": 0.4398,
+     "share_beaten_best": 0.8792,
+     "z_vs_field_mean": -0.136,
+     "runners_beaten": 3725
     },
     "5K": {
-     "finishes": 52,
-     "set_aside": 8,
+     "finishes": 53,
+     "set_aside": 7,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 161.6,
+     "miles": 164.7,
      "first_year": 2000,
      "last_year": 2015,
      "years_raced": 15,
      "age_group_wins": 4,
      "age_group_top3": 13,
-     "share_beaten_median": 0.7712,
+     "share_beaten_median": 0.772,
      "share_beaten_best": 0.9975,
-     "z_vs_field_mean": 0.351,
-     "runners_beaten": 23239,
+     "z_vs_field_mean": 0.366,
+     "runners_beaten": 23851,
      "best_s": 1263,
      "best_year": 2005,
      "best_age": 53,
      "best_event": "Ocean Park 5K Road Race",
-     "median_s": 1351,
+     "median_s": 1352,
      "best_pace_s": 407,
      "median_pace_s": 435,
-     "pace_spread_s": 117,
+     "pace_spread_s": 116,
      "best_10k_equiv_s": 2633,
-     "best_pace_z": 0.085,
+     "best_pace_z": 0.083,
      "inductees_at_type": 75
     },
     "Half marathon": {
-     "finishes": 2,
-     "set_aside": 5,
+     "finishes": 3,
+     "set_aside": 4,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 26.2,
+     "miles": 39.3,
      "first_year": 2000,
-     "last_year": 2005,
-     "years_raced": 2,
+     "last_year": 2006,
+     "years_raced": 3,
      "age_group_wins": 0,
      "age_group_top3": 0,
-     "share_beaten_median": 0.5323,
+     "share_beaten_median": 0.437,
      "share_beaten_best": 0.6276,
-     "z_vs_field_mean": 0.084,
-     "runners_beaten": 1133,
+     "z_vs_field_mean": -0.131,
+     "runners_beaten": 1745,
      "best_s": 6467,
      "best_year": 2000,
      "best_age": 59,
      "best_event": "23rd Bar Harbor Half Marathon",
-     "median_s": 7384,
+     "median_s": 8302,
      "best_pace_s": 493,
-     "median_pace_s": 563,
-     "pace_spread_s": null,
+     "median_pace_s": 633,
+     "pace_spread_s": 264,
      "best_10k_equiv_s": 2931,
      "best_pace_z": -0.352,
      "inductees_at_type": 33
@@ -8655,30 +8662,30 @@
      "inductees_at_type": 45
     },
     "5 mile": {
-     "finishes": 7,
-     "set_aside": 2,
+     "finishes": 8,
+     "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
      "unknown_distance": 0,
-     "miles": 35.0,
+     "miles": 40.0,
      "first_year": 2001,
      "last_year": 2015,
-     "years_raced": 5,
+     "years_raced": 6,
      "age_group_wins": 0,
      "age_group_top3": 1,
-     "share_beaten_median": 0.6415,
+     "share_beaten_median": 0.6829,
      "share_beaten_best": 0.9036,
-     "z_vs_field_mean": 0.473,
-     "runners_beaten": 1823,
+     "z_vs_field_mean": 0.5,
+     "runners_beaten": 2149,
      "best_s": 1820,
      "best_year": 2009,
      "best_age": null,
      "best_event": "80th Annual Boys & Girls Club Patriots Day 5 Miler",
-     "median_s": 2257,
+     "median_s": 2214,
      "best_pace_s": 364,
-     "median_pace_s": 451,
-     "pace_spread_s": 48,
+     "median_pace_s": 443,
+     "pace_spread_s": 45,
      "best_10k_equiv_s": 2291,
      "best_pace_z": 0.391,
      "inductees_at_type": 43
@@ -8687,7 +8694,7 @@
      "finishes": 10,
      "set_aside": 4,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 262.2,
@@ -8716,7 +8723,7 @@
      "finishes": 6,
      "set_aside": 4,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -8732,31 +8739,31 @@
      "runners_beaten": 576
     },
     "10K": {
-     "finishes": 18,
-     "set_aside": 3,
+     "finishes": 19,
+     "set_aside": 2,
      "set_aside_why": [
-      "faster than the lifetime best the bio states",
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)",
+      "faster than the lifetime best the bio states"
      ],
      "unknown_distance": 0,
-     "miles": 111.8,
+     "miles": 118.1,
      "first_year": 2002,
      "last_year": 2014,
      "years_raced": 11,
      "age_group_wins": 0,
      "age_group_top3": 2,
-     "share_beaten_median": 0.8254,
+     "share_beaten_median": 0.8308,
      "share_beaten_best": 0.8937,
-     "z_vs_field_mean": 0.493,
-     "runners_beaten": 40390,
+     "z_vs_field_mean": 0.52,
+     "runners_beaten": 45925,
      "best_s": 2579,
      "best_year": 2004,
      "best_age": null,
      "best_event": "Let Freedom Ring Five Mile Road Race",
-     "median_s": 2744,
+     "median_s": 2749,
      "best_pace_s": 415,
      "median_pace_s": 442,
-     "pace_spread_s": 57,
+     "pace_spread_s": 55,
      "best_10k_equiv_s": 2579,
      "best_pace_z": -0.332,
      "inductees_at_type": 57
@@ -8812,35 +8819,37 @@
    "page_id": 389,
    "name": "Jerry Levasseur",
    "total": {
-    "finishes": 161,
-    "set_aside": 67,
+    "finishes": 165,
+    "set_aside": 63,
     "set_aside_why": [
+     "another runner of the same name (the age does not fit)",
      "far faster than the runner's usual pace",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
-    "unknown_distance": 31,
-    "miles": 530.7,
+    "unknown_distance": 32,
+    "miles": 541.9,
     "first_year": 2002,
     "last_year": 2015,
     "years_raced": 14,
-    "age_group_wins": 48,
-    "age_group_top3": 89,
-    "share_beaten_median": 0.5871,
+    "age_group_wins": 50,
+    "age_group_top3": 91,
+    "share_beaten_median": 0.5833,
     "share_beaten_best": 0.994,
-    "z_vs_field_mean": 0.077,
-    "runners_beaten": 60657,
+    "z_vs_field_mean": 0.081,
+    "runners_beaten": 62149,
     "best_10k_equiv_s": 2633,
     "race_types": 10
    },
    "by_type": {
     "Unknown distance": {
-     "finishes": 31,
-     "set_aside": 9,
+     "finishes": 32,
+     "set_aside": 8,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)",
+      "several different times under the name in one race, none sure to be theirs"
      ],
-     "unknown_distance": 31,
+     "unknown_distance": 32,
      "miles": 0.0,
      "first_year": 2002,
      "last_year": 2014,
@@ -8853,23 +8862,24 @@
      "runners_beaten": 6726
     },
     "5K": {
-     "finishes": 84,
-     "set_aside": 31,
+     "finishes": 86,
+     "set_aside": 29,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 261.0,
+     "miles": 267.2,
      "first_year": 2003,
      "last_year": 2015,
      "years_raced": 13,
-     "age_group_wins": 29,
-     "age_group_top3": 49,
+     "age_group_wins": 30,
+     "age_group_top3": 50,
      "share_beaten_median": 0.6267,
      "share_beaten_best": 0.9902,
-     "z_vs_field_mean": 0.228,
-     "runners_beaten": 26874,
+     "z_vs_field_mean": 0.236,
+     "runners_beaten": 28289,
      "best_s": 1263,
      "best_year": 2003,
      "best_age": 65,
@@ -8879,7 +8889,7 @@
      "median_pace_s": 488,
      "pace_spread_s": 119,
      "best_10k_equiv_s": 2633,
-     "best_pace_z": 0.085,
+     "best_pace_z": 0.083,
      "inductees_at_type": 75
     },
     "8K": {
@@ -8913,7 +8923,7 @@
      "finishes": 7,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 28.0,
@@ -8942,7 +8952,7 @@
      "finishes": 22,
      "set_aside": 5,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -8969,31 +8979,32 @@
      "inductees_at_type": 57
     },
     "5 mile": {
-     "finishes": 9,
-     "set_aside": 9,
+     "finishes": 10,
+     "set_aside": 8,
      "set_aside_why": [
+      "another runner of the same name (the age does not fit)",
       "far faster than the runner's usual pace",
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
-     "miles": 45.0,
+     "miles": 50.0,
      "first_year": 2005,
      "last_year": 2015,
-     "years_raced": 7,
-     "age_group_wins": 2,
-     "age_group_top3": 3,
-     "share_beaten_median": 0.2706,
+     "years_raced": 8,
+     "age_group_wins": 3,
+     "age_group_top3": 4,
+     "share_beaten_median": 0.3019,
      "share_beaten_best": 0.6232,
-     "z_vs_field_mean": -0.704,
-     "runners_beaten": 917,
+     "z_vs_field_mean": -0.652,
+     "runners_beaten": 994,
      "best_s": 2349,
      "best_year": 2005,
      "best_age": 67,
      "best_event": "Patriots Day 5-Miler",
-     "median_s": 3094,
+     "median_s": 2995,
      "best_pace_s": 470,
-     "median_pace_s": 619,
-     "pace_spread_s": 110,
+     "median_pace_s": 599,
+     "pace_spread_s": 112,
      "best_10k_equiv_s": 2958,
      "best_pace_z": -0.823,
      "inductees_at_type": 43
@@ -9063,14 +9074,14 @@
      "median_pace_s": 544,
      "pace_spread_s": 36,
      "best_10k_equiv_s": 3210,
-     "best_pace_z": -1.211,
+     "best_pace_z": -1.213,
      "inductees_at_type": 39
     },
     "Other": {
      "finishes": 0,
      "set_aside": 5,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -9170,7 +9181,7 @@
      "median_pace_s": 402,
      "pace_spread_s": 25,
      "best_10k_equiv_s": 2373,
-     "best_pace_z": 0.251,
+     "best_pace_z": 0.25,
      "inductees_at_type": 39
     },
     "10K": {
@@ -9226,7 +9237,7 @@
      "median_pace_s": 375,
      "pace_spread_s": 85,
      "best_10k_equiv_s": 2177,
-     "best_pace_z": 0.585,
+     "best_pace_z": 0.582,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -9497,7 +9508,7 @@
      "median_pace_s": 386,
      "pace_spread_s": 116,
      "best_10k_equiv_s": 2329,
-     "best_pace_z": 0.416,
+     "best_pace_z": 0.414,
      "inductees_at_type": 75
     },
     "10K": {
@@ -9606,7 +9617,7 @@
     "set_aside": 28,
     "set_aside_why": [
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 31,
@@ -9650,7 +9661,7 @@
      "median_pace_s": 585,
      "pace_spread_s": 73,
      "best_10k_equiv_s": 3216,
-     "best_pace_z": -1.221,
+     "best_pace_z": -1.223,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -9702,7 +9713,7 @@
      "finishes": 65,
      "set_aside": 21,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -9725,7 +9736,7 @@
      "median_pace_s": 548,
      "pace_spread_s": 77,
      "best_10k_equiv_s": 3104,
-     "best_pace_z": -0.422,
+     "best_pace_z": -0.423,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -9902,7 +9913,7 @@
     "finishes": 64,
     "set_aside": 20,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 8,
@@ -9980,7 +9991,7 @@
      "finishes": 28,
      "set_aside": 14,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -10003,14 +10014,14 @@
      "median_pace_s": 345,
      "pace_spread_s": 136,
      "best_10k_equiv_s": 2097,
-     "best_pace_z": 0.669,
+     "best_pace_z": 0.667,
      "inductees_at_type": 75
     },
     "5 mile": {
      "finishes": 0,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 0.0,
@@ -10089,7 +10100,7 @@
      "median_pace_s": 350,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2117,
-     "best_pace_z": 0.703,
+     "best_pace_z": 0.702,
      "inductees_at_type": 39
     },
     "Other": {
@@ -10224,7 +10235,7 @@
      "median_pace_s": 395,
      "pace_spread_s": 112,
      "best_10k_equiv_s": 2097,
-     "best_pace_z": 0.669,
+     "best_pace_z": 0.667,
      "inductees_at_type": 75
     },
     "10 mile": {
@@ -10474,7 +10485,7 @@
      "median_pace_s": 446,
      "pace_spread_s": 168,
      "best_10k_equiv_s": 2702,
-     "best_pace_z": 0.014,
+     "best_pace_z": 0.013,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -10743,7 +10754,7 @@
      "median_pace_s": 430,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2788,
-     "best_pace_z": -0.077,
+     "best_pace_z": -0.079,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -10817,75 +10828,75 @@
    "page_id": 434,
    "name": "Phil Pierce",
    "total": {
-    "finishes": 152,
-    "set_aside": 12,
+    "finishes": 154,
+    "set_aside": 10,
     "set_aside_why": [
+     "another runner of the same name (the age does not fit)",
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
      "the card's check: a pace no runner has run"
     ],
-    "unknown_distance": 32,
-    "miles": 1051.7,
+    "unknown_distance": 33,
+    "miles": 1054.8,
     "first_year": 1989,
     "last_year": 2019,
     "years_raced": 21,
     "age_group_wins": 22,
-    "age_group_top3": 56,
-    "share_beaten_median": 0.6863,
+    "age_group_top3": 57,
+    "share_beaten_median": 0.6887,
     "share_beaten_best": 0.9907,
-    "z_vs_field_mean": 0.432,
-    "runners_beaten": 179431,
+    "z_vs_field_mean": 0.434,
+    "runners_beaten": 180533,
     "best_10k_equiv_s": 2378,
     "race_types": 8
    },
    "by_type": {
     "5K": {
-     "finishes": 38,
-     "set_aside": 5,
+     "finishes": 39,
+     "set_aside": 4,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 118.1,
+     "miles": 121.2,
      "first_year": 1999,
      "last_year": 2014,
      "years_raced": 15,
      "age_group_wins": 4,
-     "age_group_top3": 13,
-     "share_beaten_median": 0.7543,
+     "age_group_top3": 14,
+     "share_beaten_median": 0.7442,
      "share_beaten_best": 0.8883,
-     "z_vs_field_mean": 0.622,
-     "runners_beaten": 20822,
-     "best_s": 1195,
+     "z_vs_field_mean": 0.621,
+     "runners_beaten": 21528,
+     "best_s": 1192,
      "best_year": 1999,
      "best_age": 58,
-     "best_event": "Eliot Festival Days 5K",
-     "median_s": 1410,
-     "best_pace_s": 385,
-     "median_pace_s": 454,
-     "pace_spread_s": 57,
-     "best_10k_equiv_s": 2491,
-     "best_pace_z": 0.24,
+     "best_event": "Shop 'n Save Turkey Trot 5K",
+     "median_s": 1396,
+     "best_pace_s": 384,
+     "median_pace_s": 449,
+     "pace_spread_s": 58,
+     "best_10k_equiv_s": 2485,
+     "best_pace_z": 0.245,
      "inductees_at_type": 75
     },
     "Unknown distance": {
-     "finishes": 32,
-     "set_aside": 2,
+     "finishes": 33,
+     "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
-     "unknown_distance": 32,
+     "unknown_distance": 33,
      "miles": 0.0,
      "first_year": 1999,
      "last_year": 2014,
      "years_raced": 14,
      "age_group_wins": 8,
      "age_group_top3": 16,
-     "share_beaten_median": 0.7402,
+     "share_beaten_median": 0.7296,
      "share_beaten_best": 0.9649,
-     "z_vs_field_mean": 0.391,
-     "runners_beaten": 9093
+     "z_vs_field_mean": 0.395,
+     "runners_beaten": 9489
     },
     "10K": {
      "finishes": 21,
@@ -11021,7 +11032,7 @@
      "median_pace_s": 473,
      "pace_spread_s": 54,
      "best_10k_equiv_s": 2546,
-     "best_pace_z": -0.054,
+     "best_pace_z": -0.056,
      "inductees_at_type": 39
     },
     "Other": {
@@ -11149,24 +11160,25 @@
    "page_id": 431,
    "name": "Robert Ashby",
    "total": {
-    "finishes": 72,
-    "set_aside": 13,
+    "finishes": 73,
+    "set_aside": 12,
     "set_aside_why": [
+     "another runner of the same name (the age does not fit)",
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 7,
-    "miles": 564.8,
+    "miles": 567.9,
     "first_year": 1999,
     "last_year": 2019,
     "years_raced": 17,
     "age_group_wins": 20,
-    "age_group_top3": 34,
-    "share_beaten_median": 0.9871,
+    "age_group_top3": 35,
+    "share_beaten_median": 0.9869,
     "share_beaten_best": 1.0,
-    "z_vs_field_mean": 1.79,
-    "runners_beaten": 225799,
+    "z_vs_field_mean": 1.772,
+    "runners_beaten": 226549,
     "best_10k_equiv_s": 1699,
     "race_types": 8
    },
@@ -11195,7 +11207,7 @@
      "median_pace_s": 356,
      "pace_spread_s": 17,
      "best_10k_equiv_s": 2008,
-     "best_pace_z": 0.892,
+     "best_pace_z": 0.891,
      "inductees_at_type": 39
     },
     "10K": {
@@ -11253,33 +11265,34 @@
      "inductees_at_type": 31
     },
     "5K": {
-     "finishes": 24,
-     "set_aside": 11,
+     "finishes": 25,
+     "set_aside": 10,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 74.6,
-     "first_year": 2008,
+     "miles": 77.7,
+     "first_year": 1999,
      "last_year": 2015,
-     "years_raced": 7,
+     "years_raced": 8,
      "age_group_wins": 11,
-     "age_group_top3": 15,
-     "share_beaten_median": 0.9923,
+     "age_group_top3": 16,
+     "share_beaten_median": 0.992,
      "share_beaten_best": 1.0,
-     "z_vs_field_mean": 2.024,
-     "runners_beaten": 5711,
-     "best_s": 1011,
-     "best_year": 2012,
-     "best_age": 44,
-     "best_event": "7th Annual Suddy 5K Run/Walk",
+     "z_vs_field_mean": 1.959,
+     "runners_beaten": 6461,
+     "best_s": 963,
+     "best_year": 1999,
+     "best_age": 31,
+     "best_event": "Shop 'n Save Turkey Trot 5K",
      "median_s": 1062,
-     "best_pace_s": 325,
+     "best_pace_s": 310,
      "median_pace_s": 342,
-     "pace_spread_s": 53,
-     "best_10k_equiv_s": 2108,
-     "best_pace_z": 0.662,
+     "pace_spread_s": 52,
+     "best_10k_equiv_s": 2008,
+     "best_pace_z": 0.765,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -11563,7 +11576,7 @@
      "median_pace_s": 387,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2215,
-     "best_pace_z": 0.524,
+     "best_pace_z": 0.523,
      "inductees_at_type": 39
     },
     "10K": {
@@ -11617,7 +11630,7 @@
      "median_pace_s": 412,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2671,
-     "best_pace_z": 0.05,
+     "best_pace_z": 0.048,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -11679,7 +11692,7 @@
     "set_aside": 7,
     "set_aside_why": [
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 15,
@@ -11723,7 +11736,7 @@
      "median_pace_s": 388,
      "pace_spread_s": 27,
      "best_10k_equiv_s": 2274,
-     "best_pace_z": 0.429,
+     "best_pace_z": 0.428,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -11825,14 +11838,14 @@
      "median_pace_s": 386,
      "pace_spread_s": 37,
      "best_10k_equiv_s": 2277,
-     "best_pace_z": 0.479,
+     "best_pace_z": 0.477,
      "inductees_at_type": 75
     },
     "5 mile": {
      "finishes": 5,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 25.0,
@@ -12185,7 +12198,7 @@
      "median_pace_s": 573,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2806,
-     "best_pace_z": -0.506,
+     "best_pace_z": -0.508,
      "inductees_at_type": 39
     },
     "5K": {
@@ -12214,7 +12227,7 @@
      "median_pace_s": 453,
      "pace_spread_s": 305,
      "best_10k_equiv_s": 2883,
-     "best_pace_z": -0.183,
+     "best_pace_z": -0.184,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -12310,7 +12323,7 @@
     "finishes": 48,
     "set_aside": 3,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 8,
@@ -12332,7 +12345,7 @@
      "finishes": 14,
      "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -12355,7 +12368,7 @@
      "median_pace_s": 503,
      "pace_spread_s": 54,
      "best_10k_equiv_s": 2996,
-     "best_pace_z": -0.31,
+     "best_pace_z": -0.311,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -12533,7 +12546,7 @@
      "median_pace_s": 413,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2677,
-     "best_pace_z": 0.043,
+     "best_pace_z": 0.041,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -12614,7 +12627,7 @@
      "median_pace_s": 375,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2265,
-     "best_pace_z": 0.44,
+     "best_pace_z": 0.439,
      "inductees_at_type": 39
     },
     "5 mile": {
@@ -12719,7 +12732,7 @@
     "set_aside": 6,
     "set_aside_why": [
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 6,
@@ -12771,7 +12784,7 @@
      "finishes": 46,
      "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -12794,7 +12807,7 @@
      "median_pace_s": 328,
      "pace_spread_s": 124,
      "best_10k_equiv_s": 2014,
-     "best_pace_z": 0.761,
+     "best_pace_z": 0.758,
      "inductees_at_type": 75
     },
     "Half marathon": {
@@ -12936,7 +12949,7 @@
      "median_pace_s": 347,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2096,
-     "best_pace_z": 0.734,
+     "best_pace_z": 0.733,
      "inductees_at_type": 39
     },
     "Mile": {
@@ -13157,7 +13170,7 @@
      "median_pace_s": 372,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2246,
-     "best_pace_z": 0.472,
+     "best_pace_z": 0.47,
      "inductees_at_type": 39
     },
     "8K": {
@@ -13242,7 +13255,7 @@
      "median_pace_s": 351,
      "pace_spread_s": 16,
      "best_10k_equiv_s": 2152,
-     "best_pace_z": 0.613,
+     "best_pace_z": 0.611,
      "inductees_at_type": 75
     },
     "5 mile": {
@@ -13451,7 +13464,7 @@
      "median_pace_s": 872,
      "pace_spread_s": null,
      "best_10k_equiv_s": 5646,
-     "best_pace_z": -3.189,
+     "best_pace_z": -3.187,
      "inductees_at_type": 75
     }
    },
@@ -13505,7 +13518,7 @@
     "finishes": 74,
     "set_aside": 3,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 12,
@@ -13543,7 +13556,7 @@
      "finishes": 38,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 118.1,
@@ -13565,7 +13578,7 @@
      "median_pace_s": 319,
      "pace_spread_s": 303,
      "best_10k_equiv_s": 1916,
-     "best_pace_z": 0.866,
+     "best_pace_z": 0.864,
      "inductees_at_type": 75
     },
     "10K": {
@@ -13619,7 +13632,7 @@
      "median_pace_s": 333,
      "pace_spread_s": 9,
      "best_10k_equiv_s": 1917,
-     "best_pace_z": 1.05,
+     "best_pace_z": 1.049,
      "inductees_at_type": 39
     },
     "5 mile": {
@@ -13848,7 +13861,7 @@
      "median_pace_s": 360,
      "pace_spread_s": 19,
      "best_10k_equiv_s": 2187,
-     "best_pace_z": 0.571,
+     "best_pace_z": 0.568,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -13891,7 +13904,7 @@
      "median_pace_s": 438,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2648,
-     "best_pace_z": -0.222,
+     "best_pace_z": -0.224,
      "inductees_at_type": 39
     },
     "5 mile": {
@@ -13977,7 +13990,7 @@
     "set_aside": 6,
     "set_aside_why": [
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 5,
@@ -14000,7 +14013,7 @@
      "set_aside": 5,
      "set_aside_why": [
       "faster than the lifetime best the bio states",
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 83.9,
@@ -14022,7 +14035,7 @@
      "median_pace_s": 390,
      "pace_spread_s": 63,
      "best_10k_equiv_s": 2402,
-     "best_pace_z": 0.338,
+     "best_pace_z": 0.336,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -14119,7 +14132,7 @@
      "median_pace_s": 446,
      "pace_spread_s": 20,
      "best_10k_equiv_s": 2486,
-     "best_pace_z": 0.051,
+     "best_pace_z": 0.05,
      "inductees_at_type": 39
     },
     "Half marathon": {
@@ -14262,7 +14275,7 @@
      "median_pace_s": 441,
      "pace_spread_s": 242,
      "best_10k_equiv_s": 2646,
-     "best_pace_z": 0.078,
+     "best_pace_z": 0.076,
      "inductees_at_type": 75
     },
     "10K": {
@@ -14445,7 +14458,7 @@
      "median_pace_s": 289,
      "pace_spread_s": 200,
      "best_10k_equiv_s": 1831,
-     "best_pace_z": 0.958,
+     "best_pace_z": 0.955,
      "inductees_at_type": 75
     },
     "5 mile": {
@@ -14499,7 +14512,7 @@
      "median_pace_s": 311,
      "pace_spread_s": null,
      "best_10k_equiv_s": 1876,
-     "best_pace_z": 1.113,
+     "best_pace_z": 1.112,
      "inductees_at_type": 39
     },
     "10K": {
@@ -14544,7 +14557,7 @@
     "finishes": 66,
     "set_aside": 11,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 7,
@@ -14566,7 +14579,7 @@
      "finishes": 22,
      "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 136.7,
@@ -14595,7 +14608,7 @@
      "finishes": 21,
      "set_aside": 5,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -14618,7 +14631,7 @@
      "median_pace_s": 432,
      "pace_spread_s": 166,
      "best_10k_equiv_s": 2537,
-     "best_pace_z": 0.19,
+     "best_pace_z": 0.189,
      "inductees_at_type": 75
     },
     "Half marathon": {
@@ -14703,7 +14716,7 @@
      "median_pace_s": 464,
      "pace_spread_s": 39,
      "best_10k_equiv_s": 2650,
-     "best_pace_z": -0.233,
+     "best_pace_z": -0.234,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -14920,7 +14933,7 @@
      "median_pace_s": 383,
      "pace_spread_s": 52,
      "best_10k_equiv_s": 2318,
-     "best_pace_z": 0.43,
+     "best_pace_z": 0.428,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -15050,7 +15063,7 @@
      "median_pace_s": 379,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2161,
-     "best_pace_z": 0.619,
+     "best_pace_z": 0.618,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -15095,7 +15108,7 @@
      "median_pace_s": 331,
      "pace_spread_s": 309,
      "best_10k_equiv_s": 2033,
-     "best_pace_z": 0.74,
+     "best_pace_z": 0.737,
      "inductees_at_type": 75
     },
     "5 mile": {
@@ -15220,7 +15233,7 @@
      "median_pace_s": 339,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2048,
-     "best_pace_z": 0.819,
+     "best_pace_z": 0.818,
      "inductees_at_type": 39
     },
     "Half marathon": {
@@ -15276,7 +15289,7 @@
      "median_pace_s": 335,
      "pace_spread_s": 107,
      "best_10k_equiv_s": 2056,
-     "best_pace_z": 0.718,
+     "best_pace_z": 0.716,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -15454,7 +15467,7 @@
      "median_pace_s": 461,
      "pace_spread_s": 97,
      "best_10k_equiv_s": 2243,
-     "best_pace_z": 0.514,
+     "best_pace_z": 0.512,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -15526,7 +15539,7 @@
      "median_pace_s": 373,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2240,
-     "best_pace_z": 0.482,
+     "best_pace_z": 0.481,
      "inductees_at_type": 39
     },
     "5 mile": {
@@ -15663,23 +15676,24 @@
    "page_id": 697,
    "name": "Mike Payson",
    "total": {
-    "finishes": 100,
-    "set_aside": 14,
+    "finishes": 101,
+    "set_aside": 13,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "another runner of the same name (the age does not fit)",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 15,
-    "miles": 375.5,
+    "miles": 388.6,
     "first_year": 1999,
     "last_year": 2014,
     "years_raced": 15,
     "age_group_wins": 46,
-    "age_group_top3": 60,
+    "age_group_top3": 61,
     "share_beaten_median": 0.9832,
     "share_beaten_best": 1.0,
-    "z_vs_field_mean": 1.674,
-    "runners_beaten": 42012,
+    "z_vs_field_mean": 1.681,
+    "runners_beaten": 42654,
     "best_10k_equiv_s": 1883,
     "race_types": 9
    },
@@ -15710,14 +15724,14 @@
      "median_pace_s": 340,
      "pace_spread_s": 29,
      "best_10k_equiv_s": 2044,
-     "best_pace_z": 0.829,
+     "best_pace_z": 0.828,
      "inductees_at_type": 39
     },
     "5K": {
      "finishes": 48,
      "set_aside": 7,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -15740,7 +15754,7 @@
      "median_pace_s": 311,
      "pace_spread_s": 172,
      "best_10k_equiv_s": 1883,
-     "best_pace_z": 0.901,
+     "best_pace_z": 0.899,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -15789,30 +15803,30 @@
      "inductees_at_type": 57
     },
     "Half marathon": {
-     "finishes": 2,
-     "set_aside": 2,
+     "finishes": 3,
+     "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
      "unknown_distance": 0,
-     "miles": 26.2,
-     "first_year": 2005,
+     "miles": 39.3,
+     "first_year": 1999,
      "last_year": 2006,
-     "years_raced": 2,
+     "years_raced": 3,
      "age_group_wins": 0,
-     "age_group_top3": 0,
-     "share_beaten_median": 0.9798,
-     "share_beaten_best": 0.9832,
-     "z_vs_field_mean": 2.056,
-     "runners_beaten": 3954,
+     "age_group_top3": 1,
+     "share_beaten_median": 0.9832,
+     "share_beaten_best": 0.9984,
+     "z_vs_field_mean": 2.146,
+     "runners_beaten": 4596,
      "best_s": 4250,
      "best_year": 2005,
      "best_age": null,
      "best_event": "Sportshoe Center Maine Marathon & Half Marathon",
-     "median_s": 4320,
+     "median_s": 4350,
      "best_pace_s": 324,
-     "median_pace_s": 330,
-     "pace_spread_s": null,
+     "median_pace_s": 332,
+     "pace_spread_s": 6,
      "best_10k_equiv_s": 1926,
      "best_pace_z": 1.376,
      "inductees_at_type": 33
@@ -15996,7 +16010,7 @@
     "finishes": 15,
     "set_aside": 24,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 3,
@@ -16063,7 +16077,7 @@
      "finishes": 4,
      "set_aside": 19,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -16086,7 +16100,7 @@
      "median_pace_s": 504,
      "pace_spread_s": 42,
      "best_10k_equiv_s": 2919,
-     "best_pace_z": -0.225,
+     "best_pace_z": -0.226,
      "inductees_at_type": 75
     },
     "Marathon": {
@@ -16125,14 +16139,14 @@
      "median_pace_s": 516,
      "pace_spread_s": null,
      "best_10k_equiv_s": 3115,
-     "best_pace_z": -1.043,
+     "best_pace_z": -1.045,
      "inductees_at_type": 39
     },
     "5 mile": {
      "finishes": 0,
      "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 0.0,
@@ -16225,47 +16239,48 @@
    "page_id": 700,
    "name": "Robert Randall",
    "total": {
-    "finishes": 154,
-    "set_aside": 23,
+    "finishes": 156,
+    "set_aside": 21,
     "set_aside_why": [
+     "another runner of the same name (the age does not fit)",
      "far faster than the runner's usual pace",
      "faster than the lifetime best the bio states",
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
-    "unknown_distance": 21,
-    "miles": 494.6,
+    "unknown_distance": 22,
+    "miles": 497.7,
     "first_year": 1999,
     "last_year": 2015,
     "years_raced": 17,
     "age_group_wins": 50,
-    "age_group_top3": 96,
-    "share_beaten_median": 0.6488,
+    "age_group_top3": 97,
+    "share_beaten_median": 0.6418,
     "share_beaten_best": 0.947,
-    "z_vs_field_mean": 0.221,
-    "runners_beaten": 42545,
+    "z_vs_field_mean": 0.211,
+    "runners_beaten": 42869,
     "best_10k_equiv_s": 2350,
     "race_types": 9
    },
    "by_type": {
     "5K": {
-     "finishes": 96,
-     "set_aside": 3,
+     "finishes": 97,
+     "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 298.3,
+     "miles": 301.4,
      "first_year": 1999,
      "last_year": 2015,
      "years_raced": 16,
      "age_group_wins": 38,
      "age_group_top3": 59,
-     "share_beaten_median": 0.6615,
+     "share_beaten_median": 0.6609,
      "share_beaten_best": 0.9314,
      "z_vs_field_mean": 0.325,
-     "runners_beaten": 20641,
+     "runners_beaten": 20938,
      "best_s": 1220,
      "best_year": 2001,
      "best_age": null,
@@ -16273,28 +16288,28 @@
      "median_s": 1484,
      "best_pace_s": 393,
      "median_pace_s": 478,
-     "pace_spread_s": 105,
+     "pace_spread_s": 104,
      "best_10k_equiv_s": 2544,
-     "best_pace_z": 0.183,
+     "best_pace_z": 0.182,
      "inductees_at_type": 75
     },
     "Unknown distance": {
-     "finishes": 21,
-     "set_aside": 2,
+     "finishes": 22,
+     "set_aside": 1,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "another runner of the same name (the age does not fit)"
      ],
-     "unknown_distance": 21,
+     "unknown_distance": 22,
      "miles": 0.0,
      "first_year": 2000,
      "last_year": 2014,
-     "years_raced": 11,
+     "years_raced": 12,
      "age_group_wins": 7,
-     "age_group_top3": 15,
-     "share_beaten_median": 0.6975,
+     "age_group_top3": 16,
+     "share_beaten_median": 0.6904,
      "share_beaten_best": 0.947,
-     "z_vs_field_mean": 0.364,
-     "runners_beaten": 3670
+     "z_vs_field_mean": 0.279,
+     "runners_beaten": 3697
     },
     "5 mile": {
      "finishes": 12,
@@ -16302,7 +16317,7 @@
      "set_aside_why": [
       "far faster than the runner's usual pace",
       "faster than the lifetime best the bio states",
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 60.0,
@@ -16360,8 +16375,8 @@
      "finishes": 12,
      "set_aside": 5,
      "set_aside_why": [
+      "another runner of the same name (the age does not fit)",
       "faster than the lifetime best the bio states",
-      "read more than once in one race, with different times",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -16497,7 +16512,7 @@
      "median_pace_s": 817,
      "pace_spread_s": null,
      "best_10k_equiv_s": 4774,
-     "best_pace_z": -3.934,
+     "best_pace_z": -3.938,
      "inductees_at_type": 39
     },
     "2 mile": {
@@ -16568,7 +16583,7 @@
     "finishes": 19,
     "set_aside": 5,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 2,
@@ -16633,7 +16648,7 @@
      "finishes": 6,
      "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -16656,7 +16671,7 @@
      "median_pace_s": 454,
      "pace_spread_s": 131,
      "best_10k_equiv_s": 2462,
-     "best_pace_z": 0.275,
+     "best_pace_z": 0.273,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -16690,7 +16705,7 @@
      "finishes": 0,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 0.0,
@@ -16730,23 +16745,23 @@
    "page_id": 677,
    "name": "Stu Hogan",
    "total": {
-    "finishes": 64,
-    "set_aside": 4,
+    "finishes": 65,
+    "set_aside": 3,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "another runner of the same name (the age does not fit)",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 11,
-    "miles": 221.9,
+    "miles": 225.0,
     "first_year": 1999,
     "last_year": 2015,
     "years_raced": 15,
     "age_group_wins": 5,
     "age_group_top3": 14,
-    "share_beaten_median": 0.8959,
+    "share_beaten_median": 0.9035,
     "share_beaten_best": 1.0,
-    "z_vs_field_mean": 1.178,
-    "runners_beaten": 32378,
+    "z_vs_field_mean": 1.187,
+    "runners_beaten": 33613,
     "best_10k_equiv_s": 2077,
     "race_types": 6
    },
@@ -16847,37 +16862,37 @@
      "median_pace_s": 393,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2236,
-     "best_pace_z": 0.493,
+     "best_pace_z": 0.492,
      "inductees_at_type": 39
     },
     "5K": {
-     "finishes": 25,
-     "set_aside": 3,
+     "finishes": 26,
+     "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "another runner of the same name (the age does not fit)",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
-     "miles": 77.7,
+     "miles": 80.8,
      "first_year": 2002,
      "last_year": 2014,
      "years_raced": 10,
      "age_group_wins": 3,
      "age_group_top3": 6,
-     "share_beaten_median": 0.8711,
+     "share_beaten_median": 0.8776,
      "share_beaten_best": 0.9925,
-     "z_vs_field_mean": 1.076,
-     "runners_beaten": 9997,
+     "z_vs_field_mean": 1.103,
+     "runners_beaten": 11232,
      "best_s": 1026,
      "best_year": 2002,
      "best_age": null,
      "best_event": "8th Annual Goose Rocks Beach 5 K",
-     "median_s": 1209,
+     "median_s": 1207,
      "best_pace_s": 330,
-     "median_pace_s": 389,
+     "median_pace_s": 388,
      "pace_spread_s": 57,
      "best_10k_equiv_s": 2139,
-     "best_pace_z": 0.627,
+     "best_pace_z": 0.625,
      "inductees_at_type": 75
     },
     "8K": {
@@ -17087,7 +17102,7 @@
      "median_pace_s": 370,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2375,
-     "best_pace_z": 0.366,
+     "best_pace_z": 0.364,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -17141,7 +17156,7 @@
      "median_pace_s": 430,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2551,
-     "best_pace_z": -0.054,
+     "best_pace_z": -0.056,
      "inductees_at_type": 39
     },
     "10K": {
@@ -17181,7 +17196,7 @@
     "finishes": 73,
     "set_aside": 12,
     "set_aside_why": [
-     "read more than once in one race, with different times",
+     "several different times under the name in one race, none sure to be theirs",
      "the card's check: a pace no runner has run"
     ],
     "unknown_distance": 10,
@@ -17219,7 +17234,7 @@
      "finishes": 41,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 0,
      "miles": 127.4,
@@ -17241,14 +17256,14 @@
      "median_pace_s": 322,
      "pace_spread_s": 36,
      "best_10k_equiv_s": 1997,
-     "best_pace_z": 0.782,
+     "best_pace_z": 0.779,
      "inductees_at_type": 75
     },
     "5 mile": {
      "finishes": 7,
      "set_aside": 3,
      "set_aside_why": [
-      "read more than once in one race, with different times",
+      "several different times under the name in one race, none sure to be theirs",
       "the card's check: a pace no runner has run"
      ],
      "unknown_distance": 0,
@@ -17493,7 +17508,7 @@
      "median_pace_s": 386,
      "pace_spread_s": 33,
      "best_10k_equiv_s": 2296,
-     "best_pace_z": 0.458,
+     "best_pace_z": 0.456,
      "inductees_at_type": 75
     },
     "Unknown distance": {
@@ -17565,7 +17580,7 @@
      "median_pace_s": 349,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2262,
-     "best_pace_z": 0.493,
+     "best_pace_z": 0.491,
      "inductees_at_type": 75
     },
     "4 mile": {
@@ -17646,7 +17661,7 @@
      "median_pace_s": 379,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2288,
-     "best_pace_z": 0.398,
+     "best_pace_z": 0.397,
      "inductees_at_type": 39
     },
     "Unknown distance": {
@@ -17718,7 +17733,7 @@
      "median_pace_s": 358,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2316,
-     "best_pace_z": 0.43,
+     "best_pace_z": 0.428,
      "inductees_at_type": 75
     }
    },
@@ -17732,7 +17747,7 @@
     "set_aside": 3,
     "set_aside_why": [
      "far faster than the runner's usual pace",
-     "read more than once in one race, with different times"
+     "several different times under the name in one race, none sure to be theirs"
     ],
     "unknown_distance": 6,
     "miles": 66.9,
@@ -17753,7 +17768,7 @@
      "finishes": 6,
      "set_aside": 2,
      "set_aside_why": [
-      "read more than once in one race, with different times"
+      "several different times under the name in one race, none sure to be theirs"
      ],
      "unknown_distance": 6,
      "miles": 0.0,
@@ -17818,7 +17833,7 @@
      "median_pace_s": 511,
      "pace_spread_s": null,
      "best_10k_equiv_s": 2730,
-     "best_pace_z": -0.37,
+     "best_pace_z": -0.371,
      "inductees_at_type": 39
     },
     "5K": {
@@ -17845,7 +17860,7 @@
      "median_pace_s": 472,
      "pace_spread_s": 36,
      "best_10k_equiv_s": 2706,
-     "best_pace_z": 0.007,
+     "best_pace_z": 0.006,
      "inductees_at_type": 75
     },
     "Half marathon": {
@@ -17917,5 +17932,6 @@
    },
    "bio_bests": {}
   }
- ]
+ ],
+ "coverage": "Counted races: the Results Project volumes, 1999 to 2015, and Boston finishes from the B.A.A. archive (2001 to 2019), Maine Running magazine (1981 to 1989) and Maine newspapers. Miles raced before 1999 or outside these lists are not in the totals."
 }

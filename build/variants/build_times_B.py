@@ -399,7 +399,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 @media (min-width:1600px) and (min-height:900px){
   :root{ --gap:20px; --pad:18px; --hw:190px; --cw:300px; --clockh:40px; --pillh:56px; --rdot:20px; --fs:26px; --fs-s:24px; --name:60px; --title:52px; --hero:84px; }
 }
-@media (max-height:899px){ :root{ --gap:10px; --pad:12px; --rgap:6px; --title:36px; --pillh:48px; } }
+@media (max-height:899px){ :root{ --gap:10px; --pad:12px; --rgap:5px; --title:36px; --pillh:48px; } }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
 body{
@@ -548,6 +548,9 @@ body{
   .dot.best .d{box-shadow:inset 0 0 0 3px var(--sand), inset 0 0 0 4px #0A1222, 0 0 0 1px rgba(255,255,255,.3), 0 0 22px 0 rgba(221,196,165,.6), 0 4px 6px rgba(0,0,0,.6)}
   .ttl small{font-size:22px;margin-top:2px}
   .tray i{width:22px;height:22px} .legend .eg{width:36px;height:36px}
+  .axis{min-height:32px} .axis .yrs{height:32px} .axis .yr{padding-top:10px} .axis .yr::before{height:6px}
+  .axis .aside,.axis .bt{padding-top:10px}
+  .sign{font-size:22px;line-height:1;padding:2px 4px}
 }
 .dot.sel .d{box-shadow:0 0 0 3px #0A1222, 0 0 0 7px #FFFFFF, 0 0 26px 2px rgba(255,255,255,.7)}
 .dot:hover{z-index:80 !important}
@@ -739,7 +742,7 @@ function drawAxis(){
 /* the dots: a beeswarm in each lane. Every dot keeps its date on x and takes the free spot nearest the lane's spine,
    up or down, with a clear gap to every other dot (and room for the ring on a lane's best). */
 const GAP = 3;
-const SHORT = () => innerHeight < 900, INSET = () => SHORT() ? 6 : 8;
+const SHORT = () => innerHeight < 900, INSET = () => SHORT() ? 5 : 8;
 let HALO = 7;
 function items(dots, rmin, rmax){
   const colw = G.pw / span;
@@ -782,7 +785,7 @@ function swarmIn(dots, rmin, rmax, half, cap){
   for (const it of items(dots, rmin, rmax)){
     let best = null;
     const reach = Math.ceil(cap * colw + (it.hi - it.lo) / 2);
-    for (let k = 0; k <= reach; k += 1){
+    for (let k = 0; k <= reach; k += 2){
       for (const x of (k ? [it.x0 - k, it.x0 + k] : [it.x0])){
         if (x < G.px0 || x > G.px0 + G.pw) continue;
         const out = Math.max(0, it.lo - x, x - it.hi);           /* how far outside its own year */
@@ -814,7 +817,7 @@ function layout(){
   laneEls.forEach(l => l.style.flex = "");
   const total = lanesEl.clientHeight, W = laneEls[0].querySelector(".tr").clientWidth;
   const bd = i => (i ? 2 : 0);
-  const floor = laneEls.map((l, i) => Math.max(56, l.querySelector(".sign").offsetHeight + 10 + bd(i), pillH + 6 + bd(i)));
+  const floor = laneEls.map((l, i) => Math.max(56, l.querySelector(".sign").offsetHeight + 8 + bd(i), pillH + 6 + bd(i)));
   const laneDots = laneEls.map(l => D.dots.filter(d => d.lane === l.dataset.lane));
   let pick = null;
   for (let rmin = rBase; rmin >= 15; rmin -= 0.5){
@@ -836,19 +839,19 @@ function layout(){
        height is shared out as above */
     /* the smallest sideways slide that fits wins, tried first with the full size range, then narrower */
     let got = null;
-    search: for (const ratio of [1.2, 1.1, 1.0]) for (const cap of [0, 0.25, 0.5, 0.75, 1, 1.5, 2]){
+    search: for (const ratio of [1.2, 1.1, 1.0]) for (const cap of [0, 0.25, 0.5, 0.75, 1, 1.5, 2, 2.5, 3]){
       const rmin = 15, rmax = rmin * ratio;
       G.px0 = Math.ceil(rmax + HALO + 2); G.pw = W - 2 * G.px0;
       const halfs = laneDots.map(ds => leastHalf(ds, rmin, rmax, rmax + HALO, cap));
       const need = halfs.map((hf, i) => Math.max(floor[i], hf ? 2 * hf + 2 * ins + bd(i) : 0));
-      got = {rmin, rmax, need, halfs, cap, px0: G.px0, pw: G.pw};
+      got = {rmin, rmax, ratio, need, halfs, cap, px0: G.px0, pw: G.pw};
       if (need.reduce((x, y) => x + y, 0) <= total) break search;
     }
     G.px0 = got.px0; G.pw = got.pw;
     const sumN = got.need.reduce((x, y) => x + y, 0), spare = Math.max(0, total - sumN);
     hs = got.need.map(n => n + spare * 0.5 / laneEls.length + spare * 0.5 * n / sumN);
     const sw = laneDots.map((ds, i) => swarmIn(ds, got.rmin, got.rmax, Math.max(got.halfs[i], (Math.floor(hs[i]) - bd(i)) / 2 - ins), got.cap) || box([]));
-    pick = {...pick, rmin: got.rmin, rmax: got.rmax, need: got.need, sw, px0: G.px0, pw: G.pw, mode: "slid " + got.cap};
+    pick = {...pick, rmin: got.rmin, rmax: got.rmax, need: got.need, sw, px0: G.px0, pw: G.pw, mode: "slid " + got.cap + " ratio " + got.ratio};
   }
   window.__fit = {rmin: pick.rmin, mode: pick.mode, need: pick.need.map(Math.round), total, hs: hs.map(Math.round)};
   let acc = 0;
