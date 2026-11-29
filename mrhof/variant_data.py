@@ -42,7 +42,7 @@ def main(argv=None) -> int:
         fins = []
         for r in c.get("results", []):
             rid = r.get("result_id")
-            if r.get("source") != "results volume" or rid not in race:
+            if r.get("source") not in ("results volume", "magazine") or rid not in race:
                 continue
             name, date, dtext, km, town, raw = race[rid]
             v = verdict.get(rid)                     # exact repeats were merged in metrics: they stay out here too
@@ -55,7 +55,8 @@ def main(argv=None) -> int:
                          "age_group_field": r.get("age_group_field"), "age_group_place": r.get("age_group_place"),
                          "field": r.get("field"), "beat": r.get("beat"), "z_vs_field": r.get("z_vs_field"),
                          "age_grade": v.get("grade"), "plausible": v["ok"], "set_aside_why": v.get("why"),
-                         "result_id": rid})
+                         "result_id": rid, "source": r.get("source"), "issue": r.get("issue"), "page": r.get("page"),
+                         "url": r.get("url")})
         out = {"inductee": {k: c.get(k) for k in KEEP} | {"sex": c["_sex"]},
                "volume_finishes": sorted(fins, key=lambda f: (f["date"] or "", f["race"])),
                "bio_times": [r for r in c.get("results", []) if r.get("source") == "bio (Claude)"],

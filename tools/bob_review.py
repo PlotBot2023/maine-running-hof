@@ -113,7 +113,9 @@ def items() -> list[dict]:
         out.append({"id": f"race-{f['result_id']}", "tab": "Races", "title": f"{tidy(f['race'])}",
                     "when": ", ".join(x for x in (day(f.get("date")), f.get("town") or "") if x),
                     "claim": " ".join(bits), "detail": ", ".join(line2),
-                    "source": f"Maine Running Hall of Fame Results Project, {f['year']} volume, as printed:",
+                    "source": (f"{f['issue']}, page {f['page']}, as printed:" if f.get("source") == "magazine"
+                               else f"Maine Running Hall of Fame Results Project, {f['year']} volume, as printed:"),
+                    "link": f.get("url") if f.get("source") == "magazine" else None,
                     "printed": f.get("raw_line", "").strip(),
                     "flag": ("We set this one aside: " + (f.get("set_aside_why") or "the pace is faster than any runner has run at this distance, so the time was likely misread") + ".") if not f["plausible"] else "",
                     "race_key": race_key(f["race"]), "race_name": race_name(f["race"]), "town": tidy(f.get("town") or ""),
