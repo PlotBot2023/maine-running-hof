@@ -1,0 +1,54 @@
+{
+ "batch": 0,
+ "rows": [],
+ "pages_read": [
+  {
+   "file": "mag_1004.txt",
+   "page": 17,
+   "race": "Casco Bay Marathon, Oct. 21, Portland (heading on page 17, places 1-39)",
+   "boston": false
+  },
+  {
+   "file": "mag_1004.txt",
+   "page": 19,
+   "race": "Casco Bay Marathon continued (places 100-150)",
+   "boston": false
+  },
+  {
+   "file": "mag_1004.txt",
+   "page": 22,
+   "race": "Casco Bay Marathon continued (places 151-208)",
+   "boston": false
+  },
+  {
+   "file": "mag_1004.txt",
+   "page": 28,
+   "race": "Casco Bay Marathon continued (places 395-453; list ends on page 29 at 457, then Dover-Foxcroft 3-Miler)",
+   "boston": false
+  },
+  {
+   "file": "mag_1013.txt",
+   "page": 20,
+   "race": "Paul Bunyan Marathon, Orono, July 14 (heading on page 17; page 20 has places 165-202, 'Results from Bangor Daily News')",
+   "boston": false
+  },
+  {
+   "file": "mag_1013.txt",
+   "page": 56,
+   "race": "Spudland Mini-Marathon, Presque Isle (heading on page 55; page 56 has places 23-50 and 106-120 plus division winners)",
+   "boston": false
+  },
+  {
+   "file": "mag_1027.txt",
+   "page": 40,
+   "race": "Casco (Bay) Marathon continued (heading 'GZSco Marathon' on page 39; page 40 has places 52-109)",
+   "boston": false
+  }
+ ],
+ "notes": "No Boston Marathon results on any of the seven pages. Neighbouring pages were read for headings. mag_1004 pages 17, 19, 22 and 28 are all one list, the Casco Bay Marathon (Oct. 21, Portland, 457 finishers), running from page 17 to page 29. mag_1013 page 20 is the end of the Paul Bunyan Marathon list (Orono, July 14, 202 finishers; heading on page 17). mag_1013 page 56 is the Spudland Mini-Marathon in Presque Isle (heading on page 55). mag_1027 page 40 is the Casco Marathon list continued from page 39. The word 'Boston' on these pages only shows up as a runner's home town. The issue's content also looks like 1979 (Joan Benoit, Patti Lyons, a Paul Bunyan Marathon on July 14), not the 1996 date in its label. No rows extracted. Skeptic check: all seven pages re-read; no Boston Marathon list on any of them (headings confirmed: Casco Bay Marathon on mag_1004 p17, Paul Bunyan Marathon on mag_1013 p17, Spudland Mini-Marathon on mag_1013 p55, Casco Marathon on mag_1027 p39). Boston appears only as a home town. 0 rows checked, 0 refuted, 0 added.",
+ "skeptic": {
+  "rows_checked": 0,
+  "refuted": 0,
+  "added": 0
+ }
+}

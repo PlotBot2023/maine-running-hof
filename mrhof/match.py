@@ -40,7 +40,7 @@ NICKNAMES = {
 def canon(name: str) -> tuple[str, str]:
     """(first, last) in canonical lower-case letters, the nickname folded to the formal name."""
     k = name_key(name)
-    parts = k.split()
+    parts = [p for p in k.split() if p not in ("sr", "jr", "ii", "iii", "iv")]      # "Robert Payne Sr" is Robert Payne
     if not parts:
         return "", ""
     first, last = parts[0], parts[-1]
