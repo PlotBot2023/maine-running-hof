@@ -112,8 +112,11 @@ def merge_person(p: dict, rules: dict, cl: dict | None, finishes: list[dict], ar
             results.append({"event": f["detail"].get("event") or "", "distance_text": f["detail"].get("distance_text") or "",
                             "distance_km": f["detail"].get("distance_km"), "time_s": f["detail"]["time_s"], "year": f["detail"].get("year"),
                             "place": None, "pr": f["fact_type"] == "pr", "surface": "unclear", "source": "bio (rules)", "sentence": f["sentence"]})
+    fields = FIELDS
     for m in finishes:
-        results.append({"event": m["race"], "distance_text": m["distance_text"], "distance_km": m["distance_km"], "time_s": m["time_s"],
+        ff = fields.get(str(m.get("result_id")), {})
+        results.append({**{k: ff.get(k) for k in ("field", "beat", "share_beaten", "z_vs_field", "age_group", "age_group_field", "age_group_place")},
+                        "result_id": m.get("result_id"),"event": m["race"], "distance_text": m["distance_text"], "distance_km": m["distance_km"], "time_s": m["time_s"],
                         "year": int(m["race_date"][:4]) if m.get("race_date") else m["volume_year"], "place": m.get("place"), "pr": False,
                         "surface": "road", "source": "results volume", "age": m.get("age"), "sentence": f"{m['name_as_printed']}, age {m['age']}, {m['city']} {m['state']}",
                         "grounds": m.get("grounds")})
@@ -210,7 +213,12 @@ def leaderboards(cards: list[dict]) -> dict:
     return out
 
 
+FIELDS: dict = {}
+
+
 def main(argv=None) -> int:
+    global FIELDS
+    FIELDS = load_json(DATA / "finish_fields.json", {})
     ap = argparse.ArgumentParser()
     ap.add_argument("--claude-dir", default="")
     a = ap.parse_args(argv)
@@ -223,11 +231,22 @@ def main(argv=None) -> int:
     towns = {t["name"]: t for t in load_json(DATA / "maine_towns.json", {"towns": []})["towns"]}
     people = ind["people"] + [dict(x, page_id=900000 + k) for k, x in enumerate(ind.get("announced_2026", []), 1)]
     stories = load_json(DATA / "stories.json", {})
+    photo_versions = load_json(DATA / "photo_versions.json", {})
+    boston: dict = defaultdict(list)
+    for b in load_json(DATA / "boston.json", []):
+        boston[b["inductee_id"]].append({k: b.get(k) for k in ("race_year", "official_s", "net_s", "age", "town", "overall_place", "overall_field",
+                                                                 "age_group", "age_group_place", "source", "source_url", "line")})
     cards = []
     for p in people:
         pid = p["page_id"]
         c = merge_person(p, rules.get(str(pid)), cl.get(pid), matches.get(str(pid), []), arche["racers"].get(str(pid), []))
         c["stories"] = stories.get(str(pid), [])
+        c["boston"] = sorted(boston.get(pid, []), key=lambda b: b["race_year"])
+        pv = photo_versions.get(str(pid))
+        if pv and c["photos"] and not c["photos"][0].get("local"):
+            # the enhanced copy leads the tile; the original as the site serves it stays one click away
+            c["photos"] = [{"url": pv["enhanced"], "local": True, "enhanced": True, "original": pv["original"], "source": pv["source"],
+                            "caption": c["photos"][0].get("caption", ""), "alt": c["photos"][0].get("alt", "")}] + c["photos"]
         for st in c["stories"]:
             if st.get("kind") == "olympic_torch" and not any(b["name"] == "Olympic Torchbearer" for b in c["badges"]):
                 c["badges"].insert(1 if c["badges"] and c["badges"][0]["name"] == "Founder" else 0,

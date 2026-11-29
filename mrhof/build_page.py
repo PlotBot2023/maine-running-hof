@@ -246,7 +246,7 @@ function step(z){if(z==null||!isFinite(z))return null;let k=0;for(const c of CUT
 function heatColour(st){if(st==null)return null;if(st===0)return HEAT_EVEN;return st>0?HEAT_POS[st-1]:HEAT_NEG[-st-1];}
 function classHue(y){return CLASS_HUES[Math.floor((y-1989)/4)%CLASS_HUES.length];}
 function initials(n){return n.split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).slice(0,2).join('');}
-function photo(c,w){const p=c.photos&&c.photos[0];if(!p)return '';return p.local?'assets/'+esc(p.url):esc(p.url)+'?w='+(w||400);}
+function photo(c,w){const p=c.photos&&c.photos[0];if(!p)return '';return p.local?'assets/'+esc(p.url):esc(p.url)+'?w='+Math.max(1200,w||0);}
 function disc(c,size){const u=photo(c,size||400);return `<span class="mr-disc" aria-hidden="true">${u?`<img src="${u}" alt="">`:`<span>${esc(initials(c.name))}</span>`}</span>`;}
 function hueOf(c){return c.archetypes&&c.archetypes.length?HUES[c.archetypes[0].hue]||classHue(c.class_year):classHue(c.class_year);}
 function badges(c){return c.badges.map(b=>`<span class="mr-badge ${b.name==='Founder'?'founder':''}" style="--bg:${HUES[b.hue]||'#F2C14E'}" title="${esc(b.why)}">${esc(b.name)}</span>`).join('');}
