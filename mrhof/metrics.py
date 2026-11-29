@@ -16,7 +16,10 @@ Decision (written before the code):
   row but the one whose age fits the runner's birth year (a namesake: Ron Paquette at 51 and at 61 in one race); with
   no age to decide, all of them (the 2014 Drakes Island book gives Bob Payne 4:40, 9:13 and 19:48). The cards' world-record check alone let through a
   4:39-a-mile 10K at age 70.
-- Rejected: age grading (needs the published age-grading tables, which are not on this PC yet); bio counts such as
+- Age grade (added 2026-11-29 on the owner's yes): the 2025 road standards (mrhof.agegrade) over the time, for the
+  runner's sex as the results books print it most often and their age at the race (printed, or from the birth year
+  their printed ages give). Over 100 percent is set aside as a reading slip, since it would beat the world best.
+- Rejected: bio counts such as
   "31 marathons" in the miles (they would mix claims with counted races).
 
     python -m mrhof.metrics        writes data/metrics.json and, when Postgres answers, mrhof.race_type_metric
@@ -29,6 +32,7 @@ import json
 import statistics as st
 import sys
 
+from mrhof import agegrade
 from mrhof.paths import DATA
 
 MILE_KM = 1.609344
@@ -61,7 +65,7 @@ def finishes_of(card: dict) -> list[dict]:
         out.append({"km": float(r["distance_km"]) if r.get("distance_km") else None, "time_s": r["time_s"], "year": r.get("year"),
                     "ok": r.get("plausible", True), "share": r.get("share_beaten"), "z": r.get("z_vs_field"), "beat": r.get("beat"),
                     "field": r.get("field"), "ag_place": r.get("age_group_place"), "age": r.get("age"), "event": r.get("event"),
-                    "source": "results volume"})
+                    "source": "results volume", "result_id": r.get("result_id")})
     for b in card.get("boston") or []:
         t = b.get("official_s") or b.get("net_s")
         if not t:
@@ -70,7 +74,7 @@ def finishes_of(card: dict) -> list[dict]:
         share = (fld - pl) / (fld - 1) if fld and pl and fld > 1 else None
         out.append({"km": BOSTON_KM, "time_s": t, "year": b.get("race_year"), "ok": True, "share": share, "z": None,
                     "beat": (fld - pl) if fld and pl else None, "field": fld, "ag_place": b.get("age_group_place"),
-                    "age": b.get("age"), "event": "Boston Marathon", "source": b.get("source")})
+                    "age": b.get("age"), "event": "Boston Marathon", "source": b.get("source"), "sex": b.get("sex")})
     return out
 
 
@@ -99,6 +103,11 @@ def self_check(rows: list[dict], card: dict) -> None:
             r["ok"] = False
             r["why"] = ("another runner of the same name (the age does not fit)" if len(fits) == 1
                         else "several different times under the name in one race, none sure to be theirs")
+    for r in rows:
+        age = r.get("age") or ((r["year"] - born) if born and r.get("year") else None)
+        r["grade"] = agegrade.age_grade(card.get("_sex"), age, r["km"], r["time_s"])
+        if r["ok"] and r["grade"] and r["grade"] > 1.0:
+            r["ok"], r["why"] = False, "faster than the world best for that age"
     paces = [r["time_s"] / (r["km"] / MILE_KM) for r in rows if r["ok"] and r["km"]]
     usual = st.median(paces) if len(paces) >= 5 else None
     for r in rows:
@@ -125,6 +134,11 @@ def summarise(rows: list[dict], km: float | None) -> dict:
     shares = [r["share"] for r in good if r["share"] is not None]
     zs = [r["z"] for r in good if r["z"] is not None]
     ag = [r["ag_place"] for r in good if r["ag_place"]]
+    grades = [r for r in good if r.get("grade")]
+    if grades:
+        top = max(grades, key=lambda r: r["grade"])
+        out.update({"age_grade_best": top["grade"], "age_grade_best_year": top.get("year"), "age_grade_best_event": top.get("event"),
+                    "age_grade_median": round(st.median(r["grade"] for r in grades), 4), "age_graded": len(grades)})
     out.update({
         "age_group_wins": sum(1 for p in ag if p == 1), "age_group_top3": sum(1 for p in ag if p <= 3),
         "share_beaten_median": round(st.median(shares), 4) if shares else None,
@@ -144,6 +158,9 @@ def summarise(rows: list[dict], km: float | None) -> dict:
 
 def main(argv=None) -> int:
     cards = json.loads((DATA / "cards.json").read_text(encoding="utf-8"))["cards"]
+    sexes = sex_by_card(cards)
+    for c in cards:
+        c["_sex"] = sexes.get(c["page_id"])
     people = []
     for c in cards:
         rows = finishes_of(c)
@@ -166,7 +183,7 @@ def main(argv=None) -> int:
                 t = race_type(float(b["distance_km"]))
                 if t not in bio_best or b["time_s"] < bio_best[t]["time_s"]:
                     bio_best[t] = {"time_s": b["time_s"], "sentence": b.get("sentence")}
-        people.append({"page_id": c["page_id"], "name": c["name"], "total": total, "by_type": types, "bio_bests": bio_best})
+        people.append({"page_id": c["page_id"], "name": c["name"], "sex": c["_sex"], "total": total, "by_type": types, "bio_bests": bio_best})
     # z of each best pace against the other inductees at the same race type (lower pace is better, so the sign is flipped)
     for t, _ in TYPES:
         vals = [p["by_type"][t]["best_pace_s"] for p in people if p["by_type"].get(t, {}).get("best_pace_s")]
@@ -196,10 +213,33 @@ def main(argv=None) -> int:
     return 0
 
 
+def sex_by_card(cards: list[dict]) -> dict:
+    """The sex the results books print most often beside each inductee's own finishes; Boston rows when none."""
+    ids = {r["result_id"]: c["page_id"] for c in cards for r in c.get("results", []) if r.get("result_id")}
+    votes: dict[int, collections.Counter] = {}
+    try:
+        from mrhof import db
+        conn = db.connect()
+        cur = conn.cursor()
+        cur.execute("SELECT result_id, upper(left(sex, 1)) FROM mrhof.race_result WHERE result_id = ANY(%s) AND sex IS NOT NULL",
+                    (list(ids),))
+        for rid, sx in cur.fetchall():
+            if sx in ("M", "F"):
+                votes.setdefault(ids[rid], collections.Counter())[sx] += 1
+        conn.close()
+    except Exception as e:
+        print("sex from the results books skipped:", str(e).splitlines()[0])
+    for c in cards:
+        for b in c.get("boston") or []:
+            if b.get("sex") in ("M", "F"):
+                votes.setdefault(c["page_id"], collections.Counter())[b["sex"]] += 1
+    return {pid: v.most_common(1)[0][0] for pid, v in votes.items()}
+
+
 COLS = ["finishes", "set_aside", "miles", "first_year", "last_year", "years_raced", "age_group_wins", "age_group_top3",
         "share_beaten_median", "share_beaten_best", "z_vs_field_mean", "runners_beaten", "best_s", "best_year", "best_age",
         "best_event", "median_s", "best_pace_s", "median_pace_s", "pace_spread_s", "best_10k_equiv_s", "best_pace_z",
-        "inductees_at_type"]
+        "inductees_at_type", "age_grade_best", "age_grade_best_year", "age_grade_best_event", "age_grade_median", "age_graded"]
 
 
 def load(people: list[dict]) -> None:
@@ -213,6 +253,9 @@ def load(people: list[dict]) -> None:
         best_s INTEGER, best_year INTEGER, best_age INTEGER, best_event TEXT, median_s INTEGER, best_pace_s INTEGER,
         median_pace_s INTEGER, pace_spread_s INTEGER, best_10k_equiv_s INTEGER, best_pace_z NUMERIC(7,3), inductees_at_type INTEGER,
         updated_at TIMESTAMPTZ NOT NULL DEFAULT now(), PRIMARY KEY (page_id, race_type))""")
+    for col, typ in (("age_grade_best", "NUMERIC(6,4)"), ("age_grade_best_year", "INTEGER"), ("age_grade_best_event", "TEXT"),
+                     ("age_grade_median", "NUMERIC(6,4)"), ("age_graded", "INTEGER")):
+        cur.execute(f"ALTER TABLE mrhof.race_type_metric ADD COLUMN IF NOT EXISTS {col} {typ}")
     sql = (f"INSERT INTO mrhof.race_type_metric (page_id, race_type, {', '.join(COLS)}) "
            f"VALUES (%s, %s, {', '.join(['%s'] * len(COLS))}) "
            f"ON CONFLICT (page_id, race_type) DO UPDATE SET {', '.join(f'{c} = EXCLUDED.{c}' for c in COLS)}, updated_at = now()")
