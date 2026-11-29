@@ -1,0 +1,4766 @@
+{
+"source": "US Census TIGER/Line 2024 county subdivisions, Maine (tl_2024_23_cousub.zip), fetched 2026-11-29",
+"towns": [
+{
+"name": "Carrabassett Valley",
+"full": "Carrabassett Valley town",
+"county_fp": "007",
+"geoid": "2300710740",
+"lat": 45.06822,
+"lon": -70.27086,
+"area_km2": 200.67
+},
+{
+"name": "Hibberts",
+"full": "Hibberts gore",
+"county_fp": "015",
+"geoid": "2301532715",
+"lat": 44.32296,
+"lon": -69.42099,
+"area_km2": 1.93
+},
+{
+"name": "Monhegan",
+"full": "Monhegan plantation",
+"county_fp": "015",
+"geoid": "2301546335",
+"lat": 43.76593,
+"lon": -69.31494,
+"area_km2": 2.2
+},
+{
+"name": "Sidney",
+"full": "Sidney town",
+"county_fp": "011",
+"geoid": "2301168385",
+"lat": 44.44574,
+"lon": -69.75153,
+"area_km2": 109.42
+},
+{
+"name": "Codyville",
+"full": "Codyville UT",
+"county_fp": "029",
+"geoid": "2302913612",
+"lat": 45.4635,
+"lon": -67.65464,
+"area_km2": 141.59
+},
+{
+"name": "Andover",
+"full": "Andover town",
+"county_fp": "017",
+"geoid": "2301701325",
+"lat": 44.61867,
+"lon": -70.75741,
+"area_km2": 148.71
+},
+{
+"name": "Milton",
+"full": "Milton UT",
+"county_fp": "017",
+"geoid": "2301746105",
+"lat": 44.46085,
+"lon": -70.60292,
+"area_km2": 38.6
+},
+{
+"name": "Norway",
+"full": "Norway town",
+"county_fp": "017",
+"geoid": "2301754000",
+"lat": 44.22339,
+"lon": -70.60233,
+"area_km2": 116.66
+},
+{
+"name": "Addison",
+"full": "Addison town",
+"county_fp": "029",
+"geoid": "2302900380",
+"lat": 44.51582,
+"lon": -67.70947,
+"area_km2": 109.94
+},
+{
+"name": "Calais",
+"full": "Calais city",
+"county_fp": "029",
+"geoid": "2302909585",
+"lat": 45.13213,
+"lon": -67.21167,
+"area_km2": 88.9
+},
+{
+"name": "Dennysville",
+"full": "Dennysville town",
+"county_fp": "029",
+"geoid": "2302917355",
+"lat": 44.93463,
+"lon": -67.26097,
+"area_km2": 38.63
+},
+{
+"name": "Jonesport",
+"full": "Jonesport town",
+"county_fp": "029",
+"geoid": "2302936010",
+"lat": 44.52589,
+"lon": -67.48611,
+"area_km2": 73.85
+},
+{
+"name": "Machiasport",
+"full": "Machiasport town",
+"county_fp": "029",
+"geoid": "2302942100",
+"lat": 44.62121,
+"lon": -67.37906,
+"area_km2": 55.43
+},
+{
+"name": "North Washington",
+"full": "North Washington UT",
+"county_fp": "029",
+"geoid": "2302953500",
+"lat": 45.18511,
+"lon": -67.90981,
+"area_km2": 2385.01
+},
+{
+"name": "Perry",
+"full": "Perry town",
+"county_fp": "029",
+"geoid": "2302958165",
+"lat": 44.98094,
+"lon": -67.09952,
+"area_km2": 75.89
+},
+{
+"name": "Talmadge",
+"full": "Talmadge town",
+"county_fp": "029",
+"geoid": "2302975770",
+"lat": 45.33756,
+"lon": -67.76746,
+"area_km2": 97.91
+},
+{
+"name": "Fairfield",
+"full": "Fairfield town",
+"county_fp": "025",
+"geoid": "2302524320",
+"lat": 44.63827,
+"lon": -69.67638,
+"area_km2": 139.14
+},
+{
+"name": "Eastport",
+"full": "Eastport city",
+"county_fp": "029",
+"geoid": "2302921730",
+"lat": 44.91285,
+"lon": -67.01232,
+"area_km2": 9.41
+},
+{
+"name": "Grand Lake Stream",
+"full": "Grand Lake Stream plantation",
+"county_fp": "029",
+"geoid": "2302928660",
+"lat": 45.23708,
+"lon": -67.73517,
+"area_km2": 113.87
+},
+{
+"name": "Jonesboro",
+"full": "Jonesboro town",
+"county_fp": "029",
+"geoid": "2302935905",
+"lat": 44.66758,
+"lon": -67.58731,
+"area_km2": 94.73
+},
+{
+"name": "Lubec",
+"full": "Lubec town",
+"county_fp": "029",
+"geoid": "2302941610",
+"lat": 44.81365,
+"lon": -67.0018,
+"area_km2": 86.1
+},
+{
+"name": "Machias",
+"full": "Machias town",
+"county_fp": "029",
+"geoid": "2302941960",
+"lat": 44.68515,
+"lon": -67.46209,
+"area_km2": 35.96
+},
+{
+"name": "Northfield",
+"full": "Northfield town",
+"county_fp": "029",
+"geoid": "2302951375",
+"lat": 44.82539,
+"lon": -67.62014,
+"area_km2": 112.88
+},
+{
+"name": "Pembroke",
+"full": "Pembroke town",
+"county_fp": "029",
+"geoid": "2302957780",
+"lat": 44.94396,
+"lon": -67.17813,
+"area_km2": 70.86
+},
+{
+"name": "Princeton",
+"full": "Princeton town",
+"county_fp": "029",
+"geoid": "2302961035",
+"lat": 45.18261,
+"lon": -67.54729,
+"area_km2": 94.85
+},
+{
+"name": "Alfred",
+"full": "Alfred town",
+"county_fp": "031",
+"geoid": "2303100730",
+"lat": 43.49643,
+"lon": -70.74152,
+"area_km2": 70.61
+},
+{
+"name": "Biddeford",
+"full": "Biddeford city",
+"county_fp": "031",
+"geoid": "2303104860",
+"lat": 43.45171,
+"lon": -70.38398,
+"area_km2": 77.92
+},
+{
+"name": "Buxton",
+"full": "Buxton town",
+"county_fp": "031",
+"geoid": "2303109410",
+"lat": 43.63257,
+"lon": -70.52976,
+"area_km2": 104.97
+},
+{
+"name": "Hollis",
+"full": "Hollis town",
+"county_fp": "031",
+"geoid": "2303133665",
+"lat": 43.63257,
+"lon": -70.63253,
+"area_km2": 82.98
+},
+{
+"name": "Kittery",
+"full": "Kittery town",
+"county_fp": "031",
+"geoid": "2303137270",
+"lat": 43.03107,
+"lon": -70.61241,
+"area_km2": 46.13
+},
+{
+"name": "Newfield",
+"full": "Newfield town",
+"county_fp": "031",
+"geoid": "2303148750",
+"lat": 43.6352,
+"lon": -70.89474,
+"area_km2": 83.58
+},
+{
+"name": "Sanford",
+"full": "Sanford city",
+"county_fp": "031",
+"geoid": "2303165725",
+"lat": 43.41326,
+"lon": -70.71822,
+"area_km2": 123.78
+},
+{
+"name": "Waterboro",
+"full": "Waterboro town",
+"county_fp": "031",
+"geoid": "2303180530",
+"lat": 43.59318,
+"lon": -70.72802,
+"area_km2": 143.31
+},
+{
+"name": "Wells",
+"full": "Wells town",
+"county_fp": "031",
+"geoid": "2303181475",
+"lat": 43.32134,
+"lon": -70.62056,
+"area_km2": 149.33
+},
+{
+"name": "Brunswick",
+"full": "Brunswick town",
+"county_fp": "005",
+"geoid": "2300508430",
+"lat": 43.89649,
+"lon": -69.97027,
+"area_km2": 121.15
+},
+{
+"name": "Casco",
+"full": "Casco town",
+"county_fp": "005",
+"geoid": "2300511125",
+"lat": 43.95699,
+"lon": -70.52395,
+"area_km2": 81.02
+},
+{
+"name": "Freeport",
+"full": "Freeport town",
+"county_fp": "005",
+"geoid": "2300526525",
+"lat": 43.85131,
+"lon": -70.08872,
+"area_km2": 89.98
+},
+{
+"name": "Gorham",
+"full": "Gorham town",
+"county_fp": "005",
+"geoid": "2300528240",
+"lat": 43.71564,
+"lon": -70.47519,
+"area_km2": 131.02
+},
+{
+"name": "Harpswell",
+"full": "Harpswell town",
+"county_fp": "005",
+"geoid": "2300531390",
+"lat": 43.73393,
+"lon": -69.97806,
+"area_km2": 62.43
+},
+{
+"name": "Harrison",
+"full": "Harrison town",
+"county_fp": "005",
+"geoid": "2300531600",
+"lat": 44.09077,
+"lon": -70.64635,
+"area_km2": 85.97
+},
+{
+"name": "Naples",
+"full": "Naples town",
+"county_fp": "005",
+"geoid": "2300548085",
+"lat": 43.97164,
+"lon": -70.61822,
+"area_km2": 82.45
+},
+{
+"name": "Sebago",
+"full": "Sebago town",
+"county_fp": "005",
+"geoid": "2300566775",
+"lat": 43.89821,
+"lon": -70.66246,
+"area_km2": 84.86
+},
+{
+"name": "Standish",
+"full": "Standish town",
+"county_fp": "005",
+"geoid": "2300573670",
+"lat": 43.7755,
+"lon": -70.56994,
+"area_km2": 152.98
+},
+{
+"name": "Yarmouth",
+"full": "Yarmouth town",
+"county_fp": "005",
+"geoid": "2300587845",
+"lat": 43.79043,
+"lon": -70.14763,
+"area_km2": 34.72
+},
+{
+"name": "Penobscot Indian Island",
+"full": "Penobscot Indian Island Reservation",
+"county_fp": "003",
+"geoid": "2300357936",
+"lat": 45.57717,
+"lon": -68.4248,
+"area_km2": 0.0
+},
+{
+"name": "Stow",
+"full": "Stow town",
+"county_fp": "017",
+"geoid": "2301774685",
+"lat": 44.19426,
+"lon": -70.97999,
+"area_km2": 62.71
+},
+{
+"name": "Gilead",
+"full": "Gilead town",
+"county_fp": "017",
+"geoid": "2301727505",
+"lat": 44.39957,
+"lon": -70.94657,
+"area_km2": 48.89
+},
+{
+"name": "Hartford",
+"full": "Hartford town",
+"county_fp": "017",
+"geoid": "2301731670",
+"lat": 44.39005,
+"lon": -70.32951,
+"area_km2": 113.62
+},
+{
+"name": "Hiram",
+"full": "Hiram town",
+"county_fp": "017",
+"geoid": "2301733315",
+"lat": 43.86717,
+"lon": -70.84156,
+"area_km2": 97.25
+},
+{
+"name": "Lovell",
+"full": "Lovell town",
+"county_fp": "017",
+"geoid": "2301741365",
+"lat": 44.19003,
+"lon": -70.87565,
+"area_km2": 111.75
+},
+{
+"name": "North Oxford",
+"full": "North Oxford UT",
+"county_fp": "017",
+"geoid": "2301752575",
+"lat": 44.8817,
+"lon": -70.9165,
+"area_km2": 1443.25
+},
+{
+"name": "Upton",
+"full": "Upton town",
+"county_fp": "017",
+"geoid": "2301778465",
+"lat": 44.72482,
+"lon": -70.98534,
+"area_km2": 102.33
+},
+{
+"name": "Benton",
+"full": "Benton town",
+"county_fp": "011",
+"geoid": "2301104475",
+"lat": 44.59637,
+"lon": -69.51675,
+"area_km2": 73.6
+},
+{
+"name": "Randolph",
+"full": "Randolph town",
+"county_fp": "011",
+"geoid": "2301161700",
+"lat": 44.23519,
+"lon": -69.74734,
+"area_km2": 5.53
+},
+{
+"name": "Stoneham",
+"full": "Stoneham town",
+"county_fp": "017",
+"geoid": "2301774510",
+"lat": 44.25859,
+"lon": -70.92213,
+"area_km2": 87.64
+},
+{
+"name": "Abbot",
+"full": "Abbot town",
+"county_fp": "021",
+"geoid": "2302100100",
+"lat": 45.19414,
+"lon": -69.47626,
+"area_km2": 89.43
+},
+{
+"name": "Topsham",
+"full": "Topsham town",
+"county_fp": "023",
+"geoid": "2302376960",
+"lat": 43.95958,
+"lon": -69.94779,
+"area_km2": 83.34
+},
+{
+"name": "Anson",
+"full": "Anson town",
+"county_fp": "025",
+"geoid": "2302501395",
+"lat": 44.8309,
+"lon": -69.94987,
+"area_km2": 123.0
+},
+{
+"name": "Athens",
+"full": "Athens town",
+"county_fp": "025",
+"geoid": "2302501885",
+"lat": 44.94531,
+"lon": -69.66639,
+"area_km2": 112.92
+},
+{
+"name": "Brighton",
+"full": "Brighton plantation",
+"county_fp": "025",
+"geoid": "2302507380",
+"lat": 45.04822,
+"lon": -69.69751,
+"area_km2": 101.69
+},
+{
+"name": "Canaan",
+"full": "Canaan town",
+"county_fp": "025",
+"geoid": "2302509935",
+"lat": 44.78165,
+"lon": -69.55106,
+"area_km2": 106.59
+},
+{
+"name": "Caratunk",
+"full": "Caratunk town",
+"county_fp": "025",
+"geoid": "2302510495",
+"lat": 45.21547,
+"lon": -69.90719,
+"area_km2": 135.44
+},
+{
+"name": "Central Somerset",
+"full": "Central Somerset UT",
+"county_fp": "025",
+"geoid": "2302511820",
+"lat": 45.00761,
+"lon": -69.99277,
+"area_km2": 198.63
+},
+{
+"name": "Dennistown",
+"full": "Dennistown plantation",
+"county_fp": "025",
+"geoid": "2302517285",
+"lat": 45.67511,
+"lon": -70.34421,
+"area_km2": 99.85
+},
+{
+"name": "Detroit",
+"full": "Detroit town",
+"county_fp": "025",
+"geoid": "2302517460",
+"lat": 44.76116,
+"lon": -69.3059,
+"area_km2": 52.44
+},
+{
+"name": "Embden",
+"full": "Embden town",
+"county_fp": "025",
+"geoid": "2302523410",
+"lat": 44.92539,
+"lon": -69.93186,
+"area_km2": 102.5
+},
+{
+"name": "Harmony",
+"full": "Harmony town",
+"county_fp": "025",
+"geoid": "2302531355",
+"lat": 44.97561,
+"lon": -69.54386,
+"area_km2": 100.14
+},
+{
+"name": "Highland",
+"full": "Highland plantation",
+"county_fp": "025",
+"geoid": "2302532895",
+"lat": 45.09289,
+"lon": -70.08203,
+"area_km2": 109.26
+},
+{
+"name": "Jackman",
+"full": "Jackman town",
+"county_fp": "025",
+"geoid": "2302535345",
+"lat": 45.60539,
+"lon": -70.19288,
+"area_km2": 106.86
+},
+{
+"name": "Madison",
+"full": "Madison town",
+"county_fp": "025",
+"geoid": "2302542660",
+"lat": 44.83514,
+"lon": -69.79828,
+"area_km2": 134.38
+},
+{
+"name": "Mercer",
+"full": "Mercer town",
+"county_fp": "025",
+"geoid": "2302545110",
+"lat": 44.66275,
+"lon": -69.91123,
+"area_km2": 69.18
+},
+{
+"name": "Norridgewock",
+"full": "Norridgewock town",
+"county_fp": "025",
+"geoid": "2302549835",
+"lat": 44.72743,
+"lon": -69.81387,
+"area_km2": 129.37
+},
+{
+"name": "Palmyra",
+"full": "Palmyra town",
+"county_fp": "025",
+"geoid": "2302556520",
+"lat": 44.84686,
+"lon": -69.36565,
+"area_km2": 104.03
+},
+{
+"name": "Pittsfield",
+"full": "Pittsfield town",
+"county_fp": "025",
+"geoid": "2302559005",
+"lat": 44.76937,
+"lon": -69.42393,
+"area_km2": 124.79
+},
+{
+"name": "Pleasant Ridge",
+"full": "Pleasant Ridge plantation",
+"county_fp": "025",
+"geoid": "2302559705",
+"lat": 45.1056,
+"lon": -69.98453,
+"area_km2": 57.35
+},
+{
+"name": "St. Albans",
+"full": "St. Albans town",
+"county_fp": "025",
+"geoid": "2302564850",
+"lat": 44.93284,
+"lon": -69.39207,
+"area_km2": 116.01
+},
+{
+"name": "Skowhegan",
+"full": "Skowhegan town",
+"county_fp": "025",
+"geoid": "2302568910",
+"lat": 44.75567,
+"lon": -69.66549,
+"area_km2": 152.41
+},
+{
+"name": "Smithfield",
+"full": "Smithfield town",
+"county_fp": "025",
+"geoid": "2302569155",
+"lat": 44.62728,
+"lon": -69.80504,
+"area_km2": 51.54
+},
+{
+"name": "Amherst",
+"full": "Amherst town",
+"county_fp": "009",
+"geoid": "2300901185",
+"lat": 44.85481,
+"lon": -68.40234,
+"area_km2": 101.81
+},
+{
+"name": "Aurora",
+"full": "Aurora town",
+"county_fp": "009",
+"geoid": "2300902165",
+"lat": 44.86956,
+"lon": -68.27499,
+"area_km2": 97.65
+},
+{
+"name": "Solon",
+"full": "Solon town",
+"county_fp": "025",
+"geoid": "2302569505",
+"lat": 44.94106,
+"lon": -69.79902,
+"area_km2": 102.69
+},
+{
+"name": "Starks",
+"full": "Starks town",
+"county_fp": "025",
+"geoid": "2302573845",
+"lat": 44.73265,
+"lon": -69.95357,
+"area_km2": 81.54
+},
+{
+"name": "The Forks",
+"full": "The Forks plantation",
+"county_fp": "025",
+"geoid": "2302576190",
+"lat": 45.30415,
+"lon": -69.90955,
+"area_km2": 102.48
+},
+{
+"name": "West Central Franklin",
+"full": "West Central Franklin UT",
+"county_fp": "007",
+"geoid": "2300782235",
+"lat": 44.78992,
+"lon": -70.53334,
+"area_km2": 269.13
+},
+{
+"name": "Wayne",
+"full": "Wayne town",
+"county_fp": "011",
+"geoid": "2301180880",
+"lat": 44.33751,
+"lon": -70.06292,
+"area_km2": 49.88
+},
+{
+"name": "Albion",
+"full": "Albion town",
+"county_fp": "011",
+"geoid": "2301100590",
+"lat": 44.51978,
+"lon": -69.44262,
+"area_km2": 100.58
+},
+{
+"name": "Belgrade",
+"full": "Belgrade town",
+"county_fp": "011",
+"geoid": "2301104020",
+"lat": 44.48751,
+"lon": -69.849,
+"area_km2": 111.99
+},
+{
+"name": "Hope",
+"full": "Hope town",
+"county_fp": "013",
+"geoid": "2301333840",
+"lat": 44.25171,
+"lon": -69.18596,
+"area_km2": 56.88
+},
+{
+"name": "Frenchville",
+"full": "Frenchville town",
+"county_fp": "003",
+"geoid": "2300326735",
+"lat": 47.27911,
+"lon": -68.40544,
+"area_km2": 73.87
+},
+{
+"name": "Glenwood",
+"full": "Glenwood plantation",
+"county_fp": "003",
+"geoid": "2300327855",
+"lat": 45.81101,
+"lon": -68.0996,
+"area_km2": 98.82
+},
+{
+"name": "Hammond",
+"full": "Hammond town",
+"county_fp": "003",
+"geoid": "2300330725",
+"lat": 46.23237,
+"lon": -67.97434,
+"area_km2": 101.66
+},
+{
+"name": "Haynesville",
+"full": "Haynesville town",
+"county_fp": "003",
+"geoid": "2300332195",
+"lat": 45.8058,
+"lon": -67.97438,
+"area_km2": 107.17
+},
+{
+"name": "Hersey",
+"full": "Hersey town",
+"county_fp": "003",
+"geoid": "2300332685",
+"lat": 46.07842,
+"lon": -68.36879,
+"area_km2": 102.7
+},
+{
+"name": "Wallagrass",
+"full": "Wallagrass town",
+"county_fp": "003",
+"geoid": "2300379865",
+"lat": 47.15048,
+"lon": -68.63111,
+"area_km2": 103.92
+},
+{
+"name": "Washburn",
+"full": "Washburn town",
+"county_fp": "003",
+"geoid": "2300380285",
+"lat": 46.79481,
+"lon": -68.1169,
+"area_km2": 88.69
+},
+{
+"name": "Westmanland",
+"full": "Westmanland town",
+"county_fp": "003",
+"geoid": "2300383540",
+"lat": 46.97356,
+"lon": -68.23992,
+"area_km2": 92.17
+},
+{
+"name": "Alton",
+"full": "Alton town",
+"county_fp": "019",
+"geoid": "2301901115",
+"lat": 45.04399,
+"lon": -68.77466,
+"area_km2": 109.61
+},
+{
+"name": "Corinth",
+"full": "Corinth town",
+"county_fp": "019",
+"geoid": "2301914380",
+"lat": 44.98069,
+"lon": -69.01087,
+"area_km2": 104.3
+},
+{
+"name": "Hudson",
+"full": "Hudson town",
+"county_fp": "019",
+"geoid": "2301934365",
+"lat": 44.99692,
+"lon": -68.88301,
+"area_km2": 97.48
+},
+{
+"name": "Weston",
+"full": "Weston town",
+"county_fp": "003",
+"geoid": "2300383785",
+"lat": 45.7284,
+"lon": -67.86461,
+"area_km2": 79.24
+},
+{
+"name": "Woodland",
+"full": "Woodland town",
+"county_fp": "003",
+"geoid": "2300387215",
+"lat": 46.88427,
+"lon": -68.11968,
+"area_km2": 91.29
+},
+{
+"name": "Caswell",
+"full": "Caswell town",
+"county_fp": "003",
+"geoid": "2300311335",
+"lat": 47.00453,
+"lon": -67.86,
+"area_km2": 107.03
+},
+{
+"name": "Fort Kent",
+"full": "Fort Kent town",
+"county_fp": "003",
+"geoid": "2300325755",
+"lat": 47.24647,
+"lon": -68.52735,
+"area_km2": 140.18
+},
+{
+"name": "Hodgdon",
+"full": "Hodgdon town",
+"county_fp": "003",
+"geoid": "2300333385",
+"lat": 46.04884,
+"lon": -67.84461,
+"area_km2": 102.98
+},
+{
+"name": "Island Falls",
+"full": "Island Falls town",
+"county_fp": "003",
+"geoid": "2300335065",
+"lat": 45.99095,
+"lon": -68.23327,
+"area_km2": 93.33
+},
+{
+"name": "Brownfield",
+"full": "Brownfield town",
+"county_fp": "017",
+"geoid": "2301708150",
+"lat": 43.9467,
+"lon": -70.92136,
+"area_km2": 115.18
+},
+{
+"name": "Buckfield",
+"full": "Buckfield town",
+"county_fp": "017",
+"geoid": "2301708710",
+"lat": 44.28264,
+"lon": -70.37403,
+"area_km2": 97.19
+},
+{
+"name": "Industry",
+"full": "Industry town",
+"county_fp": "007",
+"geoid": "2300734820",
+"lat": 44.76118,
+"lon": -70.05391,
+"area_km2": 77.31
+},
+{
+"name": "Augusta",
+"full": "Augusta city",
+"county_fp": "011",
+"geoid": "2301102100",
+"lat": 44.33331,
+"lon": -69.73377,
+"area_km2": 142.82
+},
+{
+"name": "Chelsea",
+"full": "Chelsea town",
+"county_fp": "011",
+"geoid": "2301112350",
+"lat": 44.26148,
+"lon": -69.71409,
+"area_km2": 50.61
+},
+{
+"name": "China",
+"full": "China town",
+"county_fp": "011",
+"geoid": "2301112735",
+"lat": 44.4212,
+"lon": -69.53103,
+"area_km2": 129.23
+},
+{
+"name": "Clinton",
+"full": "Clinton town",
+"county_fp": "011",
+"geoid": "2301113470",
+"lat": 44.66824,
+"lon": -69.53506,
+"area_km2": 113.63
+},
+{
+"name": "Farmingdale",
+"full": "Farmingdale town",
+"county_fp": "011",
+"geoid": "2301124670",
+"lat": 44.26027,
+"lon": -69.82321,
+"area_km2": 29.11
+},
+{
+"name": "Houlton",
+"full": "Houlton town",
+"county_fp": "003",
+"geoid": "2300333980",
+"lat": 46.14069,
+"lon": -67.84259,
+"area_km2": 95.09
+},
+{
+"name": "Limestone",
+"full": "Limestone town",
+"county_fp": "003",
+"geoid": "2300339300",
+"lat": 46.91239,
+"lon": -67.85898,
+"area_km2": 104.88
+},
+{
+"name": "Linneus",
+"full": "Linneus town",
+"county_fp": "003",
+"geoid": "2300339965",
+"lat": 46.04374,
+"lon": -67.9743,
+"area_km2": 114.56
+},
+{
+"name": "Littleton",
+"full": "Littleton town",
+"county_fp": "003",
+"geoid": "2300340595",
+"lat": 46.2329,
+"lon": -67.84506,
+"area_km2": 98.82
+},
+{
+"name": "Macwahoc",
+"full": "Macwahoc plantation",
+"county_fp": "003",
+"geoid": "2300342450",
+"lat": 45.63084,
+"lon": -68.23322,
+"area_km2": 76.25
+},
+{
+"name": "Madawaska",
+"full": "Madawaska town",
+"county_fp": "003",
+"geoid": "2300342520",
+"lat": 47.28084,
+"lon": -68.23566,
+"area_km2": 143.89
+},
+{
+"name": "Allagash",
+"full": "Allagash town",
+"county_fp": "003",
+"geoid": "2300300800",
+"lat": 47.1023,
+"lon": -69.08357,
+"area_km2": 333.11
+},
+{
+"name": "Amity",
+"full": "Amity town",
+"county_fp": "003",
+"geoid": "2300301220",
+"lat": 45.91157,
+"lon": -67.83599,
+"area_km2": 107.99
+},
+{
+"name": "Ashland",
+"full": "Ashland town",
+"county_fp": "003",
+"geoid": "2300301710",
+"lat": 46.65322,
+"lon": -68.37052,
+"area_km2": 208.27
+},
+{
+"name": "Mapleton",
+"full": "Mapleton town",
+"county_fp": "003",
+"geoid": "2300343255",
+"lat": 46.706,
+"lon": -68.11362,
+"area_km2": 87.93
+},
+{
+"name": "Mars Hill",
+"full": "Mars Hill town",
+"county_fp": "003",
+"geoid": "2300343710",
+"lat": 46.55494,
+"lon": -67.84732,
+"area_km2": 91.01
+},
+{
+"name": "Monticello",
+"full": "Monticello town",
+"county_fp": "003",
+"geoid": "2300346685",
+"lat": 46.32657,
+"lon": -67.84535,
+"area_km2": 98.95
+},
+{
+"name": "Moro",
+"full": "Moro plantation",
+"county_fp": "003",
+"geoid": "2300347175",
+"lat": 46.16601,
+"lon": -68.37003,
+"area_km2": 91.79
+},
+{
+"name": "Blaine",
+"full": "Blaine town",
+"county_fp": "003",
+"geoid": "2300305385",
+"lat": 46.4878,
+"lon": -67.84968,
+"area_km2": 48.11
+},
+{
+"name": "Cumberland",
+"full": "Cumberland town",
+"county_fp": "005",
+"geoid": "2300515430",
+"lat": 43.78615,
+"lon": -70.25311,
+"area_km2": 59.2
+},
+{
+"name": "Bridgewater",
+"full": "Bridgewater town",
+"county_fp": "003",
+"geoid": "2300307065",
+"lat": 46.41925,
+"lon": -67.84722,
+"area_km2": 100.36
+},
+{
+"name": "Caribou",
+"full": "Caribou city",
+"county_fp": "003",
+"geoid": "2300310565",
+"lat": 46.86747,
+"lon": -67.99367,
+"area_km2": 205.36
+},
+{
+"name": "Central Aroostook",
+"full": "Central Aroostook UT",
+"county_fp": "003",
+"geoid": "2300311785",
+"lat": 46.43451,
+"lon": -68.23948,
+"area_km2": 1539.61
+},
+{
+"name": "New Sweden",
+"full": "New Sweden town",
+"county_fp": "003",
+"geoid": "2300349415",
+"lat": 46.9759,
+"lon": -68.12117,
+"area_km2": 89.54
+},
+{
+"name": "Oakfield",
+"full": "Oakfield town",
+"county_fp": "003",
+"geoid": "2300354385",
+"lat": 46.08106,
+"lon": -68.10348,
+"area_km2": 91.03
+},
+{
+"name": "Orient",
+"full": "Orient town",
+"county_fp": "003",
+"geoid": "2300355435",
+"lat": 45.81974,
+"lon": -67.83971,
+"area_km2": 91.94
+},
+{
+"name": "Fayette",
+"full": "Fayette town",
+"county_fp": "011",
+"geoid": "2301124950",
+"lat": 44.43552,
+"lon": -70.07139,
+"area_km2": 75.54
+},
+{
+"name": "Gardiner",
+"full": "Gardiner city",
+"county_fp": "011",
+"geoid": "2301127085",
+"lat": 44.19599,
+"lon": -69.78863,
+"area_km2": 40.61
+},
+{
+"name": "Hallowell",
+"full": "Hallowell city",
+"county_fp": "011",
+"geoid": "2301130550",
+"lat": 44.28843,
+"lon": -69.81916,
+"area_km2": 15.19
+},
+{
+"name": "Manchester",
+"full": "Manchester town",
+"county_fp": "011",
+"geoid": "2301143080",
+"lat": 44.32964,
+"lon": -69.85368,
+"area_km2": 55.4
+},
+{
+"name": "Monmouth",
+"full": "Monmouth town",
+"county_fp": "011",
+"geoid": "2301146405",
+"lat": 44.23349,
+"lon": -70.01196,
+"area_km2": 88.09
+},
+{
+"name": "Oakland",
+"full": "Oakland town",
+"county_fp": "011",
+"geoid": "2301154560",
+"lat": 44.55784,
+"lon": -69.71801,
+"area_km2": 66.6
+},
+{
+"name": "Hamlin",
+"full": "Hamlin town",
+"county_fp": "003",
+"geoid": "2300330690",
+"lat": 47.1001,
+"lon": -67.89741,
+"area_km2": 60.37
+},
+{
+"name": "Presque Isle",
+"full": "Presque Isle city",
+"county_fp": "003",
+"geoid": "2300360825",
+"lat": 46.68819,
+"lon": -67.98706,
+"area_km2": 196.28
+},
+{
+"name": "St. Agatha",
+"full": "St. Agatha town",
+"county_fp": "003",
+"geoid": "2300364780",
+"lat": 47.24399,
+"lon": -68.33389,
+"area_km2": 77.5
+},
+{
+"name": "Chapman",
+"full": "Chapman town",
+"county_fp": "003",
+"geoid": "2300312000",
+"lat": 46.6141,
+"lon": -68.11132,
+"area_km2": 99.46
+},
+{
+"name": "Cyr",
+"full": "Cyr plantation",
+"county_fp": "003",
+"geoid": "2300315990",
+"lat": 47.09093,
+"lon": -67.99425,
+"area_km2": 99.27
+},
+{
+"name": "Dyer Brook",
+"full": "Dyer Brook town",
+"county_fp": "003",
+"geoid": "2300319210",
+"lat": 46.07842,
+"lon": -68.23395,
+"area_km2": 99.74
+},
+{
+"name": "Easton",
+"full": "Easton town",
+"county_fp": "003",
+"geoid": "2300321380",
+"lat": 46.64429,
+"lon": -67.85466,
+"area_km2": 100.12
+},
+{
+"name": "Fort Fairfield",
+"full": "Fort Fairfield town",
+"county_fp": "003",
+"geoid": "2300325615",
+"lat": 46.7795,
+"lon": -67.85436,
+"area_km2": 199.52
+},
+{
+"name": "St. John",
+"full": "St. John plantation",
+"county_fp": "003",
+"geoid": "2300365200",
+"lat": 47.17159,
+"lon": -68.76196,
+"area_km2": 130.24
+},
+{
+"name": "Sherman",
+"full": "Sherman town",
+"county_fp": "003",
+"geoid": "2300367790",
+"lat": 45.89457,
+"lon": -68.3621,
+"area_km2": 103.7
+},
+{
+"name": "Smyrna",
+"full": "Smyrna town",
+"county_fp": "003",
+"geoid": "2300369260",
+"lat": 46.16524,
+"lon": -68.10406,
+"area_km2": 90.95
+},
+{
+"name": "Square Lake",
+"full": "Square Lake UT",
+"county_fp": "003",
+"geoid": "2300373472",
+"lat": 46.97329,
+"lon": -68.43197,
+"area_km2": 1020.67
+},
+{
+"name": "Canton",
+"full": "Canton town",
+"county_fp": "017",
+"geoid": "2301710005",
+"lat": 44.47327,
+"lon": -70.30058,
+"area_km2": 75.43
+},
+{
+"name": "Denmark",
+"full": "Denmark town",
+"county_fp": "017",
+"geoid": "2301717250",
+"lat": 43.9801,
+"lon": -70.80139,
+"area_km2": 119.44
+},
+{
+"name": "Dixfield",
+"full": "Dixfield town",
+"county_fp": "017",
+"geoid": "2301717740",
+"lat": 44.54231,
+"lon": -70.38259,
+"area_km2": 106.88
+},
+{
+"name": "Fryeburg",
+"full": "Fryeburg town",
+"county_fp": "017",
+"geoid": "2301726910",
+"lat": 44.05376,
+"lon": -70.92578,
+"area_km2": 151.11
+},
+{
+"name": "Van Buren",
+"full": "Van Buren town",
+"county_fp": "003",
+"geoid": "2300378570",
+"lat": 47.19561,
+"lon": -68.0066,
+"area_km2": 87.6
+},
+{
+"name": "Wade",
+"full": "Wade town",
+"county_fp": "003",
+"geoid": "2300379270",
+"lat": 46.79395,
+"lon": -68.23832,
+"area_km2": 93.51
+},
+{
+"name": "Greenwood",
+"full": "Greenwood town",
+"county_fp": "017",
+"geoid": "2301729710",
+"lat": 44.33786,
+"lon": -70.67267,
+"area_km2": 107.94
+},
+{
+"name": "Hanover",
+"full": "Hanover town",
+"county_fp": "017",
+"geoid": "2301731110",
+"lat": 44.50036,
+"lon": -70.72274,
+"area_km2": 18.23
+},
+{
+"name": "Avon",
+"full": "Avon town",
+"county_fp": "007",
+"geoid": "2300702235",
+"lat": 44.78251,
+"lon": -70.31527,
+"area_km2": 107.19
+},
+{
+"name": "Dallas",
+"full": "Dallas plantation",
+"county_fp": "007",
+"geoid": "2300716165",
+"lat": 44.99332,
+"lon": -70.57616,
+"area_km2": 101.02
+},
+{
+"name": "East Central Franklin",
+"full": "East Central Franklin UT",
+"county_fp": "007",
+"geoid": "2300719865",
+"lat": 44.95023,
+"lon": -70.37744,
+"area_km2": 443.09
+},
+{
+"name": "Eustis",
+"full": "Eustis town",
+"county_fp": "007",
+"geoid": "2300724005",
+"lat": 45.18247,
+"lon": -70.49252,
+"area_km2": 101.33
+},
+{
+"name": "Farmington",
+"full": "Farmington town",
+"county_fp": "007",
+"geoid": "2300724775",
+"lat": 44.67519,
+"lon": -70.14452,
+"area_km2": 144.2
+},
+{
+"name": "Jay",
+"full": "Jay town",
+"county_fp": "007",
+"geoid": "2300735625",
+"lat": 44.52276,
+"lon": -70.21097,
+"area_km2": 125.31
+},
+{
+"name": "Pittston",
+"full": "Pittston town",
+"county_fp": "011",
+"geoid": "2301159110",
+"lat": 44.17946,
+"lon": -69.70757,
+"area_km2": 83.33
+},
+{
+"name": "Rome",
+"full": "Rome town",
+"county_fp": "011",
+"geoid": "2301163835",
+"lat": 44.5672,
+"lon": -69.88185,
+"area_km2": 65.82
+},
+{
+"name": "Unity",
+"full": "Unity UT",
+"county_fp": "011",
+"geoid": "2301178190",
+"lat": 44.61256,
+"lon": -69.41871,
+"area_km2": 26.97
+},
+{
+"name": "Vassalboro",
+"full": "Vassalboro town",
+"county_fp": "011",
+"geoid": "2301178745",
+"lat": 44.42998,
+"lon": -69.6456,
+"area_km2": 114.61
+},
+{
+"name": "Hebron",
+"full": "Hebron town",
+"county_fp": "017",
+"geoid": "2301732370",
+"lat": 44.20354,
+"lon": -70.38781,
+"area_km2": 58.01
+},
+{
+"name": "Lincoln",
+"full": "Lincoln plantation",
+"county_fp": "017",
+"geoid": "2301739422",
+"lat": 44.94805,
+"lon": -70.99536,
+"area_km2": 84.6
+},
+{
+"name": "Mexico",
+"full": "Mexico town",
+"county_fp": "017",
+"geoid": "2301745285",
+"lat": 44.57272,
+"lon": -70.50891,
+"area_km2": 60.46
+},
+{
+"name": "Newry",
+"full": "Newry town",
+"county_fp": "017",
+"geoid": "2301749275",
+"lat": 44.50738,
+"lon": -70.82161,
+"area_km2": 159.33
+},
+{
+"name": "Moscow",
+"full": "Moscow town",
+"county_fp": "025",
+"geoid": "2302547455",
+"lat": 45.12125,
+"lon": -69.87516,
+"area_km2": 119.67
+},
+{
+"name": "Northeast Somerset",
+"full": "Northeast Somerset UT",
+"county_fp": "025",
+"geoid": "2302551114",
+"lat": 45.42483,
+"lon": -69.82379,
+"area_km2": 1253.36
+},
+{
+"name": "West Forks",
+"full": "West Forks plantation",
+"county_fp": "025",
+"geoid": "2302582840",
+"lat": 45.38999,
+"lon": -70.01782,
+"area_km2": 126.1
+},
+{
+"name": "New Sharon",
+"full": "New Sharon town",
+"county_fp": "007",
+"geoid": "2300749345",
+"lat": 44.64369,
+"lon": -70.00852,
+"area_km2": 119.62
+},
+{
+"name": "New Vineyard",
+"full": "New Vineyard town",
+"county_fp": "007",
+"geoid": "2300749520",
+"lat": 44.79952,
+"lon": -70.12502,
+"area_km2": 92.56
+},
+{
+"name": "Rangeley",
+"full": "Rangeley plantation",
+"county_fp": "007",
+"geoid": "2300761875",
+"lat": 44.89121,
+"lon": -70.702,
+"area_km2": 105.6
+},
+{
+"name": "Strong",
+"full": "Strong town",
+"county_fp": "007",
+"geoid": "2300774825",
+"lat": 44.78727,
+"lon": -70.21372,
+"area_km2": 73.42
+},
+{
+"name": "Vienna",
+"full": "Vienna town",
+"county_fp": "011",
+"geoid": "2301179025",
+"lat": 44.54539,
+"lon": -70.00104,
+"area_km2": 62.93
+},
+{
+"name": "Waterville",
+"full": "Waterville city",
+"county_fp": "011",
+"geoid": "2301180740",
+"lat": 44.5433,
+"lon": -69.65719,
+"area_km2": 35.05
+},
+{
+"name": "Windsor",
+"full": "Windsor town",
+"county_fp": "011",
+"geoid": "2301186165",
+"lat": 44.31035,
+"lon": -69.5776,
+"area_km2": 89.73
+},
+{
+"name": "Winslow",
+"full": "Winslow town",
+"county_fp": "011",
+"geoid": "2301186515",
+"lat": 44.52897,
+"lon": -69.57651,
+"area_km2": 95.37
+},
+{
+"name": "Oxford",
+"full": "Oxford town",
+"county_fp": "017",
+"geoid": "2301756310",
+"lat": 44.1314,
+"lon": -70.47229,
+"area_km2": 100.27
+},
+{
+"name": "Peru",
+"full": "Peru town",
+"county_fp": "017",
+"geoid": "2301758270",
+"lat": 44.47642,
+"lon": -70.45848,
+"area_km2": 120.89
+},
+{
+"name": "Porter",
+"full": "Porter town",
+"county_fp": "017",
+"geoid": "2301760405",
+"lat": 43.83693,
+"lon": -70.93989,
+"area_km2": 81.64
+},
+{
+"name": "Rumford",
+"full": "Rumford town",
+"county_fp": "017",
+"geoid": "2301764290",
+"lat": 44.53669,
+"lon": -70.61561,
+"area_km2": 177.55
+},
+{
+"name": "Bethel",
+"full": "Bethel town",
+"county_fp": "017",
+"geoid": "2301704825",
+"lat": 44.42458,
+"lon": -70.76929,
+"area_km2": 167.33
+},
+{
+"name": "Winthrop",
+"full": "Winthrop town",
+"county_fp": "011",
+"geoid": "2301186970",
+"lat": 44.31245,
+"lon": -69.95716,
+"area_km2": 80.69
+},
+{
+"name": "Sweden",
+"full": "Sweden town",
+"county_fp": "017",
+"geoid": "2301775595",
+"lat": 44.12908,
+"lon": -70.81094,
+"area_km2": 74.65
+},
+{
+"name": "Waterford",
+"full": "Waterford town",
+"county_fp": "017",
+"geoid": "2301780635",
+"lat": 44.19727,
+"lon": -70.72424,
+"area_km2": 130.17
+},
+{
+"name": "Weld",
+"full": "Weld town",
+"county_fp": "007",
+"geoid": "2300781300",
+"lat": 44.7076,
+"lon": -70.45563,
+"area_km2": 154.1
+},
+{
+"name": "Wilton",
+"full": "Wilton town",
+"county_fp": "007",
+"geoid": "2300785850",
+"lat": 44.62056,
+"lon": -70.24547,
+"area_km2": 106.86
+},
+{
+"name": "Wyman",
+"full": "Wyman UT",
+"county_fp": "007",
+"geoid": "2300787680",
+"lat": 45.13044,
+"lon": -70.35724,
+"area_km2": 52.68
+},
+{
+"name": "Byron",
+"full": "Byron town",
+"county_fp": "017",
+"geoid": "2301709550",
+"lat": 44.7246,
+"lon": -70.66693,
+"area_km2": 134.19
+},
+{
+"name": "Otisfield",
+"full": "Otisfield town",
+"county_fp": "017",
+"geoid": "2301755960",
+"lat": 44.08716,
+"lon": -70.54965,
+"area_km2": 103.41
+},
+{
+"name": "Sumner",
+"full": "Sumner town",
+"county_fp": "017",
+"geoid": "2301775035",
+"lat": 44.3763,
+"lon": -70.44662,
+"area_km2": 114.66
+},
+{
+"name": "Temple",
+"full": "Temple town",
+"county_fp": "007",
+"geoid": "2300775980",
+"lat": 44.69725,
+"lon": -70.28368,
+"area_km2": 92.01
+},
+{
+"name": "Coplin",
+"full": "Coplin plantation",
+"county_fp": "007",
+"geoid": "2300714205",
+"lat": 45.09259,
+"lon": -70.46912,
+"area_km2": 85.58
+},
+{
+"name": "Georgetown",
+"full": "Georgetown town",
+"county_fp": "023",
+"geoid": "2302327295",
+"lat": 43.77378,
+"lon": -69.73613,
+"area_km2": 48.15
+},
+{
+"name": "Waldo",
+"full": "Waldo town",
+"county_fp": "027",
+"geoid": "2302779480",
+"lat": 44.47663,
+"lon": -69.09082,
+"area_km2": 49.97
+},
+{
+"name": "Belfast",
+"full": "Belfast city",
+"county_fp": "027",
+"geoid": "2302703950",
+"lat": 44.42938,
+"lon": -69.03798,
+"area_km2": 88.19
+},
+{
+"name": "Burnham",
+"full": "Burnham town",
+"county_fp": "027",
+"geoid": "2302709270",
+"lat": 44.69485,
+"lon": -69.38865,
+"area_km2": 100.73
+},
+{
+"name": "Frankfort",
+"full": "Frankfort town",
+"county_fp": "027",
+"geoid": "2302726280",
+"lat": 44.59981,
+"lon": -68.91917,
+"area_km2": 63.74
+},
+{
+"name": "Freedom",
+"full": "Freedom town",
+"county_fp": "027",
+"geoid": "2302726420",
+"lat": 44.49707,
+"lon": -69.34496,
+"area_km2": 55.74
+},
+{
+"name": "Jackson",
+"full": "Jackson town",
+"county_fp": "027",
+"geoid": "2302735450",
+"lat": 44.61257,
+"lon": -69.14729,
+"area_km2": 65.43
+},
+{
+"name": "Readfield",
+"full": "Readfield town",
+"county_fp": "011",
+"geoid": "2301162190",
+"lat": 44.38236,
+"lon": -69.95044,
+"area_km2": 75.54
+},
+{
+"name": "Liberty",
+"full": "Liberty town",
+"county_fp": "027",
+"geoid": "2302739055",
+"lat": 44.36947,
+"lon": -69.33046,
+"area_km2": 67.34
+},
+{
+"name": "Monroe",
+"full": "Monroe town",
+"county_fp": "027",
+"geoid": "2302746475",
+"lat": 44.60667,
+"lon": -69.03911,
+"area_km2": 100.78
+},
+{
+"name": "Montville",
+"full": "Montville town",
+"county_fp": "027",
+"geoid": "2302746790",
+"lat": 44.44441,
+"lon": -69.28216,
+"area_km2": 110.49
+},
+{
+"name": "Morrill",
+"full": "Morrill town",
+"county_fp": "027",
+"geoid": "2302747245",
+"lat": 44.43427,
+"lon": -69.16758,
+"area_km2": 42.9
+},
+{
+"name": "Northport",
+"full": "Northport town",
+"county_fp": "027",
+"geoid": "2302752845",
+"lat": 44.33796,
+"lon": -68.98939,
+"area_km2": 61.58
+},
+{
+"name": "Palermo",
+"full": "Palermo town",
+"county_fp": "027",
+"geoid": "2302756450",
+"lat": 44.39525,
+"lon": -69.43151,
+"area_km2": 105.05
+},
+{
+"name": "East Machias",
+"full": "East Machias town",
+"county_fp": "029",
+"geoid": "2302920960",
+"lat": 44.77741,
+"lon": -67.41819,
+"area_km2": 90.48
+},
+{
+"name": "Prospect",
+"full": "Prospect town",
+"county_fp": "027",
+"geoid": "2302761210",
+"lat": 44.56691,
+"lon": -68.86253,
+"area_km2": 46.85
+},
+{
+"name": "Searsport",
+"full": "Searsport town",
+"county_fp": "027",
+"geoid": "2302766635",
+"lat": 44.48337,
+"lon": -68.92272,
+"area_km2": 74.21
+},
+{
+"name": "Swanville",
+"full": "Swanville town",
+"county_fp": "027",
+"geoid": "2302775525",
+"lat": 44.52263,
+"lon": -69.01724,
+"area_km2": 51.09
+},
+{
+"name": "Thorndike",
+"full": "Thorndike town",
+"county_fp": "027",
+"geoid": "2302776610",
+"lat": 44.59484,
+"lon": -69.23663,
+"area_km2": 65.41
+},
+{
+"name": "Troy",
+"full": "Troy town",
+"county_fp": "027",
+"geoid": "2302777625",
+"lat": 44.67867,
+"lon": -69.25194,
+"area_km2": 90.45
+},
+{
+"name": "Winterport",
+"full": "Winterport town",
+"county_fp": "027",
+"geoid": "2302786760",
+"lat": 44.6582,
+"lon": -68.91825,
+"area_km2": 92.02
+},
+{
+"name": "Bowdoinham",
+"full": "Bowdoinham town",
+"county_fp": "023",
+"geoid": "2302306365",
+"lat": 44.03137,
+"lon": -69.87017,
+"area_km2": 89.17
+},
+{
+"name": "Perkins",
+"full": "Perkins UT",
+"county_fp": "023",
+"geoid": "2302358070",
+"lat": 44.05814,
+"lon": -69.79566,
+"area_km2": 5.96
+},
+{
+"name": "Richmond",
+"full": "Richmond town",
+"county_fp": "023",
+"geoid": "2302362645",
+"lat": 44.12339,
+"lon": -69.82876,
+"area_km2": 78.81
+},
+{
+"name": "West Bath",
+"full": "West Bath town",
+"county_fp": "023",
+"geoid": "2302381930",
+"lat": 43.87309,
+"lon": -69.8632,
+"area_km2": 30.83
+},
+{
+"name": "Rangeley",
+"full": "Rangeley town",
+"county_fp": "007",
+"geoid": "2300761840",
+"lat": 44.97738,
+"lon": -70.72648,
+"area_km2": 107.42
+},
+{
+"name": "Arrowsic",
+"full": "Arrowsic town",
+"county_fp": "023",
+"geoid": "2302301570",
+"lat": 43.85533,
+"lon": -69.78305,
+"area_km2": 20.07
+},
+{
+"name": "Phillips",
+"full": "Phillips town",
+"county_fp": "007",
+"geoid": "2300758445",
+"lat": 44.83437,
+"lon": -70.38644,
+"area_km2": 131.59
+},
+{
+"name": "South Franklin",
+"full": "South Franklin UT",
+"county_fp": "007",
+"geoid": "2300770760",
+"lat": 44.65228,
+"lon": -70.35554,
+"area_km2": 32.16
+},
+{
+"name": "Robbinston",
+"full": "Robbinston town",
+"county_fp": "029",
+"geoid": "2302963275",
+"lat": 45.06594,
+"lon": -67.16348,
+"area_km2": 73.0
+},
+{
+"name": "Roque Bluffs",
+"full": "Roque Bluffs town",
+"county_fp": "029",
+"geoid": "2302963940",
+"lat": 44.62602,
+"lon": -67.48808,
+"area_km2": 26.9
+},
+{
+"name": "Steuben",
+"full": "Steuben town",
+"county_fp": "029",
+"geoid": "2302974125",
+"lat": 44.46954,
+"lon": -67.93038,
+"area_km2": 111.39
+},
+{
+"name": "Topsfield",
+"full": "Topsfield town",
+"county_fp": "029",
+"geoid": "2302976895",
+"lat": 45.44132,
+"lon": -67.78349,
+"area_km2": 129.73
+},
+{
+"name": "Vanceboro",
+"full": "Vanceboro town",
+"county_fp": "029",
+"geoid": "2302978675",
+"lat": 45.55281,
+"lon": -67.47665,
+"area_km2": 52.16
+},
+{
+"name": "Waite",
+"full": "Waite town",
+"county_fp": "029",
+"geoid": "2302979375",
+"lat": 45.35626,
+"lon": -67.63353,
+"area_km2": 113.92
+},
+{
+"name": "Bowerbank",
+"full": "Bowerbank town",
+"county_fp": "021",
+"geoid": "2302106400",
+"lat": 45.32502,
+"lon": -69.25748,
+"area_km2": 108.62
+},
+{
+"name": "Brownville",
+"full": "Brownville town",
+"county_fp": "021",
+"geoid": "2302108325",
+"lat": 45.35885,
+"lon": -69.0099,
+"area_km2": 113.45
+},
+{
+"name": "Dover-Foxcroft",
+"full": "Dover-Foxcroft town",
+"county_fp": "021",
+"geoid": "2302118195",
+"lat": 45.18182,
+"lon": -69.20307,
+"area_km2": 175.62
+},
+{
+"name": "Northeast Piscataquis",
+"full": "Northeast Piscataquis UT",
+"county_fp": "021",
+"geoid": "2302151105",
+"lat": 45.92522,
+"lon": -69.00644,
+"area_km2": 4423.99
+},
+{
+"name": "Northwest Piscataquis",
+"full": "Northwest Piscataquis UT",
+"county_fp": "021",
+"geoid": "2302153628",
+"lat": 45.97656,
+"lon": -69.43111,
+"area_km2": 3554.49
+},
+{
+"name": "Sebec",
+"full": "Sebec town",
+"county_fp": "021",
+"geoid": "2302166950",
+"lat": 45.24376,
+"lon": -69.10652,
+"area_km2": 95.02
+},
+{
+"name": "Willimantic",
+"full": "Willimantic town",
+"county_fp": "021",
+"geoid": "2302185710",
+"lat": 45.30624,
+"lon": -69.37699,
+"area_km2": 111.84
+},
+{
+"name": "Alna",
+"full": "Alna town",
+"county_fp": "015",
+"geoid": "2301501010",
+"lat": 44.08315,
+"lon": -69.64021,
+"area_km2": 54.13
+},
+{
+"name": "Boothbay",
+"full": "Boothbay town",
+"county_fp": "015",
+"geoid": "2301506050",
+"lat": 43.8206,
+"lon": -69.59492,
+"area_km2": 56.86
+},
+{
+"name": "Boothbay Harbor",
+"full": "Boothbay Harbor town",
+"county_fp": "015",
+"geoid": "2301506120",
+"lat": 43.84523,
+"lon": -69.63181,
+"area_km2": 14.76
+},
+{
+"name": "Wesley",
+"full": "Wesley town",
+"county_fp": "029",
+"geoid": "2302981685",
+"lat": 44.92174,
+"lon": -67.64799,
+"area_km2": 129.19
+},
+{
+"name": "Whiting",
+"full": "Whiting town",
+"county_fp": "029",
+"geoid": "2302985185",
+"lat": 44.76178,
+"lon": -67.25397,
+"area_km2": 120.99
+},
+{
+"name": "Milbridge",
+"full": "Milbridge town",
+"county_fp": "029",
+"geoid": "2302945600",
+"lat": 44.46436,
+"lon": -67.85211,
+"area_km2": 62.79
+},
+{
+"name": "Maxfield",
+"full": "Maxfield town",
+"county_fp": "019",
+"geoid": "2301944340",
+"lat": 45.29243,
+"lon": -68.75856,
+"area_km2": 49.04
+},
+{
+"name": "Milford",
+"full": "Milford town",
+"county_fp": "019",
+"geoid": "2301945670",
+"lat": 44.98136,
+"lon": -68.56838,
+"area_km2": 118.17
+},
+{
+"name": "Old Town",
+"full": "Old Town city",
+"county_fp": "019",
+"geoid": "2301955225",
+"lat": 44.95028,
+"lon": -68.75003,
+"area_km2": 100.52
+},
+{
+"name": "Patten",
+"full": "Patten town",
+"county_fp": "019",
+"geoid": "2301957150",
+"lat": 45.99059,
+"lon": -68.49575,
+"area_km2": 98.91
+},
+{
+"name": "Penobscot Indian Island",
+"full": "Penobscot Indian Island Reservation",
+"county_fp": "019",
+"geoid": "2301957936",
+"lat": 45.3007,
+"lon": -68.62536,
+"area_km2": 19.59
+},
+{
+"name": "Bremen",
+"full": "Bremen town",
+"county_fp": "015",
+"geoid": "2301506855",
+"lat": 44.0039,
+"lon": -69.42222,
+"area_km2": 42.65
+},
+{
+"name": "Bristol",
+"full": "Bristol town",
+"county_fp": "015",
+"geoid": "2301507485",
+"lat": 43.89324,
+"lon": -69.49619,
+"area_km2": 88.05
+},
+{
+"name": "Damariscotta",
+"full": "Damariscotta town",
+"county_fp": "015",
+"geoid": "2301516235",
+"lat": 44.03528,
+"lon": -69.48961,
+"area_km2": 32.2
+},
+{
+"name": "Dresden",
+"full": "Dresden town",
+"county_fp": "015",
+"geoid": "2301518475",
+"lat": 44.07649,
+"lon": -69.74227,
+"area_km2": 78.87
+},
+{
+"name": "Edgecomb",
+"full": "Edgecomb town",
+"county_fp": "015",
+"geoid": "2301522675",
+"lat": 43.96971,
+"lon": -69.61835,
+"area_km2": 46.81
+},
+{
+"name": "Jefferson",
+"full": "Jefferson town",
+"county_fp": "015",
+"geoid": "2301535695",
+"lat": 44.18782,
+"lon": -69.49529,
+"area_km2": 136.16
+},
+{
+"name": "New Canada",
+"full": "New Canada town",
+"county_fp": "003",
+"geoid": "2300348575",
+"lat": 47.15146,
+"lon": -68.50484,
+"area_km2": 92.68
+},
+{
+"name": "Islesboro",
+"full": "Islesboro town",
+"county_fp": "027",
+"geoid": "2302735240",
+"lat": 44.28892,
+"lon": -68.91265,
+"area_km2": 37.69
+},
+{
+"name": "Belmont",
+"full": "Belmont town",
+"county_fp": "027",
+"geoid": "2302704125",
+"lat": 44.37606,
+"lon": -69.10871,
+"area_km2": 35.25
+},
+{
+"name": "Argyle",
+"full": "Argyle UT",
+"county_fp": "019",
+"geoid": "2301901500",
+"lat": 45.0658,
+"lon": -68.69155,
+"area_km2": 68.99
+},
+{
+"name": "Brewer",
+"full": "Brewer city",
+"county_fp": "019",
+"geoid": "2301906925",
+"lat": 44.78062,
+"lon": -68.74007,
+"area_km2": 39.47
+},
+{
+"name": "Grand Isle",
+"full": "Grand Isle town",
+"county_fp": "003",
+"geoid": "2300328590",
+"lat": 47.26556,
+"lon": -68.12897,
+"area_km2": 89.64
+},
+{
+"name": "Ludlow",
+"full": "Ludlow town",
+"county_fp": "003",
+"geoid": "2300341715",
+"lat": 46.16414,
+"lon": -67.97198,
+"area_km2": 57.0
+},
+{
+"name": "Masardis",
+"full": "Masardis town",
+"county_fp": "003",
+"geoid": "2300343990",
+"lat": 46.5153,
+"lon": -68.37088,
+"area_km2": 100.31
+},
+{
+"name": "Merrill",
+"full": "Merrill town",
+"county_fp": "003",
+"geoid": "2300345180",
+"lat": 46.16504,
+"lon": -68.23516,
+"area_km2": 96.73
+},
+{
+"name": "Nashville",
+"full": "Nashville plantation",
+"county_fp": "003",
+"geoid": "2300348120",
+"lat": 46.70123,
+"lon": -68.50026,
+"area_km2": 91.2
+},
+{
+"name": "Northwest Aroostook",
+"full": "Northwest Aroostook UT",
+"county_fp": "003",
+"geoid": "2300353602",
+"lat": 46.92109,
+"lon": -69.1675,
+"area_km2": 6779.54
+},
+{
+"name": "Reed",
+"full": "Reed plantation",
+"county_fp": "003",
+"geoid": "2300362400",
+"lat": 45.69315,
+"lon": -68.10117,
+"area_km2": 152.76
+},
+{
+"name": "St. Francis",
+"full": "St. Francis town",
+"county_fp": "003",
+"geoid": "2300365025",
+"lat": 47.1547,
+"lon": -68.88449,
+"area_km2": 77.5
+},
+{
+"name": "South Aroostook",
+"full": "South Aroostook UT",
+"county_fp": "003",
+"geoid": "2300369930",
+"lat": 45.80598,
+"lon": -68.29651,
+"area_km2": 973.95
+},
+{
+"name": "Westfield",
+"full": "Westfield town",
+"county_fp": "003",
+"geoid": "2300382770",
+"lat": 46.55042,
+"lon": -67.97681,
+"area_km2": 104.24
+},
+{
+"name": "Burlington",
+"full": "Burlington town",
+"county_fp": "019",
+"geoid": "2301909200",
+"lat": 45.24579,
+"lon": -68.38386,
+"area_km2": 139.88
+},
+{
+"name": "Carroll",
+"full": "Carroll plantation",
+"county_fp": "019",
+"geoid": "2301910810",
+"lat": 45.40488,
+"lon": -68.03787,
+"area_km2": 113.84
+},
+{
+"name": "Charleston",
+"full": "Charleston town",
+"county_fp": "019",
+"geoid": "2301912105",
+"lat": 45.07161,
+"lon": -69.03409,
+"area_km2": 105.03
+},
+{
+"name": "New Limerick",
+"full": "New Limerick town",
+"county_fp": "003",
+"geoid": "2300348960",
+"lat": 46.11864,
+"lon": -67.97242,
+"area_km2": 47.54
+},
+{
+"name": "Roxbury",
+"full": "Roxbury town",
+"county_fp": "017",
+"geoid": "2301764185",
+"lat": 44.65187,
+"lon": -70.61551,
+"area_km2": 111.14
+},
+{
+"name": "Baileyville",
+"full": "Baileyville town",
+"county_fp": "029",
+"geoid": "2302902480",
+"lat": 45.17835,
+"lon": -67.44188,
+"area_km2": 96.49
+},
+{
+"name": "East Central Washington",
+"full": "East Central Washington UT",
+"county_fp": "029",
+"geoid": "2302919870",
+"lat": 44.83557,
+"lon": -67.25017,
+"area_km2": 536.6
+},
+{
+"name": "Harrington",
+"full": "Harrington town",
+"county_fp": "029",
+"geoid": "2302931530",
+"lat": 44.51599,
+"lon": -67.80528,
+"area_km2": 54.68
+},
+{
+"name": "Marshfield",
+"full": "Marshfield town",
+"county_fp": "029",
+"geoid": "2302943640",
+"lat": 44.7658,
+"lon": -67.49689,
+"area_km2": 44.06
+},
+{
+"name": "West Paris",
+"full": "West Paris town",
+"county_fp": "017",
+"geoid": "2301783890",
+"lat": 44.32412,
+"lon": -70.53886,
+"area_km2": 62.8
+},
+{
+"name": "Auburn",
+"full": "Auburn city",
+"county_fp": "001",
+"geoid": "2300102060",
+"lat": 44.0868,
+"lon": -70.26508,
+"area_km2": 153.69
+},
+{
+"name": "Leeds",
+"full": "Leeds town",
+"county_fp": "001",
+"geoid": "2300138565",
+"lat": 44.28892,
+"lon": -70.12551,
+"area_km2": 103.74
+},
+{
+"name": "Livermore",
+"full": "Livermore town",
+"county_fp": "001",
+"geoid": "2300140665",
+"lat": 44.41043,
+"lon": -70.21472,
+"area_km2": 97.44
+},
+{
+"name": "Poland",
+"full": "Poland town",
+"county_fp": "001",
+"geoid": "2300160020",
+"lat": 44.0453,
+"lon": -70.3942,
+"area_km2": 109.38
+},
+{
+"name": "Newcastle",
+"full": "Newcastle town",
+"county_fp": "015",
+"geoid": "2301548645",
+"lat": 44.04776,
+"lon": -69.57094,
+"area_km2": 75.25
+},
+{
+"name": "Nobleboro",
+"full": "Nobleboro town",
+"county_fp": "015",
+"geoid": "2301549660",
+"lat": 44.11061,
+"lon": -69.47672,
+"area_km2": 49.03
+},
+{
+"name": "Somerville",
+"full": "Somerville town",
+"county_fp": "015",
+"geoid": "2301569645",
+"lat": 44.28569,
+"lon": -69.48061,
+"area_km2": 56.82
+},
+{
+"name": "South Bristol",
+"full": "South Bristol town",
+"county_fp": "015",
+"geoid": "2301570240",
+"lat": 43.87747,
+"lon": -69.56381,
+"area_km2": 33.94
+},
+{
+"name": "Southport",
+"full": "Southport town",
+"county_fp": "015",
+"geoid": "2301571955",
+"lat": 43.78328,
+"lon": -69.66007,
+"area_km2": 13.93
+},
+{
+"name": "Westport Island",
+"full": "Westport Island town",
+"county_fp": "015",
+"geoid": "2301584140",
+"lat": 43.92154,
+"lon": -69.6945,
+"area_km2": 22.82
+},
+{
+"name": "Louds Island",
+"full": "Louds Island UT",
+"county_fp": "015",
+"geoid": "2301541280",
+"lat": 43.91159,
+"lon": -69.41955,
+"area_km2": 4.05
+},
+{
+"name": "Livermore Falls",
+"full": "Livermore Falls town",
+"county_fp": "001",
+"geoid": "2300140770",
+"lat": 44.42829,
+"lon": -70.14337,
+"area_km2": 50.97
+},
+{
+"name": "Marshall Island",
+"full": "Marshall Island UT",
+"county_fp": "009",
+"geoid": "2300943578",
+"lat": 44.10486,
+"lon": -68.51269,
+"area_km2": 4.06
+},
+{
+"name": "Ripley",
+"full": "Ripley town",
+"county_fp": "025",
+"geoid": "2302562995",
+"lat": 45.01766,
+"lon": -69.3814,
+"area_km2": 63.74
+},
+{
+"name": "Seboomook Lake",
+"full": "Seboomook Lake UT",
+"county_fp": "025",
+"geoid": "2302567238",
+"lat": 46.12359,
+"lon": -69.98886,
+"area_km2": 3628.77
+},
+{
+"name": "Otis",
+"full": "Otis town",
+"county_fp": "009",
+"geoid": "2300955890",
+"lat": 44.70875,
+"lon": -68.47365,
+"area_km2": 64.16
+},
+{
+"name": "Waltham",
+"full": "Waltham town",
+"county_fp": "009",
+"geoid": "2300980040",
+"lat": 44.69231,
+"lon": -68.33204,
+"area_km2": 76.84
+},
+{
+"name": "Cambridge",
+"full": "Cambridge town",
+"county_fp": "025",
+"geoid": "2302509655",
+"lat": 45.03383,
+"lon": -69.45925,
+"area_km2": 50.03
+},
+{
+"name": "Brooksville",
+"full": "Brooksville town",
+"county_fp": "009",
+"geoid": "2300907975",
+"lat": 44.3625,
+"lon": -68.74107,
+"area_km2": 80.62
+},
+{
+"name": "Central Hancock",
+"full": "Central Hancock UT",
+"county_fp": "009",
+"geoid": "2300911800",
+"lat": 44.60847,
+"lon": -68.34934,
+"area_km2": 39.47
+},
+{
+"name": "Deer Isle",
+"full": "Deer Isle town",
+"county_fp": "009",
+"geoid": "2300917145",
+"lat": 44.22291,
+"lon": -68.72601,
+"area_km2": 77.01
+},
+{
+"name": "Hancock",
+"full": "Hancock town",
+"county_fp": "009",
+"geoid": "2300930970",
+"lat": 44.51696,
+"lon": -68.25443,
+"area_km2": 77.81
+},
+{
+"name": "Mariaville",
+"full": "Mariaville town",
+"county_fp": "009",
+"geoid": "2300943430",
+"lat": 44.71991,
+"lon": -68.41079,
+"area_km2": 100.28
+},
+{
+"name": "Northwest Hancock",
+"full": "Northwest Hancock UT",
+"county_fp": "009",
+"geoid": "2300953620",
+"lat": 44.94346,
+"lon": -68.42594,
+"area_km2": 105.89
+},
+{
+"name": "Cornville",
+"full": "Cornville town",
+"county_fp": "025",
+"geoid": "2302514555",
+"lat": 44.8624,
+"lon": -69.67512,
+"area_km2": 105.5
+},
+{
+"name": "Hartland",
+"full": "Hartland town",
+"county_fp": "025",
+"geoid": "2302531740",
+"lat": 44.8759,
+"lon": -69.53126,
+"area_km2": 96.13
+},
+{
+"name": "Moose River",
+"full": "Moose River town",
+"county_fp": "025",
+"geoid": "2302547140",
+"lat": 45.69688,
+"lon": -70.21464,
+"area_km2": 103.78
+},
+{
+"name": "Northwest Somerset",
+"full": "Northwest Somerset UT",
+"county_fp": "025",
+"geoid": "2302553636",
+"lat": 45.41157,
+"lon": -70.29825,
+"area_km2": 1701.08
+},
+{
+"name": "Whitefield",
+"full": "Whitefield town",
+"county_fp": "015",
+"geoid": "2301585010",
+"lat": 44.19994,
+"lon": -69.61302,
+"area_km2": 121.25
+},
+{
+"name": "Wiscasset",
+"full": "Wiscasset town",
+"county_fp": "015",
+"geoid": "2301587075",
+"lat": 44.00765,
+"lon": -69.67672,
+"area_km2": 63.8
+},
+{
+"name": "Stetson",
+"full": "Stetson town",
+"county_fp": "019",
+"geoid": "2301974055",
+"lat": 44.8756,
+"lon": -69.11129,
+"area_km2": 90.68
+},
+{
+"name": "Brooks",
+"full": "Brooks town",
+"county_fp": "027",
+"geoid": "2302707870",
+"lat": 44.52669,
+"lon": -69.1141,
+"area_km2": 63.9
+},
+{
+"name": "North Franklin",
+"full": "North Franklin UT",
+"county_fp": "007",
+"geoid": "2300751400",
+"lat": 45.34321,
+"lon": -70.64446,
+"area_km2": 1292.35
+},
+{
+"name": "Sandy River",
+"full": "Sandy River plantation",
+"county_fp": "007",
+"geoid": "2300765655",
+"lat": 44.90487,
+"lon": -70.55709,
+"area_km2": 88.3
+},
+{
+"name": "Chesterville",
+"full": "Chesterville town",
+"county_fp": "007",
+"geoid": "2300712595",
+"lat": 44.55317,
+"lon": -70.09924,
+"area_km2": 93.7
+},
+{
+"name": "Baring",
+"full": "Baring plantation",
+"county_fp": "029",
+"geoid": "2302902970",
+"lat": 45.09556,
+"lon": -67.31682,
+"area_km2": 53.97
+},
+{
+"name": "Charlotte",
+"full": "Charlotte town",
+"county_fp": "029",
+"geoid": "2302912175",
+"lat": 45.01693,
+"lon": -67.26681,
+"area_km2": 80.25
+},
+{
+"name": "Knox",
+"full": "Knox town",
+"county_fp": "027",
+"geoid": "2302737585",
+"lat": 44.51485,
+"lon": -69.21418,
+"area_km2": 75.12
+},
+{
+"name": "Lincolnville",
+"full": "Lincolnville town",
+"county_fp": "027",
+"geoid": "2302739755",
+"lat": 44.29477,
+"lon": -69.08085,
+"area_km2": 96.73
+},
+{
+"name": "Searsmont",
+"full": "Searsmont town",
+"county_fp": "027",
+"geoid": "2302766565",
+"lat": 44.36803,
+"lon": -69.2038,
+"area_km2": 97.73
+},
+{
+"name": "Unity",
+"full": "Unity town",
+"county_fp": "027",
+"geoid": "2302778255",
+"lat": 44.59369,
+"lon": -69.34499,
+"area_km2": 102.03
+},
+{
+"name": "Woodstock",
+"full": "Woodstock town",
+"county_fp": "017",
+"geoid": "2301787355",
+"lat": 44.39337,
+"lon": -70.59579,
+"area_km2": 118.35
+},
+{
+"name": "Columbia",
+"full": "Columbia town",
+"county_fp": "029",
+"geoid": "2302913750",
+"lat": 44.67848,
+"lon": -67.81596,
+"area_km2": 94.02
+},
+{
+"name": "Cooper",
+"full": "Cooper town",
+"county_fp": "029",
+"geoid": "2302914100",
+"lat": 44.99555,
+"lon": -67.42064,
+"area_km2": 79.52
+},
+{
+"name": "Crawford",
+"full": "Crawford town",
+"county_fp": "029",
+"geoid": "2302914940",
+"lat": 45.03415,
+"lon": -67.57751,
+"area_km2": 89.42
+},
+{
+"name": "Cutler",
+"full": "Cutler town",
+"county_fp": "029",
+"geoid": "2302915920",
+"lat": 44.63622,
+"lon": -67.21391,
+"area_km2": 121.28
+},
+{
+"name": "Parkman",
+"full": "Parkman town",
+"county_fp": "021",
+"geoid": "2302156765",
+"lat": 45.10891,
+"lon": -69.44087,
+"area_km2": 117.15
+},
+{
+"name": "Danforth",
+"full": "Danforth town",
+"county_fp": "029",
+"geoid": "2302916410",
+"lat": 45.6239,
+"lon": -67.82245,
+"area_km2": 139.87
+},
+{
+"name": "Kingfield",
+"full": "Kingfield town",
+"county_fp": "007",
+"geoid": "2300737025",
+"lat": 44.98553,
+"lon": -70.19037,
+"area_km2": 111.69
+},
+{
+"name": "Bath",
+"full": "Bath city",
+"county_fp": "023",
+"geoid": "2302303355",
+"lat": 43.92601,
+"lon": -69.82973,
+"area_km2": 23.62
+},
+{
+"name": "Phippsburg",
+"full": "Phippsburg town",
+"county_fp": "023",
+"geoid": "2302358515",
+"lat": 43.75909,
+"lon": -69.83575,
+"area_km2": 74.49
+},
+{
+"name": "Woolwich",
+"full": "Woolwich town",
+"county_fp": "023",
+"geoid": "2302387460",
+"lat": 43.95567,
+"lon": -69.7751,
+"area_km2": 90.8
+},
+{
+"name": "Lisbon",
+"full": "Lisbon town",
+"county_fp": "001",
+"geoid": "2300140035",
+"lat": 44.02474,
+"lon": -70.08915,
+"area_km2": 59.14
+},
+{
+"name": "Minot",
+"full": "Minot town",
+"county_fp": "001",
+"geoid": "2300146160",
+"lat": 44.1451,
+"lon": -70.34932,
+"area_km2": 76.6
+},
+{
+"name": "Turner",
+"full": "Turner town",
+"county_fp": "001",
+"geoid": "2300177800",
+"lat": 44.27082,
+"lon": -70.23836,
+"area_km2": 153.48
+},
+{
+"name": "Orrington",
+"full": "Orrington town",
+"county_fp": "019",
+"geoid": "2301955680",
+"lat": 44.71397,
+"lon": -68.78355,
+"area_km2": 64.73
+},
+{
+"name": "Twombly Ridge",
+"full": "Twombly Ridge UT",
+"county_fp": "019",
+"geoid": "2301978015",
+"lat": 45.27951,
+"lon": -68.26202,
+"area_km2": 114.08
+},
+{
+"name": "Veazie",
+"full": "Veazie town",
+"county_fp": "019",
+"geoid": "2301978780",
+"lat": 44.84167,
+"lon": -68.71304,
+"area_km2": 7.83
+},
+{
+"name": "Exeter",
+"full": "Exeter town",
+"county_fp": "019",
+"geoid": "2301924110",
+"lat": 44.96342,
+"lon": -69.13499,
+"area_km2": 99.88
+},
+{
+"name": "Springfield",
+"full": "Springfield town",
+"county_fp": "019",
+"geoid": "2301973250",
+"lat": 45.39236,
+"lon": -68.16475,
+"area_km2": 99.65
+},
+{
+"name": "Whitney",
+"full": "Whitney UT",
+"county_fp": "019",
+"geoid": "2301985230",
+"lat": 45.30573,
+"lon": -67.98363,
+"area_km2": 28.27
+},
+{
+"name": "Appleton",
+"full": "Appleton town",
+"county_fp": "013",
+"geoid": "2301301465",
+"lat": 44.30339,
+"lon": -69.26433,
+"area_km2": 84.72
+},
+{
+"name": "Friendship",
+"full": "Friendship town",
+"county_fp": "013",
+"geoid": "2301326805",
+"lat": 43.95754,
+"lon": -69.348,
+"area_km2": 36.55
+},
+{
+"name": "Union",
+"full": "Union town",
+"county_fp": "013",
+"geoid": "2301378115",
+"lat": 44.23372,
+"lon": -69.29464,
+"area_km2": 83.27
+},
+{
+"name": "East Central Penobscot",
+"full": "East Central Penobscot UT",
+"county_fp": "019",
+"geoid": "2301919868",
+"lat": 45.08561,
+"lon": -68.45237,
+"area_km2": 296.51
+},
+{
+"name": "Dixmont",
+"full": "Dixmont town",
+"county_fp": "019",
+"geoid": "2301917950",
+"lat": 44.69537,
+"lon": -69.13288,
+"area_km2": 93.99
+},
+{
+"name": "Beals",
+"full": "Beals town",
+"county_fp": "029",
+"geoid": "2302903670",
+"lat": 44.45449,
+"lon": -67.59476,
+"area_km2": 14.55
+},
+{
+"name": "Waldoboro",
+"full": "Waldoboro town",
+"county_fp": "015",
+"geoid": "2301579550",
+"lat": 44.10855,
+"lon": -69.37402,
+"area_km2": 185.18
+},
+{
+"name": "Cherryfield",
+"full": "Cherryfield town",
+"county_fp": "029",
+"geoid": "2302912455",
+"lat": 44.623,
+"lon": -67.93016,
+"area_km2": 115.34
+},
+{
+"name": "Columbia Falls",
+"full": "Columbia Falls town",
+"county_fp": "029",
+"geoid": "2302913820",
+"lat": 44.68689,
+"lon": -67.72256,
+"area_km2": 63.57
+},
+{
+"name": "Isle au Haut",
+"full": "Isle au Haut town",
+"county_fp": "013",
+"geoid": "2301335135",
+"lat": 44.03902,
+"lon": -68.59943,
+"area_km2": 32.43
+},
+{
+"name": "Muscle Ridge Islands",
+"full": "Muscle Ridge Islands UT",
+"county_fp": "013",
+"geoid": "2301347962",
+"lat": 44.01752,
+"lon": -69.0232,
+"area_km2": 2.45
+},
+{
+"name": "North Haven",
+"full": "North Haven town",
+"county_fp": "013",
+"geoid": "2301351620",
+"lat": 44.14907,
+"lon": -68.89541,
+"area_km2": 29.46
+},
+{
+"name": "Owls Head",
+"full": "Owls Head town",
+"county_fp": "013",
+"geoid": "2301356135",
+"lat": 44.05933,
+"lon": -69.07699,
+"area_km2": 22.99
+},
+{
+"name": "Rockland",
+"full": "Rockland city",
+"county_fp": "013",
+"geoid": "2301363590",
+"lat": 44.12717,
+"lon": -69.14072,
+"area_km2": 33.28
+},
+{
+"name": "Rockport",
+"full": "Rockport town",
+"county_fp": "013",
+"geoid": "2301363660",
+"lat": 44.16488,
+"lon": -69.08591,
+"area_km2": 56.05
+},
+{
+"name": "Kingsbury",
+"full": "Kingsbury plantation",
+"county_fp": "021",
+"geoid": "2302137095",
+"lat": 45.15649,
+"lon": -69.60079,
+"area_km2": 114.27
+},
+{
+"name": "Milo",
+"full": "Milo town",
+"county_fp": "021",
+"geoid": "2302146020",
+"lat": 45.26062,
+"lon": -68.98271,
+"area_km2": 85.42
+},
+{
+"name": "Monson",
+"full": "Monson town",
+"county_fp": "021",
+"geoid": "2302146580",
+"lat": 45.28962,
+"lon": -69.50328,
+"area_km2": 121.17
+},
+{
+"name": "Sangerville",
+"full": "Sangerville town",
+"county_fp": "021",
+"geoid": "2302165865",
+"lat": 45.12625,
+"lon": -69.3062,
+"area_km2": 99.5
+},
+{
+"name": "Carthage",
+"full": "Carthage town",
+"county_fp": "007",
+"geoid": "2300710915",
+"lat": 44.62704,
+"lon": -70.44265,
+"area_km2": 86.33
+},
+{
+"name": "St. George",
+"full": "St. George town",
+"county_fp": "013",
+"geoid": "2301365130",
+"lat": 43.90886,
+"lon": -69.24805,
+"area_km2": 64.82
+},
+{
+"name": "South Thomaston",
+"full": "South Thomaston town",
+"county_fp": "013",
+"geoid": "2301372585",
+"lat": 44.03225,
+"lon": -69.13406,
+"area_km2": 29.61
+},
+{
+"name": "Thomaston",
+"full": "Thomaston town",
+"county_fp": "013",
+"geoid": "2301376365",
+"lat": 44.09507,
+"lon": -69.1701,
+"area_km2": 28.31
+},
+{
+"name": "Vinalhaven",
+"full": "Vinalhaven town",
+"county_fp": "013",
+"geoid": "2301379130",
+"lat": 44.04261,
+"lon": -68.83458,
+"area_km2": 60.75
+},
+{
+"name": "Wellington",
+"full": "Wellington town",
+"county_fp": "021",
+"geoid": "2302181405",
+"lat": 45.06557,
+"lon": -69.5696,
+"area_km2": 103.24
+},
+{
+"name": "Warren",
+"full": "Warren town",
+"county_fp": "013",
+"geoid": "2301380215",
+"lat": 44.12151,
+"lon": -69.24742,
+"area_km2": 120.36
+},
+{
+"name": "Beaver Cove",
+"full": "Beaver Cove town",
+"county_fp": "021",
+"geoid": "2302103740",
+"lat": 45.55207,
+"lon": -69.4786,
+"area_km2": 82.5
+},
+{
+"name": "Medford",
+"full": "Medford town",
+"county_fp": "021",
+"geoid": "2302144830",
+"lat": 45.27488,
+"lon": -68.85649,
+"area_km2": 109.59
+},
+{
+"name": "Lagrange",
+"full": "Lagrange town",
+"county_fp": "019",
+"geoid": "2301937760",
+"lat": 45.16698,
+"lon": -68.8062,
+"area_km2": 128.13
+},
+{
+"name": "Kenduskeag",
+"full": "Kenduskeag town",
+"county_fp": "019",
+"geoid": "2301936325",
+"lat": 44.91684,
+"lon": -68.92896,
+"area_km2": 43.39
+},
+{
+"name": "Blue Hill",
+"full": "Blue Hill town",
+"county_fp": "009",
+"geoid": "2300905700",
+"lat": 44.40125,
+"lon": -68.57291,
+"area_km2": 161.82
+},
+{
+"name": "Levant",
+"full": "Levant town",
+"county_fp": "019",
+"geoid": "2301938705",
+"lat": 44.88961,
+"lon": -69.00906,
+"area_km2": 77.86
+},
+{
+"name": "Brooklin",
+"full": "Brooklin town",
+"county_fp": "009",
+"geoid": "2300907800",
+"lat": 44.26823,
+"lon": -68.56619,
+"area_km2": 46.42
+},
+{
+"name": "Bucksport",
+"full": "Bucksport town",
+"county_fp": "009",
+"geoid": "2300908815",
+"lat": 44.64396,
+"lon": -68.74979,
+"area_km2": 133.51
+},
+{
+"name": "Castine",
+"full": "Castine town",
+"county_fp": "009",
+"geoid": "2300911265",
+"lat": 44.40916,
+"lon": -68.81049,
+"area_km2": 20.14
+},
+{
+"name": "Cranberry Isles",
+"full": "Cranberry Isles town",
+"county_fp": "009",
+"geoid": "2300914905",
+"lat": 44.24078,
+"lon": -68.20347,
+"area_km2": 8.22
+},
+{
+"name": "Dedham",
+"full": "Dedham town",
+"county_fp": "009",
+"geoid": "2300916935",
+"lat": 44.69533,
+"lon": -68.58965,
+"area_km2": 101.85
+},
+{
+"name": "Eastbrook",
+"full": "Eastbrook town",
+"county_fp": "009",
+"geoid": "2300919770",
+"lat": 44.69156,
+"lon": -68.23187,
+"area_km2": 86.38
+},
+{
+"name": "Arundel",
+"full": "Arundel town",
+"county_fp": "031",
+"geoid": "2303101605",
+"lat": 43.43422,
+"lon": -70.52156,
+"area_km2": 61.78
+},
+{
+"name": "Cornish",
+"full": "Cornish town",
+"county_fp": "031",
+"geoid": "2303114485",
+"lat": 43.76175,
+"lon": -70.8063,
+"area_km2": 57.43
+},
+{
+"name": "Dayton",
+"full": "Dayton town",
+"county_fp": "031",
+"geoid": "2303116725",
+"lat": 43.54465,
+"lon": -70.56552,
+"area_km2": 46.37
+},
+{
+"name": "Eliot",
+"full": "Eliot town",
+"county_fp": "031",
+"geoid": "2303122955",
+"lat": 43.1454,
+"lon": -70.78475,
+"area_km2": 51.24
+},
+{
+"name": "Limerick",
+"full": "Limerick town",
+"county_fp": "031",
+"geoid": "2303139195",
+"lat": 43.69446,
+"lon": -70.79077,
+"area_km2": 70.31
+},
+{
+"name": "Ellsworth",
+"full": "Ellsworth city",
+"county_fp": "009",
+"geoid": "2300923200",
+"lat": 44.56894,
+"lon": -68.49056,
+"area_km2": 205.35
+},
+{
+"name": "Franklin",
+"full": "Franklin town",
+"county_fp": "009",
+"geoid": "2300926350",
+"lat": 44.59686,
+"lon": -68.22798,
+"area_km2": 94.42
+},
+{
+"name": "Frenchboro",
+"full": "Frenchboro town",
+"county_fp": "009",
+"geoid": "2300926595",
+"lat": 44.15003,
+"lon": -68.26522,
+"area_km2": 12.47
+},
+{
+"name": "Great Pond",
+"full": "Great Pond town",
+"county_fp": "009",
+"geoid": "2300928975",
+"lat": 44.95779,
+"lon": -68.29814,
+"area_km2": 97.8
+},
+{
+"name": "Lamoine",
+"full": "Lamoine town",
+"county_fp": "009",
+"geoid": "2300938180",
+"lat": 44.48516,
+"lon": -68.30708,
+"area_km2": 46.21
+},
+{
+"name": "Limington",
+"full": "Limington town",
+"county_fp": "031",
+"geoid": "2303139405",
+"lat": 43.72953,
+"lon": -70.70233,
+"area_km2": 108.88
+},
+{
+"name": "Lyman",
+"full": "Lyman town",
+"county_fp": "031",
+"geoid": "2303141750",
+"lat": 43.50153,
+"lon": -70.64017,
+"area_km2": 101.01
+},
+{
+"name": "North Berwick",
+"full": "North Berwick town",
+"county_fp": "031",
+"geoid": "2303150325",
+"lat": 43.34348,
+"lon": -70.7791,
+"area_km2": 98.46
+},
+{
+"name": "Ogunquit",
+"full": "Ogunquit town",
+"county_fp": "031",
+"geoid": "2303154980",
+"lat": 43.23955,
+"lon": -70.55809,
+"area_km2": 10.57
+},
+{
+"name": "Mount Desert",
+"full": "Mount Desert town",
+"county_fp": "009",
+"geoid": "2300947630",
+"lat": 44.33246,
+"lon": -68.34613,
+"area_km2": 95.55
+},
+{
+"name": "Orland",
+"full": "Orland town",
+"county_fp": "009",
+"geoid": "2300955505",
+"lat": 44.57474,
+"lon": -68.67053,
+"area_km2": 121.82
+},
+{
+"name": "Penobscot",
+"full": "Penobscot town",
+"county_fp": "009",
+"geoid": "2300957920",
+"lat": 44.46765,
+"lon": -68.72644,
+"area_km2": 103.27
+},
+{
+"name": "Sedgwick",
+"full": "Sedgwick town",
+"county_fp": "009",
+"geoid": "2300967300",
+"lat": 44.3423,
+"lon": -68.62657,
+"area_km2": 69.91
+},
+{
+"name": "Old Orchard Beach",
+"full": "Old Orchard Beach town",
+"county_fp": "031",
+"geoid": "2303155085",
+"lat": 43.50759,
+"lon": -70.3562,
+"area_km2": 19.26
+},
+{
+"name": "Parsonsfield",
+"full": "Parsonsfield town",
+"county_fp": "031",
+"geoid": "2303156870",
+"lat": 43.74233,
+"lon": -70.91336,
+"area_km2": 152.51
+},
+{
+"name": "South Berwick",
+"full": "South Berwick town",
+"county_fp": "031",
+"geoid": "2303170030",
+"lat": 43.24127,
+"lon": -70.74821,
+"area_km2": 83.23
+},
+{
+"name": "Kennebunkport",
+"full": "Kennebunkport town",
+"county_fp": "031",
+"geoid": "2303136745",
+"lat": 43.37105,
+"lon": -70.42368,
+"area_km2": 53.26
+},
+{
+"name": "Lebanon",
+"full": "Lebanon town",
+"county_fp": "031",
+"geoid": "2303138425",
+"lat": 43.40308,
+"lon": -70.90078,
+"area_km2": 142.46
+},
+{
+"name": "Sorrento",
+"full": "Sorrento town",
+"county_fp": "009",
+"geoid": "2300969750",
+"lat": 44.47647,
+"lon": -68.18127,
+"area_km2": 10.35
+},
+{
+"name": "Southwest Harbor",
+"full": "Southwest Harbor town",
+"county_fp": "009",
+"geoid": "2300972865",
+"lat": 44.25374,
+"lon": -68.31238,
+"area_km2": 35.0
+},
+{
+"name": "Stonington",
+"full": "Stonington town",
+"county_fp": "009",
+"geoid": "2300974580",
+"lat": 44.15638,
+"lon": -68.63982,
+"area_km2": 25.41
+},
+{
+"name": "Surry",
+"full": "Surry town",
+"county_fp": "009",
+"geoid": "2300975280",
+"lat": 44.4604,
+"lon": -68.48362,
+"area_km2": 95.78
+},
+{
+"name": "Swans Island",
+"full": "Swans Island town",
+"county_fp": "009",
+"geoid": "2300975455",
+"lat": 44.12319,
+"lon": -68.43531,
+"area_km2": 32.15
+},
+{
+"name": "Tremont",
+"full": "Tremont town",
+"county_fp": "009",
+"geoid": "2300977345",
+"lat": 44.25547,
+"lon": -68.41127,
+"area_km2": 43.6
+},
+{
+"name": "Trenton",
+"full": "Trenton town",
+"county_fp": "009",
+"geoid": "2300977415",
+"lat": 44.44906,
+"lon": -68.39505,
+"area_km2": 47.11
+},
+{
+"name": "Verona Island",
+"full": "Verona Island town",
+"county_fp": "009",
+"geoid": "2300978925",
+"lat": 44.53312,
+"lon": -68.77908,
+"area_km2": 16.16
+},
+{
+"name": "Winter Harbor",
+"full": "Winter Harbor town",
+"county_fp": "009",
+"geoid": "2300986655",
+"lat": 44.34494,
+"lon": -68.09079,
+"area_km2": 37.23
+},
+{
+"name": "Bar Harbor",
+"full": "Bar Harbor town",
+"county_fp": "009",
+"geoid": "2300902865",
+"lat": 44.37247,
+"lon": -68.24016,
+"area_km2": 109.4
+},
+{
+"name": "Osborn",
+"full": "Osborn town",
+"county_fp": "009",
+"geoid": "2300955855",
+"lat": 44.78085,
+"lon": -68.2535,
+"area_km2": 91.17
+},
+{
+"name": "Sullivan",
+"full": "Sullivan town",
+"county_fp": "009",
+"geoid": "2300974965",
+"lat": 44.53183,
+"lon": -68.17827,
+"area_km2": 69.08
+},
+{
+"name": "Connor",
+"full": "Connor UT",
+"county_fp": "003",
+"geoid": "2300313900",
+"lat": 47.00484,
+"lon": -67.99704,
+"area_km2": 101.89
+},
+{
+"name": "Castle Hill",
+"full": "Castle Hill town",
+"county_fp": "003",
+"geoid": "2300311300",
+"lat": 46.70371,
+"lon": -68.23715,
+"area_km2": 92.43
+},
+{
+"name": "Garfield",
+"full": "Garfield plantation",
+"county_fp": "003",
+"geoid": "2300327120",
+"lat": 46.61086,
+"lon": -68.49916,
+"area_km2": 99.18
+},
+{
+"name": "Lincoln",
+"full": "Lincoln town",
+"county_fp": "019",
+"geoid": "2301939475",
+"lat": 45.36353,
+"lon": -68.44953,
+"area_km2": 175.67
+},
+{
+"name": "Lowell",
+"full": "Lowell town",
+"county_fp": "019",
+"geoid": "2301941435",
+"lat": 45.22607,
+"lon": -68.4966,
+"area_km2": 99.15
+},
+{
+"name": "Baldwin",
+"full": "Baldwin town",
+"county_fp": "005",
+"geoid": "2300502655",
+"lat": 43.83907,
+"lon": -70.71314,
+"area_km2": 91.49
+},
+{
+"name": "Southeast Piscataquis",
+"full": "Southeast Piscataquis UT",
+"county_fp": "021",
+"geoid": "2302170655",
+"lat": 45.16858,
+"lon": -68.99477,
+"area_km2": 194.62
+},
+{
+"name": "Bangor",
+"full": "Bangor city",
+"county_fp": "019",
+"geoid": "2301902795",
+"lat": 44.82893,
+"lon": -68.7852,
+"area_km2": 88.73
+},
+{
+"name": "Bradford",
+"full": "Bradford town",
+"county_fp": "019",
+"geoid": "2301906575",
+"lat": 45.08871,
+"lon": -68.90661,
+"area_km2": 106.67
+},
+{
+"name": "Bradley",
+"full": "Bradley town",
+"county_fp": "019",
+"geoid": "2301906680",
+"lat": 44.88082,
+"lon": -68.56868,
+"area_km2": 128.26
+},
+{
+"name": "Carmel",
+"full": "Carmel town",
+"county_fp": "019",
+"geoid": "2301910670",
+"lat": 44.79706,
+"lon": -69.03127,
+"area_km2": 94.93
+},
+{
+"name": "Mattawamkeag",
+"full": "Mattawamkeag town",
+"county_fp": "019",
+"geoid": "2301944270",
+"lat": 45.54669,
+"lon": -68.30833,
+"area_km2": 97.72
+},
+{
+"name": "Millinocket",
+"full": "Millinocket town",
+"county_fp": "019",
+"geoid": "2301945810",
+"lat": 45.64853,
+"lon": -68.68491,
+"area_km2": 41.19
+},
+{
+"name": "Newburgh",
+"full": "Newburgh town",
+"county_fp": "019",
+"geoid": "2301948505",
+"lat": 44.71259,
+"lon": -69.01656,
+"area_km2": 80.31
+},
+{
+"name": "Newport",
+"full": "Newport town",
+"county_fp": "019",
+"geoid": "2301949065",
+"lat": 44.85965,
+"lon": -69.23253,
+"area_km2": 76.43
+},
+{
+"name": "North Penobscot",
+"full": "North Penobscot UT",
+"county_fp": "019",
+"geoid": "2301952710",
+"lat": 45.85179,
+"lon": -68.62539,
+"area_km2": 2723.9
+},
+{
+"name": "Orono",
+"full": "Orono town",
+"county_fp": "019",
+"geoid": "2301955565",
+"lat": 44.87904,
+"lon": -68.70232,
+"area_km2": 47.11
+},
+{
+"name": "Gray",
+"full": "Gray town",
+"county_fp": "005",
+"geoid": "2300528870",
+"lat": 43.88859,
+"lon": -70.34843,
+"area_km2": 112.13
+},
+{
+"name": "Long Island",
+"full": "Long Island town",
+"county_fp": "005",
+"geoid": "2300541067",
+"lat": 43.64182,
+"lon": -70.11847,
+"area_km2": 3.72
+},
+{
+"name": "Scarborough",
+"full": "Scarborough town",
+"county_fp": "005",
+"geoid": "2300566145",
+"lat": 43.56112,
+"lon": -70.33801,
+"area_km2": 123.67
+},
+{
+"name": "Windham",
+"full": "Windham town",
+"county_fp": "005",
+"geoid": "2300586025",
+"lat": 43.79208,
+"lon": -70.40097,
+"area_km2": 120.64
+},
+{
+"name": "Bridgton",
+"full": "Bridgton town",
+"county_fp": "005",
+"geoid": "2300507170",
+"lat": 44.04355,
+"lon": -70.73815,
+"area_km2": 147.28
+},
+{
+"name": "Cape Elizabeth",
+"full": "Cape Elizabeth town",
+"county_fp": "005",
+"geoid": "2300510180",
+"lat": 43.5665,
+"lon": -70.20084,
+"area_km2": 38.47
+},
+{
+"name": "Falmouth",
+"full": "Falmouth town",
+"county_fp": "005",
+"geoid": "2300524495",
+"lat": 43.74501,
+"lon": -70.27245,
+"area_km2": 76.15
+},
+{
+"name": "Frye Island",
+"full": "Frye Island town",
+"county_fp": "005",
+"geoid": "2300527025",
+"lat": 43.83807,
+"lon": -70.52464,
+"area_km2": 3.46
+},
+{
+"name": "Winterville",
+"full": "Winterville plantation",
+"county_fp": "003",
+"geoid": "2300386865",
+"lat": 46.96811,
+"lon": -68.62955,
+"area_km2": 92.21
+},
+{
+"name": "Chester",
+"full": "Chester town",
+"county_fp": "019",
+"geoid": "2301912525",
+"lat": 45.42598,
+"lon": -68.53101,
+"area_km2": 118.7
+},
+{
+"name": "Clifton",
+"full": "Clifton town",
+"county_fp": "019",
+"geoid": "2301913365",
+"lat": 44.80994,
+"lon": -68.51185,
+"area_km2": 89.43
+},
+{
+"name": "Corinna",
+"full": "Corinna town",
+"county_fp": "019",
+"geoid": "2301914310",
+"lat": 44.95076,
+"lon": -69.25755,
+"area_km2": 100.26
+},
+{
+"name": "Dexter",
+"full": "Dexter town",
+"county_fp": "019",
+"geoid": "2301917530",
+"lat": 45.03828,
+"lon": -69.28171,
+"area_km2": 91.02
+},
+{
+"name": "East Millinocket",
+"full": "East Millinocket town",
+"county_fp": "019",
+"geoid": "2301921030",
+"lat": 45.64305,
+"lon": -68.58822,
+"area_km2": 18.38
+},
+{
+"name": "Passadumkeag",
+"full": "Passadumkeag town",
+"county_fp": "019",
+"geoid": "2301957045",
+"lat": 45.18491,
+"lon": -68.58466,
+"area_km2": 59.35
+},
+{
+"name": "Plymouth",
+"full": "Plymouth town",
+"county_fp": "019",
+"geoid": "2301959950",
+"lat": 44.77127,
+"lon": -69.22603,
+"area_km2": 76.99
+},
+{
+"name": "Prentiss",
+"full": "Prentiss UT",
+"county_fp": "019",
+"geoid": "2301960790",
+"lat": 45.49957,
+"lon": -68.0684,
+"area_km2": 98.89
+},
+{
+"name": "Chebeague Island",
+"full": "Chebeague Island town",
+"county_fp": "005",
+"geoid": "2300512300",
+"lat": 43.68945,
+"lon": -70.07519,
+"area_km2": 9.26
+},
+{
+"name": "East Hancock",
+"full": "East Hancock UT",
+"county_fp": "009",
+"geoid": "2300920405",
+"lat": 44.86963,
+"lon": -68.14908,
+"area_km2": 1147.65
+},
+{
+"name": "Gouldsboro",
+"full": "Gouldsboro town",
+"county_fp": "009",
+"geoid": "2300928450",
+"lat": 44.42216,
+"lon": -68.18099,
+"area_km2": 119.82
+},
+{
+"name": "Mechanic Falls",
+"full": "Mechanic Falls town",
+"county_fp": "001",
+"geoid": "2300144585",
+"lat": 44.10747,
+"lon": -70.40146,
+"area_km2": 28.48
+},
+{
+"name": "Eddington",
+"full": "Eddington town",
+"county_fp": "019",
+"geoid": "2301922535",
+"lat": 44.80396,
+"lon": -68.60501,
+"area_km2": 64.72
+},
+{
+"name": "Eagle Lake",
+"full": "Eagle Lake town",
+"county_fp": "003",
+"geoid": "2300319420",
+"lat": 47.05751,
+"lon": -68.63,
+"area_km2": 96.73
+},
+{
+"name": "New Gloucester",
+"full": "New Gloucester town",
+"county_fp": "005",
+"geoid": "2300548820",
+"lat": 43.96531,
+"lon": -70.30071,
+"area_km2": 122.04
+},
+{
+"name": "Edinburg",
+"full": "Edinburg town",
+"county_fp": "019",
+"geoid": "2301922710",
+"lat": 45.16647,
+"lon": -68.69495,
+"area_km2": 90.67
+},
+{
+"name": "Enfield",
+"full": "Enfield town",
+"county_fp": "019",
+"geoid": "2301923620",
+"lat": 45.2737,
+"lon": -68.58077,
+"area_km2": 71.83
+},
+{
+"name": "Etna",
+"full": "Etna town",
+"county_fp": "019",
+"geoid": "2301923865",
+"lat": 44.78432,
+"lon": -69.13459,
+"area_km2": 63.95
+},
+{
+"name": "Garland",
+"full": "Garland town",
+"county_fp": "019",
+"geoid": "2301927190",
+"lat": 45.05575,
+"lon": -69.15943,
+"area_km2": 97.57
+},
+{
+"name": "Glenburn",
+"full": "Glenburn town",
+"county_fp": "019",
+"geoid": "2301927645",
+"lat": 44.90881,
+"lon": -68.83824,
+"area_km2": 70.35
+},
+{
+"name": "Seboeis",
+"full": "Seboeis plantation",
+"county_fp": "019",
+"geoid": "2301967160",
+"lat": 45.38486,
+"lon": -68.7494,
+"area_km2": 103.63
+},
+{
+"name": "Stacyville",
+"full": "Stacyville town",
+"county_fp": "019",
+"geoid": "2301973600",
+"lat": 45.89891,
+"lon": -68.49259,
+"area_km2": 102.37
+},
+{
+"name": "Webster",
+"full": "Webster plantation",
+"county_fp": "019",
+"geoid": "2301981055",
+"lat": 45.47961,
+"lon": -68.19205,
+"area_km2": 94.92
+},
+{
+"name": "Winn",
+"full": "Winn town",
+"county_fp": "019",
+"geoid": "2301986305",
+"lat": 45.45777,
+"lon": -68.33225,
+"area_km2": 113.18
+},
+{
+"name": "Woodville",
+"full": "Woodville town",
+"county_fp": "019",
+"geoid": "2301987390",
+"lat": 45.5241,
+"lon": -68.44404,
+"area_km2": 110.68
+},
+{
+"name": "Matinicus Isle",
+"full": "Matinicus Isle plantation",
+"county_fp": "013",
+"geoid": "2301344165",
+"lat": 43.8501,
+"lon": -68.91118,
+"area_km2": 6.22
+},
+{
+"name": "North Yarmouth",
+"full": "North Yarmouth town",
+"county_fp": "005",
+"geoid": "2300553860",
+"lat": 43.8497,
+"lon": -70.23837,
+"area_km2": 54.97
+},
+{
+"name": "Portland",
+"full": "Portland city",
+"county_fp": "005",
+"geoid": "2300560545",
+"lat": 43.63593,
+"lon": -70.18058,
+"area_km2": 55.79
+},
+{
+"name": "Pownal",
+"full": "Pownal town",
+"county_fp": "005",
+"geoid": "2300560685",
+"lat": 43.89434,
+"lon": -70.1806,
+"area_km2": 59.2
+},
+{
+"name": "Greenbush",
+"full": "Greenbush town",
+"county_fp": "019",
+"geoid": "2301929185",
+"lat": 45.08382,
+"lon": -68.5872,
+"area_km2": 113.43
+},
+{
+"name": "Hampden",
+"full": "Hampden town",
+"county_fp": "019",
+"geoid": "2301930795",
+"lat": 44.73164,
+"lon": -68.89573,
+"area_km2": 98.26
+},
+{
+"name": "Hermon",
+"full": "Hermon town",
+"county_fp": "019",
+"geoid": "2301932510",
+"lat": 44.8123,
+"lon": -68.90911,
+"area_km2": 92.91
+},
+{
+"name": "Holden",
+"full": "Holden town",
+"county_fp": "019",
+"geoid": "2301933490",
+"lat": 44.75867,
+"lon": -68.66645,
+"area_km2": 81.12
+},
+{
+"name": "Howland",
+"full": "Howland town",
+"county_fp": "019",
+"geoid": "2301934190",
+"lat": 45.2622,
+"lon": -68.69475,
+"area_km2": 90.49
+},
+{
+"name": "Raymond",
+"full": "Raymond town",
+"county_fp": "005",
+"geoid": "2300561945",
+"lat": 43.92389,
+"lon": -70.45532,
+"area_km2": 85.98
+},
+{
+"name": "South Portland",
+"full": "South Portland city",
+"county_fp": "005",
+"geoid": "2300571990",
+"lat": 43.62795,
+"lon": -70.29139,
+"area_km2": 31.2
+},
+{
+"name": "Westbrook",
+"full": "Westbrook city",
+"county_fp": "005",
+"geoid": "2300582105",
+"lat": 43.69797,
+"lon": -70.35375,
+"area_km2": 44.52
+},
+{
+"name": "Stockholm",
+"full": "Stockholm town",
+"county_fp": "003",
+"geoid": "2300374405",
+"lat": 47.06589,
+"lon": -68.12092,
+"area_km2": 88.57
+},
+{
+"name": "Crystal",
+"full": "Crystal town",
+"county_fp": "003",
+"geoid": "2300315395",
+"lat": 45.99059,
+"lon": -68.3658,
+"area_km2": 104.62
+},
+{
+"name": "Durham",
+"full": "Durham town",
+"county_fp": "001",
+"geoid": "2300119105",
+"lat": 43.96362,
+"lon": -70.1306,
+"area_km2": 99.14
+},
+{
+"name": "Greene",
+"full": "Greene town",
+"county_fp": "001",
+"geoid": "2300129255",
+"lat": 44.19251,
+"lon": -70.14455,
+"area_km2": 83.6
+},
+{
+"name": "Perham",
+"full": "Perham town",
+"county_fp": "003",
+"geoid": "2300358060",
+"lat": 46.88172,
+"lon": -68.23923,
+"area_km2": 94.62
+},
+{
+"name": "Portage Lake",
+"full": "Portage Lake town",
+"county_fp": "003",
+"geoid": "2300360300",
+"lat": 46.78763,
+"lon": -68.50174,
+"area_km2": 79.71
+},
+{
+"name": "Stockton Springs",
+"full": "Stockton Springs town",
+"county_fp": "027",
+"geoid": "2302774475",
+"lat": 44.48487,
+"lon": -68.8307,
+"area_km2": 50.86
+},
+{
+"name": "Bingham",
+"full": "Bingham town",
+"county_fp": "025",
+"geoid": "2302505000",
+"lat": 45.0303,
+"lon": -69.81153,
+"area_km2": 87.78
+},
+{
+"name": "South Oxford",
+"full": "South Oxford UT",
+"county_fp": "017",
+"geoid": "2301771755",
+"lat": 44.30747,
+"lon": -70.7954,
+"area_km2": 251.45
+},
+{
+"name": "Kingman",
+"full": "Kingman UT",
+"county_fp": "019",
+"geoid": "2301937075",
+"lat": 45.5669,
+"lon": -68.20383,
+"area_km2": 64.77
+},
+{
+"name": "New Portland",
+"full": "New Portland town",
+"county_fp": "025",
+"geoid": "2302549205",
+"lat": 44.90607,
+"lon": -70.07683,
+"area_km2": 113.65
+},
+{
+"name": "Lewiston",
+"full": "Lewiston city",
+"county_fp": "001",
+"geoid": "2300138740",
+"lat": 44.08693,
+"lon": -70.16953,
+"area_km2": 88.44
+},
+{
+"name": "Sabattus",
+"full": "Sabattus town",
+"county_fp": "001",
+"geoid": "2300164570",
+"lat": 44.09297,
+"lon": -70.06716,
+"area_km2": 66.59
+},
+{
+"name": "Wales",
+"full": "Wales town",
+"county_fp": "001",
+"geoid": "2300179585",
+"lat": 44.17033,
+"lon": -70.04346,
+"area_km2": 41.31
+},
+{
+"name": "Bowdoin",
+"full": "Bowdoin town",
+"county_fp": "023",
+"geoid": "2302306260",
+"lat": 44.05813,
+"lon": -69.9693,
+"area_km2": 112.55
+},
+{
+"name": "Washington",
+"full": "Washington town",
+"county_fp": "013",
+"geoid": "2301380425",
+"lat": 44.27423,
+"lon": -69.39116,
+"area_km2": 98.52
+},
+{
+"name": "Lakeville",
+"full": "Lakeville town",
+"county_fp": "019",
+"geoid": "2301938005",
+"lat": 45.30264,
+"lon": -68.108,
+"area_km2": 151.13
+},
+{
+"name": "Medway",
+"full": "Medway town",
+"county_fp": "019",
+"geoid": "2301945005",
+"lat": 45.62525,
+"lon": -68.48568,
+"area_km2": 106.2
+},
+{
+"name": "Mount Chase",
+"full": "Mount Chase town",
+"county_fp": "019",
+"geoid": "2301947560",
+"lat": 46.0781,
+"lon": -68.5002,
+"area_km2": 94.92
+},
+{
+"name": "Lee",
+"full": "Lee town",
+"county_fp": "019",
+"geoid": "2301938530",
+"lat": 45.37226,
+"lon": -68.29076,
+"area_km2": 100.14
+},
+{
+"name": "Criehaven",
+"full": "Criehaven UT",
+"county_fp": "013",
+"geoid": "2301315125",
+"lat": 43.81352,
+"lon": -68.89213,
+"area_km2": 1.37
+},
+{
+"name": "Cushing",
+"full": "Cushing town",
+"county_fp": "013",
+"geoid": "2301315780",
+"lat": 43.99566,
+"lon": -69.27019,
+"area_km2": 49.82
+},
+{
+"name": "Blanchard",
+"full": "Blanchard UT",
+"county_fp": "021",
+"geoid": "2302105560",
+"lat": 45.25183,
+"lon": -69.6276,
+"area_km2": 114.64
+},
+{
+"name": "Greenville",
+"full": "Greenville town",
+"county_fp": "021",
+"geoid": "2302129535",
+"lat": 45.46801,
+"lon": -69.55528,
+"area_km2": 109.64
+},
+{
+"name": "Guilford",
+"full": "Guilford town",
+"county_fp": "021",
+"geoid": "2302130095",
+"lat": 45.21134,
+"lon": -69.35068,
+"area_km2": 90.33
+},
+{
+"name": "Acton",
+"full": "Acton town",
+"county_fp": "031",
+"geoid": "2303100275",
+"lat": 43.53499,
+"lon": -70.9195,
+"area_km2": 97.79
+},
+{
+"name": "Berwick",
+"full": "Berwick town",
+"county_fp": "031",
+"geoid": "2303104720",
+"lat": 43.30507,
+"lon": -70.84865,
+"area_km2": 97.17
+},
+{
+"name": "Kennebunk",
+"full": "Kennebunk town",
+"county_fp": "031",
+"geoid": "2303136535",
+"lat": 43.37246,
+"lon": -70.53508,
+"area_km2": 90.94
+},
+{
+"name": "Shapleigh",
+"full": "Shapleigh town",
+"county_fp": "031",
+"geoid": "2303167475",
+"lat": 43.54863,
+"lon": -70.83642,
+"area_km2": 100.31
+},
+{
+"name": "York",
+"full": "York town",
+"county_fp": "031",
+"geoid": "2303187985",
+"lat": 43.16585,
+"lon": -70.63467,
+"area_km2": 141.67
+},
+{
+"name": "Saco",
+"full": "Saco city",
+"county_fp": "031",
+"geoid": "2303164675",
+"lat": 43.51968,
+"lon": -70.47442,
+"area_km2": 99.93
+},
+{
+"name": "West Gardiner",
+"full": "West Gardiner town",
+"county_fp": "011",
+"geoid": "2301182945",
+"lat": 44.2208,
+"lon": -69.86236,
+"area_km2": 63.79
+},
+{
+"name": "Litchfield",
+"full": "Litchfield town",
+"county_fp": "011",
+"geoid": "2301140175",
+"lat": 44.17313,
+"lon": -69.92375,
+"area_km2": 96.91
+},
+{
+"name": "Mount Vernon",
+"full": "Mount Vernon town",
+"county_fp": "011",
+"geoid": "2301147770",
+"lat": 44.47105,
+"lon": -69.96973,
+"area_km2": 98.17
+},
+{
+"name": "Paris",
+"full": "Paris town",
+"county_fp": "017",
+"geoid": "2301756625",
+"lat": 44.24141,
+"lon": -70.48734,
+"area_km2": 105.6
+},
+{
+"name": "Shirley",
+"full": "Shirley town",
+"county_fp": "021",
+"geoid": "2302168140",
+"lat": 45.35136,
+"lon": -69.62035,
+"area_km2": 138.11
+},
+{
+"name": "Lake View",
+"full": "Lake View plantation",
+"county_fp": "021",
+"geoid": "2302137970",
+"lat": 45.37737,
+"lon": -68.88465,
+"area_km2": 105.91
+},
+{
+"name": "Alexander",
+"full": "Alexander town",
+"county_fp": "029",
+"geoid": "2302900660",
+"lat": 45.08632,
+"lon": -67.46878,
+"area_km2": 103.95
+},
+{
+"name": "Beddington",
+"full": "Beddington town",
+"county_fp": "029",
+"geoid": "2302903810",
+"lat": 44.81045,
+"lon": -68.00823,
+"area_km2": 89.53
+},
+{
+"name": "Deblois",
+"full": "Deblois town",
+"county_fp": "029",
+"geoid": "2302916865",
+"lat": 44.73002,
+"lon": -67.98643,
+"area_km2": 92.81
+},
+{
+"name": "Meddybemps",
+"full": "Meddybemps town",
+"county_fp": "029",
+"geoid": "2302944760",
+"lat": 45.03654,
+"lon": -67.35372,
+"area_km2": 33.95
+},
+{
+"name": "Passamaquoddy Indian Township",
+"full": "Passamaquoddy Indian Township Reservation",
+"county_fp": "029",
+"geoid": "2302957082",
+"lat": 45.256,
+"lon": -67.60005,
+"area_km2": 97.22
+},
+{
+"name": "Whitneyville",
+"full": "Whitneyville town",
+"county_fp": "029",
+"geoid": "2302985290",
+"lat": 44.72586,
+"lon": -67.52191,
+"area_km2": 38.55
+},
+{
+"name": "Passamaquoddy Pleasant Point",
+"full": "Passamaquoddy Pleasant Point Reservation",
+"county_fp": "029",
+"geoid": "2302957090",
+"lat": 44.96069,
+"lon": -67.05835,
+"area_km2": 1.46
+},
+{
+"name": "Bancroft",
+"full": "Bancroft UT",
+"county_fp": "003",
+"geoid": "2300302762",
+"lat": 45.70809,
+"lon": -67.98272,
+"area_km2": 104.72
+},
+{
+"name": "Camden",
+"full": "Camden town",
+"county_fp": "013",
+"geoid": "2301309725",
+"lat": 44.21614,
+"lon": -69.08579,
+"area_km2": 47.24
+},
+{
+"name": "Drew",
+"full": "Drew UT",
+"county_fp": "019",
+"geoid": "2301918582",
+"lat": 45.58586,
+"lon": -68.09951,
+"area_km2": 98.5
+}
+]
+}

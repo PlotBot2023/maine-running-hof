@@ -1,0 +1,402 @@
+{
+ "bbox": [
+  -71.12,
+  42.95,
+  -66.85,
+  47.5
+ ],
+ "light": "maine_relief_light.webp",
+ "dark": "maine_relief_dark.webp",
+ "px": [
+  1586,
+  2400
+ ],
+ "projection": "EPSG:4326 plate carree drawn as x = lon * K, y = -lat, K = cos(45.25 deg)",
+ "res_m": 210,
+ "sources": [
+  "USGS 3D Elevation Program (3DEP), https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+  "NOAA NCEI DEM global mosaic (ETOPO 2022 topo-bathymetry), https://gis.ngdc.noaa.gov/arcgis/rest/services/DEM_mosaics/DEM_global_mosaic/ImageServer",
+  "USGS National Hydrography Dataset (NHDPlus medium resolution), https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer",
+  "U.S. Census Bureau TIGERweb 2020 states and counties, https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/54",
+  "USGS 3DEP 1/3 arc-second elevation for the detail hillshades (Greenville, Sebago, Fryeburg, Cumberland), https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+  "USGS Gap Analysis Project, Protected Areas Database of the United States (PAD-US) 4.1, fee and easement lands in Maine, https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Manager_Type_PADUS/FeatureServer/0",
+  "USGS National Hydrography Dataset, NHDPlus medium-resolution flowlines with GNIS names, https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/4",
+  "National Park Service, Appalachian National Scenic Trail official centerline, https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/ANST_Centerline/FeatureServer/0",
+  "OpenStreetMap via the Overpass API (landuse=winter_sports areas, named ski centres, aerialway lines and downhill pistes), https://overpass-api.de/api/interpreter, (c) OpenStreetMap contributors, ODbL"
+ ],
+ "county_labels": [
+  {
+   "name": "Androscoggin",
+   "lon": -70.2025,
+   "lat": 44.1255
+  },
+  {
+   "name": "Aroostook",
+   "lon": -68.3856,
+   "lat": 46.8582
+  },
+  {
+   "name": "Cumberland",
+   "lon": -70.21,
+   "lat": 43.7259
+  },
+  {
+   "name": "Franklin",
+   "lon": -70.4335,
+   "lat": 44.9418
+  },
+  {
+   "name": "Hancock",
+   "lon": -68.3938,
+   "lat": 44.4755
+  },
+  {
+   "name": "Kennebec",
+   "lon": -69.8257,
+   "lat": 44.4032
+  },
+  {
+   "name": "Knox",
+   "lon": -68.9661,
+   "lat": 44.0239
+  },
+  {
+   "name": "Lincoln",
+   "lon": -69.4861,
+   "lat": 44.1005
+  },
+  {
+   "name": "Oxford",
+   "lon": -70.6863,
+   "lat": 44.3994
+  },
+  {
+   "name": "Penobscot",
+   "lon": -68.8202,
+   "lat": 44.9229
+  },
+  {
+   "name": "Piscataquis",
+   "lon": -69.2775,
+   "lat": 46.2527
+  },
+  {
+   "name": "Sagadahoc",
+   "lon": -69.9202,
+   "lat": 44.0248
+  },
+  {
+   "name": "Somerset",
+   "lon": -70.1106,
+   "lat": 45.3933
+  },
+  {
+   "name": "Waldo",
+   "lon": -69.0836,
+   "lat": 44.4799
+  },
+  {
+   "name": "Washington",
+   "lon": -67.5504,
+   "lat": 44.8302
+  },
+  {
+   "name": "York",
+   "lon": -70.6715,
+   "lat": 43.4472
+  }
+ ],
+ "lake_labels": [
+  {
+   "name": "Moosehead Lake",
+   "lon": -69.6734,
+   "lat": 45.8102,
+   "area_km2": 305.9
+  },
+  {
+   "name": "Sebago Lake",
+   "lon": -70.5793,
+   "lat": 43.867,
+   "area_km2": 123.6
+  },
+  {
+   "name": "Chesuncook Lake",
+   "lon": -69.3695,
+   "lat": 46.0381,
+   "area_km2": 76.5
+  },
+  {
+   "name": "Spednic Lake",
+   "lon": -67.6289,
+   "lat": 45.6102,
+   "area_km2": 72.5
+  },
+  {
+   "name": "Big Lake",
+   "lon": -67.6868,
+   "lat": 45.1632,
+   "area_km2": 71.8
+  },
+  {
+   "name": "Flagstaff Lake",
+   "lon": -70.1968,
+   "lat": 45.1714,
+   "area_km2": 70.3
+  },
+  {
+   "name": "Grand Lake",
+   "lon": -67.8202,
+   "lat": 45.7043,
+   "area_km2": 64.0
+  },
+  {
+   "name": "West Grand Lake",
+   "lon": -67.8147,
+   "lat": 45.2253,
+   "area_km2": 58.6
+  },
+  {
+   "name": "Mooselookmeguntic Lake",
+   "lon": -70.8037,
+   "lat": 44.9225,
+   "area_km2": 55.3
+  },
+  {
+   "name": "Chamberlain Lake",
+   "lon": -69.3117,
+   "lat": 46.2207,
+   "area_km2": 44.3
+  },
+  {
+   "name": "Pemadumcook Lake",
+   "lon": -68.9428,
+   "lat": 45.7066,
+   "area_km2": 39.6
+  },
+  {
+   "name": "Brassua Lake",
+   "lon": -69.8951,
+   "lat": 45.6938,
+   "area_km2": 38.6
+  },
+  {
+   "name": "Graham Lake",
+   "lon": -68.389,
+   "lat": 44.6714,
+   "area_km2": 38.4
+  },
+  {
+   "name": "Eagle Lake",
+   "lon": -69.3644,
+   "lat": 46.3354,
+   "area_km2": 36.4
+  },
+  {
+   "name": "Millinocket Lake",
+   "lon": -68.8079,
+   "lat": 45.769,
+   "area_km2": 34.7
+  },
+  {
+   "name": "Great Pond",
+   "lon": -69.8433,
+   "lat": 44.5369,
+   "area_km2": 34.6
+  },
+  {
+   "name": "Square Lake",
+   "lon": -68.3398,
+   "lat": 47.0497,
+   "area_km2": 32.8
+  },
+  {
+   "name": "Umbagog Lake",
+   "lon": -71.0418,
+   "lat": 44.7766,
+   "area_km2": 30.9
+  },
+  {
+   "name": "Schoodic Lake",
+   "lon": -68.9262,
+   "lat": 45.3595,
+   "area_km2": 28.4
+  },
+  {
+   "name": "Aziscohos Lake",
+   "lon": -71.0004,
+   "lat": 44.9764,
+   "area_km2": 28.0
+  },
+  {
+   "name": "Long Lake",
+   "lon": -68.2369,
+   "lat": 47.2054,
+   "area_km2": 27.7
+  },
+  {
+   "name": "Baskahegan Lake",
+   "lon": -67.8499,
+   "lat": 45.4987,
+   "area_km2": 27.6
+  },
+  {
+   "name": "Meddybemps Lake",
+   "lon": -67.4109,
+   "lat": 45.0878,
+   "area_km2": 27.2
+  },
+  {
+   "name": "Seboomook Lake",
+   "lon": -69.7973,
+   "lat": 45.9255,
+   "area_km2": 27.1
+  },
+  {
+   "name": "Sebec Lake",
+   "lon": -69.3139,
+   "lat": 45.2824,
+   "area_km2": 25.8
+  },
+  {
+   "name": "Rangeley Lake",
+   "lon": -70.6901,
+   "lat": 44.9424,
+   "area_km2": 25.5
+  },
+  {
+   "name": "Long Lake",
+   "lon": -70.6319,
+   "lat": 43.994,
+   "area_km2": 24.4
+  },
+  {
+   "name": "Cobbosseecontee Lake",
+   "lon": -69.9432,
+   "lat": 44.2486,
+   "area_km2": 22.4
+  },
+  {
+   "name": "Sysladobsis Lake",
+   "lon": -68.0196,
+   "lat": 45.2396,
+   "area_km2": 22.0
+  },
+  {
+   "name": "Nicatous Lake",
+   "lon": -68.1372,
+   "lat": 45.0589,
+   "area_km2": 21.1
+  },
+  {
+   "name": "Scopan Lake",
+   "lon": -68.2082,
+   "lat": 46.514,
+   "area_km2": 20.1
+  },
+  {
+   "name": "Seboeis Lake",
+   "lon": -68.8914,
+   "lat": 45.4718,
+   "area_km2": 19.9
+  },
+  {
+   "name": "Grand Lake Matagamon",
+   "lon": -68.8011,
+   "lat": 46.1698,
+   "area_km2": 19.7
+  },
+  {
+   "name": "Caucomgomoc Lake",
+   "lon": -69.586,
+   "lat": 46.1934,
+   "area_km2": 19.6
+  },
+  {
+   "name": "Pushaw Lake",
+   "lon": -68.7773,
+   "lat": 44.9153,
+   "area_km2": 19.0
+  },
+  {
+   "name": "Damariscotta Lake",
+   "lon": -69.4753,
+   "lat": 44.1872,
+   "area_km2": 18.9
+  },
+  {
+   "name": "Upper Richardson Lake",
+   "lon": -70.8644,
+   "lat": 44.8587,
+   "area_km2": 18.8
+  },
+  {
+   "name": "Sebasticook Lake",
+   "lon": -69.2416,
+   "lat": 44.8588,
+   "area_km2": 18.4
+  },
+  {
+   "name": "Thompson Lake",
+   "lon": -70.4984,
+   "lat": 44.0848,
+   "area_km2": 17.4
+  },
+  {
+   "name": "Allagash Lake",
+   "lon": -69.5232,
+   "lat": 46.3295,
+   "area_km2": 17.0
+  }
+ ],
+ "water": "maine_water.json",
+ "detail": [
+  {
+   "slug": "greenville",
+   "src": "detail_greenville.webp",
+   "bbox": [
+    -69.82,
+    45.3,
+    -69.33,
+    45.66
+   ],
+   "res_m": 20
+  },
+  {
+   "slug": "sebago",
+   "src": "detail_sebago.webp",
+   "bbox": [
+    -70.72,
+    43.7,
+    -70.24,
+    44.09
+   ],
+   "res_m": 20
+  },
+  {
+   "slug": "fryeburg",
+   "src": "detail_fryeburg.webp",
+   "bbox": [
+    -71.09,
+    43.9,
+    -70.77,
+    44.21
+   ],
+   "res_m": 20
+  },
+  {
+   "slug": "cumberland",
+   "src": "detail_cumberland.webp",
+   "bbox": [
+    -70.78,
+    43.55,
+    -69.84,
+    44.12
+   ],
+   "res_m": 55
+  }
+ ],
+ "parks": "maine_parks.json",
+ "rivers": "maine_rivers.json",
+ "trail": "appalachian_trail.json",
+ "ski": "maine_ski.json"
+}
