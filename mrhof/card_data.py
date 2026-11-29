@@ -227,6 +227,7 @@ def main(argv=None) -> int:
     cl = claude_facts(Path(a.claude_dir) if a.claude_dir else None)
     matches = load_json(DATA / "inductee_results.json", {"matches": {}})["matches"]
     arche = load_json(DATA / "archetypes.json", {"racers": {}, "races": {}})
+    earned = load_json(DATA / "archetypes_earned.json", {})
     eras = load_json(DATA / "eras.json", {"eras": [], "series": {}})
     towns = {t["name"]: t for t in load_json(DATA / "maine_towns.json", {"towns": []})["towns"]}
     people = ind["people"] + [dict(x, page_id=900000 + k) for k, x in enumerate(ind.get("announced_2026", []), 1)]
@@ -240,6 +241,9 @@ def main(argv=None) -> int:
     for p in people:
         pid = p["page_id"]
         c = merge_person(p, rules.get(str(pid)), cl.get(pid), matches.get(str(pid), []), arche["racers"].get(str(pid), []))
+        for e in earned.get(str(pid), []):           # All-Weather and Hill Climber, from mrhof.metrics (weather and climbs per finish)
+            if not any(x["name"] == e["name"] for x in c["archetypes"]):
+                c["archetypes"].append(e)
         c["stories"] = stories.get(str(pid), [])
         c["boston"] = sorted(boston.get(pid, []), key=lambda b: b["race_year"])
         pv = photo_versions.get(str(pid))

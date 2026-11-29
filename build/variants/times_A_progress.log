@@ -1,0 +1,7 @@
+2026-11-29T10:40:44-05:00 step 1 done: read CLAUDE.md, builder, template, measurer, data shapes (140 files; 54 with no counted finishes; 99 no enhanced photo)
+2026-11-29T10:44:16-05:00 step 2 done: builder rewritten for any page id (--pid, --all), payload built for 157 434 383 23 53; template next
+2026-11-29T10:50:02-05:00 step 3 done: template generalised (portrait or bib plate, crests from badges, data tabs, board for few finishes); measurer takes --pid
+2026-11-29T10:50:55-05:00 step 4 done: five test inductees pass at 1920 and 1366 (scroll 0, inner 0, font 22, control 56); screenshots checked
+2026-11-29T10:59:29-05:00 step 5 in progress: all-140 sweep found photo share and clipping cases; fixed (story panel gives way, home line yields, few plates page at 440px, tight where/mat)
+2026-11-29T11:03:46-05:00 step 5 done: --all built 140 of 140; sweep 280 pages (140 x 1920 and 1366) all pass scroll 0, inner 0, font>=22, control>=56, photo>=60%, nothing clipped, no script errors
+2026-11-29T11:03:46-05:00 step 6 done: official measurer on 157 434 383 23 53 at both sizes passes; report next

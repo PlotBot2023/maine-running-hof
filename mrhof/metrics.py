@@ -161,10 +161,19 @@ def main(argv=None) -> int:
     sexes = sex_by_card(cards)
     for c in cards:
         c["_sex"] = sexes.get(c["page_id"])
-    people = []
+    from mrhof import dedication as ded_mod
+    try:
+        wx = ded_mod.weather_by_result([r["result_id"] for c in cards for r in c.get("results", []) if r.get("result_id")])
+    except Exception as e:
+        print("weather not read:", str(e).splitlines()[0])
+        wx = {}
+    people, earned_all = [], {}
     for c in cards:
         rows = finishes_of(c)
         self_check(rows, c)
+        ded_mod.attach(rows, wx)
+        ded = ded_mod.dedication(rows)
+        earned_all[str(c["page_id"])] = ded_mod.earned(rows, ded)
         by: dict[str, list] = {}
         for r in rows:
             by.setdefault(race_type(r["km"]), []).append(r)
@@ -183,7 +192,8 @@ def main(argv=None) -> int:
                 t = race_type(float(b["distance_km"]))
                 if t not in bio_best or b["time_s"] < bio_best[t]["time_s"]:
                     bio_best[t] = {"time_s": b["time_s"], "sentence": b.get("sentence")}
-        people.append({"page_id": c["page_id"], "name": c["name"], "sex": c["_sex"], "total": total, "by_type": types, "bio_bests": bio_best})
+        people.append({"page_id": c["page_id"], "name": c["name"], "sex": c["_sex"], "total": total, "by_type": types, "bio_bests": bio_best,
+                       "dedication": ded, "earned": earned_all[str(c["page_id"])]})
     # z of each best pace against the other inductees at the same race type (lower pace is better, so the sign is flipped)
     for t, _ in TYPES:
         vals = [p["by_type"][t]["best_pace_s"] for p in people if p["by_type"].get(t, {}).get("best_pace_s")]
@@ -201,6 +211,7 @@ def main(argv=None) -> int:
     out["coverage"] = ("Counted races: the Results Project volumes, 1999 to 2015, and Boston finishes from the B.A.A. archive "
                        "(2001 to 2019), Maine Running magazine (1981 to 1989) and Maine newspapers. Miles raced before 1999 "
                        "or outside these lists are not in the totals.")
+    (DATA / "archetypes_earned.json").write_text(json.dumps(earned_all, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "metrics.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     app = DATA.parent / "build" / "app"
     if app.exists():                         # the dashboard reads it beside data.js

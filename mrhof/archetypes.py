@@ -34,6 +34,9 @@ RACER = {
     "Keeper of the Story": ("violet", "wrote, published, photographed, officiated or kept the results of Maine running"),
     "Community Builder": ("sky", "served the sport as a board member, race director, official or camp director"),
     "Masters Standout": ("magenta", "age-group or masters wins named in their bio"),
+    # awarded by mrhof.metrics from each finish's race-morning weather and course (issue #7)
+    "All-Weather": ("sky", "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings"),
+    "Hill Climber": ("green", "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)"),
 }
 
 RACE = {
