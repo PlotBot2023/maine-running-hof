@@ -169,7 +169,7 @@ def main(argv=None) -> int:
     except Exception as e:
         print("race conditions not read:", str(e).splitlines()[0])
         vol, starts = {}, {}
-    people, earned_all, cond_all = [], {}, {}
+    people, earned_all, cond_all, career_all = [], {}, {}, {}
     for c in cards:
         rows = finishes_of(c)
         self_check(rows, c)
@@ -180,6 +180,17 @@ def main(argv=None) -> int:
                 cond_all[key] = r["cond"]
         ded = ded_mod.dedication(rows)
         earned_all[str(c["page_id"])] = ded_mod.earned(rows, ded)
+        # the career curve (issue #3): every counted finish with an age grade, at the runner's age
+        births = collections.Counter(r["year"] - r["age"] for r in rows if r.get("year") and r.get("age"))
+        born = births.most_common(1)[0][0] if births else None
+        pts = []
+        for r in rows:
+            age = r.get("age") or ((r["year"] - born) if born and r.get("year") else None)
+            if r["ok"] and r.get("grade") and age:
+                pts.append({"age": age, "year": r.get("year"), "grade": r["grade"], "event": r.get("event"),
+                            "type": race_type(r["km"]), "time_s": r["time_s"], "age_printed": bool(r.get("age"))})
+        if pts:
+            career_all[str(c["page_id"])] = {"name": c["name"], "sex": c.get("_sex"), "born": born, "points": pts}
         by: dict[str, list] = {}
         for r in rows:
             by.setdefault(race_type(r["km"]), []).append(r)
@@ -217,6 +228,7 @@ def main(argv=None) -> int:
     out["coverage"] = ("Counted races: the Results Project volumes, 1999 to 2015, and Boston finishes from the B.A.A. archive "
                        "(2001 to 2019), Maine Running magazine (1981 to 1989) and Maine newspapers. Miles raced before 1999 "
                        "or outside these lists are not in the totals.")
+    (DATA / "career.json").write_text(json.dumps(career_all, ensure_ascii=False), encoding="utf-8")
     (DATA / "race_conditions.json").write_text(json.dumps(cond_all, ensure_ascii=False), encoding="utf-8")
     (DATA / "archetypes_earned.json").write_text(json.dumps(earned_all, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "metrics.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
