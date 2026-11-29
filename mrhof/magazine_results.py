@@ -45,7 +45,7 @@ PROGRESS = ROOT / "build" / "magazine_parse_progress.log"
 # a time as the magazines print it: 31:53, 32:32.2, 2:55:11, with a star for a woman in some issues
 TIME_TOK = re.compile(r"^(\d{1,2}):([0-5]\d)(?::([0-5]\d))?(?:\.(\d{1,2}))?(\*{0,2})$")
 TIME_TAIL = re.compile(r"^(.*?[A-Za-z.,)])(\d{1,2}:[0-5]\d(?::[0-5]\d)?(?:\.\d{1,2})?\*{0,2})$")   # "Jr.4:23:45"
-PLACE_TOK = re.compile(r"^(\d{1,4})[.,)]?$")
+PLACE_TOK = re.compile(r"^(\d{1,4})[.,)]{0,2}$")
 AGE_TOK = re.compile(r"^\(?(\d{1,2})\)?[,.]?$")
 SEX_AGE = re.compile(r"^([MFmf])-?(\d{1,2})$|^(\d{1,2})-?([MFmf])$")
 MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
@@ -149,7 +149,7 @@ def group_lines(words: list[dict]) -> list[list[dict]]:
             gap = w["x0"] - prev["x1"] if prev else 99.0
             glue = prev is not None and (
                 # "SOLI" "MINE" a point apart is one word as printed
-                (0 <= gap < 1.2 and re.fullmatch(r"[A-Z'\-]+", prev["t"]) and re.fullmatch(r"[A-Z'\-]+", w["t"]))
+                (0 <= gap < 2.2 and re.fullmatch(r"[A-Z'\-]+", prev["t"]) and re.fullmatch(r"[A-Z'\-]+", w["t"]))
                 # "141" ")" is the place "141)"; "1" ":09:34" is the time "1:09:34"
                 or (gap < 8 and re.fullmatch(r"\d{1,4}", prev["t"]) and w["t"] in (")", ".", ","))
                 or (gap < 8 and re.fullmatch(r"\d{1,2}", prev["t"]) and re.fullmatch(r":\d\d(?::\d\d)?(?:\.\d)?\*{0,2}", w["t"])))
@@ -289,9 +289,25 @@ def parse_row(ln: list[dict]) -> dict | None:
     sm = re.search(r",?\s*\b([A-Z]{2})\.?$", town)
     if sm and sm.group(1) in STATES:
         state, town = sm.group(1), town[: sm.start()].strip().rstrip(",")
+    name_cells[0] = name = name.strip(" ,-·•")
     return {"place": int(m.group(1)), "name": re.sub(r"\s+", " ", name).strip(" ,"), "name_cells": name_cells, "town": town,
             "state": state, "age": age, "sex": "F" if star else sex, "time_s": finish, "time_text": ln[finish_i]["t"],
             "times": [ln[i]["t"] for i in times], "div": div, "raw_line": printed}
+
+
+def timeless_row(ln: list[dict], last_place: int) -> dict | None:
+    """A line with the next place and a name but no time, inside a race's rows: kept as a finisher with no time."""
+    m = PLACE_TOK.match(ln[0]["t"]) if ln else None
+    if not m or int(m.group(1)) != last_place + 1 or len(ln) < 3 or len(ln) > 7:
+        return None
+    words = [w["t"] for w in ln[1:]]
+    if any(re.search(r"\d", w) for w in words) or not all(re.fullmatch(r"[A-Z][A-Za-z.'\-,]*\*?|\([A-Za-z]{1,8}\)|Jr\.?|Sr\.?|[A-Z]\.", w)
+                                                           for w in words):
+        return None
+    name = " ".join(w for w in words if not w.startswith("(")).rstrip("*").strip(" ,")
+    return {"place": int(m.group(1)), "name": name, "name_cells": [name], "town": "", "state": "", "age": None,
+            "sex": "F" if any(w.endswith("*") for w in words) else "", "time_s": None, "time_text": "", "times": [], "div": "",
+            "raw_line": printed_text(ln)}
 
 
 # ---------------------------------------------------------------- headings
@@ -584,6 +600,8 @@ class IssueParser:
                     f = parse_row(ln + nxt)          # a name on one line and its town and time wrapped to the next
                     if f is not None:
                         i += 1
+            if f is None and self.cur is not None and last_row_y is not None:
+                f = timeless_row(ln, self.cur["last_place"])   # "5. Jim Ewing": a finisher printed with no time
             if f is not None:
                 self.start_if_needed(pending, f, page, col)
                 pending = []
@@ -695,7 +713,7 @@ def finish(races: list[dict], rows: list[dict]) -> None:
                and re.fullmatch(r"[A-Za-z.'\-]+", r["name_cells"][0])]
         race["surname_first"] = bool(rs) and len(two) >= 0.6 * len(rs)
         for r in rs:
-            if race["surname_first"] and r in two:
+            if race["surname_first"] and len(r["name_cells"]) >= 2:
                 r["name"] = f"{r['name_cells'][1]} {r['name_cells'][0]}"
                 r["town"] = " ".join(r["name_cells"][2:])
             r["name"] = display_name(r["name"]) if "," in r["name"] and not re.search(r",\s*(Jr|Sr|II|III)\.?$", r["name"]) else r["name"]
