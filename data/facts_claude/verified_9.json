@@ -1,0 +1,2351 @@
+{
+ "batch": 9,
+ "inductees": [
+  {
+   "page_id": 222,
+   "name": "Gene Roy",
+   "kind": "person",
+   "class_year": 2004,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": {
+    "town": "Winslow",
+    "state": "ME",
+    "country": "USA",
+    "kind": "unclear",
+    "sentence": "Gene Roy discovered a love for running when he joined the cross country team in 1961 at Winslow High under coach Bob Nixon.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Winslow",
+     "state": "ME",
+     "kind": "worked",
+     "years": null,
+     "sentence": "He is currently at Winslow Junior High School and serves as head of the science department.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Winslow High",
+     "town": "Winslow",
+     "years": "1961",
+     "sentence": "Gene Roy discovered a love for running when he joined the cross country team in 1961 at Winslow High under coach Bob Nixon.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "UMPI",
+     "years": "graduated 1969",
+     "degree": null,
+     "sentence": "During his college years at UMPI he ran for pleasure and to get in shape for the wrestling season. He continued running seasonally after graduation in 1969 but was not inspired to enter any of the few races offered in Maine at that time.",
+     "verified": true
+    }
+   ],
+   "occupation": "Science teacher for 34 years; head of the science department at Winslow Junior High School",
+   "roles": [
+    {
+     "role": "race_director",
+     "where": "Roland Dyer Memorial Race, Winslow",
+     "years": "1978-",
+     "sentence": "In 1978 he began directing the Roland Dyer Memorial Race in Winslow and continued for two decades.",
+     "verified": true
+    },
+    {
+     "role": "race_director",
+     "where": "Maine Running Hall of Fame race, Waterville; Oakland Lion's Club 5-K",
+     "years": null,
+     "sentence": "Besides the Roland Dyer, he also directed the Maine Running Hall of Fame race in Waterville and the Oakland Lion’s Club 5-K.",
+     "verified": true
+    },
+    {
+     "role": "founder",
+     "where": "January Thaw Road Race",
+     "years": null,
+     "sentence": "He began the January Thaw Road Race and directed it for the first 20 years.",
+     "verified": true
+    },
+    {
+     "role": "volunteer",
+     "where": "another dozen races",
+     "years": null,
+     "sentence": "He volunteers his help at another dozen races through the race calender.",
+     "verified": true
+    },
+    {
+     "role": "timer",
+     "where": "Sugarloaf Marathon",
+     "years": null,
+     "sentence": "He remarked the course and announced that the race would be held if anyone wanted to run it, and that he would do the timing.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "course measurer, Central Maine",
+     "years": null,
+     "sentence": "Roy has measured most of the certified courses in the Central Maine area. He maintains two calibration courses and has trained others to measure courses according to RRCA standards.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Central Maine Striders, president and every other office",
+     "years": null,
+     "sentence": "In 1978 he was encouraged by Rick Krause to join the Central Maine Striders and then served as president; additionally, he held every other office in the club.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "cross country and track at junior high, high school and college levels",
+     "years": "1975-",
+     "sentence": "Gene Roy has been coaching cross country and track since 1975. He has coached at junior high, high school and college levels.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "Winslow Track Club (volunteer)",
+     "years": null,
+     "sentence": "He also volunteers as a track coach for the Winslow Track Club, a 14 and under, USATF track team in Winslow.",
+     "verified": true
+    },
+    {
+     "role": "official",
+     "where": "high school and collegiate meets in cross country and track",
+     "years": "30 years",
+     "sentence": "For the past 30 years he has been a race official at high school and collegiate meets in cross country and track.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Central Maine Striders",
+     "sentence": "In 1978 he was encouraged by Rick Krause to join the Central Maine Striders and then served as president; additionally, he held every other office in the club.",
+     "verified": true
+    },
+    {
+     "name": "Maine Appalachian Trail Club",
+     "sentence": "In recent years Roy, who has always enjoyed back packing, became a member of the Maine Appalachian Trail Club.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "other",
+     "text": "RRCA 2000 Hours Volunteer Award",
+     "year": null,
+     "count": null,
+     "sentence": "He has received the RRCA 2000 Hours Volunteer Award and was selected for Maine Runners Profile in New England Runner magazine.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Maine Runners Profile in New England Runner magazine",
+     "year": null,
+     "count": null,
+     "sentence": "He has received the RRCA 2000 Hours Volunteer Award and was selected for Maine Runners Profile in New England Runner magazine.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Central Maine Striders Strider of the Year Award and Most Improved Runner Award",
+     "year": null,
+     "count": null,
+     "sentence": "He also received Strider of the Year Award and the Most Improved Runner Award.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "AAU One-Hour Run Championship",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "55:08",
+     "time_s": 3308,
+     "year": 1975,
+     "place": null,
+     "pr": true,
+     "surface": "unclear",
+     "sentence": "Personal Records: 10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    },
+    {
+     "event": "Caribou",
+     "distance_text": "Half marathon",
+     "distance_km": 21.0975,
+     "time_text": "1:17:52",
+     "time_s": 4672,
+     "year": 1981,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Personal Records: 10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    },
+    {
+     "event": "Casco Bay Marathon, Portland",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:40:08",
+     "time_s": 9608,
+     "year": 1980,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Personal Records: 10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    },
+    {
+     "event": "Rowdy Ultra, Brunswick",
+     "distance_text": "50 mile",
+     "distance_km": 80.467,
+     "time_text": "6:04:58",
+     "time_s": 21898,
+     "year": 1980,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Personal Records: 10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Directed the Roland Dyer Memorial Race in Winslow for two decades from 1978, reviving a dormant race",
+    "Began the January Thaw Road Race and directed it for its first 20 years",
+    "Saved the Sugarloaf Marathon the year it was cancelled: remeasured the course and timed it for over 50 runners",
+    "Measured most of the certified courses in Central Maine and maintains two calibration courses",
+    "Coaching cross country and track since 1975; race official for 30 years",
+    "RRCA 2000 Hours Volunteer Award"
+   ],
+   "scalars_verified": {
+    "occupation": true
+   }
+  },
+  {
+   "page_id": 224,
+   "name": "Lloyd Slocum",
+   "kind": "person",
+   "class_year": 2004,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": 1933,
+   "died_year": null,
+   "hometown": {
+    "town": "Philadelphia",
+    "state": "PA",
+    "country": "USA",
+    "kind": "birthplace",
+    "sentence": "Lloyd Slocum was born in Philadelphia on March 16, 1933.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Philadelphia",
+     "state": "PA",
+     "kind": "birthplace",
+     "years": "1933",
+     "sentence": "Lloyd Slocum was born in Philadelphia on March 16, 1933.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Cheltenham High School",
+     "town": "Wyncote, Pennsylvania",
+     "years": "1948-51",
+     "sentence": "His first running competition came at Cheltenham High School, Wyncote, Pennsylvania, from 1948-51. He was captain of both his track and cross country teams.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Pennsylvania State University",
+     "years": null,
+     "degree": "B.S. 1955; Master's degree 1957",
+     "sentence": "Based on his running and academic records, he was awarded a track scholarship to the Pennsylvania State University, where he earned his B.S. in 1955 and his Master’s degree in 1957.",
+     "verified": true
+    }
+   ],
+   "occupation": "Taught at the University of Southern Maine; worked for General Electric",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "assistant cross country coach, Pennsylvania State University",
+     "years": "1956-57",
+     "sentence": "Subsequently he served as assistant cross country coach, 1956-57, at his college.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "head cross country coach, University of Southern Maine",
+     "years": "two years",
+     "sentence": "While teaching at the University of Southern Maine, Slocum served as head cross country Coach for two years.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "North Medford Club",
+     "sentence": "He joined the North Medford Club in 1973 and was part of the National Masters Cross-Country Championship team race run at Van Cortland Park, N.Y.",
+     "verified": true
+    },
+    {
+     "name": "Maine Track Club",
+     "sentence": "Slocum was elected “Runner of the Year” by the Maine Track Club in 2002, and has won the annual age group award on three occasions with MTC.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "other",
+     "text": "World Sled Dog Racing Champion, won all eight races entered",
+     "year": 1972,
+     "count": null,
+     "sentence": "He also ran a dog sled team and was the World Sled Dog Racing Champion in 1972, winning all eight of the races he entered.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Part of North Medford Club team at National Masters Cross-Country Championship, Van Cortlandt Park",
+     "year": null,
+     "count": null,
+     "sentence": "He joined the North Medford Club in 1973 and was part of the National Masters Cross-Country Championship team race run at Van Cortland Park, N.Y.",
+     "verified": false,
+     "why": "bio says he was part of the team race at the National Masters XC Championship, not that the team won it"
+    },
+    {
+     "award_type": "american_record",
+     "text": "National age group record in the one-hour run",
+     "year": null,
+     "count": null,
+     "sentence": "While with NMC, he set a national age group record in the one-hour run.",
+     "verified": true
+    },
+    {
+     "award_type": "national_champion",
+     "text": "National Masters 2-Mile Championship at age 50, 10:09",
+     "year": 1983,
+     "count": null,
+     "sentence": "In 1983, at age 50, Slocum returned to track running and won the National Masters 2-Mile Championship, in 10:09, which still stands as the 50-plus national indoor record.",
+     "verified": true
+    },
+    {
+     "award_type": "american_record",
+     "text": "50-plus national indoor 2-mile record, 10:09",
+     "year": 1983,
+     "count": null,
+     "sentence": "In 1983, at age 50, Slocum returned to track running and won the National Masters 2-Mile Championship, in 10:09, which still stands as the 50-plus national indoor record.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Ranked third in the nation at age 50 (10-K 33:13, 5-K 16:13)",
+     "year": null,
+     "count": null,
+     "sentence": "Lloyd was ranked third in the nation at age 50 with his 10-K time of 33:13 and 5-K time of 16:13.",
+     "verified": true
+    },
+    {
+     "award_type": "national_champion",
+     "text": "National Corporate Championship 5-K and 10-K at age 55, Stanford University",
+     "year": null,
+     "count": 2,
+     "sentence": "At age 55, while working for General Electric, Slocum won the National Corporate Championship in both the 5-K, in 17:20, and 10-K, in 37:48, held at Stanford University.",
+     "verified": true
+    },
+    {
+     "award_type": "national_champion",
+     "text": "National 5-K Outdoor Championship, 65-69 age group, 19:12",
+     "year": 2002,
+     "count": null,
+     "sentence": "At age 69 in 2002, Slocum won the National 5-K Outdoor Championship, in the 65-69 age group, by over half a lap, in 19:12.",
+     "verified": true
+    },
+    {
+     "award_type": "american_record",
+     "text": "National 800 meter age group record, 2:30",
+     "year": 2002,
+     "count": null,
+     "sentence": "In the same meet, he also broke the national 800 meter age group record with a time of 2:30.",
+     "verified": true
+    },
+    {
+     "award_type": "world_record",
+     "text": "National and world indoor 2-mile age group (69) record, 12:09, Bowdoin College",
+     "year": 2002,
+     "count": null,
+     "sentence": "Earlier in 2002, Slocum had set a new national and world indoor 2-mile age group (69) record of 12:09 at Bowdoin College.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Broke all 60-69 age group records from 400 meters through 2 miles in MECTA corporate championship meets",
+     "year": null,
+     "count": null,
+     "sentence": "Also at age 69, he broke all of the 60-69 age group records, from 400 meters through 2 miles, in the MECTA (corporate) championship meets.",
+     "verified": true
+    },
+    {
+     "award_type": "national_champion",
+     "text": "National Indoor 3-K Championship at age 70, national record 11:08",
+     "year": 2003,
+     "count": null,
+     "sentence": "He won the National Indoor 3-K Championship in 2003, at age 70, setting a new national record of 11:08.",
+     "verified": true
+    },
+    {
+     "award_type": "american_record",
+     "text": "National indoor 3-K record, 11:08, age 70",
+     "year": 2003,
+     "count": null,
+     "sentence": "He won the National Indoor 3-K Championship in 2003, at age 70, setting a new national record of 11:08.",
+     "verified": true
+    },
+    {
+     "award_type": "national_champion",
+     "text": "National Indoor Mile Championship, 70-plus, 5:36, beating Earl Fee",
+     "year": 2003,
+     "count": null,
+     "sentence": "In the same meet he also defeated “The Great” Earl Fee to win the National Indoor Mile Championship, for 70-plus competitors, in 5:36.",
+     "verified": true
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "Maine Track Club Runner of the Year",
+     "year": 2002,
+     "count": null,
+     "sentence": "Slocum was elected “Runner of the Year” by the Maine Track Club in 2002, and has won the annual age group award on three occasions with MTC.",
+     "verified": true
+    },
+    {
+     "award_type": "age_group_wins",
+     "text": "Maine Track Club annual age group award three times",
+     "year": null,
+     "count": 3,
+     "sentence": "Slocum was elected “Runner of the Year” by the Maine Track Club in 2002, and has won the annual age group award on three occasions with MTC.",
+     "verified": true
+    },
+    {
+     "award_type": "other_hall_of_fame",
+     "text": "New England 65-Plus Runners Club Hall of Fame",
+     "year": 2003,
+     "count": null,
+     "sentence": "Lloyd Slocum was elected to the New England 65-Plus Runners Club Hall of Fame in 2003, but still claims his “greatest victory” was convincing Susan to marry him.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": null,
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:35",
+     "time_s": 275,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "His personal best in the mile was 4:35 and his best in the 440 was 49.3.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "440 yards",
+     "distance_km": 0.402,
+     "time_text": "49.3",
+     "time_s": 49.3,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "His personal best in the mile was 4:35 and his best in the 440 was 49.3.",
+     "verified": true,
+     "why": "time_s 49 -> 49.3 to match time_text"
+    },
+    {
+     "event": null,
+     "distance_text": "440 yards",
+     "distance_km": 0.402,
+     "time_text": "47.1",
+     "time_s": 47.1,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "In the 440 at college, his personal best was 47.1 and, in the 880, he ran a personal best of 1:53.",
+     "verified": true,
+     "why": "time_s 47 -> 47.1 to match time_text"
+    },
+    {
+     "event": null,
+     "distance_text": "880",
+     "distance_km": 0.8,
+     "time_text": "1:53",
+     "time_s": 113,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "In the 440 at college, his personal best was 47.1 and, in the 880, he ran a personal best of 1:53.",
+     "verified": true
+    },
+    {
+     "event": "National Masters 2-Mile Championship",
+     "distance_text": "2 mile",
+     "distance_km": 3.219,
+     "time_text": "10:09",
+     "time_s": 609,
+     "year": 1983,
+     "place": 1,
+     "pr": false,
+     "surface": "indoor",
+     "sentence": "In 1983, at age 50, Slocum returned to track running and won the National Masters 2-Mile Championship, in 10:09, which still stands as the 50-plus national indoor record.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "10K",
+     "distance_km": 10,
+     "time_text": "33:13",
+     "time_s": 1993,
+     "year": null,
+     "place": null,
+     "pr": false,
+     "surface": "unclear",
+     "sentence": "Lloyd was ranked third in the nation at age 50 with his 10-K time of 33:13 and 5-K time of 16:13.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "5K",
+     "distance_km": 5,
+     "time_text": "16:13",
+     "time_s": 973,
+     "year": null,
+     "place": null,
+     "pr": false,
+     "surface": "unclear",
+     "sentence": "Lloyd was ranked third in the nation at age 50 with his 10-K time of 33:13 and 5-K time of 16:13.",
+     "verified": true
+    },
+    {
+     "event": "National Corporate Championship, Stanford University",
+     "distance_text": "5K",
+     "distance_km": 5,
+     "time_text": "17:20",
+     "time_s": 1040,
+     "year": null,
+     "place": 1,
+     "pr": false,
+     "surface": "unclear",
+     "sentence": "At age 55, while working for General Electric, Slocum won the National Corporate Championship in both the 5-K, in 17:20, and 10-K, in 37:48, held at Stanford University.",
+     "verified": true
+    },
+    {
+     "event": "National Corporate Championship, Stanford University",
+     "distance_text": "10K",
+     "distance_km": 10,
+     "time_text": "37:48",
+     "time_s": 2268,
+     "year": null,
+     "place": 1,
+     "pr": false,
+     "surface": "unclear",
+     "sentence": "At age 55, while working for General Electric, Slocum won the National Corporate Championship in both the 5-K, in 17:20, and 10-K, in 37:48, held at Stanford University.",
+     "verified": true
+    },
+    {
+     "event": "National 5-K Outdoor Championship, 65-69",
+     "distance_text": "5K",
+     "distance_km": 5,
+     "time_text": "19:12",
+     "time_s": 1152,
+     "year": 2002,
+     "place": 1,
+     "pr": false,
+     "surface": "track",
+     "sentence": "At age 69 in 2002, Slocum won the National 5-K Outdoor Championship, in the 65-69 age group, by over half a lap, in 19:12.",
+     "verified": true
+    },
+    {
+     "event": "National 5-K Outdoor Championship meet",
+     "distance_text": "800m",
+     "distance_km": 0.8,
+     "time_text": "2:30",
+     "time_s": 150,
+     "year": 2002,
+     "place": null,
+     "pr": false,
+     "surface": "track",
+     "sentence": "In the same meet, he also broke the national 800 meter age group record with a time of 2:30.",
+     "verified": true
+    },
+    {
+     "event": "Bowdoin College",
+     "distance_text": "2 mile",
+     "distance_km": 3.219,
+     "time_text": "12:09",
+     "time_s": 729,
+     "year": 2002,
+     "place": null,
+     "pr": false,
+     "surface": "indoor",
+     "sentence": "Earlier in 2002, Slocum had set a new national and world indoor 2-mile age group (69) record of 12:09 at Bowdoin College.",
+     "verified": true
+    },
+    {
+     "event": "National Indoor 3-K Championship",
+     "distance_text": "3K",
+     "distance_km": 3,
+     "time_text": "11:08",
+     "time_s": 668,
+     "year": 2003,
+     "place": 1,
+     "pr": false,
+     "surface": "indoor",
+     "sentence": "He won the National Indoor 3-K Championship in 2003, at age 70, setting a new national record of 11:08.",
+     "verified": true
+    },
+    {
+     "event": "National Indoor Mile Championship, 70-plus",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "5:36",
+     "time_s": 336,
+     "year": 2003,
+     "place": 1,
+     "pr": false,
+     "surface": "indoor",
+     "sentence": "In the same meet he also defeated “The Great” Earl Fee to win the National Indoor Mile Championship, for 70-plus competitors, in 5:36.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Won the National Masters 2-Mile Championship at age 50 in 10:09, still the 50-plus national indoor record",
+    "Set a national and world indoor 2-mile age-69 record of 12:09 at Bowdoin College in 2002",
+    "National Indoor 3-K champion at 70 in a national record 11:08, and beat Earl Fee for the National Indoor Mile title",
+    "World Sled Dog Racing Champion in 1972, winning all eight races he entered",
+    "Maine Track Club Runner of the Year 2002; New England 65-Plus Runners Club Hall of Fame 2003",
+    "Head cross country coach at the University of Southern Maine for two years"
+   ],
+   "scalars_verified": {
+    "born_year": true,
+    "occupation": true
+   }
+  },
+  {
+   "page_id": 226,
+   "name": "Todd Coffin",
+   "kind": "person",
+   "class_year": 2004,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": {
+    "town": "Bath",
+    "state": "ME",
+    "country": "USA",
+    "kind": "grew_up",
+    "sentence": "Todd Coffin started running in junior high as a means of transportation between town and the horse farm in Bath where he grew up.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Bath",
+     "state": "ME",
+     "kind": "grew_up",
+     "years": null,
+     "sentence": "Todd Coffin started running in junior high as a means of transportation between town and the horse farm in Bath where he grew up.",
+     "verified": true
+    },
+    {
+     "town": "Houston",
+     "state": "TX",
+     "kind": "moved_to",
+     "years": null,
+     "sentence": "Following graduate school, he married his high school sweetheart, Lorena and moved to Houston, Texas where his brother was living.",
+     "verified": true
+    },
+    {
+     "town": "Cambridge",
+     "state": "MA",
+     "kind": "moved_to",
+     "years": "1987",
+     "sentence": "He moved to Cambridge, Massachusetts in 1987 and had a great opportunity to run for Nike Boston with a number of future Olympians including Mark Coogan and Bob Kempainen.",
+     "verified": true
+    },
+    {
+     "town": "Freeport",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "He resides in Freeport, at this writing, with his wife Lorena and their two sons, Alex (age 10) and Max (age 5).",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Morse High School",
+     "town": null,
+     "years": null,
+     "sentence": "As a junior at Morse High School, Coffin was the Maine State Class A runner-up in both cross country and the 2-mile.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Colby College",
+     "years": null,
+     "degree": null,
+     "sentence": "Coffin was recruited by Colby College as a miler and ran the mile as a college freshman, with a best of 4:12.",
+     "verified": true
+    },
+    {
+     "name": "Purdue University",
+     "years": null,
+     "degree": "graduate student",
+     "sentence": "As a graduate student at Purdue University, he competed on the track and then ventured into road racing.",
+     "verified": true
+    }
+   ],
+   "occupation": "Coach of the Colby College track and cross country teams",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "Colby College track and cross country",
+     "years": null,
+     "sentence": "But for now, he is eagerly coaching the Colby College track and cross country teams.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Nike Boston",
+     "sentence": "He moved to Cambridge, Massachusetts in 1987 and had a great opportunity to run for Nike Boston with a number of future Olympians including Mark Coogan and Bob Kempainen.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "other",
+     "text": "Maine State Class A runner-up in cross country and the 2-mile as a junior",
+     "year": null,
+     "count": null,
+     "sentence": "As a junior at Morse High School, Coffin was the Maine State Class A runner-up in both cross country and the 2-mile.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Maine State Class A Mile Champion, 4:20",
+     "year": null,
+     "count": null,
+     "sentence": "During his senior year, he was the Mile Champion in the Maine State Class A Track Championships, running 4:20.",
+     "verified": true
+    },
+    {
+     "award_type": "new_england_champion",
+     "text": "New England champion, 3000 meter steeplechase",
+     "year": 1981,
+     "count": null,
+     "sentence": "As a sophomore (1981), he tried the 3000 meter steeplechase and that same year went on to become the New England champion.",
+     "verified": true
+    },
+    {
+     "award_type": "all_american",
+     "text": "Three-time NCAA Division III All American in the steeplechase (6th 1981, 2nd 1982, 1st 1983)",
+     "year": null,
+     "count": 3,
+     "sentence": "Coffin later became a three-time NCAA Division III All American in the steeplechase, placing 6th in 1981, placing 2nd in 1982, and winning the National Championship in 1983, running 8:55.",
+     "verified": true
+    },
+    {
+     "award_type": "national_champion",
+     "text": "NCAA Division III steeplechase National Champion, 8:55",
+     "year": 1983,
+     "count": null,
+     "sentence": "Coffin later became a three-time NCAA Division III All American in the steeplechase, placing 6th in 1981, placing 2nd in 1982, and winning the National Championship in 1983, running 8:55.",
+     "verified": true
+    },
+    {
+     "award_type": "state_record",
+     "text": "Collegiate Maine state records, 1500m 3:52.8 and 3000m 8:17.6",
+     "year": null,
+     "count": 2,
+     "sentence": "Coffin holds collegiate Maine state records in the 1500 meter run, 3:52.8, and the 3000 meter run, 8:17.6.",
+     "verified": true
+    },
+    {
+     "award_type": "new_england_champion",
+     "text": "New England Division III Cross Country Champion",
+     "year": 1982,
+     "count": null,
+     "sentence": "In cross country, he was the New England Division III Champion in 1982 and a three-time qualifier for the Division III Cross Country Nationals, finishing 27th as a senior.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Three-time qualifier for Division III Cross Country Nationals, 27th as a senior",
+     "year": null,
+     "count": 3,
+     "sentence": "In cross country, he was the New England Division III Champion in 1982 and a three-time qualifier for the Division III Cross Country Nationals, finishing 27th as a senior.",
+     "verified": true
+    },
+    {
+     "award_type": "boston_marathon",
+     "text": "Boston Marathon 2:27:04, 47th overall, 9th American",
+     "year": null,
+     "count": null,
+     "sentence": "While running with the Nike Boston team, he ran the Boston Marathon in 2:27:04, placing 47th overall and as the 9th American.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "First Maine resident at the Beach to Beacon 10-K",
+     "year": 2000,
+     "count": null,
+     "sentence": "In his last year as a 30-something runner, in 2000, Coffin ran the prestigious Beach to Beacon 10-K and earned the title as the first Maine resident against the best field of runners in the state.",
+     "verified": true
+    },
+    {
+     "award_type": "masters_champion",
+     "text": "Won the Patriot's Day 5-Miler in Portland and the April Amble in his first masters year",
+     "year": 2001,
+     "count": 2,
+     "sentence": "Coffin entered the Master’s Division in 2001 with real spring in his step, winning the Patriot’s Day 5-Miler in Portland and then the April Amble.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "5th in the Master's National Mile, 4:29",
+     "year": 2002,
+     "count": null,
+     "sentence": "In 2002, he was recruited to run the Master’s National Mile and finished 5th in a speedy 4:29.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Maine State Class A Track Championships",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:20",
+     "time_s": 260,
+     "year": null,
+     "place": 1,
+     "pr": false,
+     "surface": "track",
+     "sentence": "During his senior year, he was the Mile Champion in the Maine State Class A Track Championships, running 4:20.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:12",
+     "time_s": 252,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Coffin was recruited by Colby College as a miler and ran the mile as a college freshman, with a best of 4:12.",
+     "verified": true
+    },
+    {
+     "event": "NCAA Division III Championship",
+     "distance_text": "3000m steeplechase",
+     "distance_km": 3.0,
+     "time_text": "8:55",
+     "time_s": 535,
+     "year": 1983,
+     "place": 1,
+     "pr": false,
+     "surface": "track",
+     "sentence": "Coffin later became a three-time NCAA Division III All American in the steeplechase, placing 6th in 1981, placing 2nd in 1982, and winning the National Championship in 1983, running 8:55.",
+     "verified": true
+    },
+    {
+     "event": "Maine State Collegiate Meet",
+     "distance_text": "1500m",
+     "distance_km": 1.5,
+     "time_text": "3:52.8",
+     "time_s": 232.8,
+     "year": 1983,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Todd Coffin’s Personal Records include: 1500m – 3:52.8, Maine State Collegiate Meet, 1983; 3000m – 8:15.9, Boston vs. New York Track Meet, 1989; 5000m – 14:27, Bud Light Track Invitational, 1982; 8-K – 24:07, Riverside Twilight 8-K, 1989;10-K – 29:48, Eagle Straight Shot Road Race, 1987; 10 Miles – 50:49, Worcester 10 Miler, 1988; Marathon – 2:19:36, Houston Marathon, 1989.",
+     "verified": true,
+     "why": "time_s 232 -> 232.8 to match time_text"
+    },
+    {
+     "event": null,
+     "distance_text": "3000m",
+     "distance_km": 3.0,
+     "time_text": "8:17.6",
+     "time_s": 497.6,
+     "year": null,
+     "place": null,
+     "pr": false,
+     "surface": "track",
+     "sentence": "Coffin holds collegiate Maine state records in the 1500 meter run, 3:52.8, and the 3000 meter run, 8:17.6.",
+     "verified": true,
+     "why": "time_s 497 -> 497.6 to match time_text"
+    },
+    {
+     "event": "Boston vs. New York Track Meet",
+     "distance_text": "3000m",
+     "distance_km": 3.0,
+     "time_text": "8:15.9",
+     "time_s": 495.9,
+     "year": 1989,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Todd Coffin’s Personal Records include: 1500m – 3:52.8, Maine State Collegiate Meet, 1983; 3000m – 8:15.9, Boston vs. New York Track Meet, 1989; 5000m – 14:27, Bud Light Track Invitational, 1982; 8-K – 24:07, Riverside Twilight 8-K, 1989;10-K – 29:48, Eagle Straight Shot Road Race, 1987; 10 Miles – 50:49, Worcester 10 Miler, 1988; Marathon – 2:19:36, Houston Marathon, 1989.",
+     "verified": true,
+     "why": "time_s 495 -> 495.9 to match time_text"
+    },
+    {
+     "event": "Bud Light Track Invitational",
+     "distance_text": "5000m",
+     "distance_km": 5,
+     "time_text": "14:27",
+     "time_s": 867,
+     "year": 1982,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Todd Coffin’s Personal Records include: 1500m – 3:52.8, Maine State Collegiate Meet, 1983; 3000m – 8:15.9, Boston vs. New York Track Meet, 1989; 5000m – 14:27, Bud Light Track Invitational, 1982; 8-K – 24:07, Riverside Twilight 8-K, 1989;10-K – 29:48, Eagle Straight Shot Road Race, 1987; 10 Miles – 50:49, Worcester 10 Miler, 1988; Marathon – 2:19:36, Houston Marathon, 1989.",
+     "verified": true
+    },
+    {
+     "event": "Riverside Twilight 8-K",
+     "distance_text": "8K",
+     "distance_km": 8,
+     "time_text": "24:07",
+     "time_s": 1447,
+     "year": 1989,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Todd Coffin’s Personal Records include: 1500m – 3:52.8, Maine State Collegiate Meet, 1983; 3000m – 8:15.9, Boston vs. New York Track Meet, 1989; 5000m – 14:27, Bud Light Track Invitational, 1982; 8-K – 24:07, Riverside Twilight 8-K, 1989;10-K – 29:48, Eagle Straight Shot Road Race, 1987; 10 Miles – 50:49, Worcester 10 Miler, 1988; Marathon – 2:19:36, Houston Marathon, 1989.",
+     "verified": true
+    },
+    {
+     "event": "Eagle Straight Shot Road Race",
+     "distance_text": "10K",
+     "distance_km": 10,
+     "time_text": "29:48",
+     "time_s": 1788,
+     "year": 1987,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Todd Coffin’s Personal Records include: 1500m – 3:52.8, Maine State Collegiate Meet, 1983; 3000m – 8:15.9, Boston vs. New York Track Meet, 1989; 5000m – 14:27, Bud Light Track Invitational, 1982; 8-K – 24:07, Riverside Twilight 8-K, 1989;10-K – 29:48, Eagle Straight Shot Road Race, 1987; 10 Miles – 50:49, Worcester 10 Miler, 1988; Marathon – 2:19:36, Houston Marathon, 1989.",
+     "verified": true
+    },
+    {
+     "event": "Worcester 10 Miler",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "50:49",
+     "time_s": 3049,
+     "year": 1988,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Todd Coffin’s Personal Records include: 1500m – 3:52.8, Maine State Collegiate Meet, 1983; 3000m – 8:15.9, Boston vs. New York Track Meet, 1989; 5000m – 14:27, Bud Light Track Invitational, 1982; 8-K – 24:07, Riverside Twilight 8-K, 1989;10-K – 29:48, Eagle Straight Shot Road Race, 1987; 10 Miles – 50:49, Worcester 10 Miler, 1988; Marathon – 2:19:36, Houston Marathon, 1989.",
+     "verified": true
+    },
+    {
+     "event": "Houston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:21",
+     "time_s": 8460,
+     "year": 1987,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "The Houston Marathon took place in January with temperatures around 40 degrees, perfect weather for a transplanted New Englander; he ended up running 2:21 in his first marathon.",
+     "verified": true
+    },
+    {
+     "event": "Houston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:19:36",
+     "time_s": 8376,
+     "year": 1989,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "A second entry at the Houston Marathon in 1989 resulted in a 2:19:36 finish.",
+     "verified": true
+    },
+    {
+     "event": "Boston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:27:04",
+     "time_s": 8824,
+     "year": null,
+     "place": 47,
+     "pr": false,
+     "surface": "road",
+     "sentence": "While running with the Nike Boston team, he ran the Boston Marathon in 2:27:04, placing 47th overall and as the 9th American.",
+     "verified": true
+    },
+    {
+     "event": "Master's National Mile",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:29",
+     "time_s": 269,
+     "year": 2002,
+     "place": 5,
+     "pr": false,
+     "surface": "track",
+     "sentence": "In 2002, he was recruited to run the Master’s National Mile and finished 5th in a speedy 4:29.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "NCAA Division III steeplechase national champion in 1983 (8:55) and a three-time All American",
+    "Holds collegiate Maine state records in the 1500m (3:52.8) and 3000m (8:17.6)",
+    "Ran 2:19:36 at the 1989 Houston Marathon after a 2:21 debut there in 1987",
+    "Ran for Nike Boston alongside future Olympians Mark Coogan and Bob Kempainen",
+    "First Maine resident at the 2000 Beach to Beacon 10-K",
+    "Coaches the Colby College track and cross country teams"
+   ],
+   "scalars_verified": {
+    "occupation": true
+   }
+  },
+  {
+   "page_id": 228,
+   "name": "Christine Snow-Reaser",
+   "kind": "person",
+   "class_year": 2006,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": {
+    "town": "Old Orchard Beach",
+    "state": "ME",
+    "country": "USA",
+    "kind": "grew_up",
+    "sentence": "Christine Snow-Reaser grew up in the oceanside town of Old Orchard Beach.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Old Orchard Beach",
+     "state": "ME",
+     "kind": "grew_up",
+     "years": null,
+     "sentence": "Christine Snow-Reaser grew up in the oceanside town of Old Orchard Beach.",
+     "verified": true
+    },
+    {
+     "town": "Dayton",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "She lives in the town of Dayton, with her husband Rick, and three children, Mark, Erica and Luke.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Old Orchard Beach",
+     "town": "Old Orchard Beach",
+     "years": null,
+     "sentence": "One of her greatest running accomplishments came on the Bowdoin College campus, in 104-degree temperatures, when Christine won the 800, 1600, and 3200 meters, leading the Old Orchard Beach girls team to their first State Championship Title ever, an event governed by the Maine State Principals Association.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Eastern Kentucky University",
+     "years": null,
+     "degree": null,
+     "sentence": "Christine continued her stellar running career, earning a scholarship to Eastern Kentucky University.",
+     "verified": true
+    }
+   ],
+   "occupation": "Registered Nurse",
+   "roles": [],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "other",
+     "text": "Won the 200- and 400-meter dashes at the AAU Track and Field Championship",
+     "year": 1980,
+     "count": null,
+     "sentence": "She first took up running to get in shape for basketball in the summer of 1980, competing in the AAU track and Field Championship, where she won the 200- and 400-meter dashes.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Indoor track 600-meter dash state champion, setting the state record",
+     "year": null,
+     "count": null,
+     "sentence": "Her first state championship came during indoor track, where she won the 600-meter dash setting the state record at that time.",
+     "verified": true
+    },
+    {
+     "award_type": "state_record",
+     "text": "State record in the indoor 600-meter dash",
+     "year": null,
+     "count": null,
+     "sentence": "Her first state championship came during indoor track, where she won the 600-meter dash setting the state record at that time.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Class C State Cross-Country Champion three years in a row",
+     "year": null,
+     "count": 3,
+     "sentence": "During Christine’s senior year she won the Class C State Championship a 3rd time in a row, and finished 3rd at the T.A.C. National Championship, leading her Maine team to a national title.",
+     "verified": true
+    },
+    {
+     "award_type": "all_american",
+     "text": "All-American honors at the AAU Nationals in Kansas",
+     "year": null,
+     "count": null,
+     "sentence": "She competed in the AAU Nationals that year, earning All-American honors in Kansas.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Class C State Championship mile",
+     "year": null,
+     "count": null,
+     "sentence": "She continued her winning ways in outdoor track and field, taking the mile at the Class C State Championships and placing 3rd, in the 3000 meters, at the AAU Nationals at the University of Notre Dame.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "3rd in the 3000 meters at the AAU Nationals, University of Notre Dame",
+     "year": null,
+     "count": null,
+     "sentence": "She continued her winning ways in outdoor track and field, taking the mile at the Class C State Championships and placing 3rd, in the 3000 meters, at the AAU Nationals at the University of Notre Dame.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "3rd at the T.A.C. National Championship, leading the Maine team to a national title",
+     "year": null,
+     "count": null,
+     "sentence": "During Christine’s senior year she won the Class C State Championship a 3rd time in a row, and finished 3rd at the T.A.C. National Championship, leading her Maine team to a national title.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Won the 800, 1600 and 3200 meters at the state meet, leading Old Orchard Beach girls to their first state title",
+     "year": null,
+     "count": 3,
+     "sentence": "One of her greatest running accomplishments came on the Bowdoin College campus, in 104-degree temperatures, when Christine won the 800, 1600, and 3200 meters, leading the Old Orchard Beach girls team to their first State Championship Title ever, an event governed by the Maine State Principals Association.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Old Orchard Beach girls team's first State Championship Title",
+     "year": null,
+     "count": null,
+     "sentence": "One of her greatest running accomplishments came on the Bowdoin College campus, in 104-degree temperatures, when Christine won the 800, 1600, and 3200 meters, leading the Old Orchard Beach girls team to their first State Championship Title ever, an event governed by the Maine State Principals Association.",
+     "verified": true
+    },
+    {
+     "award_type": "state_record",
+     "text": "Class C record in the 3200 meters, 10:53, still standing",
+     "year": null,
+     "count": null,
+     "sentence": "She set the Class C record in the 3200 meters that still stands today, at 10.53.",
+     "verified": true
+    },
+    {
+     "award_type": "national_champion",
+     "text": "Won the 10,000 meters at the Junior Olympics at LSU, 35:30",
+     "year": null,
+     "count": null,
+     "sentence": "That summer Christine won the 10,000 meters at the Junior Olympics at LSU, with a time of 35.30 and she was featured in Sports Illustrated Magazine’s “Faces In the Crowd.”",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Featured in Sports Illustrated's Faces In the Crowd",
+     "year": null,
+     "count": null,
+     "sentence": "That summer Christine won the 10,000 meters at the Junior Olympics at LSU, with a time of 35.30 and she was featured in Sports Illustrated Magazine’s “Faces In the Crowd.”",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Four Ohio Valley Conference Cross-Country team titles at Eastern Kentucky; two individual titles",
+     "year": null,
+     "count": 4,
+     "sentence": "There she led her team to four Ohio Valley Conference Cross-Country Titles, winning two individual titles her freshman and senior years.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Eastern Kentucky school track records in the 2-mile and 3000 meters",
+     "year": null,
+     "count": 2,
+     "sentence": "She set two school track records, in the 2-mile and the 3000 meters.",
+     "verified": true
+    },
+    {
+     "award_type": "american_record",
+     "text": "Member of 4 x 1500 meter relay team that set a national record at North Carolina State University",
+     "year": null,
+     "count": null,
+     "sentence": "She was also a member of the 4 x 1500 meter relay team – a team that set a national record at North Carolina State University.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Chosen for the All-Time Ohio Valley Conference Team",
+     "year": null,
+     "count": null,
+     "sentence": "When Christine was finished her collegiate career she was one of the most accomplished runners ever to run for Eastern Kentucky, and was chosen as a member of the All-Time Ohio Valley Conference Team.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "3rd at the Marine Corps Marathon in 1989 and 1991",
+     "year": null,
+     "count": 2,
+     "sentence": "She placed 3rd two times at the Marine Corps Marathon, in 1989 and 1991 respectively.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Won the Columbia Marathon",
+     "year": 1991,
+     "count": null,
+     "sentence": "In 1991 Christine won the Columbia Marathon, dedicating her performance to her husband and brother, both of whom were serving in the armed forces, in the Gulf War.",
+     "verified": true
+    },
+    {
+     "award_type": "course_record",
+     "text": "Many course records in Maine road races and track events since 1993",
+     "year": null,
+     "count": null,
+     "sentence": "Christine came back home to her native Maine in 1993 and has won numerous road races and track events, setting many course records along the way.",
+     "verified": true
+    },
+    {
+     "award_type": "olympic_trials",
+     "text": "Qualified for and competed in the Olympic Marathon Trials, Columbia, South Carolina",
+     "year": 1996,
+     "count": null,
+     "sentence": "In 1996 Christine qualified for and competed in the Olympic Marathon Trials in Columbia, South Carolina.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Won the Maine women's division at the Beach to Beacon 10K in 2001 and 2002",
+     "year": null,
+     "count": 2,
+     "sentence": "In 2001 and 2002 Christine won the Maine division competition for women at the Beach to Beacon 10K and, in 2006 after turning 40, won the Maine Masters Women’s Division, placing as 3rd overall master, at Beach to Beacon.",
+     "verified": true
+    },
+    {
+     "award_type": "masters_champion",
+     "text": "Maine Masters Women's Division winner at Beach to Beacon, 3rd overall master",
+     "year": 2006,
+     "count": null,
+     "sentence": "In 2001 and 2002 Christine won the Maine division competition for women at the Beach to Beacon 10K and, in 2006 after turning 40, won the Maine Masters Women’s Division, placing as 3rd overall master, at Beach to Beacon.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Two individual Ohio Valley Conference cross-country titles, freshman and senior years",
+     "year": null,
+     "count": 2,
+     "sentence": "There she led her team to four Ohio Valley Conference Cross-Country Titles, winning two individual titles her freshman and senior years.",
+     "verified": true,
+     "added": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Maine state championship meet, Bowdoin College",
+     "distance_text": "3200m",
+     "distance_km": 3.2,
+     "time_text": "10:53",
+     "time_s": 653,
+     "year": null,
+     "place": 1,
+     "pr": false,
+     "surface": "track",
+     "sentence": "She set the Class C record in the 3200 meters that still stands today, at 10.53.",
+     "verified": true
+    },
+    {
+     "event": "Junior Olympics, LSU",
+     "distance_text": "10,000m",
+     "distance_km": 10,
+     "time_text": "35:30",
+     "time_s": 2130,
+     "year": null,
+     "place": 1,
+     "pr": false,
+     "surface": "track",
+     "sentence": "That summer Christine won the 10,000 meters at the Junior Olympics at LSU, with a time of 35.30 and she was featured in Sports Illustrated Magazine’s “Faces In the Crowd.”",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Three-time Class C state cross-country champion; won the 800, 1600 and 3200 in 104-degree heat to give Old Orchard Beach girls their first state title",
+    "Class C 3200m record of 10:53 still stands",
+    "Junior Olympics 10,000m champion at LSU (35:30) and a Sports Illustrated Faces In the Crowd",
+    "Led Eastern Kentucky to four Ohio Valley Conference cross-country titles; named to the All-Time OVC Team",
+    "Won the 1991 Columbia Marathon and placed 3rd twice at the Marine Corps Marathon",
+    "Competed in the 1996 Olympic Marathon Trials"
+   ],
+   "scalars_verified": {
+    "occupation": true
+   }
+  },
+  {
+   "page_id": 230,
+   "name": "Harold Hatch",
+   "kind": "person",
+   "class_year": 2006,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": 1939,
+   "died_year": null,
+   "hometown": {
+    "town": "Castine",
+    "state": "ME",
+    "country": "USA",
+    "kind": "birthplace",
+    "sentence": "Harold Hatch was born on October 30, 1939 in Castine, Maine, a quiet town located near the end of a peninsula in Penobscot Bay.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Castine",
+     "state": "ME",
+     "kind": "birthplace",
+     "years": "1939",
+     "sentence": "Harold Hatch was born on October 30, 1939 in Castine, Maine, a quiet town located near the end of a peninsula in Penobscot Bay.",
+     "verified": true
+    },
+    {
+     "town": "Southwest Harbor",
+     "state": "ME",
+     "kind": "moved_to",
+     "years": null,
+     "sentence": "During the years 1953 to 1955 they taught at Deer Isle/Stonington, and then they moved to Southwest Harbor. They invited Harold to live with them.",
+     "verified": true
+    },
+    {
+     "town": "Provo",
+     "state": "UT",
+     "kind": "moved_to",
+     "years": null,
+     "sentence": "Subsequently, the Hatches sold their house in Massachusetts, packed up their three kids, and left for Brigham Young University in Provo, Utah.",
+     "verified": true
+    },
+    {
+     "town": "Concord",
+     "state": "MA",
+     "kind": "worked",
+     "years": "11 years",
+     "sentence": "After graduating he took a job as director of athletics at the Middlesex School, a private boarding school in Concord, Mass.",
+     "verified": true
+    },
+    {
+     "town": "Braintree",
+     "state": "MA",
+     "kind": "worked",
+     "years": "19 years",
+     "sentence": "After 11 years there, he left and took a job at Thayer Academy, a private day school in Braintree, Mass., where he taught math and coached cross country, track, and girls basketball.",
+     "verified": true
+    },
+    {
+     "town": "Castine",
+     "state": "ME",
+     "kind": "worked",
+     "years": "25 summers",
+     "sentence": "Through the years Harold spent 25 summers running the golf shop and teaching both golf and tennis at the Castine Golf Club.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Deer Isle-Stonington",
+     "town": "Deer Isle",
+     "years": null,
+     "sentence": "Roger Davis was the basketball and baseball coach at Deer Isle-Stonington. He realized that a few of the students on those teams wanted to run in the fall. During Harold’s sophomore year Davis organized a five-man cross country team.",
+     "verified": true
+    },
+    {
+     "name": "Pemetic High School",
+     "town": null,
+     "years": "1955-1957",
+     "sentence": "In the fall of 1955, when Harold was a junior at Pemetic High School, he set the course record on the University of Maine cross country course while winning the Maine State Class M Cross Country Championship.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Boston University",
+     "years": null,
+     "degree": null,
+     "sentence": "The lure of an athletic scholarship landed Harold at Boston University and he had a great cross country season, winning all his dual meets and placing 2nd in the New England Freshman championships.",
+     "verified": true
+    },
+    {
+     "name": "University of Maine",
+     "years": null,
+     "degree": null,
+     "sentence": "However, he wasn’t happy at Boston University and transferred to the University of Maine, losing a year’s eligibility.",
+     "verified": true
+    },
+    {
+     "name": "Brigham Young University",
+     "years": null,
+     "degree": "master's degree",
+     "sentence": "Harold chose BYU because it had a nationally-ranked track team and he wanted to volunteer as a graduate assistant coach to learn more about coaching.",
+     "verified": true
+    }
+   ],
+   "occupation": "Math teacher and coach; director of athletics at the Middlesex School; ran the golf shop at the Castine Golf Club in summer",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "cross country, track and basketball, Massachusetts public schools",
+     "years": "seven years",
+     "sentence": "Harold’s career goal was to be a coach and he left UMaine after graduation to teach math and coach cross country, track and basketball in Massachusetts. After seven years in the public schools he decided to get a master’s degree.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "graduate assistant coach, Brigham Young University",
+     "years": null,
+     "sentence": "Harold chose BYU because it had a nationally-ranked track team and he wanted to volunteer as a graduate assistant coach to learn more about coaching.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "director of athletics, Middlesex School, Concord, Mass.",
+     "years": "11 years",
+     "sentence": "After graduating he took a job as director of athletics at the Middlesex School, a private boarding school in Concord, Mass.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "cross country, track and girls basketball, Thayer Academy, Braintree, Mass.",
+     "years": "19 years",
+     "sentence": "After 11 years there, he left and took a job at Thayer Academy, a private day school in Braintree, Mass., where he taught math and coached cross country, track, and girls basketball.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "women distance runners, MIT",
+     "years": "five years",
+     "sentence": "After 19 years he retired from teaching and spent five years coaching the women distance runners at MIT in cross country, indoor, and outdoor track.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Central Maine Striders",
+     "sentence": "Harold and Andrea ran with the Central Maine Striders a few summers and then joined the BAA.",
+     "verified": true
+    },
+    {
+     "name": "BAA",
+     "sentence": "Harold and Andrea ran with the Central Maine Striders a few summers and then joined the BAA.",
+     "verified": true
+    },
+    {
+     "name": "Boston Running Club",
+     "sentence": "Later on they joined the Boston Running Club.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "team_championship",
+     "text": "Hancock County cross country championship with Deer Isle-Stonington five-man team",
+     "year": null,
+     "count": null,
+     "sentence": "During Harold’s sophomore year Davis organized a five-man cross country team. The team won the Hancock County Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Hancock County (Class S) track championship",
+     "year": null,
+     "count": null,
+     "sentence": "The five members, all starters on the baseball team, would also win the Hancock County (Class S) track championship the following spring.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Maine State Class M Cross Country Champion",
+     "year": 1955,
+     "count": null,
+     "sentence": "In the fall of 1955, when Harold was a junior at Pemetic High School, he set the course record on the University of Maine cross country course while winning the Maine State Class M Cross Country Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "course_record",
+     "text": "Course record on the University of Maine cross country course",
+     "year": 1955,
+     "count": null,
+     "sentence": "In the fall of 1955, when Harold was a junior at Pemetic High School, he set the course record on the University of Maine cross country course while winning the Maine State Class M Cross Country Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "8th at the New England Championships, Storrs, Connecticut",
+     "year": 1955,
+     "count": null,
+     "sentence": "About a week later he finished 8th in the New England Championships in Storrs, Connecticut.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Won a 2-plus mile road race in Castine on July 4, 1956",
+     "year": 1956,
+     "count": null,
+     "sentence": "Road races were very hard to find in the State of Maine; however, on July 4, 1956, fourteen years before America went running, Harold Hatch won a 2-plus mile road race in Castine.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Class M Cross Country Champion again, breaking his own University of Maine course record",
+     "year": 1956,
+     "count": null,
+     "sentence": "A few months later Harold was again the Class M Cross Country Champion, breaking his own University of Maine course record.",
+     "verified": true
+    },
+    {
+     "award_type": "new_england_champion",
+     "text": "New England Cross Country Champion",
+     "year": 1956,
+     "count": null,
+     "sentence": "Harold regards himself as “self coached” and claims that through the power of goal-setting he was able to win the 1956 New England Cross Country Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "State Class M basketball championship with Pemetic",
+     "year": 1957,
+     "count": null,
+     "sentence": "In high school Harold’s first love was basketball, playing for coach Clyde Hayden at Pemetic, which won the State Class M Championship in 1957.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Bangor Daily News All State 3rd team, basketball",
+     "year": null,
+     "count": null,
+     "sentence": "He was selected for the Bangor Daily News All State 3rd team.",
+     "verified": true
+    },
+    {
+     "award_type": "other_hall_of_fame",
+     "text": "First high school athlete inducted into the Bangor Daily News Sports Hall of Fame",
+     "year": 1957,
+     "count": null,
+     "sentence": "For his combination of successes, Harold was selected by the Bangor Daily News, in 1957, as their first high school athlete to be inducted into the Bangor Daily News Sports Hall of Fame.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Class M Mile Championship in a state record 4:31.9",
+     "year": 1957,
+     "count": null,
+     "sentence": "He finished his senior year winning the Class M Mile Championship in a state record time of 4:31.9.",
+     "verified": true
+    },
+    {
+     "award_type": "state_record",
+     "text": "State record mile, 4:31.9",
+     "year": 1957,
+     "count": null,
+     "sentence": "He finished his senior year winning the Class M Mile Championship in a state record time of 4:31.9.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "2nd in the New England Freshman championships for Boston University",
+     "year": null,
+     "count": null,
+     "sentence": "The lure of an athletic scholarship landed Harold at Boston University and he had a great cross country season, winning all his dual meets and placing 2nd in the New England Freshman championships.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Member of the last University of Maine New England Cross Country Championship team; captain",
+     "year": null,
+     "count": null,
+     "sentence": "H ran 3rd-to-4th man on the last University of Maine New England Cross Country Championship Team and was elected captain of the UMaine cross country team.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Two-generation award with son James in an 11-mile race at Middlesex School",
+     "year": 1976,
+     "count": null,
+     "sentence": "They all finished the race and won the two-generation award.",
+     "verified": true
+    },
+    {
+     "award_type": "boston_marathon",
+     "text": "Boston Marathon best of 2:40",
+     "year": 1979,
+     "count": null,
+     "sentence": "He followed that run with a 2:44 time at Boston. His best time at Boston was a 2:40 in 1979.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "New England Masters record in the Masters Mile, 4:38.6, Harvard track",
+     "year": 1980,
+     "count": null,
+     "sentence": "Turning 40 in the fall of 1979, Harold began training in December to run the New England Masters Mile in January at the Harvard track. He set a New England Masters record, in a time of 4:38.6.",
+     "verified": true,
+     "why": "award_type new_england_champion -> other (bio says he set a record, not that he won); year set to 1980 (turned 40 fall 1979, race the following January)"
+    },
+    {
+     "award_type": "other",
+     "text": "2nd in the National Masters 10K Cross Country championships at age 50, Golden Gate Park",
+     "year": null,
+     "count": null,
+     "sentence": "At age 50 he was 2nd in the National Masters 10K Cross Country championships in Golden Gate Park, San Francisco, and ran 4:58.4 to win the New England 50-plus Masters Mile.",
+     "verified": true,
+     "why": "award_type masters_champion -> other (2nd place, not a title)"
+    },
+    {
+     "award_type": "masters_champion",
+     "text": "Won the New England 50-plus Masters Mile, 4:58.4",
+     "year": null,
+     "count": null,
+     "sentence": "At age 50 he was 2nd in the National Masters 10K Cross Country championships in Golden Gate Park, San Francisco, and ran 4:58.4 to win the New England 50-plus Masters Mile.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "World Masters Games, Eugene, Oregon (10K cross country, 5K track, 3K steeplechase)",
+     "year": 1989,
+     "count": null,
+     "sentence": "Andrea and Harold ran in the World Masters Games in Eugene, Oregon, on the famous Hayward Field track, in 1989.",
+     "verified": true
+    },
+    {
+     "award_type": "age_group_wins",
+     "text": "Overall winner of the Machias 5 Mile Race and a Castine race at age 40; numerous age group wins",
+     "year": null,
+     "count": null,
+     "sentence": "Locally, Harold had numerous age group wins around New England, including being the overall winner at the Machias 5 Mile Race and a Castine race, at age 40.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "10K and 8K Cross Country Masters team championships in Syracuse, Louisville and Boston",
+     "year": null,
+     "count": null,
+     "sentence": "They won a few 10K & 8K Cross Country Masters team championships in Syracuse, Louisville and Boston.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Class M Mile Championship",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:31.9",
+     "time_s": 271.9,
+     "year": 1957,
+     "place": 1,
+     "pr": false,
+     "surface": "track",
+     "sentence": "He finished his senior year winning the Class M Mile Championship in a state record time of 4:31.9.",
+     "verified": true,
+     "why": "time_s 271 -> 271.9 to match time_text"
+    },
+    {
+     "event": "Silver Lake Dodge Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "3:03",
+     "time_s": 10980,
+     "year": 1977,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "Harold’s first marathon was the Silver Lake Dodge Marathon the following spring. Three inches of wet snow was on the ground when he finished with a time of 3:03.",
+     "verified": true,
+     "why": "year set to 1977: bio says the following spring after the 1976 two-generation race"
+    },
+    {
+     "event": "Boston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:44",
+     "time_s": 9840,
+     "year": null,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "He followed that run with a 2:44 time at Boston.",
+     "verified": true
+    },
+    {
+     "event": "Boston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:40",
+     "time_s": 9600,
+     "year": 1979,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His best time at Boston was a 2:40 in 1979.",
+     "verified": true
+    },
+    {
+     "event": "New England Masters Mile, Harvard track",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:38.6",
+     "time_s": 278.6,
+     "year": 1980,
+     "place": null,
+     "pr": false,
+     "surface": "track",
+     "sentence": "Turning 40 in the fall of 1979, Harold began training in December to run the New England Masters Mile in January at the Harvard track. He set a New England Masters record, in a time of 4:38.6.",
+     "verified": true,
+     "why": "time_s 278 -> 278.6; year 1980 (January after turning 40 in fall 1979); surface indoor not stated, set track"
+    },
+    {
+     "event": "New England 50-plus Masters Mile",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:58.4",
+     "time_s": 298.4,
+     "year": null,
+     "place": 1,
+     "pr": false,
+     "surface": "unclear",
+     "sentence": "At age 50 he was 2nd in the National Masters 10K Cross Country championships in Golden Gate Park, San Francisco, and ran 4:58.4 to win the New England 50-plus Masters Mile.",
+     "verified": true,
+     "why": "time_s 298 -> 298.4 to match time_text"
+    }
+   ],
+   "notable": [
+    "Won the 1956 New England Cross Country Championship, out-kicking two runners in the last 200 yards",
+    "Two-time Maine Class M cross country champion (1955, 1956), each time setting the University of Maine course record",
+    "Class M mile champion in a state record 4:31.9 in 1957; first high school athlete in the Bangor Daily News Sports Hall of Fame",
+    "New England Masters Mile record of 4:38.6 at 40; Boston Marathon best 2:40 in 1979",
+    "Coached cross country and track for decades at Middlesex School, Thayer Academy and MIT",
+    "Wife Andrea has finished 30 consecutive Boston Marathons; daughter Sarah was first American woman at the 1995 London Marathon"
+   ],
+   "scalars_verified": {
+    "born_year": true,
+    "occupation": true
+   }
+  },
+  {
+   "page_id": 232,
+   "name": "OJ Logue",
+   "kind": "person",
+   "class_year": 2006,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": {
+    "town": "Southwest Harbor",
+    "state": "ME",
+    "country": "USA",
+    "kind": "residence",
+    "sentence": "Today, OJ and Barbara Logue have three children, Amanda, Peter and Robbie, and the family lives in Southwest Harbor.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Southwest Harbor",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "Today, OJ and Barbara Logue have three children, Amanda, Peter and Robbie, and the family lives in Southwest Harbor.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Orono High School",
+     "town": "Orono",
+     "years": null,
+     "sentence": "By the time he had graduated from Orono High School, OJ had starred on three state championship track teams.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "University of Southern Maine",
+     "years": "graduated 1977",
+     "degree": "B.A.",
+     "sentence": "In 1977 he graduated from the University of Southern Maine where, in his sophomore year, his 4th place finish in the NAIA regional qualifying meet in cross-country earned him an invitation to the national competition.",
+     "verified": true
+    },
+    {
+     "name": "University of Maine at Orono",
+     "years": "1981",
+     "degree": "Master's degree in education",
+     "sentence": "After earning his B.A. from USM. OJ earned his Master’s degree in education from the University of Maine at Orono in 1981 and later his Doctorate in education from Vanderbilt University in 1992.",
+     "verified": true
+    },
+    {
+     "name": "Vanderbilt University",
+     "years": "1992",
+     "degree": "Doctorate in education",
+     "sentence": "After earning his B.A. from USM. OJ earned his Master’s degree in education from the University of Maine at Orono in 1981 and later his Doctorate in education from Vanderbilt University in 1992.",
+     "verified": true
+    }
+   ],
+   "occupation": "Associate Dean of Academic Services, College of Education and Human Development, University of Maine",
+   "roles": [
+    {
+     "role": "board",
+     "where": "local, state and federal boards, councils and commissions for people with special needs",
+     "years": null,
+     "sentence": "He has served on countless local, state and federal boards, councils and commissions all related to bettering the lives of people with special needs.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "cross country and track, Bangor and Orono high schools and UMaine",
+     "years": null,
+     "sentence": "He has also coached both cross country and track athletes, at Bangor and Orono high schools, and at UMaine.",
+     "verified": true
+    }
+   ],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "team_championship",
+     "text": "Starred on three state championship track teams at Orono High School; captain of cross country, indoor and outdoor track",
+     "year": null,
+     "count": 3,
+     "sentence": "By the time he had graduated from Orono High School, OJ had starred on three state championship track teams. He would serve as captain for all three teams – cross country, indoor track and outdoor track.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "4th in the state 2-mile championship",
+     "year": 1973,
+     "count": null,
+     "sentence": "In 1973 he took 4th place in the state 2-mile championship, and in 1974 he was 2nd in the state 1000-yard competition.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "2nd in the state 1000-yard",
+     "year": 1974,
+     "count": null,
+     "sentence": "In 1973 he took 4th place in the state 2-mile championship, and in 1974 he was 2nd in the state 1000-yard competition.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Won the 2-mile at the Penobscot Valley Conference Championships; 4th at the state outdoor championships",
+     "year": 1974,
+     "count": null,
+     "sentence": "En route to the 1974 state meet, he won the 2-mile event at the Penobscot Valley Conference Championships and then took 4th in the event at the state outdoor championships.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "4th in the NAIA regional cross-country qualifier, earning a national invitation",
+     "year": null,
+     "count": null,
+     "sentence": "In 1977 he graduated from the University of Southern Maine where, in his sophomore year, his 4th place finish in the NAIA regional qualifying meet in cross-country earned him an invitation to the national competition.",
+     "verified": true
+    },
+    {
+     "award_type": "boston_marathon",
+     "text": "First Maine finisher at the Boston Marathon, 2:26:06",
+     "year": 1981,
+     "count": null,
+     "sentence": "Among the road racing performances he is most proud of these were posted that very year: Boston Marathon, 1st Maine finisher, 2:26:06; Maine Coast Marathon, 1st Maine finisher, 2:27:44; Kingfield 10-K, 31:47; Tour du Lac 10-miler, 52:47; Bar Harbor Half Marathon, 1:11:37.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "First Maine finisher at the Maine Coast Marathon, 2:27:44",
+     "year": 1981,
+     "count": null,
+     "sentence": "Among the road racing performances he is most proud of these were posted that very year: Boston Marathon, 1st Maine finisher, 2:26:06; Maine Coast Marathon, 1st Maine finisher, 2:27:44; Kingfield 10-K, 31:47; Tour du Lac 10-miler, 52:47; Bar Harbor Half Marathon, 1:11:37.",
+     "verified": true
+    },
+    {
+     "award_type": "olympian",
+     "text": "First Maine Deaf Olympian, representing the United States at the Deaf Olympics in Cologne, West Germany",
+     "year": 1981,
+     "count": null,
+     "sentence": "Also, in 1981, OJ Logue became the first Maine Deaf Olympian, representing the United States in track and field at the Deaf Olympics in Cologne, West Germany.",
+     "verified": true
+    },
+    {
+     "award_type": "olympic_trials",
+     "text": "Top three at the U.S. Deaf Olympics trials in the 5K, 10K and 25K",
+     "year": 1981,
+     "count": 3,
+     "sentence": "At the U.S. trials he finished in the top three in three different events – 5K, 10K, and 25 K.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "6th in the 25K at the Deaf Olympics in Cologne",
+     "year": 1981,
+     "count": null,
+     "sentence": "He also took 6th place in the 25K.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "First Maine finisher at the Maine Coast Marathon, 2:27:44",
+     "year": 1982,
+     "count": null,
+     "sentence": "In 1982, OJ was the first Maine finisher in the Maine Coast Marathon (2:27:44).",
+     "verified": true
+    },
+    {
+     "award_type": "olympian",
+     "text": "Qualified for the 1985 Deaf Olympics in Los Angeles (dropped out of the marathon with a broken ankle)",
+     "year": 1985,
+     "count": null,
+     "sentence": "OJ would qualify for the Deaf Olympics of 1985, held in Los Angeles, but have to drop out of the marathon due to a bad ankle that he had broken in February of that year.",
+     "verified": true
+    },
+    {
+     "award_type": "olympian",
+     "text": "Made his third U.S. Deaf Olympics team for the New Zealand games (did not compete)",
+     "year": 1989,
+     "count": 3,
+     "sentence": "He made his third U.S. team, for the New Zealand games in 1989, but did not compete because of a family illness.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Boston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:26:06",
+     "time_s": 8766,
+     "year": 1981,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "Among the road racing performances he is most proud of these were posted that very year: Boston Marathon, 1st Maine finisher, 2:26:06; Maine Coast Marathon, 1st Maine finisher, 2:27:44; Kingfield 10-K, 31:47; Tour du Lac 10-miler, 52:47; Bar Harbor Half Marathon, 1:11:37.",
+     "verified": true
+    },
+    {
+     "event": "Maine Coast Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:27:44",
+     "time_s": 8864,
+     "year": 1981,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "Among the road racing performances he is most proud of these were posted that very year: Boston Marathon, 1st Maine finisher, 2:26:06; Maine Coast Marathon, 1st Maine finisher, 2:27:44; Kingfield 10-K, 31:47; Tour du Lac 10-miler, 52:47; Bar Harbor Half Marathon, 1:11:37.",
+     "verified": true
+    },
+    {
+     "event": "Kingfield 10-K",
+     "distance_text": "10K",
+     "distance_km": 10,
+     "time_text": "31:47",
+     "time_s": 1907,
+     "year": 1981,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "Among the road racing performances he is most proud of these were posted that very year: Boston Marathon, 1st Maine finisher, 2:26:06; Maine Coast Marathon, 1st Maine finisher, 2:27:44; Kingfield 10-K, 31:47; Tour du Lac 10-miler, 52:47; Bar Harbor Half Marathon, 1:11:37.",
+     "verified": true
+    },
+    {
+     "event": "Tour du Lac 10-miler",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "52:47",
+     "time_s": 3167,
+     "year": 1981,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "Among the road racing performances he is most proud of these were posted that very year: Boston Marathon, 1st Maine finisher, 2:26:06; Maine Coast Marathon, 1st Maine finisher, 2:27:44; Kingfield 10-K, 31:47; Tour du Lac 10-miler, 52:47; Bar Harbor Half Marathon, 1:11:37.",
+     "verified": true
+    },
+    {
+     "event": "Bar Harbor Half Marathon",
+     "distance_text": "Half marathon",
+     "distance_km": 21.0975,
+     "time_text": "1:11:37",
+     "time_s": 4297,
+     "year": 1981,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "Among the road racing performances he is most proud of these were posted that very year: Boston Marathon, 1st Maine finisher, 2:26:06; Maine Coast Marathon, 1st Maine finisher, 2:27:44; Kingfield 10-K, 31:47; Tour du Lac 10-miler, 52:47; Bar Harbor Half Marathon, 1:11:37.",
+     "verified": true
+    },
+    {
+     "event": "Deaf Olympics, Cologne",
+     "distance_text": "5K",
+     "distance_km": 5,
+     "time_text": "15:01",
+     "time_s": 901,
+     "year": 1981,
+     "place": 7,
+     "pr": true,
+     "surface": "track",
+     "sentence": "At the Games in Cologne, OJ set personal records for himself with a 15:01 clocking in the 5K, good enough for 7th place, and 31:36 in the 10K, for 6th place.",
+     "verified": true
+    },
+    {
+     "event": "Deaf Olympics, Cologne",
+     "distance_text": "10K",
+     "distance_km": 10,
+     "time_text": "31:36",
+     "time_s": 1896,
+     "year": 1981,
+     "place": 6,
+     "pr": true,
+     "surface": "track",
+     "sentence": "At the Games in Cologne, OJ set personal records for himself with a 15:01 clocking in the 5K, good enough for 7th place, and 31:36 in the 10K, for 6th place.",
+     "verified": true
+    },
+    {
+     "event": "Maine Coast Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:27:44",
+     "time_s": 8864,
+     "year": 1982,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "In 1982, OJ was the first Maine finisher in the Maine Coast Marathon (2:27:44).",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Overcame deafness, speech impairments and severe asthma to become the first Maine Deaf Olympian (Cologne, 1981)",
+    "Set PRs of 15:01 (5K, 7th) and 31:36 (10K, 6th) at the 1981 Deaf Olympics; made three U.S. teams (1981, 1985, 1989)",
+    "First Maine finisher at the 1981 Boston Marathon in 2:26:06 and at the Maine Coast Marathon in 1981 and 1982",
+    "Ran the Rowdies 400 mile relay five times and a 30-mile solo benefit run in 1982 that raised over $9,000 for a boy with leukemia",
+    "Captain of three state championship track teams at Orono High School",
+    "Doctorate in education from Vanderbilt; Associate Dean at the University of Maine; coached at Bangor, Orono and UMaine"
+   ],
+   "scalars_verified": {
+    "occupation": true
+   }
+  },
+  {
+   "page_id": 234,
+   "name": "Paul Firlotte",
+   "kind": "person",
+   "class_year": 2006,
+   "formal_name": null,
+   "nicknames": [
+    "The Ellsworth Express"
+   ],
+   "born_year": 1933,
+   "died_year": null,
+   "hometown": {
+    "town": "Ellsworth",
+    "state": "ME",
+    "country": "USA",
+    "kind": "birthplace",
+    "sentence": "Paul Firlotte was born March 27, 1933, in Ellsworth, the son of Joseph and Laura Firlotte.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Ellsworth",
+     "state": "ME",
+     "kind": "birthplace",
+     "years": "1933",
+     "sentence": "Paul Firlotte was born March 27, 1933, in Ellsworth, the son of Joseph and Laura Firlotte.",
+     "verified": true
+    },
+    {
+     "town": "Millinocket",
+     "state": "ME",
+     "kind": "moved_to",
+     "years": null,
+     "sentence": "He married his wife Pat in 1955, and after college they moved to Millinocket, where Paul began his career as an electrical engineer at Great Northern Paper Co., retiring after 35 years as Power Systems Manager.",
+     "verified": true
+    },
+    {
+     "town": "Ellsworth",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "The Firlottes have returned to Paul’s childhood farm in Ellsworth, owned by his family since 1834.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Ellsworth High School",
+     "town": "Ellsworth",
+     "years": "1948-",
+     "sentence": "After graduating from the one-room Otis Grammar School in 1947, he entered Ellsworth High School in September 1948 “with no particular aspirations,” but running was soon to change his future dramatically.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "University of Maine",
+     "years": "varsity 1953-1955",
+     "degree": null,
+     "sentence": "Paul’s success at the University of Maine in Orono was just as remarkable. In an era when freshmen weren’t allowed to compete, Paul won the Yankee Conference championships all three of his varsity years, 1953, ’54 and ’55.",
+     "verified": true
+    }
+   ],
+   "occupation": "Electrical engineer at Great Northern Paper Co., retired after 35 years as Power Systems Manager",
+   "roles": [
+    {
+     "role": "board",
+     "where": "Baxter State Park Authority advisory committee",
+     "years": "fifteen years",
+     "sentence": "He served on the Baxter State Park Authority advisory committee for fifteen years and the Allagash Wilderness Riverway advisory committee for several years.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Allagash Wilderness Riverway advisory committee",
+     "years": "several years",
+     "sentence": "He served on the Baxter State Park Authority advisory committee for fifteen years and the Allagash Wilderness Riverway advisory committee for several years.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "chairman, Ellsworth High School Alumni Association investment committee",
+     "years": null,
+     "sentence": "Paul is active in genealogical research and serves as chairman of the Ellsworth High School Alumni Association’s investment committee.",
+     "verified": true
+    }
+   ],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "course_record",
+     "text": "Tied the State Prep School record of 13:55 on the University of Maine cross-country course",
+     "year": 1949,
+     "count": null,
+     "sentence": "A week later he tied the State Prep School record of 13 minutes 55 seconds on the University of Maine cross-country course, comfortably defeating the UMaine freshman team.",
+     "verified": true
+    },
+    {
+     "award_type": "course_record",
+     "text": "Won the six-school regional championship in a new high school course record 13:42",
+     "year": 1949,
+     "count": null,
+     "sentence": "On Oct. 21, he won the six-school regional championship on the same course, setting a new high school record of 13:42.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "State High School Cross-Country Champion, lowering the course record to 13:34.4",
+     "year": 1949,
+     "count": null,
+     "sentence": "On Nov. 3, Paul won the State High School Championship, again lowering the course record to 13:34.4, a championship that included all Maine schools, since at the time there were no divisions by school size.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "2nd in the New England High School Championship, Middletown, Conn., to John Kelley",
+     "year": 1949,
+     "count": null,
+     "sentence": "A week later, capping a sensational sophomore season, Paul finished second in the six-state New England High School Championship in Middletown, Conn., to John Kelley, a senior from New London, Conn., who won the 1953 National Collegiate Championship his senior year.",
+     "verified": true
+    },
+    {
+     "award_type": "course_record",
+     "text": "Cut the University of Maine course record to 12:49.6 against the UMaine freshmen",
+     "year": 1950,
+     "count": null,
+     "sentence": "Paul chopped almost 45 seconds off his record the next day with 12:49.6, beating the first UMaine runner by 30 seconds.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Maine high school cross-country champion in 1950 and 1951 (three state titles in all)",
+     "year": null,
+     "count": 3,
+     "sentence": "He easily won the Maine high school cross-country championships in 1950 and 1951.",
+     "verified": true
+    },
+    {
+     "award_type": "new_england_champion",
+     "text": "New England High School cross-country champion, beating defending champion William King of Boston English",
+     "year": 1951,
+     "count": null,
+     "sentence": "Although the flu stole his opportunity to win the 1950 New England championship race, Paul finished his stellar high school career with a victory in 1951 over the defending champion, William King of Boston English.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Undefeated in Maine high school cross-country; thought to be the only Maine runner to do so",
+     "year": null,
+     "count": null,
+     "sentence": "In dominating his competition, Paul Firlotte is thought to be the only Maine high school cross-country runner to go undefeated against Maine competition.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Yankee Conference cross-country champion all three varsity years",
+     "year": null,
+     "count": 3,
+     "sentence": "In an era when freshmen weren’t allowed to compete, Paul won the Yankee Conference championships all three of his varsity years, 1953, ’54 and ’55.",
+     "verified": true
+    },
+    {
+     "award_type": "new_england_champion",
+     "text": "New England collegiate cross-country champion, Franklin Field, Boston",
+     "year": 1955,
+     "count": null,
+     "sentence": "Punctuating a superlative career, he ended with a flourish, winning the New England collegiate championship his senior year at Franklin Field in Boston and leading his University of Maine quintet to the team championship with a score of 42, besting second place Providence College’s 68 points.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Led University of Maine to the New England collegiate team championship, 42 points to Providence College's 68",
+     "year": 1955,
+     "count": null,
+     "sentence": "Punctuating a superlative career, he ended with a flourish, winning the New England collegiate championship his senior year at Franklin Field in Boston and leading his University of Maine quintet to the team championship with a score of 42, besting second place Providence College’s 68 points.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Portland Boys' Club 5-miler: 2nd in 1954, won in 1955 (25:01) and 1956",
+     "year": null,
+     "count": 2,
+     "sentence": "In limited post-collegiate competition, given the few regular road races of the era, Paul finished second at the Portland Boys’ Club 5-miler in 1954, winning the event in 1955 with a 25:01 and winning it again in 1956.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Bangor Daily News Maine Athlete of the Year",
+     "year": 1955,
+     "count": null,
+     "sentence": "In 1955 he was awarded the 1955 Maine Athlete of the Year by the Bangor Daily News, and in 1992 Paul was inducted into the University of Maine Sports Hall of Fame.",
+     "verified": true
+    },
+    {
+     "award_type": "other_hall_of_fame",
+     "text": "University of Maine Sports Hall of Fame",
+     "year": 1992,
+     "count": null,
+     "sentence": "In 1955 he was awarded the 1955 Maine Athlete of the Year by the Bangor Daily News, and in 1992 Paul was inducted into the University of Maine Sports Hall of Fame.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "University of Maine cross-country course, against UMaine freshmen",
+     "distance_text": null,
+     "distance_km": null,
+     "time_text": "13:55",
+     "time_s": 835,
+     "year": 1949,
+     "place": 1,
+     "pr": false,
+     "surface": "xc",
+     "sentence": "A week later he tied the State Prep School record of 13 minutes 55 seconds on the University of Maine cross-country course, comfortably defeating the UMaine freshman team.",
+     "verified": true
+    },
+    {
+     "event": "Six-school regional championship, University of Maine course",
+     "distance_text": null,
+     "distance_km": null,
+     "time_text": "13:42",
+     "time_s": 822,
+     "year": 1949,
+     "place": 1,
+     "pr": false,
+     "surface": "xc",
+     "sentence": "On Oct. 21, he won the six-school regional championship on the same course, setting a new high school record of 13:42.",
+     "verified": true
+    },
+    {
+     "event": "Maine State High School Cross-Country Championship",
+     "distance_text": null,
+     "distance_km": null,
+     "time_text": "13:34.4",
+     "time_s": 814.4,
+     "year": 1949,
+     "place": 1,
+     "pr": false,
+     "surface": "xc",
+     "sentence": "On Nov. 3, Paul won the State High School Championship, again lowering the course record to 13:34.4, a championship that included all Maine schools, since at the time there were no divisions by school size.",
+     "verified": true,
+     "why": "time_s 814 -> 814.4 to match time_text"
+    },
+    {
+     "event": "Ellsworth High School against University of Maine freshmen",
+     "distance_text": null,
+     "distance_km": null,
+     "time_text": "12:49.6",
+     "time_s": 769.6,
+     "year": 1950,
+     "place": 1,
+     "pr": true,
+     "surface": "xc",
+     "sentence": "Paul chopped almost 45 seconds off his record the next day with 12:49.6, beating the first UMaine runner by 30 seconds.",
+     "verified": true,
+     "why": "time_s 769 -> 769.6 to match time_text"
+    },
+    {
+     "event": "Portland Boys' Club 5-miler",
+     "distance_text": "5 mile",
+     "distance_km": 8.047,
+     "time_text": "25:01",
+     "time_s": 1501,
+     "year": 1955,
+     "place": 1,
+     "pr": false,
+     "surface": "road",
+     "sentence": "In limited post-collegiate competition, given the few regular road races of the era, Paul finished second at the Portland Boys’ Club 5-miler in 1954, winning the event in 1955 with a 25:01 and winning it again in 1956.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Never beaten in a Maine high school cross-country meet; Maine state champion 1949, 1950 and 1951, nicknamed The Ellsworth Express",
+    "Cut the University of Maine course record from 13:55 to 12:49.6 between 1949 and 1950",
+    "1951 New England High School cross-country champion; 2nd in 1949 to John Kelley the Younger",
+    "Won the Yankee Conference title all three varsity years (1953-55) and the 1955 New England collegiate championship, leading UMaine to the team title",
+    "Bangor Daily News Maine Athlete of the Year 1955; University of Maine Sports Hall of Fame 1992",
+    "Electrical engineer at Great Northern Paper for 35 years, retiring as Power Systems Manager"
+   ],
+   "scalars_verified": {
+    "born_year": true,
+    "occupation": true
+   }
+  }
+ ]
+}

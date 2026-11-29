@@ -1,0 +1,6 @@
+2026-11-29T10:41:05-05:00 step 1 read builder, shooter, data shapes (140 files, densest lane-year 21 for page 389, 15 with nothing, 98 without photo)
+2026-11-29T10:49:04-05:00 step 2 builder rewritten for any page_id (--pid, --all), lanes and few-data modes, name plate, crests for all 12 badges; built 157 434 383 23 53
+2026-11-29T10:58:31-05:00 step 3 shooter takes page ids and --all, measures dot overlaps and missing dots; five inductees pass at 1920x1080 and 1366x768 (fixes: non-monotonic swarm fallback, empty pagers, axis label steps, facts in the right column when data is thin)
+2026-11-29T11:03:43-05:00 step 4 --all built 140 of 140 (56 lanes, 84 few); measuring all at both sizes
+2026-11-29T11:08:32-05:00 step 5 thin-data fixes: clocks hand spare height to the biography, lone notes grow, more not-positive words filtered; rebuilt all 140; full measure started
+2026-11-29T11:19:06-05:00 step 6 full measure 280 of 280 pass (scroll 0, inner 0, font >= 22, controls 56 or none, overlaps 0, missing 0, clipped 0); age span from counted finishes; final --all build 140 of 140; Bob's variant page and shots refreshed

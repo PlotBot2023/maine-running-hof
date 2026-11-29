@@ -1,0 +1,6204 @@
+{
+"version": "eras-2026-11-29.1",
+"series": {
+"year": [
+1989,
+1990,
+1991,
+1992,
+1994,
+1995,
+1996,
+1997,
+1998,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015,
+2016,
+2018,
+2020,
+2024,
+2026
+],
+"finishers": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+11959,
+17493,
+19963,
+24870,
+27803,
+28574,
+29135,
+34100,
+38996,
+39843,
+43860,
+50606,
+33207,
+54677,
+50349,
+62106,
+3999,
+null,
+null,
+null,
+null,
+null
+],
+"races": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+35,
+91,
+59,
+89,
+106,
+95,
+99,
+135,
+158,
+144,
+210,
+227,
+81,
+232,
+211,
+291,
+30,
+null,
+null,
+null,
+null,
+null
+],
+"inductees": [
+5,
+4,
+5,
+5,
+4,
+5,
+5,
+6,
+5,
+5,
+5,
+0,
+6,
+0,
+6,
+0,
+4,
+0,
+4,
+0,
+6,
+0,
+6,
+0,
+8,
+0,
+9,
+10,
+10,
+10,
+7
+],
+"median_age": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+38.0,
+38.0,
+38.0,
+38.0,
+38.0,
+38.0,
+38.0,
+37.0,
+38.0,
+37.0,
+37.0,
+38.0,
+38.0,
+37.0,
+37.0,
+38.0,
+41.0,
+null,
+null,
+null,
+null,
+null
+],
+"women_share": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+0.4258,
+0.4173,
+0.4105,
+0.4196,
+0.4344,
+0.4378,
+0.4572,
+0.4661,
+0.4952,
+0.4995,
+0.5306,
+0.5268,
+0.5169,
+0.5324,
+0.5518,
+0.5538,
+0.5511,
+null,
+null,
+null,
+null,
+null
+],
+"median_5K": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+1553,
+1588,
+1573,
+1562,
+1550,
+1543,
+1605,
+1617,
+1694,
+1671,
+1684,
+1718,
+1750,
+1771,
+1835,
+1863,
+1732,
+null,
+null,
+null,
+null,
+null
+],
+"fast10_5K": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+1129,
+1186,
+1161,
+1103,
+1115,
+923,
+1189,
+1185,
+1202,
+1232,
+1144,
+1216,
+1310,
+1246,
+1331,
+1287,
+1278,
+null,
+null,
+null,
+null,
+null
+],
+"sd_5K": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+2331.296434542274,
+15315.779957487026,
+1616.7135967227857,
+2274.949868260822,
+2369.6385934550844,
+2265.5305068413177,
+4487.218376691772,
+594.3812983820931,
+1712.0092403897718,
+2061.7272766547135,
+3948.9750983187955,
+1113.0512945391026,
+537.4995255056735,
+1314.232444491007,
+2775.0445937922445,
+2372.492767406857,
+440.4286259022914,
+null,
+null,
+null,
+null,
+null
+],
+"n_5K": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+4322,
+5269,
+5924,
+9199,
+8915,
+9628,
+8911,
+11128,
+15892,
+16898,
+18937,
+21438,
+13303,
+25957,
+22593,
+32610,
+2364,
+0,
+0,
+0,
+0,
+0
+],
+"median_10K": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+3017,
+3057,
+3140,
+3030,
+2969,
+3166,
+3183,
+3151,
+3182,
+3281,
+3222,
+3254,
+3404,
+3371,
+3365,
+3426,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"fast10_10K": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+2415,
+2381,
+2486,
+1902,
+1697,
+2444,
+2410,
+1431,
+1277,
+2521,
+1556,
+2478,
+2673,
+2592,
+2618,
+2646,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"sd_10K": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+576.0767054959507,
+620.259686819344,
+651.0392007323727,
+823.9020210906638,
+886.8401366545482,
+1499.716787655101,
+867.5449235791864,
+988.2628582559308,
+1049.0058818361863,
+804.8708777899727,
+1039.733758341211,
+795.2536625263702,
+740.9138891886901,
+769.2377686113217,
+717.6898507955151,
+864.7656450852996,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"n_10K": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+3247,
+4074,
+3982,
+6281,
+6611,
+5848,
+5961,
+7518,
+7187,
+6882,
+8751,
+8253,
+9103,
+10038,
+9897,
+10345,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"median_Half marathon": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+6646,
+6790,
+1311,
+null,
+null,
+6783,
+7483,
+7659,
+7463,
+7522,
+9171,
+8183,
+13221,
+7167,
+8128,
+9021,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"fast10_Half marathon": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+5488,
+5450,
+1143,
+null,
+null,
+5460,
+4774,
+5181,
+5983,
+6249,
+6275,
+2175,
+6125,
+1465,
+5443,
+1094,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"sd_Half marathon": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+1171.6325424108752,
+1261.5721865912203,
+106.85207070896148,
+null,
+null,
+1261.610874461903,
+5046.39061777877,
+5104.614997809284,
+1936.331033098354,
+1232.778999067982,
+5708.356496784031,
+5933.896370924314,
+6153.091019640091,
+10670.415959952612,
+4618.885928732521,
+6708.769886497596,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"n_Half marathon": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+644,
+479,
+52,
+0,
+0,
+369,
+2429,
+2273,
+2171,
+603,
+1796,
+2167,
+1587,
+2244,
+4273,
+2199,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"median_Marathon": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+13894,
+14641,
+13958,
+null,
+7543,
+14450,
+null,
+15271,
+17389,
+14390,
+11294,
+16364,
+16468,
+11590,
+13822,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"fast10_Marathon": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+10754,
+11901,
+1587,
+null,
+5218,
+475,
+null,
+1600,
+17180,
+484,
+10647,
+12574,
+12830,
+703,
+8786,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"sd_Marathon": [
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+null,
+4171.36715727486,
+2946.935089745391,
+5327.722015563999,
+null,
+5168.335453200738,
+6768.572237897742,
+null,
+6762.934861573573,
+204.510923359701,
+5852.902224531501,
+555.808171584075,
+4980.604383908861,
+4305.536234548265,
+6641.531120787238,
+4471.135834789642,
+null,
+null,
+null,
+null,
+null,
+null,
+null
+],
+"n_Marathon": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+429,
+473,
+826,
+0,
+1938,
+795,
+0,
+326,
+32,
+770,
+33,
+780,
+926,
+1085,
+398,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"all": {
+"5K": {
+"n": 233288,
+"median": 1706,
+"sd": 3250.722474807076,
+"fast10": 1211,
+"years": "1999 to 2015"
+},
+"10K": {
+"n": 113978,
+"median": 3238,
+"sd": 905.6058386500415,
+"fast10": 2359,
+"years": "1999 to 2015"
+},
+"Half marathon": {
+"n": 23286,
+"median": 7834,
+"sd": 5941.256944246672,
+"fast10": 2393,
+"years": "1999 to 2015"
+},
+"Marathon": {
+"n": 8811,
+"median": 13922,
+"sd": 6100.518337351664,
+"fast10": 1826,
+"years": "1999 to 2015"
+}
+}
+},
+"eras": [
+{
+"scope": "league",
+"label": "1999 to 2006",
+"year_from": 1999,
+"year_to": 2006,
+"method": "pelt",
+"series": "finishers,races,median_5K,median_10K",
+"n": 193897,
+"mean": 1573.875,
+"sd": 25.320137736592194,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006
+],
+"finishers_a_year": [
+11959,
+17493,
+19963,
+24870,
+27803,
+28574,
+29135,
+34100
+],
+"median_5K_s": [
+1553,
+1588,
+1573,
+1562,
+1550,
+1543,
+1605,
+1617
+]
+}
+},
+{
+"scope": "league",
+"label": "2007 to 2015",
+"year_from": 2007,
+"year_to": 2015,
+"method": "pelt",
+"series": "finishers,races,median_5K,median_10K",
+"n": 377643,
+"mean": 1746.4444444444443,
+"sd": 62.718260872839735,
+"detail": {
+"years": [
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"finishers_a_year": [
+38996,
+39843,
+43860,
+50606,
+33207,
+54677,
+50349,
+62106,
+3999
+],
+"median_5K_s": [
+1694,
+1671,
+1684,
+1718,
+1750,
+1771,
+1835,
+1863,
+1732
+]
+}
+},
+{
+"scope": "league",
+"label": "1980s",
+"year_from": 1980,
+"year_to": 1989,
+"method": "decade",
+"series": "inductees",
+"n": 5,
+"mean": null,
+"sd": null,
+"detail": {
+"years": [
+1989
+]
+}
+},
+{
+"scope": "league",
+"label": "1990s",
+"year_from": 1990,
+"year_to": 1999,
+"method": "decade",
+"series": "inductees",
+"n": 44,
+"mean": null,
+"sd": null,
+"detail": {
+"years": [
+1990,
+1991,
+1992,
+1994,
+1995,
+1996,
+1997,
+1998,
+1999
+]
+}
+},
+{
+"scope": "league",
+"label": "2000s",
+"year_from": 2000,
+"year_to": 2009,
+"method": "decade",
+"series": "inductees",
+"n": 25,
+"mean": null,
+"sd": null,
+"detail": {
+"years": [
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009
+]
+}
+},
+{
+"scope": "league",
+"label": "2010s",
+"year_from": 2010,
+"year_to": 2019,
+"method": "decade",
+"series": "inductees",
+"n": 39,
+"mean": null,
+"sd": null,
+"detail": {
+"years": [
+2010,
+2011,
+2012,
+2013,
+2014,
+2015,
+2016,
+2018
+]
+}
+},
+{
+"scope": "league",
+"label": "2020s",
+"year_from": 2020,
+"year_to": 2029,
+"method": "decade",
+"series": "inductees",
+"n": 27,
+"mean": null,
+"sd": null,
+"detail": {
+"years": [
+2020,
+2024,
+2026
+]
+}
+},
+{
+"scope": "career",
+"inductee_id": 53,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 10,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 23,
+"label": "peak",
+"year_from": 1974,
+"year_to": 2000,
+"method": "career_phase",
+"series": "pace",
+"n": 11,
+"mean": -0.27383741718975424,
+"sd": 0.23667760537148386,
+"detail": {
+"years": [
+1974,
+1979,
+1980,
+1981,
+1982,
+1983,
+1984,
+2000
+],
+"best_year": 1982,
+"z_by_year": {
+"1974": 0.197,
+"1979": -0.062,
+"1980": -0.334,
+"1981": -0.357,
+"1982": -0.567,
+"1983": -0.512,
+"1984": -0.398,
+"2000": -0.157
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 23,
+"label": "enduring",
+"year_from": 2010,
+"year_to": 2010,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 3.21756193026109,
+"sd": null,
+"detail": {
+"years": [
+2010
+],
+"best_year": 1982,
+"z_by_year": {
+"2010": 3.218
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 14,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 16,
+"label": "peak",
+"year_from": 1971,
+"year_to": 1976,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": -0.3713648708611918,
+"sd": 0.24853555052264292,
+"detail": {
+"years": [
+1971,
+1972,
+1973,
+1976
+],
+"best_year": 1971,
+"z_by_year": {
+"1971": -0.719,
+"1972": -0.039,
+"1973": -0.451,
+"1976": -0.277
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 16,
+"label": "enduring",
+"year_from": 2010,
+"year_to": 2010,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 2.3869618866027915,
+"sd": null,
+"detail": {
+"years": [
+2010
+],
+"best_year": 1971,
+"z_by_year": {
+"2010": 2.387
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 35,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 31,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 48,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 40,
+"label": "rising",
+"year_from": 1972,
+"year_to": 1972,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 1.3443728536527377,
+"sd": null,
+"detail": {
+"years": [
+1972
+],
+"best_year": 1986,
+"z_by_year": {
+"1972": 1.344
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 40,
+"label": "peak",
+"year_from": 1983,
+"year_to": 1988,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": -0.5617724842215044,
+"sd": 0.19981708305235177,
+"detail": {
+"years": [
+1983,
+1986,
+1987,
+1988
+],
+"best_year": 1986,
+"z_by_year": {
+"1983": -0.296,
+"1986": -0.769,
+"1987": -0.74,
+"1988": -0.442
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 46,
+"label": "peak",
+"year_from": 1970,
+"year_to": 2004,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": -0.5287151635819615,
+"sd": 0.3678612662279682,
+"detail": {
+"years": [
+1970,
+2003,
+2004
+],
+"best_year": 2004,
+"z_by_year": {
+"1970": -0.487,
+"2003": -0.101,
+"2004": -0.999
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 46,
+"label": "enduring",
+"year_from": 2005,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": 0.8953911735383693,
+"sd": 0.49252514955924076,
+"detail": {
+"years": [
+2005,
+2007,
+2008,
+2014
+],
+"best_year": 2004,
+"z_by_year": {
+"2005": 0.509,
+"2007": 1.585,
+"2008": 0.357,
+"2014": 1.131
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 44,
+"label": "rising",
+"year_from": 1939,
+"year_to": 1939,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 0.4015137625395585,
+"sd": null,
+"detail": {
+"years": [
+1939
+],
+"best_year": 1948,
+"z_by_year": {
+"1939": 0.402
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 44,
+"label": "peak",
+"year_from": 1940,
+"year_to": 1948,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": -0.9106412851873709,
+"sd": 0.06068003222388768,
+"detail": {
+"years": [
+1940,
+1948
+],
+"best_year": 1948,
+"z_by_year": {
+"1940": -0.85,
+"1948": -0.971
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 44,
+"label": "enduring",
+"year_from": 1950,
+"year_to": 1950,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 1.1955450626232262,
+"sd": null,
+"detail": {
+"years": [
+1950
+],
+"best_year": 1948,
+"z_by_year": {
+"1950": 1.196
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 236,
+"label": "peak",
+"year_from": 1977,
+"year_to": 2004,
+"method": "career_phase",
+"series": "pace",
+"n": 8,
+"mean": -0.43389493950066577,
+"sd": 0.09856672188569765,
+"detail": {
+"years": [
+1977,
+1978,
+1979,
+1980,
+1997,
+2004
+],
+"best_year": 1980,
+"z_by_year": {
+"1977": -0.369,
+"1978": -0.464,
+"1979": -0.541,
+"1980": -0.549,
+"1997": -0.413,
+"2004": -0.267
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 236,
+"label": "enduring",
+"year_from": 2007,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 9,
+"mean": 0.13287494818362589,
+"sd": 0.5289873968144626,
+"detail": {
+"years": [
+2007,
+2008,
+2009
+],
+"best_year": 1980,
+"z_by_year": {
+"2007": 0.88,
+"2008": -0.274,
+"2009": -0.208
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 240,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2001,
+"method": "career_phase",
+"series": "pace",
+"n": 11,
+"mean": -0.5701980529568038,
+"sd": 0.3549686543017818,
+"detail": {
+"years": [
+1999,
+2000,
+2001
+],
+"best_year": 2001,
+"z_by_year": {
+"1999": -0.34,
+"2000": -0.299,
+"2001": -1.072
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 240,
+"label": "enduring",
+"year_from": 2002,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": 0.686578921350402,
+"sd": 0.31196412528471446,
+"detail": {
+"years": [
+2002,
+2003,
+2010,
+2015
+],
+"best_year": 2001,
+"z_by_year": {
+"2002": 0.375,
+"2003": 0.548,
+"2010": 1.205,
+"2015": 0.619
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 242,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 33,
+"mean": -0.6345491315456668,
+"sd": 0.2038367280918342,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003
+],
+"best_year": 2003,
+"z_by_year": {
+"1999": -0.831,
+"2000": -0.379,
+"2001": -0.417,
+"2002": -0.679,
+"2003": -0.868
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 242,
+"label": "enduring",
+"year_from": 2004,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 73,
+"mean": 0.4308706996208572,
+"sd": 0.5757855896628223,
+"detail": {
+"years": [
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2003,
+"z_by_year": {
+"2004": 0.139,
+"2005": 0.955,
+"2006": 0.445,
+"2007": 0.439,
+"2008": -0.107,
+"2009": -0.296,
+"2010": -0.038,
+"2011": 0.538,
+"2012": 1.857,
+"2013": 0.722,
+"2014": 0.085
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 350,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 360,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 344,
+"label": "rising",
+"year_from": 1981,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": -0.09455559645151455,
+"sd": 0.469727364969112,
+"detail": {
+"years": [
+1981,
+1984,
+1987,
+2002,
+2003,
+2004,
+2007
+],
+"best_year": 2009,
+"z_by_year": {
+"1981": -0.53,
+"1984": -0.645,
+"1987": -0.702,
+"2002": 0.33,
+"2003": 0.213,
+"2004": 0.202,
+"2007": 0.471
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 344,
+"label": "peak",
+"year_from": 2009,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": -0.5360601946220015,
+"sd": null,
+"detail": {
+"years": [
+2009
+],
+"best_year": 2009,
+"z_by_year": {
+"2009": -0.536
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 344,
+"label": "enduring",
+"year_from": 2012,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 2.7533123236823855,
+"sd": null,
+"detail": {
+"years": [
+2012
+],
+"best_year": 2009,
+"z_by_year": {
+"2012": 2.753
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 340,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 399,
+"label": "peak",
+"year_from": 1991,
+"year_to": 2005,
+"method": "career_phase",
+"series": "pace",
+"n": 21,
+"mean": -0.315123262237753,
+"sd": 0.20065333607209157,
+"detail": {
+"years": [
+1991,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005
+],
+"best_year": 1999,
+"z_by_year": {
+"1991": -0.34,
+"1999": -0.666,
+"2000": -0.616,
+"2001": -0.138,
+"2002": -0.224,
+"2003": -0.204,
+"2004": -0.246,
+"2005": -0.088
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 399,
+"label": "enduring",
+"year_from": 2006,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 44,
+"mean": 0.17485861931272853,
+"sd": 0.2300582796517999,
+"detail": {
+"years": [
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 1999,
+"z_by_year": {
+"2006": 0.492,
+"2007": 0.026,
+"2008": 0.34,
+"2009": -0.153,
+"2010": 0.628,
+"2011": 0.066,
+"2012": 0.092,
+"2013": 0.025,
+"2014": 0.019,
+"2015": 0.214
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 386,
+"label": "peak",
+"year_from": 2000,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": -0.25135372061402966,
+"sd": 0.5013022125091152,
+"detail": {
+"years": [
+2000,
+2002,
+2005,
+2006,
+2007
+],
+"best_year": 2007,
+"z_by_year": {
+"2000": 0.454,
+"2002": -0.765,
+"2005": -0.717,
+"2006": 0.232,
+"2007": -0.462
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 386,
+"label": "enduring",
+"year_from": 2008,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": 0.6060812262926696,
+"sd": 0.5579893311542129,
+"detail": {
+"years": [
+2008,
+2010,
+2011,
+2012
+],
+"best_year": 2007,
+"z_by_year": {
+"2008": 1.455,
+"2010": 0.055,
+"2011": 0.16,
+"2012": 0.754
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 383,
+"label": "rising",
+"year_from": 1996,
+"year_to": 1996,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 0.8674461264509766,
+"sd": null,
+"detail": {
+"years": [
+1996
+],
+"best_year": 2006,
+"z_by_year": {
+"1996": 0.867
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 383,
+"label": "peak",
+"year_from": 1997,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 95,
+"mean": -0.2304822055288621,
+"sd": 0.3106849708628153,
+"detail": {
+"years": [
+1997,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009
+],
+"best_year": 2006,
+"z_by_year": {
+"1997": 0.22,
+"1999": -0.783,
+"2000": -0.316,
+"2001": 0.088,
+"2002": 0.03,
+"2003": -0.167,
+"2004": -0.326,
+"2005": -0.264,
+"2006": -0.66,
+"2007": -0.59,
+"2008": 0.14,
+"2009": -0.139
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 383,
+"label": "enduring",
+"year_from": 2010,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 62,
+"mean": 0.4589863762140707,
+"sd": 0.21661063106052106,
+"detail": {
+"years": [
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 2006,
+"z_by_year": {
+"2010": 0.427,
+"2011": 0.327,
+"2012": 0.145,
+"2013": 0.437,
+"2014": 0.569,
+"2015": 0.849
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 391,
+"label": "rising",
+"year_from": 1998,
+"year_to": 2002,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 0.6998252368930794,
+"sd": 0.3432494596739245,
+"detail": {
+"years": [
+1998,
+2002
+],
+"best_year": 2004,
+"z_by_year": {
+"1998": 1.043,
+"2002": 0.357
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 391,
+"label": "peak",
+"year_from": 2003,
+"year_to": 2004,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": -0.5104553953669472,
+"sd": 0.3521599860676957,
+"detail": {
+"years": [
+2003,
+2004
+],
+"best_year": 2004,
+"z_by_year": {
+"2003": -0.158,
+"2004": -0.863
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 391,
+"label": "enduring",
+"year_from": 2005,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 62,
+"mean": 0.06819099750894062,
+"sd": 0.5224590105670784,
+"detail": {
+"years": [
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2004,
+"z_by_year": {
+"2005": 0.523,
+"2006": -0.228,
+"2007": -0.694,
+"2008": 0.357,
+"2009": 0.89,
+"2010": -0.828,
+"2011": 0.495,
+"2012": -0.208,
+"2013": 0.137,
+"2014": 0.237
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 403,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 444,
+"label": "peak",
+"year_from": 1994,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 47,
+"mean": -0.08107819006713315,
+"sd": 0.4095239532782733,
+"detail": {
+"years": [
+1994,
+1995,
+1996,
+1999,
+2000,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2010,
+"z_by_year": {
+"1994": -0.335,
+"1995": -0.523,
+"1996": -0.401,
+"1999": -0.259,
+"2000": -0.335,
+"2002": -0.255,
+"2003": -0.491,
+"2004": -0.198,
+"2005": -0.122,
+"2006": -0.074,
+"2007": 0.536,
+"2008": -0.054,
+"2009": -0.758,
+"2010": 0.995,
+"2011": 0.073,
+"2012": 0.217,
+"2013": 0.258,
+"2014": 0.267
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 425,
+"label": "rising",
+"year_from": 1975,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": -0.2878529010845676,
+"sd": 0.4510666154145335,
+"detail": {
+"years": [
+1975,
+1979,
+1980,
+1983,
+1984,
+2013
+],
+"best_year": 2014,
+"z_by_year": {
+"1975": -0.699,
+"1979": -0.229,
+"1980": -0.589,
+"1983": -0.607,
+"1984": -0.239,
+"2013": 0.636
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 425,
+"label": "peak",
+"year_from": 2014,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": -2.11430293882216,
+"sd": null,
+"detail": {
+"years": [
+2014
+],
+"best_year": 2014,
+"z_by_year": {
+"2014": -2.114
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 425,
+"label": "enduring",
+"year_from": 2015,
+"year_to": 2016,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": 1.2754431695088737,
+"sd": 0.1258240531749183,
+"detail": {
+"years": [
+2015,
+2016
+],
+"best_year": 2014,
+"z_by_year": {
+"2015": 1.15,
+"2016": 1.401
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 434,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2005,
+"method": "career_phase",
+"series": "pace",
+"n": 52,
+"mean": -0.09169994316206062,
+"sd": 0.07790327999714212,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005
+],
+"best_year": 2000,
+"z_by_year": {
+"1999": 0.095,
+"2000": -0.132,
+"2001": -0.129,
+"2002": -0.13,
+"2003": -0.134,
+"2004": -0.128,
+"2005": -0.083
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 434,
+"label": "enduring",
+"year_from": 2006,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 61,
+"mean": 0.08217961743485049,
+"sd": 0.5195589641990017,
+"detail": {
+"years": [
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 2000,
+"z_by_year": {
+"2006": 1.64,
+"2007": -0.124,
+"2008": -0.109,
+"2009": -0.093,
+"2010": -0.055,
+"2011": -0.109,
+"2012": -0.093,
+"2013": -0.087,
+"2014": -0.073,
+"2015": -0.076
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 440,
+"label": "peak",
+"year_from": 1980,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": -0.7145127613099597,
+"sd": 0.3199521452141509,
+"detail": {
+"years": [
+1980,
+1981,
+2000,
+2003
+],
+"best_year": 2000,
+"z_by_year": {
+"1980": -0.944,
+"1981": -0.897,
+"2000": -0.854,
+"2003": -0.163
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 440,
+"label": "enduring",
+"year_from": 2005,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": 0.9279093047459356,
+"sd": 0.7672646906147055,
+"detail": {
+"years": [
+2005,
+2006,
+2008,
+2013
+],
+"best_year": 2000,
+"z_by_year": {
+"2005": 0.365,
+"2006": 0.513,
+"2008": 0.584,
+"2013": 2.25
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 447,
+"label": "rising",
+"year_from": 1980,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 30,
+"mean": 0.281378026798845,
+"sd": 0.5828321071146786,
+"detail": {
+"years": [
+1980,
+1999,
+2000,
+2001,
+2002,
+2003
+],
+"best_year": 2005,
+"z_by_year": {
+"1980": 0.973,
+"1999": -0.01,
+"2000": -0.293,
+"2001": -0.29,
+"2002": 0.134,
+"2003": 1.174
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 447,
+"label": "peak",
+"year_from": 2004,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 36,
+"mean": -0.1929771665665402,
+"sd": 0.2601683067685443,
+"detail": {
+"years": [
+2004,
+2005,
+2006,
+2007,
+2008,
+2009
+],
+"best_year": 2005,
+"z_by_year": {
+"2004": -0.141,
+"2005": -0.755,
+"2006": -0.077,
+"2007": -0.171,
+"2008": -0.054,
+"2009": 0.04
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 447,
+"label": "enduring",
+"year_from": 2010,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 36,
+"mean": 0.09347075651133967,
+"sd": 0.214309260038422,
+"detail": {
+"years": [
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 2005,
+"z_by_year": {
+"2010": 0.259,
+"2011": 0.131,
+"2012": -0.041,
+"2013": -0.186,
+"2014": -0.053,
+"2015": 0.452
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 437,
+"label": "rising",
+"year_from": 1978,
+"year_to": 1978,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 1.0875395163834018,
+"sd": null,
+"detail": {
+"years": [
+1978
+],
+"best_year": 1987,
+"z_by_year": {
+"1978": 1.088
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 437,
+"label": "peak",
+"year_from": 1981,
+"year_to": 1990,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": -0.30950272095091785,
+"sd": 0.3626924648045383,
+"detail": {
+"years": [
+1981,
+1987,
+1990
+],
+"best_year": 1987,
+"z_by_year": {
+"1981": -0.504,
+"1987": -0.623,
+"1990": 0.199
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 428,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 477,
+"label": "peak",
+"year_from": 1978,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 14,
+"mean": -0.24705862544918702,
+"sd": 0.3277478275311622,
+"detail": {
+"years": [
+1978,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006
+],
+"best_year": 2003,
+"z_by_year": {
+"1978": -0.404,
+"2001": 0.535,
+"2002": -0.33,
+"2003": -0.46,
+"2004": -0.437,
+"2005": -0.41,
+"2006": -0.224
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 477,
+"label": "enduring",
+"year_from": 2007,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": 1.1329898193036543,
+"sd": 1.8761904411323163,
+"detail": {
+"years": [
+2007,
+2013,
+2014
+],
+"best_year": 2003,
+"z_by_year": {
+"2007": 3.771,
+"2013": -0.433,
+"2014": 0.061
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 486,
+"label": "peak",
+"year_from": 1979,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 81,
+"mean": -0.040785753212818666,
+"sd": 0.29122869149296765,
+"detail": {
+"years": [
+1979,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2015
+],
+"best_year": 2010,
+"z_by_year": {
+"1979": -0.324,
+"1999": -0.265,
+"2000": -0.17,
+"2001": 0.723,
+"2002": -0.273,
+"2003": -0.001,
+"2004": 0.322,
+"2005": -0.213,
+"2006": 0.314,
+"2007": -0.267,
+"2008": -0.28,
+"2009": -0.205,
+"2010": -0.121,
+"2011": -0.067,
+"2012": -0.254,
+"2013": 0.383,
+"2015": 0.004
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 493,
+"label": "peak",
+"year_from": 1978,
+"year_to": 1985,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": -0.18594509198418732,
+"sd": 0.4299696467931288,
+"detail": {
+"years": [
+1978,
+1983,
+1985
+],
+"best_year": 1983,
+"z_by_year": {
+"1978": 0.422,
+"1983": -0.501,
+"1985": -0.479
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 493,
+"label": "enduring",
+"year_from": 2004,
+"year_to": 2004,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 2.517493132880384,
+"sd": null,
+"detail": {
+"years": [
+2004
+],
+"best_year": 1983,
+"z_by_year": {
+"2004": 2.517
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 503,
+"label": "peak",
+"year_from": 1989,
+"year_to": 2005,
+"method": "career_phase",
+"series": "pace",
+"n": 45,
+"mean": -0.06169378912294965,
+"sd": 0.23624788143810052,
+"detail": {
+"years": [
+1989,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005
+],
+"best_year": 2001,
+"z_by_year": {
+"1989": 0.362,
+"1999": 0.035,
+"2000": 0.049,
+"2001": -0.394,
+"2002": -0.24,
+"2003": 0.084,
+"2004": -0.346,
+"2005": -0.043
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 503,
+"label": "enduring",
+"year_from": 2006,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 20,
+"mean": 0.4652768577217382,
+"sd": 0.6100969967860125,
+"detail": {
+"years": [
+2006,
+2008,
+2009,
+2010,
+2012
+],
+"best_year": 2001,
+"z_by_year": {
+"2006": 0.655,
+"2008": 0.269,
+"2009": 0.036,
+"2010": -0.185,
+"2012": 1.551
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 511,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 573,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 606,
+"label": "peak",
+"year_from": 2005,
+"year_to": 2011,
+"method": "career_phase",
+"series": "pace",
+"n": 39,
+"mean": -0.23674036163526288,
+"sd": 0.10473731594154014,
+"detail": {
+"years": [
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011
+],
+"best_year": 2005,
+"z_by_year": {
+"2005": -0.409,
+"2006": -0.086,
+"2007": -0.122,
+"2008": -0.34,
+"2009": -0.218,
+"2010": -0.239,
+"2011": -0.243
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 606,
+"label": "enduring",
+"year_from": 2012,
+"year_to": 2019,
+"method": "career_phase",
+"series": "pace",
+"n": 19,
+"mean": 0.24700636708721185,
+"sd": 0.761346976820777,
+"detail": {
+"years": [
+2012,
+2013,
+2014,
+2016,
+2017,
+2018,
+2019
+],
+"best_year": 2005,
+"z_by_year": {
+"2012": 0.848,
+"2013": 1.825,
+"2014": 0.188,
+"2016": -0.214,
+"2017": -0.523,
+"2018": -0.221,
+"2019": -0.174
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 600,
+"label": "peak",
+"year_from": 2004,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": -0.5001850099786648,
+"sd": 0.026659906275847245,
+"detail": {
+"years": [
+2004,
+2007
+],
+"best_year": 2007,
+"z_by_year": {
+"2004": -0.474,
+"2007": -0.527
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 600,
+"label": "enduring",
+"year_from": 2009,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 19,
+"mean": 0.44982230899845516,
+"sd": 1.366554078834447,
+"detail": {
+"years": [
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 2007,
+"z_by_year": {
+"2009": 3.613,
+"2010": -0.228,
+"2011": -0.352,
+"2012": -0.303,
+"2013": -0.344,
+"2014": 0.997,
+"2015": -0.234
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 646,
+"label": "rising",
+"year_from": 1978,
+"year_to": 2021,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": 0.19793136254953156,
+"sd": 0.1741824599335301,
+"detail": {
+"years": [
+1978,
+1992,
+2021
+],
+"best_year": 2022,
+"z_by_year": {
+"1978": 0.374,
+"1992": 0.258,
+"2021": -0.039
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 646,
+"label": "peak",
+"year_from": 2022,
+"year_to": 2022,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": -1.2267198064493103,
+"sd": null,
+"detail": {
+"years": [
+2022
+],
+"best_year": 2022,
+"z_by_year": {
+"2022": -1.227
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 711,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 68,
+"label": "peak",
+"year_from": 1984,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 159,
+"mean": -0.03964317373546216,
+"sd": 0.17515493141702232,
+"detail": {
+"years": [
+1984,
+1992,
+1993,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007
+],
+"best_year": 1999,
+"z_by_year": {
+"1984": -0.08,
+"1992": -0.138,
+"1993": -0.086,
+"1999": -0.125,
+"2000": -0.115,
+"2001": -0.107,
+"2002": -0.111,
+"2003": -0.09,
+"2004": -0.076,
+"2005": -0.066,
+"2006": 0.532,
+"2007": -0.016
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 74,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 77,
+"label": "peak",
+"year_from": 1980,
+"year_to": 1984,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": -0.36856642950636986,
+"sd": 0.19720565162319217,
+"detail": {
+"years": [
+1980,
+1981,
+1982,
+1984
+],
+"best_year": 1984,
+"z_by_year": {
+"1980": -0.028,
+"1981": -0.488,
+"1982": -0.502,
+"1984": -0.456
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 77,
+"label": "enduring",
+"year_from": 2001,
+"year_to": 2001,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 2.418280761160123,
+"sd": null,
+"detail": {
+"years": [
+2001
+],
+"best_year": 1984,
+"z_by_year": {
+"2001": 2.418
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 92,
+"label": "peak",
+"year_from": 1940,
+"year_to": 1940,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": -1.7418987712697198,
+"sd": null,
+"detail": {
+"years": [
+1940
+],
+"best_year": 1940,
+"z_by_year": {
+"1940": -1.742
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 92,
+"label": "enduring",
+"year_from": 1942,
+"year_to": 1948,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": 0.4812870202091564,
+"sd": 0.4729762137341727,
+"detail": {
+"years": [
+1942,
+1944,
+1946,
+1948
+],
+"best_year": 1940,
+"z_by_year": {
+"1942": -0.183,
+"1944": 0.662,
+"1946": 1.113,
+"1948": 0.334
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 90,
+"label": "rising",
+"year_from": 1981,
+"year_to": 1981,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 0.4385814422662753,
+"sd": null,
+"detail": {
+"years": [
+1981
+],
+"best_year": 2004,
+"z_by_year": {
+"1981": 0.439
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 90,
+"label": "peak",
+"year_from": 1983,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 23,
+"mean": -0.06165929422765074,
+"sd": 0.333438431836472,
+"detail": {
+"years": [
+1983,
+1984,
+1999,
+2003,
+2004,
+2005,
+2007,
+2008,
+2009
+],
+"best_year": 2004,
+"z_by_year": {
+"1983": 0.186,
+"1984": 0.278,
+"1999": -0.058,
+"2003": 0.273,
+"2004": -0.679,
+"2005": -0.348,
+"2007": -0.475,
+"2008": 0.107,
+"2009": 0.16
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 90,
+"label": "enduring",
+"year_from": 2010,
+"year_to": 2010,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 4.080814004084662,
+"sd": null,
+"detail": {
+"years": [
+2010
+],
+"best_year": 2004,
+"z_by_year": {
+"2010": 4.081
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 88,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 100,
+"label": "peak",
+"year_from": 1959,
+"year_to": 1968,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": -0.7335658733161624,
+"sd": 0.056400798934482015,
+"detail": {
+"years": [
+1959,
+1961,
+1964,
+1965,
+1968
+],
+"best_year": 1968,
+"z_by_year": {
+"1959": -0.636,
+"1961": -0.721,
+"1964": -0.773,
+"1965": -0.736,
+"1968": -0.802
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 100,
+"label": "enduring",
+"year_from": 2000,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": 1.276596690286057,
+"sd": 0.4260605480071972,
+"detail": {
+"years": [
+2000,
+2008,
+2010,
+2014
+],
+"best_year": 1968,
+"z_by_year": {
+"2000": 0.595,
+"2008": 1.282,
+"2010": 1.486,
+"2014": 1.744
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 106,
+"label": "peak",
+"year_from": 1976,
+"year_to": 1981,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": -0.2974684560221751,
+"sd": 0.2593534856902894,
+"detail": {
+"years": [
+1976,
+1977,
+1978,
+1979,
+1981
+],
+"best_year": 1979,
+"z_by_year": {
+"1976": -0.307,
+"1977": -0.31,
+"1978": -0.332,
+"1979": -0.678,
+"1981": 0.139
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 106,
+"label": "enduring",
+"year_from": 1982,
+"year_to": 1982,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 3.077597720988752,
+"sd": null,
+"detail": {
+"years": [
+1982
+],
+"best_year": 1979,
+"z_by_year": {
+"1982": 3.078
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 134,
+"label": "rising",
+"year_from": 1979,
+"year_to": 2002,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": 0.21357045272921452,
+"sd": 0.8221871813759524,
+"detail": {
+"years": [
+1979,
+1980,
+1981,
+1982,
+1983,
+1984,
+1985,
+2000,
+2001,
+2002
+],
+"best_year": 2010,
+"z_by_year": {
+"1979": -0.505,
+"1980": -0.564,
+"1981": -0.3,
+"1982": -0.198,
+"1983": 0.798,
+"1984": 0.231,
+"1985": -0.075,
+"2000": -0.008,
+"2001": 2.383,
+"2002": 0.375
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 134,
+"label": "peak",
+"year_from": 2010,
+"year_to": 2010,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": -2.186633317086148,
+"sd": null,
+"detail": {
+"years": [
+2010
+],
+"best_year": 2010,
+"z_by_year": {
+"2010": -2.187
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 134,
+"label": "enduring",
+"year_from": 2012,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 0.050928789793995684,
+"sd": null,
+"detail": {
+"years": [
+2012
+],
+"best_year": 2010,
+"z_by_year": {
+"2012": 0.051
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 138,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 132,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 142,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 144,
+"label": "peak",
+"year_from": 1991,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 44,
+"mean": 0.008647372195132152,
+"sd": 0.47493113265070813,
+"detail": {
+"years": [
+1991,
+1994,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2006,
+2007,
+2008,
+2009,
+2010,
+2012,
+2013
+],
+"best_year": 2000,
+"z_by_year": {
+"1991": 0.045,
+"1994": 0.332,
+"1999": 0.031,
+"2000": -0.257,
+"2001": -1.104,
+"2002": 0.061,
+"2003": 0.132,
+"2004": -0.24,
+"2006": -0.73,
+"2007": 0.39,
+"2008": 0.73,
+"2009": -0.419,
+"2010": 0.296,
+"2012": 0.271,
+"2013": 0.592
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 144,
+"label": "enduring",
+"year_from": 2014,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 0.819572993587293,
+"sd": null,
+"detail": {
+"years": [
+2014
+],
+"best_year": 2000,
+"z_by_year": {
+"2014": 0.82
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 150,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 148,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 152,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 163,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 157,
+"label": "rising",
+"year_from": 1990,
+"year_to": 1999,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": 1.6350703256874575,
+"sd": 2.0399314259987067,
+"detail": {
+"years": [
+1990,
+1999
+],
+"best_year": 2014,
+"z_by_year": {
+"1990": -0.405,
+"1999": 3.675
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 157,
+"label": "peak",
+"year_from": 2000,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 66,
+"mean": -0.013732110021123057,
+"sd": 0.3023535324457848,
+"detail": {
+"years": [
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2014,
+"z_by_year": {
+"2000": -0.288,
+"2001": -0.255,
+"2002": -0.25,
+"2003": -0.295,
+"2004": -0.204,
+"2005": -0.22,
+"2006": -0.212,
+"2007": 0.707,
+"2008": -0.095,
+"2009": 0.255,
+"2010": -0.068,
+"2011": 0.173,
+"2012": 0.56,
+"2013": 0.089,
+"2014": -0.104
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 159,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 161,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 174,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 170,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 180,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 182,
+"label": "peak",
+"year_from": 1977,
+"year_to": 1999,
+"method": "career_phase",
+"series": "pace",
+"n": 8,
+"mean": -0.248818312698282,
+"sd": 0.003502604765472285,
+"detail": {
+"years": [
+1977,
+1982,
+1983,
+1986,
+1987,
+1999
+],
+"best_year": 1986,
+"z_by_year": {
+"1977": -0.241,
+"1982": -0.25,
+"1983": -0.251,
+"1986": -0.252,
+"1987": -0.249,
+"1999": -0.249
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 182,
+"label": "enduring",
+"year_from": 2000,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": 0.24806094222978686,
+"sd": 1.370002776026041,
+"detail": {
+"years": [
+2000,
+2001,
+2002,
+2004,
+2005,
+2007,
+2009,
+2013,
+2014
+],
+"best_year": 1986,
+"z_by_year": {
+"2000": 4.122,
+"2001": -0.25,
+"2002": -0.169,
+"2004": -0.248,
+"2005": -0.241,
+"2007": -0.246,
+"2009": -0.245,
+"2013": -0.247,
+"2014": -0.244
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 186,
+"label": "peak",
+"year_from": 1975,
+"year_to": 1977,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": -0.4454053642291713,
+"sd": 0.006214131694839781,
+"detail": {
+"years": [
+1975,
+1977
+],
+"best_year": 1975,
+"z_by_year": {
+"1975": -0.452,
+"1977": -0.439
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 186,
+"label": "enduring",
+"year_from": 1983,
+"year_to": 1990,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": 0.3325004902481685,
+"sd": 1.2214772887944878,
+"detail": {
+"years": [
+1983,
+1988,
+1989,
+1990
+],
+"best_year": 1975,
+"z_by_year": {
+"1983": 2.448,
+"1988": -0.387,
+"1989": -0.368,
+"1990": -0.363
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 188,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 210,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 208,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 212,
+"label": "peak",
+"year_from": 2000,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 11,
+"mean": -0.30216152900150306,
+"sd": 0.05666007164182161,
+"detail": {
+"years": [
+2000,
+2002,
+2004,
+2005,
+2006,
+2007
+],
+"best_year": 2005,
+"z_by_year": {
+"2000": -0.301,
+"2002": -0.323,
+"2004": -0.341,
+"2005": -0.379,
+"2006": -0.27,
+"2007": -0.2
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 212,
+"label": "enduring",
+"year_from": 2010,
+"year_to": 2010,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 3.303076124913338,
+"sd": null,
+"detail": {
+"years": [
+2010
+],
+"best_year": 2005,
+"z_by_year": {
+"2010": 3.303
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 216,
+"label": "peak",
+"year_from": 1983,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 80,
+"mean": -0.00016969748436718168,
+"sd": 0.24178525175484097,
+"detail": {
+"years": [
+1983,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2009,
+"z_by_year": {
+"1983": -0.047,
+"1999": -0.131,
+"2000": -0.079,
+"2001": -0.042,
+"2002": -0.09,
+"2003": 0.285,
+"2004": -0.163,
+"2005": 0.06,
+"2006": -0.021,
+"2007": 0.069,
+"2008": 0.003,
+"2009": -0.507,
+"2010": -0.492,
+"2011": 0.237,
+"2012": 0.239,
+"2013": 0.333,
+"2014": 0.343
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 224,
+"label": "rising",
+"year_from": 1983,
+"year_to": 2000,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": -0.012159551423485127,
+"sd": 1.0314579229839744,
+"detail": {
+"years": [
+1983,
+2000
+],
+"best_year": 2004,
+"z_by_year": {
+"1983": -1.044,
+"2000": 1.019
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 224,
+"label": "peak",
+"year_from": 2001,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 85,
+"mean": -0.0008098487431005522,
+"sd": 0.4541533715287287,
+"detail": {
+"years": [
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009
+],
+"best_year": 2004,
+"z_by_year": {
+"2001": -0.073,
+"2002": -0.124,
+"2003": -0.857,
+"2004": -0.432,
+"2005": -0.305,
+"2006": 0.401,
+"2007": 0.462,
+"2008": 0.358,
+"2009": 0.564
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 224,
+"label": "enduring",
+"year_from": 2012,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 0.9115979235883644,
+"sd": 0.19601019522570423,
+"detail": {
+"years": [
+2012,
+2013
+],
+"best_year": 2004,
+"z_by_year": {
+"2012": 1.108,
+"2013": 0.716
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 226,
+"label": "peak",
+"year_from": 1983,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 71,
+"mean": -0.058031608688982064,
+"sd": 0.2172070559069724,
+"detail": {
+"years": [
+1983,
+1987,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2003,
+"z_by_year": {
+"1983": -0.131,
+"1987": -0.122,
+"1999": -0.127,
+"2000": 0.807,
+"2001": -0.127,
+"2002": -0.132,
+"2003": -0.133,
+"2004": -0.12,
+"2005": -0.104,
+"2006": -0.119,
+"2007": -0.111,
+"2009": -0.11,
+"2010": -0.06,
+"2011": -0.115,
+"2012": -0.098,
+"2013": -0.119,
+"2014": -0.066
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 230,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 232,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 431,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 57,
+"mean": -0.13908691470332032,
+"sd": 0.22523129806067943,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2005,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013
+],
+"best_year": 2011,
+"z_by_year": {
+"1999": -0.268,
+"2000": -0.289,
+"2001": -0.291,
+"2002": -0.255,
+"2003": -0.246,
+"2005": -0.144,
+"2008": -0.188,
+"2009": -0.275,
+"2010": 0.054,
+"2011": -0.373,
+"2012": 0.213,
+"2013": 0.394
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 431,
+"label": "enduring",
+"year_from": 2014,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": 0.28627073892884647,
+"sd": 0.5520767700510467,
+"detail": {
+"years": [
+2014,
+2015
+],
+"best_year": 2011,
+"z_by_year": {
+"2014": 0.838,
+"2015": -0.266
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 234,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 108,
+"label": "peak",
+"year_from": 1991,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 39,
+"mean": -0.33739923923610166,
+"sd": 0.2376933259696691,
+"detail": {
+"years": [
+1991,
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007
+],
+"best_year": 2006,
+"z_by_year": {
+"1991": -0.535,
+"1999": -0.456,
+"2000": -0.604,
+"2001": -0.343,
+"2002": -0.455,
+"2003": -0.441,
+"2004": -0.054,
+"2005": 0.218,
+"2006": -0.469,
+"2007": -0.233
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 108,
+"label": "enduring",
+"year_from": 2008,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 15,
+"mean": 0.9796201250026333,
+"sd": 1.0616719723818275,
+"detail": {
+"years": [
+2008,
+2009,
+2010,
+2011,
+2013,
+2014
+],
+"best_year": 2006,
+"z_by_year": {
+"2008": 0.698,
+"2009": -0.013,
+"2010": 1.483,
+"2011": 3.091,
+"2013": 0.102,
+"2014": 0.516
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 342,
+"label": "peak",
+"year_from": 1999,
+"year_to": 1999,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": -0.7459541216552265,
+"sd": null,
+"detail": {
+"years": [
+1999
+],
+"best_year": 1999,
+"z_by_year": {
+"1999": -0.746
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 342,
+"label": "enduring",
+"year_from": 2000,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 62,
+"mean": 0.23774080229222053,
+"sd": 0.5139674792668507,
+"detail": {
+"years": [
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 1999,
+"z_by_year": {
+"2000": 0.376,
+"2001": -0.144,
+"2002": -0.436,
+"2003": -0.457,
+"2004": -0.524,
+"2005": -0.198,
+"2006": 0.217,
+"2007": 0.964,
+"2008": 0.356,
+"2010": -0.172,
+"2011": 0.925,
+"2012": 0.503,
+"2013": 1.031,
+"2014": 0.578,
+"2015": 0.548
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 697,
+"label": "rising",
+"year_from": 1999,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 31,
+"mean": 0.03784621252819953,
+"sd": 0.46718501743571017,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003
+],
+"best_year": 2007,
+"z_by_year": {
+"1999": 0.002,
+"2000": -0.439,
+"2001": -0.101,
+"2002": -0.199,
+"2003": 0.925
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 697,
+"label": "peak",
+"year_from": 2004,
+"year_to": 2008,
+"method": "career_phase",
+"series": "pace",
+"n": 46,
+"mean": -0.02720333384226801,
+"sd": 0.32411585339415766,
+"detail": {
+"years": [
+2004,
+2005,
+2006,
+2007,
+2008
+],
+"best_year": 2007,
+"z_by_year": {
+"2004": -0.35,
+"2005": -0.182,
+"2006": 0.291,
+"2007": -0.324,
+"2008": 0.429
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 697,
+"label": "enduring",
+"year_from": 2009,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 16,
+"mean": 0.0937771611860056,
+"sd": 0.5186780971882733,
+"detail": {
+"years": [
+2009,
+2010,
+2011,
+2013,
+2014
+],
+"best_year": 2007,
+"z_by_year": {
+"2009": 0.815,
+"2010": -0.408,
+"2011": -0.57,
+"2013": 0.187,
+"2014": 0.445
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 336,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 140,
+"mean": -0.05612217252671013,
+"sd": 0.20636928911113825,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 2012,
+"z_by_year": {
+"1999": -0.13,
+"2000": -0.164,
+"2001": -0.086,
+"2002": -0.139,
+"2003": -0.126,
+"2004": -0.152,
+"2005": -0.145,
+"2006": 0.409,
+"2007": 0.587,
+"2008": -0.157,
+"2009": -0.149,
+"2010": -0.133,
+"2011": -0.142,
+"2012": -0.106,
+"2013": -0.059,
+"2014": -0.116,
+"2015": -0.147
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 700,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 127,
+"mean": -0.1648363367001318,
+"sd": 0.4254167850995662,
+"detail": {
+"years": [
+1999,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013
+],
+"best_year": 2013,
+"z_by_year": {
+"1999": -0.544,
+"2001": -0.675,
+"2002": -0.468,
+"2003": -0.741,
+"2004": -0.563,
+"2005": -0.099,
+"2006": 0.918,
+"2007": -0.148,
+"2008": -0.206,
+"2009": -0.163,
+"2010": -0.036,
+"2011": 0.139,
+"2012": 0.33,
+"2013": -0.05
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 700,
+"label": "enduring",
+"year_from": 2014,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 14,
+"mean": 1.2321027003879257,
+"sd": 0.12234079250720398,
+"detail": {
+"years": [
+2014,
+2015
+],
+"best_year": 2013,
+"z_by_year": {
+"2014": 1.354,
+"2015": 1.11
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 222,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2005,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": -0.36992119857765793,
+"sd": 0.1921080237253647,
+"detail": {
+"years": [
+1999,
+2003,
+2004,
+2005
+],
+"best_year": 2005,
+"z_by_year": {
+"1999": -0.038,
+"2003": -0.459,
+"2004": -0.483,
+"2005": -0.499
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 222,
+"label": "enduring",
+"year_from": 2006,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 0.969338434359642,
+"sd": 1.451551911906525,
+"detail": {
+"years": [
+2006,
+2007
+],
+"best_year": 2005,
+"z_by_year": {
+"2006": 2.421,
+"2007": -0.482
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 228,
+"label": "rising",
+"year_from": 1999,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 41,
+"mean": 0.12948738994959602,
+"sd": 0.24599433697804063,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2006
+],
+"best_year": 2007,
+"z_by_year": {
+"1999": -0.142,
+"2000": 0.19,
+"2001": 0.437,
+"2002": 0.077,
+"2003": 0.441,
+"2004": 0.162,
+"2006": -0.259
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 228,
+"label": "peak",
+"year_from": 2007,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": -1.3025135525901461,
+"sd": null,
+"detail": {
+"years": [
+2007
+],
+"best_year": 2007,
+"z_by_year": {
+"2007": -1.303
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 228,
+"label": "enduring",
+"year_from": 2009,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 11,
+"mean": 0.6649178974006951,
+"sd": 0.16565236476726833,
+"detail": {
+"years": [
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2007,
+"z_by_year": {
+"2009": 0.458,
+"2010": 0.478,
+"2011": 0.624,
+"2012": 0.77,
+"2013": 0.93,
+"2014": 0.728
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 489,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2000,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": -0.4262953150718363,
+"sd": 0.09268889453128876,
+"detail": {
+"years": [
+1999,
+2000
+],
+"best_year": 2000,
+"z_by_year": {
+"1999": -0.334,
+"2000": -0.519
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 489,
+"label": "enduring",
+"year_from": 2001,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 35,
+"mean": 0.061045836380374335,
+"sd": 0.37578369057131417,
+"detail": {
+"years": [
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2000,
+"z_by_year": {
+"2001": 1.332,
+"2002": -0.213,
+"2003": -0.02,
+"2004": -0.133,
+"2005": -0.122,
+"2006": -0.078,
+"2008": -0.024,
+"2009": -0.077,
+"2010": -0.056,
+"2011": -0.012,
+"2012": 0.03,
+"2013": 0.071,
+"2014": 0.095
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900003,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 69,
+"mean": 0.054124872507323875,
+"sd": 0.2918850105741823,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009
+],
+"best_year": 2006,
+"z_by_year": {
+"1999": 0.092,
+"2000": 0.293,
+"2001": 0.198,
+"2002": -0.132,
+"2003": -0.375,
+"2004": -0.145,
+"2005": -0.18,
+"2006": -0.363,
+"2007": 0.341,
+"2008": 0.396,
+"2009": 0.469
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900003,
+"label": "enduring",
+"year_from": 2012,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 0.9878435029368993,
+"sd": null,
+"detail": {
+"years": [
+2012
+],
+"best_year": 2006,
+"z_by_year": {
+"2012": 0.988
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 677,
+"label": "rising",
+"year_from": 1999,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 13,
+"mean": -0.1869484770272706,
+"sd": 0.5979421797963571,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003
+],
+"best_year": 2013,
+"z_by_year": {
+"1999": -0.592,
+"2000": -0.474,
+"2001": -0.291,
+"2002": -0.567,
+"2003": 0.99
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 677,
+"label": "peak",
+"year_from": 2004,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 42,
+"mean": 0.0389959671388128,
+"sd": 0.32401219357482874,
+"detail": {
+"years": [
+2004,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 2013,
+"z_by_year": {
+"2004": -0.172,
+"2007": -0.16,
+"2008": -0.157,
+"2009": 0.261,
+"2010": -0.194,
+"2011": -0.258,
+"2012": 0.381,
+"2013": -0.23,
+"2014": 0.147,
+"2015": 0.77
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 329,
+"label": "rising",
+"year_from": 1999,
+"year_to": 2008,
+"method": "career_phase",
+"series": "pace",
+"n": 49,
+"mean": 0.06896939881645403,
+"sd": 0.27105111338193016,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008
+],
+"best_year": 2010,
+"z_by_year": {
+"1999": -0.132,
+"2000": 0.041,
+"2001": -0.098,
+"2002": -0.118,
+"2003": 0.249,
+"2004": 0.137,
+"2005": 0.067,
+"2006": 0.001,
+"2007": -0.231,
+"2008": 0.775
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 329,
+"label": "peak",
+"year_from": 2009,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 20,
+"mean": -0.3740577984370179,
+"sd": 0.3797430288753957,
+"detail": {
+"years": [
+2009,
+2010,
+2011,
+2012
+],
+"best_year": 2010,
+"z_by_year": {
+"2009": -0.766,
+"2010": -0.74,
+"2011": -0.02,
+"2012": 0.03
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 329,
+"label": "enduring",
+"year_from": 2013,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": 0.26917456884309826,
+"sd": 0.12798580286144803,
+"detail": {
+"years": [
+2013,
+2014,
+2015
+],
+"best_year": 2010,
+"z_by_year": {
+"2013": 0.439,
+"2014": 0.237,
+"2015": 0.131
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 703,
+"label": "rising",
+"year_from": 1999,
+"year_to": 2005,
+"method": "career_phase",
+"series": "pace",
+"n": 18,
+"mean": 0.8484191784409709,
+"sd": 0.5227805088663656,
+"detail": {
+"years": [
+1999,
+2002,
+2003,
+2004,
+2005
+],
+"best_year": 2006,
+"z_by_year": {
+"1999": 0.853,
+"2002": 1.222,
+"2003": 1.077,
+"2004": -0.159,
+"2005": 1.249
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 703,
+"label": "peak",
+"year_from": 2006,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 18,
+"mean": -0.46903113195100155,
+"sd": 0.25763149527905593,
+"detail": {
+"years": [
+2006,
+2007
+],
+"best_year": 2006,
+"z_by_year": {
+"2006": -0.211,
+"2007": -0.727
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 104,
+"label": "rising",
+"year_from": 2002,
+"year_to": 2002,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 0.36446889591585,
+"sd": null,
+"detail": {
+"years": [
+2002
+],
+"best_year": 2007,
+"z_by_year": {
+"2002": 0.364
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 104,
+"label": "peak",
+"year_from": 2007,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": -1.9503844172424667,
+"sd": null,
+"detail": {
+"years": [
+2007
+],
+"best_year": 2007,
+"z_by_year": {
+"2007": -1.95
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 104,
+"label": "enduring",
+"year_from": 2009,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": 0.5255075433822292,
+"sd": 0.2566325738064653,
+"detail": {
+"years": [
+2009,
+2010,
+2011,
+2012,
+2013
+],
+"best_year": 2007,
+"z_by_year": {
+"2009": 0.336,
+"2010": 0.384,
+"2011": 1.007,
+"2012": 0.327,
+"2013": 0.573
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 706,
+"label": "rising",
+"year_from": 1999,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": 0.22178381598473385,
+"sd": 0.13373667078102572,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003
+],
+"best_year": 2006,
+"z_by_year": {
+"1999": -0.016,
+"2000": 0.343,
+"2001": 0.18,
+"2002": 0.256,
+"2003": 0.345
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 706,
+"label": "peak",
+"year_from": 2006,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": -1.2098037763763612,
+"sd": null,
+"detail": {
+"years": [
+2006
+],
+"best_year": 2006,
+"z_by_year": {
+"2006": -1.21
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 706,
+"label": "enduring",
+"year_from": 2008,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 9,
+"mean": 0.5605378942740538,
+"sd": 0.23979747715401972,
+"detail": {
+"years": [
+2008,
+2010,
+2011,
+2012,
+2013
+],
+"best_year": 2006,
+"z_by_year": {
+"2008": 0.303,
+"2010": 1.016,
+"2011": 0.505,
+"2012": 0.488,
+"2013": 0.49
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 562,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": -0.82384430732089,
+"sd": 0.34874454346989264,
+"detail": {
+"years": [
+1999,
+2001,
+2002,
+2003
+],
+"best_year": 2003,
+"z_by_year": {
+"1999": -0.232,
+"2001": -0.913,
+"2002": -1.052,
+"2003": -1.099
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 562,
+"label": "enduring",
+"year_from": 2007,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 16,
+"mean": 0.2947518037305243,
+"sd": 0.5226852107443388,
+"detail": {
+"years": [
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013
+],
+"best_year": 2003,
+"z_by_year": {
+"2007": -0.073,
+"2008": 0.295,
+"2009": -0.514,
+"2010": 0.916,
+"2011": 0.476,
+"2012": -0.082,
+"2013": 1.044
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 621,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 28,
+"mean": -0.2987352910105644,
+"sd": 0.1744832015971341,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006
+],
+"best_year": 2006,
+"z_by_year": {
+"1999": -0.327,
+"2000": -0.047,
+"2001": -0.24,
+"2002": -0.226,
+"2003": -0.51,
+"2004": -0.464,
+"2005": -0.066,
+"2006": -0.51
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 621,
+"label": "enduring",
+"year_from": 2007,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 40,
+"mean": 0.28236970394537586,
+"sd": 0.7637026384077381,
+"detail": {
+"years": [
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2006,
+"z_by_year": {
+"2007": 0.611,
+"2008": 0.006,
+"2009": -0.105,
+"2010": 0.236,
+"2011": -0.511,
+"2012": 2.141,
+"2013": -0.129,
+"2014": 0.008
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 352,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 29,
+"mean": -0.2629539949406964,
+"sd": 0.11389140734020141,
+"detail": {
+"years": [
+1999,
+2000,
+2001,
+2002,
+2003,
+2004,
+2005,
+2006
+],
+"best_year": 2005,
+"z_by_year": {
+"1999": -0.236,
+"2000": -0.371,
+"2001": -0.376,
+"2002": -0.282,
+"2003": -0.005,
+"2004": -0.228,
+"2005": -0.364,
+"2006": -0.243
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 352,
+"label": "enduring",
+"year_from": 2007,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 30,
+"mean": 0.2489767838718907,
+"sd": 0.5016276142204078,
+"detail": {
+"years": [
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2005,
+"z_by_year": {
+"2007": 1.453,
+"2008": -0.139,
+"2009": -0.171,
+"2010": 0.382,
+"2011": -0.103,
+"2012": 0.015,
+"2013": 0.137,
+"2014": 0.418
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 507,
+"label": "peak",
+"year_from": 1999,
+"year_to": 2001,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": -0.7859921436154823,
+"sd": 0.04108049443712437,
+"detail": {
+"years": [
+1999,
+2000,
+2001
+],
+"best_year": 1999,
+"z_by_year": {
+"1999": -0.835,
+"2000": -0.735,
+"2001": -0.788
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 507,
+"label": "enduring",
+"year_from": 2002,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": 0.6736419991272461,
+"sd": 1.0148881798692666,
+"detail": {
+"years": [
+2002,
+2003,
+2004,
+2005,
+2012
+],
+"best_year": 1999,
+"z_by_year": {
+"2002": 1.771,
+"2003": 1.846,
+"2004": -0.505,
+"2005": 0.671,
+"2012": -0.414
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900002,
+"label": "peak",
+"year_from": 1999,
+"year_to": 1999,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": -1.2665769082791654,
+"sd": null,
+"detail": {
+"years": [
+1999
+],
+"best_year": 1999,
+"z_by_year": {
+"1999": -1.267
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900002,
+"label": "enduring",
+"year_from": 2001,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": 0.5066307633116651,
+"sd": 0.706149535113556,
+"detail": {
+"years": [
+2001,
+2005,
+2009,
+2013,
+2014
+],
+"best_year": 1999,
+"z_by_year": {
+"2001": 1.776,
+"2005": -0.047,
+"2009": 0.303,
+"2013": -0.199,
+"2014": 0.7
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 184,
+"label": "rising",
+"year_from": 2000,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 11,
+"mean": 0.14327502630299374,
+"sd": 0.898951192206679,
+"detail": {
+"years": [
+2000,
+2001,
+2002,
+2004,
+2005,
+2006
+],
+"best_year": 2013,
+"z_by_year": {
+"2000": -0.279,
+"2001": -0.251,
+"2002": -0.224,
+"2004": -0.335,
+"2005": -0.201,
+"2006": 2.151
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 184,
+"label": "peak",
+"year_from": 2007,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 11,
+"mean": -0.14364818297072798,
+"sd": 0.09197478179840363,
+"detail": {
+"years": [
+2007,
+2008,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2013,
+"z_by_year": {
+"2007": -0.178,
+"2008": -0.19,
+"2010": -0.126,
+"2011": -0.056,
+"2012": -0.236,
+"2013": -0.246,
+"2014": 0.026
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 206,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 691,
+"label": "rising",
+"year_from": 2000,
+"year_to": 2002,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": 0.7523305790816256,
+"sd": 0.8821367264564685,
+"detail": {
+"years": [
+2000,
+2001,
+2002
+],
+"best_year": 2006,
+"z_by_year": {
+"2000": -0.452,
+"2001": 1.073,
+"2002": 1.636
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 691,
+"label": "peak",
+"year_from": 2004,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": -0.3487521629077838,
+"sd": 0.29087240273177467,
+"detail": {
+"years": [
+2004,
+2006,
+2007,
+2009,
+2010,
+2012,
+2013
+],
+"best_year": 2006,
+"z_by_year": {
+"2004": -0.472,
+"2006": -0.547,
+"2007": -0.452,
+"2009": 0.358,
+"2010": -0.453,
+"2012": -0.449,
+"2013": -0.427
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900006,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 589,
+"label": "rising",
+"year_from": 2000,
+"year_to": 2003,
+"method": "career_phase",
+"series": "pace",
+"n": 7,
+"mean": -0.03424423687318981,
+"sd": 0.6314447996078185,
+"detail": {
+"years": [
+2000,
+2001,
+2002,
+2003
+],
+"best_year": 2004,
+"z_by_year": {
+"2000": -0.629,
+"2001": -0.685,
+"2002": 0.439,
+"2003": 0.737
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 589,
+"label": "peak",
+"year_from": 2004,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": -0.6269704767267517,
+"sd": 0.047990313340706026,
+"detail": {
+"years": [
+2004,
+2006
+],
+"best_year": 2004,
+"z_by_year": {
+"2004": -0.675,
+"2006": -0.579
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 589,
+"label": "enduring",
+"year_from": 2008,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 2.116766198501254,
+"sd": 0.11989213214750705,
+"detail": {
+"years": [
+2008,
+2009
+],
+"best_year": 2004,
+"z_by_year": {
+"2008": 2.237,
+"2009": 1.997
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900005,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 611,
+"label": "rising",
+"year_from": 2000,
+"year_to": 2000,
+"method": "career_phase",
+"series": "pace",
+"n": 2,
+"mean": 0.29141959311443344,
+"sd": null,
+"detail": {
+"years": [
+2000
+],
+"best_year": 2001,
+"z_by_year": {
+"2000": 0.291
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 611,
+"label": "peak",
+"year_from": 2001,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 10,
+"mean": -0.6392236391686935,
+"sd": 0.30293060563463287,
+"detail": {
+"years": [
+2001,
+2002,
+2003,
+2004,
+2005,
+2006
+],
+"best_year": 2001,
+"z_by_year": {
+"2001": -1.167,
+"2002": -0.92,
+"2003": -0.53,
+"2004": -0.472,
+"2005": -0.452,
+"2006": -0.295
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 611,
+"label": "enduring",
+"year_from": 2007,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 13,
+"mean": 0.49373018547401326,
+"sd": 0.6492703604790244,
+"detail": {
+"years": [
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2001,
+"z_by_year": {
+"2007": 0.479,
+"2008": 0.4,
+"2009": -0.157,
+"2010": -0.365,
+"2011": 0.874,
+"2012": 0.097,
+"2013": 1.842,
+"2014": 0.781
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 583,
+"label": "peak",
+"year_from": 2001,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 63,
+"mean": 0.04316213242113962,
+"sd": 0.4338309596453591,
+"detail": {
+"years": [
+2001,
+2002,
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013,
+2014
+],
+"best_year": 2006,
+"z_by_year": {
+"2001": -0.195,
+"2002": -0.214,
+"2003": 0.6,
+"2004": 0.071,
+"2005": -0.54,
+"2006": -0.009,
+"2007": 0.685,
+"2008": 0.138,
+"2009": 0.898,
+"2010": -0.367,
+"2011": 0.121,
+"2012": 0.238,
+"2013": -0.209,
+"2014": -0.614
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 694,
+"label": "rising",
+"year_from": 2000,
+"year_to": 2002,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": 1.118259605904229,
+"sd": 2.067846389506983,
+"detail": {
+"years": [
+2000,
+2001,
+2002
+],
+"best_year": 2004,
+"z_by_year": {
+"2000": -0.384,
+"2001": -0.303,
+"2002": 4.042
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 694,
+"label": "peak",
+"year_from": 2003,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 19,
+"mean": -0.2194309993355336,
+"sd": 0.2778471283113132,
+"detail": {
+"years": [
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2010,
+2011,
+2012,
+2013,
+2014,
+2015
+],
+"best_year": 2004,
+"z_by_year": {
+"2003": -0.373,
+"2004": -0.525,
+"2005": 0.095,
+"2006": 0.315,
+"2007": -0.23,
+"2008": -0.841,
+"2010": -0.185,
+"2011": -0.23,
+"2012": -0.22,
+"2013": -0.232,
+"2014": -0.035,
+"2015": -0.173
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 578,
+"label": "rising",
+"year_from": 2000,
+"year_to": 2006,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": -0.027614119994458248,
+"sd": 0.4088383319223508,
+"detail": {
+"years": [
+2000,
+2004,
+2006
+],
+"best_year": 2007,
+"z_by_year": {
+"2000": -0.337,
+"2004": -0.296,
+"2006": 0.55
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 578,
+"label": "peak",
+"year_from": 2007,
+"year_to": 2007,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": -0.7211570389367828,
+"sd": null,
+"detail": {
+"years": [
+2007
+],
+"best_year": 2007,
+"z_by_year": {
+"2007": -0.721
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 220,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 379,
+"label": "peak",
+"year_from": 2002,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 14,
+"mean": -0.2426375559272465,
+"sd": 0.037797862144715144,
+"detail": {
+"years": [
+2002,
+2003,
+2004,
+2006,
+2007,
+2009,
+2012,
+2013
+],
+"best_year": 2004,
+"z_by_year": {
+"2002": -0.236,
+"2003": -0.217,
+"2004": -0.268,
+"2006": -0.233,
+"2007": -0.228,
+"2009": -0.332,
+"2012": -0.209,
+"2013": -0.218
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 379,
+"label": "enduring",
+"year_from": 2014,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": 0.34458870377715994,
+"sd": 0.5694914392973129,
+"detail": {
+"years": [
+2014,
+2015
+],
+"best_year": 2004,
+"z_by_year": {
+"2014": 0.914,
+"2015": -0.225
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900007,
+"label": "rising",
+"year_from": 2004,
+"year_to": 2009,
+"method": "career_phase",
+"series": "pace",
+"n": 6,
+"mean": -0.1911955347288457,
+"sd": 0.6353506893770763,
+"detail": {
+"years": [
+2004,
+2005,
+2006,
+2007,
+2009
+],
+"best_year": 2012,
+"z_by_year": {
+"2004": -0.629,
+"2005": -0.841,
+"2006": -0.092,
+"2007": 0.976,
+"2009": -0.369
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900007,
+"label": "peak",
+"year_from": 2012,
+"year_to": 2012,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": -2.128394049680236,
+"sd": null,
+"detail": {
+"years": [
+2012
+],
+"best_year": 2012,
+"z_by_year": {
+"2012": -2.128
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900007,
+"label": "enduring",
+"year_from": 2013,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": 0.8765706023977468,
+"sd": 0.40556121982053417,
+"detail": {
+"years": [
+2013,
+2014,
+2015
+],
+"best_year": 2012,
+"z_by_year": {
+"2013": 1.334,
+"2014": 0.948,
+"2015": 0.348
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 422,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 3,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 389,
+"label": "peak",
+"year_from": 2003,
+"year_to": 2013,
+"method": "career_phase",
+"series": "pace",
+"n": 162,
+"mean": -0.022743082075707098,
+"sd": 0.3281230883490848,
+"detail": {
+"years": [
+2003,
+2004,
+2005,
+2006,
+2007,
+2008,
+2009,
+2010,
+2011,
+2012,
+2013
+],
+"best_year": 2009,
+"z_by_year": {
+"2003": -0.091,
+"2004": -0.279,
+"2005": -0.092,
+"2006": -0.363,
+"2007": -0.473,
+"2008": -0.115,
+"2009": -0.364,
+"2010": 0.393,
+"2011": 0.351,
+"2012": 0.462,
+"2013": 0.321
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 389,
+"label": "enduring",
+"year_from": 2014,
+"year_to": 2015,
+"method": "career_phase",
+"series": "pace",
+"n": 17,
+"mean": 1.015082215651002,
+"sd": 0.0786033756266501,
+"detail": {
+"years": [
+2014,
+2015
+],
+"best_year": 2009,
+"z_by_year": {
+"2014": 1.094,
+"2015": 0.936
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 496,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 482,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 204,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 238,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 218,
+"label": "rising",
+"year_from": 2004,
+"year_to": 2004,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": 2.1698902568349143,
+"sd": null,
+"detail": {
+"years": [
+2004
+],
+"best_year": 2010,
+"z_by_year": {
+"2004": 2.17
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 218,
+"label": "peak",
+"year_from": 2009,
+"year_to": 2014,
+"method": "career_phase",
+"series": "pace",
+"n": 5,
+"mean": -0.43612652921764716,
+"sd": 0.16300460848177842,
+"detail": {
+"years": [
+2009,
+2010,
+2012,
+2014
+],
+"best_year": 2010,
+"z_by_year": {
+"2009": -0.7,
+"2010": -0.425,
+"2012": -0.358,
+"2014": -0.261
+}
+}
+},
+{
+"scope": "career",
+"inductee_id": 900004,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 4,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 102,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+},
+{
+"scope": "career",
+"inductee_id": 178,
+"label": "not measured",
+"year_from": 0,
+"year_to": 0,
+"method": "career_phase",
+"series": "pace",
+"n": 1,
+"mean": null,
+"sd": null,
+"detail": {
+"why": "fewer than six dated finishes over four years"
+}
+}
+]
+}

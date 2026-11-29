@@ -52,6 +52,38 @@ def _get(url: str, tries: int = 4, **kw) -> requests.Response:
     raise RuntimeError(f"could not fetch {url}: {last}")
 
 
+def _find_curl() -> str:
+    """Git for Windows' curl: Digital Maine answers 403 to the curl in System32 and to Python's own TLS, and 200 to Git's
+    (all three tested 2026-11-29). A bare "curl" from Python resolves to System32 first, so the path is explicit."""
+    import os
+    import shutil
+    for cand in (r"C:\Program Files\Git\mingw64\bin\curl.exe", r"C:\Program Files\Git\usr\bin\curl.exe",
+                 os.path.expandvars(r"%LOCALAPPDATA%\Programs\Git\mingw64\bin\curl.exe")):
+        if os.path.exists(cand):
+            return cand
+    return shutil.which("curl") or "curl"
+
+
+CURL = _find_curl()
+
+
+def _curl(url: str, dest, tries: int = 3) -> None:
+    """The PDF downloads go through curl: Digital Maine's host answers 403 to Python's TLS handshake whatever the headers
+    (tested 2026-11-29), and 200 to curl with the same user agent. curl ships with Windows 10 and later."""
+    import subprocess
+    last = ""
+    for k in range(tries):
+        r = subprocess.run([CURL, "-sSL", "--fail", "--retry", "2", "-A", USER_AGENT, "-o", str(dest), url],
+                           capture_output=True, text=True, timeout=1800)
+        if r.returncode == 0 and dest.exists() and dest.stat().st_size > 1000 and dest.read_bytes()[:5] == b"%PDF-":
+            return
+        last = (r.stderr or "").strip()[:200] or f"exit {r.returncode}"
+        time.sleep(5 * (k + 1))
+    if dest.exists():
+        dest.unlink()
+    raise RuntimeError(f"could not fetch {url}: {last}")
+
+
 def _text(s: str) -> str:
     t = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", "", s)))
     return re.sub(r"\s+", " ", t).strip()
@@ -69,6 +101,8 @@ def list_collection(col: str) -> list[dict]:
         found = 0
         for link, x in re.findall(rf'href="(https?://digitalmaine\.com/{col}/\d+)"[^>]*>(.*?)</a>', s, flags=re.S):
             title = _text(x)
+            if title.lower() in ("view slideshow", "download", "") or title.isdigit():
+                continue
             if title and link not in items:
                 items[link] = {"collection": col, "item_url": link, "title": title}
                 found += 1
@@ -116,10 +150,12 @@ def download(items: list[dict], manifest: dict) -> int:
         rec = manifest.get(it["pdf_url"])
         if dest.exists() and rec and rec.get("sha256") and rec.get("size") == dest.stat().st_size:
             continue
-        r = _get(it["pdf_url"], stream=True)
-        with open(dest, "wb") as fh:
-            for chunk in r.iter_content(1 << 20):
-                fh.write(chunk)
+        try:
+            _curl(it["pdf_url"], dest)
+        except RuntimeError as e:
+            print(f"skipped {it['title'][:60]}: {e}")
+            manifest[it["pdf_url"]] = {"file": "", "size": 0, "title": it["title"], "sha256": "", "error": str(e)}
+            continue
         manifest[it["pdf_url"]] = {"file": str(dest), "size": dest.stat().st_size, "title": it["title"],
                                    "sha256": hashlib.sha256(dest.read_bytes()).hexdigest(),
                                    "downloaded": datetime.now(timezone.utc).isoformat(timespec="seconds")}

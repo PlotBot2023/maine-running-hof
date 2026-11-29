@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maine Running Hall of Fame</title>
+<style>
+/* VOICE: the Hall's own record room, proud and plain.
+   IDEA: a race-day control tent: one strip of raised chips chooses the view, the view fills the rest.
+   PICTURE: the chosen design page, full size under the strip.
+   COLOUR and TYPE: the dashboard tokens: evergreen, slate, Hall blue #2384BD, parchment; Georgia, Bahnschrift.
+   LAYOUT: one 76 px strip (title, views, styles, runner), then the view; nothing scrolls. */
+:root{--hall:#2384BD;--sand:#DDC4A5;--parch:#E9DDC8;--ink:#F5F1EA;--ink2:#E6DCCB;--wood:#C9B08A;
+  --display:Georgia,"Times New Roman",serif;--num:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;--sans:"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#121A17;color:var(--ink);font:600 24px/1.3 var(--sans)}
+.app{height:100vh;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.strip{position:relative;display:flex;align-items:center;gap:14px;padding:8px 16px 18px 28px;flex-wrap:wrap;
+  background:radial-gradient(520px 160px at 0% 0%,rgba(35,132,189,.22),transparent 70%),linear-gradient(180deg,#2B3E37 0%,#22332D 48%,#1A2723 100%);
+  box-shadow:0 0 0 1px rgba(221,196,165,.34),inset 0 1px 0 rgba(255,255,255,.22),0 10px 24px rgba(0,0,0,.55);z-index:2}
+.rail{position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(180deg,#4FB2EA,var(--hall) 45%,#2F5A43)}
+.tape{position:absolute;left:10px;right:0;bottom:0;height:10px;background:repeating-conic-gradient(#F3EBDC 0 25%,#14201B 0 50%) 0 0/10px 10px}
+.brand{font:700 34px/1 var(--display);white-space:nowrap;text-shadow:0 2px 0 rgba(0,0,0,.5)}
+.brand small{display:block;font:600 22px var(--sans);color:var(--sand);margin-top:4px}
+.tray{display:flex;gap:5px;padding:5px;border-radius:16px;background:linear-gradient(#0B110F,#131C19);box-shadow:inset 0 3px 8px rgba(0,0,0,.65),0 0 0 1px rgba(201,176,138,.24)}
+.tray .lab{align-self:center;padding:0 8px 0 10px;color:var(--sand);white-space:nowrap}
+button{font:inherit;color:inherit}
+.cap{position:relative;overflow:hidden;min-height:56px;padding:0 18px;border:0;border-radius:28px;font-weight:700;cursor:pointer;white-space:nowrap;
+  background:linear-gradient(180deg,#3A4E47 0%,#26352F 55%,#1E2B26 100%);box-shadow:0 0 0 2px #070B09,inset 0 1px 0 rgba(255,255,255,.28),0 4px 10px rgba(0,0,0,.45)}
+.cap::after{content:"";position:absolute;left:10%;right:10%;top:3px;height:42%;border-radius:30px;background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,0));pointer-events:none}
+.cap[aria-pressed=true]{background:linear-gradient(180deg,#2E92CF 0%,#1F6FA3 55%,#185A86 100%);color:#fff;box-shadow:0 0 0 2px #06121B,0 0 14px rgba(35,132,189,.6),inset 0 1px 0 rgba(255,255,255,.5)}
+.cap:focus-visible,input:focus-visible{outline:4px solid var(--hall);outline-offset:3px}
+.cap:disabled{opacity:.4;cursor:default}
+.who{display:flex;align-items:center;gap:12px}
+.bib{display:inline-flex;align-items:center;min-height:56px;padding:7px 18px 0;border-radius:8px;border-top:9px solid var(--hall);color:#14201B;font:700 26px var(--num);white-space:nowrap;cursor:pointer;border-left:0;border-right:0;border-bottom:0;
+  background:repeating-linear-gradient(0deg,rgba(120,95,60,.05) 0 2px,transparent 2px 5px),linear-gradient(#F4ECDD,#E2D3BA);box-shadow:0 0 0 1px rgba(0,0,0,.45),0 4px 10px rgba(0,0,0,.5)}
+.sp{flex:1}
+iframe{width:100%;height:100%;border:0;display:block;background:#121A17}
+/* the runner picker */
+.pick{position:fixed;inset:0;z-index:5;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:18px 22px;
+  background:radial-gradient(900px 600px at 10% 0%,rgba(35,132,189,.25),transparent 70%),linear-gradient(160deg,rgba(14,21,18,.98),rgba(22,32,29,.98))}
+.pick[hidden]{display:none}
+.pick h2{margin:0;font:700 44px var(--display)}
+.ph{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.ph input{min-height:56px;width:min(520px,100%);border-radius:28px;border:0;padding:0 22px;font:600 24px var(--sans);color:var(--ink);
+  background:linear-gradient(#0B110F,#131C19);box-shadow:inset 0 3px 8px rgba(0,0,0,.65),0 0 0 1px rgba(201,176,138,.3)}
+.ph input::placeholder{color:#B9B1A3}
+.grid{display:grid;grid-template-columns:repeat(var(--pc,4),minmax(0,1fr));gap:12px;align-content:start}
+.run{display:grid;gap:2px;text-align:left;min-height:84px;padding:10px 16px 10px 22px;border:0;border-radius:16px;cursor:pointer;position:relative;overflow:hidden;
+  background:linear-gradient(180deg,#334841 0%,#24342E 60%,#1C2924 100%);box-shadow:0 0 0 2px #070B09,0 0 0 3px rgba(221,196,165,.2),inset 0 1px 0 rgba(255,255,255,.2),0 6px 14px rgba(0,0,0,.5)}
+.run::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--hall)}
+.run b{font:700 26px/1.1 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.run span{color:var(--ink2);font-size:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.run[aria-current=true]{box-shadow:0 0 0 2px #070B09,0 0 0 4px var(--hall),0 0 16px rgba(35,132,189,.6)}
+.pf{display:flex;gap:14px;justify-content:center;align-items:center}
+.mile{min-height:56px;display:flex;align-items:center;padding:0 22px;border-radius:8px;background:linear-gradient(#2A5440,#1C3A2B);font:700 26px var(--num);
+  box-shadow:0 0 0 2px #0A140F,inset 0 0 0 3px var(--parch),inset 0 0 0 5px #1F3D2E}
+@media (max-width:1300px){.brand small{display:none}.brand{font-size:28px}}
+</style></head><body>
+<div class="app">
+  <header class="strip"><span class="rail"></span><span class="tape"></span>
+    <div class="brand">Maine Running Hall of Fame<small>Every inductee, every race</small></div>
+    <nav class="tray" id="views" aria-label="View"></nav>
+    <nav class="tray" id="styles" aria-label="Style"><span class="lab">Style</span></nav>
+    <span class="sp"></span>
+    <div class="who" id="who"><button class="bib" id="runner" aria-label="Choose a runner"></button><button class="cap" id="prevR" aria-label="Previous runner">Earlier</button><button class="cap" id="nextR" aria-label="Next runner">Next</button></div>
+  </header>
+  <iframe id="view" title="The chosen view"></iframe>
+</div>
+<section class="pick" id="pick" hidden role="dialog" aria-modal="true" aria-label="Choose a runner">
+  <div class="ph"><h2>Choose a runner</h2><input id="q" placeholder="Type a name or a town" aria-label="Search"><span class="sp"></span><button class="cap" id="closeP" aria-pressed="true">Close</button></div>
+  <div class="grid" id="grid"></div>
+  <div class="pf"><button class="cap" id="pp">Earlier</button><span class="mile" id="ppg"></span><button class="cap" id="pn">Later</button></div>
+</section>
+<script>
+{
+const PEOPLE = @@PEOPLE@@;
+const HAVE = @@HAVE@@;
+const VIEWS = [
+  {k:"times", label:"Times", styles:{A:"Race plates", B:"Track lanes", C:"Trophy room"}, person:true},
+  {k:"numbers", label:"Numbers", styles:{}, person:true},
+  {k:"boston", label:"Boston", styles:{}, person:false},
+  {k:"eras", label:"Eras", styles:{A:"Across the years", B:"Eras", C:"Decade book"}, person:false},
+  {k:"badges", label:"Badges", styles:{A:"Honours", B:"Pins and medals", C:"Patches and bibs"}, person:false}];
+let view = "times", style = "A", pid = 157, pstart = 0, ppp = 16;
+const $ = s => document.querySelector(s);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+const byId = id => PEOPLE.find(p => p.id === id);
+function read(){ const m = /^#(times|numbers|boston|eras|badges)(?:-([ABC]))?(?:-(\d+))?$/.exec(location.hash);
+  if (m){ view = m[1]; if (m[2]) style = m[2]; if (m[3] && byId(+m[3])) pid = +m[3]; } }
+function src(){
+  if (view === "times") return HAVE[style] && HAVE[style].includes(pid) ? `times_${style}/${pid}.html` : `times_A/${pid}.html`;
+  if (view === "numbers") return `numbers.html#${pid}`;
+  if (view === "boston") return "boston.html";
+  return `../variants/${view}_${style}.html`;
+}
+function draw(){
+  const V = VIEWS.find(v => v.k === view);
+  const vn = $("#views"); vn.textContent = "";
+  for (const v of VIEWS){ const b = el("button","cap", v.label); b.setAttribute("aria-pressed", v.k === view);
+    b.onclick = () => { view = v.k; go(); }; vn.append(b); }
+  const sn = $("#styles"); sn.querySelectorAll("button").forEach(b => b.remove());
+  sn.hidden = !Object.keys(V.styles).length;
+  for (const [s, name] of Object.entries(V.styles)){ const b = el("button","cap", name); b.setAttribute("aria-pressed", s === style);
+    b.title = "Style " + s; b.onclick = () => { style = s; go(); }; sn.append(b); }
+  $("#who").hidden = !V.person;
+  const p = byId(pid); $("#runner").textContent = p ? p.name : "Choose a runner";
+  const f = $("#view"), want = src();
+  if (f.getAttribute("src") !== want) f.setAttribute("src", want);
+  document.title = (p && V.person ? p.name + ", " : "") + V.label + ", Maine Running Hall of Fame";
+}
+function go(){ const V = VIEWS.find(v => v.k === view); const h = "#" + view + (Object.keys(V.styles).length ? "-" + style : "") + (V.person ? "-" + pid : "");
+  if (location.hash !== h) location.hash = h; else draw(); }
+function step(d){ const i = PEOPLE.findIndex(p => p.id === pid); pid = PEOPLE[(i + d + PEOPLE.length) % PEOPLE.length].id; go(); }
+$("#prevR").onclick = () => step(-1); $("#nextR").onclick = () => step(1);
+/* picker */
+function list(){ const q = $("#q").value.trim().toLowerCase();
+  return PEOPLE.filter(p => !q || p.name.toLowerCase().includes(q) || p.town.toLowerCase().includes(q)); }
+function drawPick(){
+  const g = $("#grid"), L = list();
+  const pc = innerWidth >= 1700 ? 5 : innerWidth >= 1300 ? 4 : innerWidth >= 900 ? 3 : 2; g.style.setProperty("--pc", pc);
+  const rows = Math.max(1, Math.floor((g.clientHeight + 12) / (84 + 12))); ppp = pc * rows;
+  pstart = Math.min(pstart, Math.max(0, L.length - 1)); g.textContent = "";
+  for (const p of L.slice(pstart, pstart + ppp)){ const b = el("button","run"); b.append(el("b", null, p.name));
+    b.append(el("span", null, [p.cls ? "Class of " + p.cls : "", p.town].filter(Boolean).join(", ") || " "));
+    if (p.id === pid) b.setAttribute("aria-current","true");
+    b.onclick = () => { pid = p.id; $("#pick").hidden = true; go(); }; g.append(b); }
+  if (!L.length) g.append(el("div", null, "No runner by that name or town."));
+  $("#ppg").textContent = `${Math.floor(pstart / ppp) + 1} of ${Math.max(1, Math.ceil(L.length / ppp))}`;
+  $("#pp").disabled = pstart === 0; $("#pn").disabled = pstart + ppp >= L.length;
+}
+$("#runner").onclick = () => { $("#pick").hidden = false; const i = list().findIndex(p => p.id === pid); pstart = 0; drawPick();
+  if (i >= 0){ pstart = Math.floor(i / ppp) * ppp; drawPick(); } $("#q").focus(); };
+$("#closeP").onclick = () => { $("#pick").hidden = true; };
+$("#q").oninput = () => { pstart = 0; drawPick(); };
+$("#pp").onclick = () => { pstart = Math.max(0, pstart - ppp); drawPick(); };
+$("#pn").onclick = () => { pstart += ppp; drawPick(); };
+addEventListener("keydown", e => { if (e.key === "Escape") $("#pick").hidden = true; });
+addEventListener("resize", () => { if (!$("#pick").hidden) drawPick(); });
+addEventListener("hashchange", () => { read(); draw(); });
+read(); draw();
+}
+</script></body></html>

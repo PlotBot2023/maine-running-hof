@@ -1,0 +1,1880 @@
+{
+  "batch": 10,
+  "inductees": [
+    {
+      "page_id": 236,
+      "name": "Andrea Hatch",
+      "kind": "person",
+      "class_year": 2008,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Castine",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "A request to join her son in a two-generation road race put Andrea Hatch of Castine on a running path that has led her, more than one-quarter century later, to the distinction of being the female with the most official Boston Marathon finishes.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Castine",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1976",
+          "sentence": "That summer, as seasonal residents of Castine, she and Harold and their three children participated in the Runner's World fun runs in Bucksport and Hampden, in the masters' mile in the alumni meet at the University of Maine, and in every local road race they could find.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "MA",
+          "kind": "residence",
+          "years": "1976",
+          "sentence": "She continued running regularly that fall in Massachusetts and began training with a group dedicated to the marathon.",
+          "verified": true
+        },
+        {
+          "town": "Castine",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "2005",
+          "sentence": "After retiring from her position as assistant director of the Picower Center for Learning and Memory at MIT in 2005, Andrea and Harold retired to Castine, where she competes regularly in local road races.",
+          "verified": true
+        },
+        {
+          "town": "Colorado Springs",
+          "state": "CO",
+          "kind": "residence",
+          "years": null,
+          "sentence": "The Hatches spend the winter in Colorado Springs where their children Mark and Sarah live, as do four of their five grandchildren.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Assistant director of the Picower Center for Learning and Memory at MIT (retired 2005)",
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Central Maine Striders",
+          "sentence": "That summer Andrea became the first female member of Central Maine Striders.",
+          "verified": true
+        },
+        {
+          "name": "Liberty Athletic Club",
+          "sentence": "As a member of Liberty Athletic Club in Massachusetts, Hatch competed in track (she tried distances from 200 meters to 10K), cross-country, and road races, but feels she has had her greatest success in long distance racing.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Female with the most official Boston Marathon finishes; 31 consecutive Bostons 1978-2008",
+          "year": 2008,
+          "count": 31,
+          "sentence": "At the time of her induction into the Maine Running Hall of Fame, Hatch had run Boston 31 consecutive times, from 1978-2008.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the open division of the Cape Cod Marathon three years in a row",
+          "year": null,
+          "count": 3,
+          "sentence": "For three years in a row (1978-1980) she won the open division of the Cape Cod Marathon, with times of 3:16, 3:11 and 3:09 respectively.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Masters division winner, Cleveland Revco Marathon",
+          "year": 1984,
+          "count": null,
+          "sentence": "In 1984 she won the master's division of the Cleveland Revco Marathon in 3:09.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Masters division winner, San Diego Marathon",
+          "year": 1990,
+          "count": null,
+          "sentence": "In 1990, she won the master's division of the San Diego Marathon in a little over 3:30.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "First senior, Houston Marathon",
+          "year": 1997,
+          "count": null,
+          "sentence": "In 1997, in an ice storm and wearing a trash bag, she was first senior in the Houston Marathon in a time of 3:42.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Won her division of the national masters 5K RRCA Cross Country Championships",
+          "year": 1983,
+          "count": null,
+          "sentence": "In 1983 Hatch won her division of the national masters 5K RRCA Cross Country Championships in New York City's famed Van Cortlandt Park.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "First sub-master, New Bedford half marathon",
+          "year": null,
+          "count": null,
+          "sentence": "Her best half-marathon was 88:40, in New Bedford, Mass., where she was the first sub-master.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Mother/daughter award with daughter Sarah, Avon Global 10-K Championship",
+          "year": 1999,
+          "count": null,
+          "sentence": "In 1999, she and her daughter, Sarah, won the mother/daughter award in the Avon Global 10-K Championship in Central Park, New York City.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Competed in the World Veterans Championships in Turku, Finland (track and cross-country) and Buffalo, New York (cross country and marathon)",
+          "year": null,
+          "count": null,
+          "sentence": "Over her running career Hatch has competed in numerous regional and national track and cross-country championships and in the World Veterans Championships in Turku, Finland (track and cross-country) and Buffalo, New York (cross country and marathon).",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Boston Marathon (unofficial)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "4:09",
+          "time_s": 14940,
+          "year": 1977,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In April 1977 she ran the Boston Marathon unofficially, finishing her first in 4:09.",
+          "verified": true
+        },
+        {
+          "event": "New York City Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:36",
+          "time_s": 12960,
+          "year": 1977,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The second was the New York City Marathon in October in 3:36, and the third was another \"hot\" marathon in Miami in December in the 3:40s.",
+          "verified": true,
+          "why": "year set to 1977: the five qualifying marathons ran between the April 1977 unofficial Boston and the March 1978 Lowell Marathon; New York was the October one"
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:43",
+          "time_s": 13380,
+          "year": 1978,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She ran her first official Boston Marathon that year in 3:43 and has run every Boston since – with a best time of 3:16:01 in 1983 – to set the record.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:16:01",
+          "time_s": 11761,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "She ran her first official Boston Marathon that year in 3:43 and has run every Boston since – with a best time of 3:16:01 in 1983 – to set the record.",
+          "verified": true
+        },
+        {
+          "event": "Cape Cod Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:16",
+          "time_s": 11760,
+          "year": 1978,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "For three years in a row (1978-1980) she won the open division of the Cape Cod Marathon, with times of 3:16, 3:11 and 3:09 respectively.",
+          "verified": true
+        },
+        {
+          "event": "Cape Cod Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:11",
+          "time_s": 11460,
+          "year": 1979,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "For three years in a row (1978-1980) she won the open division of the Cape Cod Marathon, with times of 3:16, 3:11 and 3:09 respectively.",
+          "verified": true
+        },
+        {
+          "event": "Cape Cod Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:09",
+          "time_s": 11340,
+          "year": 1980,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "For three years in a row (1978-1980) she won the open division of the Cape Cod Marathon, with times of 3:16, 3:11 and 3:09 respectively.",
+          "verified": true
+        },
+        {
+          "event": "Cleveland Revco Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:09",
+          "time_s": 11340,
+          "year": 1984,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1984 she won the master's division of the Cleveland Revco Marathon in 3:09.",
+          "verified": true
+        },
+        {
+          "event": "Houston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:42",
+          "time_s": 13320,
+          "year": 1997,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1997, in an ice storm and wearing a trash bag, she was first senior in the Houston Marathon in a time of 3:42.",
+          "verified": true
+        },
+        {
+          "event": "Boston Bonne Bell",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "39:23",
+          "time_s": 2363,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her personal best for 10K was 39:23, recorded in one of the Boston Bonne Bells.",
+          "verified": true
+        },
+        {
+          "event": "New Bedford half marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "88:40",
+          "time_s": 5320,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her best half-marathon was 88:40, in New Bedford, Mass., where she was the first sub-master.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Female with the most official Boston Marathon finishes: 31 in a row, 1978-2008",
+        "Husband Harold was inducted in 2006, making the Hatches a rare husband-and-wife pair in the Hall",
+        "Started running in 1976 at age-unknown so her son Jim could enter an 11-mile two-generation race in Concord, Mass.",
+        "First female member of Central Maine Striders",
+        "Has run more than 80 marathons; Boston best 3:16:01 in 1983",
+        "Competed at the World Veterans Championships in Turku, Finland and Buffalo, New York"
+      ],
+      "scalars_verified": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 238,
+      "name": "Erik Nedeau",
+      "kind": "person",
+      "class_year": 2008,
+      "formal_name": null,
+      "nicknames": [
+        "Ned"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Kennebunk",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "A native of Kennebunk, Erik demonstrated what a remarkable and versatile athlete he was in high school: he totaled six Maine state titles in the 300-, 400-, and 600-meters as well as the triple jump.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Kennebunk",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "A native of Kennebunk, Erik demonstrated what a remarkable and versatile athlete he was in high school: he totaled six Maine state titles in the 300-, 400-, and 600-meters as well as the triple jump.",
+          "verified": true
+        },
+        {
+          "town": "Boston",
+          "state": "MA",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "As an athlete at Division I Northeastern University in Boston, Nedeau was a five-time All-American in the 800 and 1500 meters.",
+          "verified": true,
+          "why": "kind changed from worked to moved_to: he was a student-athlete at Northeastern in Boston, not employed there"
+        },
+        {
+          "town": "Belchertown",
+          "state": "MA",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Erik lives in Belchertown, Massachusetts, with his wife Amy, a former standout runner, and their son, Lucas.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Northeastern University",
+          "years": null,
+          "degree": null,
+          "sentence": "As an athlete at Division I Northeastern University in Boston, Nedeau was a five-time All-American in the 800 and 1500 meters.",
+          "verified": true
+        }
+      ],
+      "occupation": "Head cross country and track and field coach, Amherst College",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Amherst College",
+          "years": "1995-",
+          "sentence": "He began coaching there in 1995 and became the head cross country and track and field coach upon the completion of his master's degree in sports management in 1997.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "all_american",
+          "text": "Five-time All-American in the 800 and 1500 meters at Northeastern",
+          "year": null,
+          "count": 5,
+          "sentence": "As an athlete at Division I Northeastern University in Boston, Nedeau was a five-time All-American in the 800 and 1500 meters.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Seventh in the 800 at the U.S. Olympic Trials",
+          "year": 1992,
+          "count": null,
+          "sentence": "He competed at the NCAA cross-country championships; was seventh in the 800 at the 1992 U. S. Olympic Trials; a bronze medalist in the 1500 at the 1995 World Indoor Championships; and fourth in the 1500 at the 1996 U.S. Olympic Trials.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bronze medal in the 1500 at the World Indoor Championships",
+          "year": 1995,
+          "count": null,
+          "sentence": "He competed at the NCAA cross-country championships; was seventh in the 800 at the 1992 U. S. Olympic Trials; a bronze medalist in the 1500 at the 1995 World Indoor Championships; and fourth in the 1500 at the 1996 U.S. Olympic Trials.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Fourth in the 1500 at the U.S. Olympic Trials",
+          "year": 1996,
+          "count": null,
+          "sentence": "He competed at the NCAA cross-country championships; was seventh in the 800 at the 1992 U. S. Olympic Trials; a bronze medalist in the 1500 at the 1995 World Indoor Championships; and fourth in the 1500 at the 1996 U.S. Olympic Trials.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Six Maine state high school titles in the 300, 400, 600 meters and triple jump",
+          "year": null,
+          "count": 6,
+          "sentence": "A native of Kennebunk, Erik demonstrated what a remarkable and versatile athlete he was in high school: he totaled six Maine state titles in the 300-, 400-, and 600-meters as well as the triple jump.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Junior Olympics medals in the 400-meter hurdles and the heptathlon",
+          "year": null,
+          "count": 2,
+          "sentence": "At the Junior Olympics he medaled in both the 400-meter hurdles and the heptathlon.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "New England record 2:20 in the 1000-meter final at the New England Indoor Championships",
+          "year": null,
+          "count": null,
+          "sentence": "The next day, he set a New England record of 2:20 in the 1000-meter finals.",
+          "verified": false,
+          "why": "bio says he set a New England record of 2:20 in the 1000-meter final; it never says he won the title, so new_england_champion is unsupported"
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Northeastern University Athletic Hall of Fame",
+          "year": 2001,
+          "count": null,
+          "sentence": "Erik was elected to the Northeastern University Athletic Hall of Fame in 2001.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "First runner from Maine to break 4 minutes in the mile, 3:59.6",
+          "year": null,
+          "count": null,
+          "sentence": "At Northeastern, he became the first runner from Maine to break the 4-minute barrier in the mile, clocking a 3:59.6.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Coached Amherst to its first-ever national champion cross-country team",
+          "year": 2007,
+          "count": null,
+          "sentence": "In 2007, Ned coached the first-ever national champion cross-country team at Amherst.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Competed at the NCAA cross-country championships",
+          "year": null,
+          "count": null,
+          "sentence": "He competed at the NCAA cross-country championships; was seventh in the 800 at the 1992 U. S. Olympic Trials; a bronze medalist in the 1500 at the 1995 World Indoor Championships; and fourth in the 1500 at the 1996 U.S. Olympic Trials.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "As Amherst coach: four NCAA champions with 15 titles between them, nearly 100 All-American performances and two Junior National medalists",
+          "year": null,
+          "count": null,
+          "sentence": "To date, Erik has coached four NCAA champions to 15 titles between them, nearly 100 All-American performances and two Junior National medalists.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "New England Indoor Championships",
+          "distance_text": "1000m",
+          "distance_km": 1.0,
+          "time_text": "2:20",
+          "time_s": 140,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "The next day, he set a New England record of 2:20 in the 1000-meter finals.",
+          "verified": true,
+          "why": "place cleared: bio states a New England record of 2:20, not a win"
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "3:59.6",
+          "time_s": 239.6,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "At Northeastern, he became the first runner from Maine to break the 4-minute barrier in the mile, clocking a 3:59.6.",
+          "verified": true,
+          "why": "time_s 240 did not match 3:59.6; set to 239.6"
+        },
+        {
+          "event": "New England Indoor Championships 4x400 relay (one leg)",
+          "distance_text": "400m",
+          "distance_km": 0.4,
+          "time_text": "47",
+          "time_s": 47,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "Then he ran a leg of the 4x400 in 47 seconds.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "New England Indoor Championships 4x800 relay (anchor leg)",
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "1:50",
+          "time_s": 110,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "Fifteen minutes later he ran a 1:50 anchor leg in the 4x800.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "First runner from Maine to break 4 minutes in the mile (3:59.6) at Northeastern",
+        "Bronze medal in the 1500 at the 1995 World Indoor Championships; 4th at the 1996 Olympic Trials, 7th in the 800 in 1992",
+        "Ran five races in one New England Indoor Championships weekend, including a 47-second 4x400 leg and a 1:50 4x800 anchor, to help his team",
+        "Head coach at Amherst College since 1997; coached four NCAA champions to 15 titles and nearly 100 All-American performances",
+        "Coached Amherst's first national champion cross-country team in 2007",
+        "Name appears on Glaceau's Vitaminwater peach-mango label: 'athletes named ned'"
+      ],
+      "scalars_verified": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 240,
+      "name": "Julia Kirtland",
+      "kind": "person",
+      "class_year": 2008,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1965,
+      "died_year": null,
+      "hometown": {
+        "town": null,
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "A Maine resident since the early 1990s, Julia finds running in Maine wonderful and appreciates being able to run in such a beautiful place.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Auburn",
+          "state": "NY",
+          "kind": "birthplace",
+          "years": "1965",
+          "sentence": "Julia was born in Auburn, New York, on March 15, 1965.",
+          "verified": true
+        },
+        {
+          "town": "Northfield",
+          "state": "MA",
+          "kind": "moved_to",
+          "years": "1980",
+          "sentence": "In fall 1980, Julia enrolled at Northfield Mount Hermon, a prep school in Northfield, Mass., with a reputation for winning cross-country teams.",
+          "verified": true
+        },
+        {
+          "town": "St. Paul",
+          "state": "MN",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "Julia went to Macalester College in St. Paul, Minnesota, where she was the first female athlete in NCAA history to win individual national titles in three separate sports in one academic year: 1984 cross-country, indoor 3K 1985 and outdoor 5K 1985.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "residence",
+          "years": "early 1990s-",
+          "sentence": "A Maine resident since the early 1990s, Julia finds running in Maine wonderful and appreciates being able to run in such a beautiful place.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Northfield Mount Hermon",
+          "town": "Northfield, Mass.",
+          "years": "1980-",
+          "sentence": "In fall 1980, Julia enrolled at Northfield Mount Hermon, a prep school in Northfield, Mass., with a reputation for winning cross-country teams.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Macalester College",
+          "years": null,
+          "degree": null,
+          "sentence": "Julia went to Macalester College in St. Paul, Minnesota, where she was the first female athlete in NCAA history to win individual national titles in three separate sports in one academic year: 1984 cross-country, indoor 3K 1985 and outdoor 5K 1985.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Harpswell Harriers Kids cross-country team",
+          "years": "1999-2000",
+          "sentence": "She coached the Harpswell Harriers Kids cross-country team in 1999-2000.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "national_champion",
+          "text": "First female NCAA athlete to win individual national titles in three sports in one academic year: 1984 cross-country, 1985 indoor 3K, 1985 outdoor 5K",
+          "year": 1985,
+          "count": 3,
+          "sentence": "Julia went to Macalester College in St. Paul, Minnesota, where she was the first female athlete in NCAA history to win individual national titles in three separate sports in one academic year: 1984 cross-country, indoor 3K 1985 and outdoor 5K 1985.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "8-time NCAA Division III National Champion (cross-country, indoor and outdoor track mile and two-mile)",
+          "year": null,
+          "count": 8,
+          "sentence": "8-time NCAA Division III National Champion; cross-country, indoor and outdoor track mile and two-mile",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "16-time All American (cross country, indoor and outdoor track; 1500, 3000, 5000 and 10,000 meters)",
+          "year": null,
+          "count": 16,
+          "sentence": "16-time All American; cross country, indoor and outdoor track; 1500, 3000, 5000 & 10,000 meters Women's Olympic Marathon Trials; 14th 1996, 23rd 2000",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "14th at the Women's Olympic Marathon Trials",
+          "year": 1996,
+          "count": null,
+          "sentence": "She did it as her first marathon in 1994, qualifying for the 1996 Women's Olympic Marathon Trials. At the Trials, Julia placed 14th.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "23rd at the Women's Olympic Marathon Trials",
+          "year": 2000,
+          "count": null,
+          "sentence": "She ran the Twin Cities Marathon again in 1995; the 1997 Women's National Marathon Champion in a personal best 2:37:46; the 1999 Boston Marathon, placing 13th for women in a time of 2:39:45; and qualified for and competed in the 2000 Women's Olympic Marathon Trials for a second time, placing 23rd;",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "RRCA Roads Scholarship",
+          "year": 1996,
+          "count": null,
+          "sentence": "1996 RRCA Roads Scholarship",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Women's National Marathon Champion, 2:37:46",
+          "year": 1997,
+          "count": null,
+          "sentence": "1997 National Marathon Champion, 2:37:46 personal best Track & Field News US Marathon Rankings; 5th 1997, 6th 1998, 7th 1999",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Track & Field News US Marathon Rankings: 5th 1997, 6th 1998, 7th 1999",
+          "year": null,
+          "count": 3,
+          "sentence": "1997 National Marathon Champion, 2:37:46 personal best Track & Field News US Marathon Rankings; 5th 1997, 6th 1998, 7th 1999",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "13th woman at the Boston Marathon, 2:39:45",
+          "year": 1999,
+          "count": null,
+          "sentence": "1999 Boston Marathon; 13th place women 2:39:45 Beach to Beacon 10K Road Race; Maine female winner 1998, 1999, 2000",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Beach to Beacon 10K Maine female winner 1998, 1999, 2000",
+          "year": null,
+          "count": 3,
+          "sentence": "1999 Boston Marathon; 13th place women 2:39:45 Beach to Beacon 10K Road Race; Maine female winner 1998, 1999, 2000",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Women's National Marathon Championship",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:37:46",
+          "time_s": 9466,
+          "year": 1997,
+          "place": 1,
+          "pr": true,
+          "surface": "road",
+          "sentence": "She ran the Twin Cities Marathon again in 1995; the 1997 Women's National Marathon Champion in a personal best 2:37:46; the 1999 Boston Marathon, placing 13th for women in a time of 2:39:45; and qualified for and competed in the 2000 Women's Olympic Marathon Trials for a second time, placing 23rd;",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:39:45",
+          "time_s": 9585,
+          "year": 1999,
+          "place": 13,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She ran the Twin Cities Marathon again in 1995; the 1997 Women's National Marathon Champion in a personal best 2:37:46; the 1999 Boston Marathon, placing 13th for women in a time of 2:39:45; and qualified for and competed in the 2000 Women's Olympic Marathon Trials for a second time, placing 23rd;",
+          "verified": true
+        },
+        {
+          "event": "Twin Cities Marathon (first marathon; qualified for the 1996 Women's Olympic Marathon Trials)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1994,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She did it as her first marathon in 1994, qualifying for the 1996 Women's Olympic Marathon Trials.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Women's Olympic Marathon Trials",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1996,
+          "place": 14,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At the Trials, Julia placed 14th.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Women's Olympic Marathon Trials",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 2000,
+          "place": 23,
+          "pr": false,
+          "surface": "road",
+          "sentence": "qualified for and competed in the 2000 Women's Olympic Marathon Trials for a second time, placing 23rd",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "First female athlete in NCAA history to win individual national titles in three sports in one academic year (1984-85, Macalester College)",
+        "8-time NCAA Division III national champion and 16-time All-American",
+        "1997 Women's National Marathon Champion in a personal best 2:37:46",
+        "Two-time Olympic Marathon Trials qualifier: 14th in 1996, 23rd in 2000",
+        "13th woman at the 1999 Boston Marathon, 2:39:45",
+        "Beach to Beacon 10K Maine female winner three years running, 1998-2000"
+      ],
+      "scalars_verified": {
+        "born_year": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 242,
+      "name": "Scott Brown",
+      "kind": "person",
+      "class_year": 2008,
+      "formal_name": null,
+      "nicknames": [
+        "Brownie"
+      ],
+      "born_year": 1958,
+      "died_year": null,
+      "hometown": {
+        "town": "Lewiston",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "A Lewiston resident, he is married to masters runner Kelly Brown, and the couple has five children.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1958",
+          "sentence": "Born in Portland, Maine on June 12, 1958, Scott began his running career at Wells High School where, in 1975, he was a State Class B Champion in cross-country.",
+          "verified": true
+        },
+        {
+          "town": "Lowell",
+          "state": "MA",
+          "kind": "residence",
+          "years": "early 1980s",
+          "sentence": "Scott resided in the Lowell, Mass, and Nashua, N.H. areas where he began his coaching career in the early 1980s.",
+          "verified": true
+        },
+        {
+          "town": "Nashua",
+          "state": "NH",
+          "kind": "residence",
+          "years": "early 1980s",
+          "sentence": "Scott resided in the Lowell, Mass, and Nashua, N.H. areas where he began his coaching career in the early 1980s.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "late 1980s",
+          "sentence": "Returning to Maine in the late 80s, Scott coached high school track and cross-country at Oxford Hills High School, Dirigo High School and Lewiston High School.",
+          "verified": true
+        },
+        {
+          "town": "Lewiston",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "A Lewiston resident, he is married to masters runner Kelly Brown, and the couple has five children.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Wells High School",
+          "town": "Wells",
+          "years": "1975",
+          "sentence": "Born in Portland, Maine on June 12, 1958, Scott began his running career at Wells High School where, in 1975, he was a State Class B Champion in cross-country.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Keene State College",
+          "years": null,
+          "degree": null,
+          "sentence": "After high school he attended Keene State College in New Hampshire.",
+          "verified": true
+        }
+      ],
+      "occupation": "Coach and running team organizer",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Milford High School and Bishop Guertin High School, New Hampshire",
+          "years": "early 1980s",
+          "sentence": "At Milford High School and Bishop Guertin High School, both in New Hampshire, he coached over a dozen athletes who successfully qualified for the New England Championships in several events, including the mile, javelin, pole vault, triple jump and relays.",
+          "verified": true
+        },
+        {
+          "role": "club_founder",
+          "where": "PR Racing Team (president and coach)",
+          "years": "1999-",
+          "sentence": "In 1999 he formed his own team, the PR Racing Team, serving as president and coach.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Oxford Hills High School, Dirigo High School and Lewiston High School",
+          "years": "late 1980s-",
+          "sentence": "Returning to Maine in the late 80s, Scott coached high school track and cross-country at Oxford Hills High School, Dirigo High School and Lewiston High School.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Dirigo High School track program (resurrected with George Conant)",
+          "years": null,
+          "sentence": "While coaching at Dirigo High School, Brown and George Conant resurrected the track program, and in the second year of the program, they took Dirigo to a regional championship in Class C.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Bates College indoor and outdoor track meets, Lewiston",
+          "years": null,
+          "sentence": "Scott helps officiate indoor and outdoor track meets at Bates College in Lewiston.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Several road races, Lewiston area",
+          "years": null,
+          "sentence": "He has also directed several road races throughout the years and continues to assist and promote many races in the Lewiston area.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Lewis and Clark triathlon team with Tim Clough",
+          "years": "mid-1990s",
+          "sentence": "He combined with Tim Clough in the mid-1990s to form the Lewis and Clark triathlon team.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Whirl-Away Team",
+          "sentence": "After college, Brown ran many races in Maine, New Hampshire, and Massachusetts, competing for the Whirl-Away Team.",
+          "verified": true
+        },
+        {
+          "name": "PR Racing Team",
+          "sentence": "In 1999 he formed his own team, the PR Racing Team, serving as president and coach.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "State Class B cross-country champion",
+          "year": 1975,
+          "count": null,
+          "sentence": "Born in Portland, Maine on June 12, 1958, Scott began his running career at Wells High School where, in 1975, he was a State Class B Champion in cross-country.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Led Wells High to runner-up at the Class B State Championship meet",
+          "year": null,
+          "count": null,
+          "sentence": "Along with teammate Bob Winn, he led his Wells High team to a runner-up finish in the Class B State Championship meet.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Coached Dirigo to a Class C regional championship in the track program's second year",
+          "year": null,
+          "count": null,
+          "sentence": "While coaching at Dirigo High School, Brown and George Conant resurrected the track program, and in the second year of the program, they took Dirigo to a regional championship in Class C.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran 20 miles in 1:59:48 on the Bates track, over 8 minutes under the 45-49 national record, later disallowed by USATF because he did not race against anyone",
+          "year": 2003,
+          "count": null,
+          "sentence": "In 2003 Scott ran a 20-mile timed run in 1:59:48 on the Bates College track, breaking a national record by over 8 minutes in the 45-49 age group.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "PR Racing Team won or placed high in the New England Grand Prix series under his coaching",
+          "year": null,
+          "count": null,
+          "sentence": "Brown takes great pride in his PR Racing Team which has, under his coaching, won or placed high in the New England Grand Prix series.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Third in the 50-54 age group, Beach to Beacon 10K, after hip surgery",
+          "year": 2008,
+          "count": null,
+          "sentence": "After hip surgery, he completed the 2008 Beach to Beacon 10-K in 37:10, finishing third in the 50-54 age group.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won several two-man triathlon events throughout Maine with Tim Clough as the Lewis and Clark team",
+          "year": null,
+          "count": null,
+          "sentence": "He combined with Tim Clough in the mid-1990s to form the Lewis and Clark triathlon team. The duo won several two-man events throughout the state.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "York Hospital Race",
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "14:25",
+          "time_s": 865,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1981 York Hospital Race, 3 miles 14:25",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:33:32",
+          "time_s": 9212,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1983 Boston Marathon 2:33:32",
+          "verified": true
+        },
+        {
+          "event": "Salisbury Winner's Circle",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "19:11",
+          "time_s": 1151,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1984 Salisbury Winner's Circle, 4 miles 19:11",
+          "verified": true
+        },
+        {
+          "event": "Cape Ann 25K",
+          "distance_text": "25K",
+          "distance_km": 25,
+          "time_text": "1:22",
+          "time_s": 4920,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1984 25K, Cape Ann 1:22",
+          "verified": true
+        },
+        {
+          "event": "Summer Night 8K",
+          "distance_text": "8K",
+          "distance_km": 8,
+          "time_text": "24:45",
+          "time_s": 1485,
+          "year": 1985,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1985 Summer Night 8-K 24:45",
+          "verified": true
+        },
+        {
+          "event": "Wells Recreation 15K",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "48:38",
+          "time_s": 2918,
+          "year": 1985,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1985 Wells Recreation 15K 48:38",
+          "verified": true
+        },
+        {
+          "event": "Methuen 10 miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "51:49",
+          "time_s": 3109,
+          "year": 1985,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1985 Methuen 10 miler, 51:49",
+          "verified": true
+        },
+        {
+          "event": "Manchester mile",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:24",
+          "time_s": 264,
+          "year": 1986,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "1986 Manchester, mile 4:24 He recalls a cross-country 10-K best 31:10 and a 2-mile best of 9:24.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:10",
+          "time_s": 1870,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "xc",
+          "sentence": "1986 Manchester, mile 4:24 He recalls a cross-country 10-K best 31:10 and a 2-mile best of 9:24.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:24",
+          "time_s": 564,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "1986 Manchester, mile 4:24 He recalls a cross-country 10-K best 31:10 and a 2-mile best of 9:24.",
+          "verified": true
+        },
+        {
+          "event": "Yarmouth Clam Festival 5-miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:38",
+          "time_s": 1478,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In the mid-1990s he had \"a resurgence\" and ran some impressive times, including the Yarmouth Clam Festival 5-miler in 24:38, the Eliot 5-K in 15:00, the Great Pumpkin 10-K in 31:11, and a half-marathon personal best of 1:09:45.",
+          "verified": true
+        },
+        {
+          "event": "Eliot 5K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:00",
+          "time_s": 900,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In the mid-1990s he had \"a resurgence\" and ran some impressive times, including the Yarmouth Clam Festival 5-miler in 24:38, the Eliot 5-K in 15:00, the Great Pumpkin 10-K in 31:11, and a half-marathon personal best of 1:09:45.",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:11",
+          "time_s": 1871,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In the mid-1990s he had \"a resurgence\" and ran some impressive times, including the Yarmouth Clam Festival 5-miler in 24:38, the Eliot 5-K in 15:00, the Great Pumpkin 10-K in 31:11, and a half-marathon personal best of 1:09:45.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:09:45",
+          "time_s": 4185,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "In the mid-1990s he had \"a resurgence\" and ran some impressive times, including the Yarmouth Clam Festival 5-miler in 24:38, the Eliot 5-K in 15:00, the Great Pumpkin 10-K in 31:11, and a half-marathon personal best of 1:09:45.",
+          "verified": true
+        },
+        {
+          "event": "20-mile timed run, Bates College track",
+          "distance_text": "20 mile",
+          "distance_km": 32.187,
+          "time_text": "1:59:48",
+          "time_s": 7188,
+          "year": 2003,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 2003 Scott ran a 20-mile timed run in 1:59:48 on the Bates College track, breaking a national record by over 8 minutes in the 45-49 age group.",
+          "verified": true
+        },
+        {
+          "event": "Beach to Beacon 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "37:10",
+          "time_s": 2230,
+          "year": 2008,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "After hip surgery, he completed the 2008 Beach to Beacon 10-K in 37:10, finishing third in the 50-54 age group.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "1975 State Class B cross-country champion for Wells High School",
+        "Boston Marathon 2:33:32 in 1983; half marathon best 1:09:45; Eliot 5K in 15:00 in his mid-1990s resurgence",
+        "Founded the PR Racing Team in 1999 as president and coach; the team won or placed high in the New England Grand Prix",
+        "Coached at Milford, Bishop Guertin, Oxford Hills, Dirigo and Lewiston high schools; resurrected Dirigo's track program with George Conant",
+        "Ran 20 miles in 1:59:48 on the Bates track in 2003, 8 minutes under the 45-49 national record, later disallowed because he ran alone",
+        "Sidelined by hip problems in 2006; after surgery ran 37:10 at the 2008 Beach to Beacon, third in the 50-54 age group"
+      ],
+      "scalars_verified": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 350,
+      "name": "Bob Booker",
+      "kind": "person",
+      "class_year": 2010,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Media",
+        "state": "PA",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Bob Booker, a 17-year survivor of bypass surgery, lives with his wife of 28 years, Tanya, in Media, Pennsylvania.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Bangor",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1978",
+          "sentence": "By April 1978 he had joined the Central Maine Striders (shocked that Hall-of-Famer Fred Judkins had actually asked him); in July he ran his first Paul Bunyan Marathon; in October he opened his own Phidippides Running Centers in Bangor and Portland.",
+          "verified": true
+        },
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1978",
+          "sentence": "By April 1978 he had joined the Central Maine Striders (shocked that Hall-of-Famer Fred Judkins had actually asked him); in July he ran his first Paul Bunyan Marathon; in October he opened his own Phidippides Running Centers in Bangor and Portland.",
+          "verified": true
+        },
+        {
+          "town": "Media",
+          "state": "PA",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Bob Booker, a 17-year survivor of bypass surgery, lives with his wife of 28 years, Tanya, in Media, Pennsylvania.",
+          "verified": true
+        },
+        {
+          "town": "Chadds Ford",
+          "state": "PA",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He watches over three generations of Wyeth art as the Chief of Security and Safety at the Brandywine River Museum in Chadds Ford, Pennsylvania.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Chief of Security and Safety, Brandywine River Museum, Chadds Ford, Pennsylvania",
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Phidippides Running Centers, Bangor and Portland",
+          "years": "1978",
+          "sentence": "By April 1978 he had joined the Central Maine Striders (shocked that Hall-of-Famer Fred Judkins had actually asked him); in July he ran his first Paul Bunyan Marathon; in October he opened his own Phidippides Running Centers in Bangor and Portland.",
+          "verified": true
+        },
+        {
+          "role": "camp_director",
+          "where": "Maine Running Camp, Husson College, Bangor (later University of Maine and Bowdoin College)",
+          "years": "1979-",
+          "sentence": "By summer 1979 he directed the first Maine Running Camp at Bangor's Husson College (now University), and in March 1980 he published the first issue of what would evolve into Maine Running and Outing Magazine.",
+          "verified": true
+        },
+        {
+          "role": "publisher",
+          "where": "Maine Running and Outing Magazine",
+          "years": "1980-",
+          "sentence": "By summer 1979 he directed the first Maine Running Camp at Bangor's Husson College (now University), and in March 1980 he published the first issue of what would evolve into Maine Running and Outing Magazine.",
+          "verified": true
+        },
+        {
+          "role": "camp_director",
+          "where": "Maine Running Camp for Adults, College of the Atlantic, Bar Harbor",
+          "years": "1984-1988",
+          "sentence": "In 1984, Bob inaugurated Maine Running Camp for Adults at College of the Atlantic, Bar Harbor. After four successful years Bob turned the reins over to Andy, and the beat went on.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Dedham Demons girls' cross-country team",
+          "years": null,
+          "sentence": "Bob coached the Dedham Demons girls' cross-country team to consecutive Frenchman's Bay Middle School championships, and coached Bangor High School distance runners in spring track for two seasons.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Bangor High School distance runners, spring track",
+          "years": null,
+          "sentence": "Bob coached the Dedham Demons girls' cross-country team to consecutive Frenchman's Bay Middle School championships, and coached Bangor High School distance runners in spring track for two seasons.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bangor Labor Day Road Race",
+          "years": "1979-1987",
+          "sentence": "He directed the Bangor Labor Day Road Race from 1979 to 1987.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Greater Bangor/Brewer Walter Hunt Memorial Fourth of July 3K Road Race (conceived and directed)",
+          "years": null,
+          "sentence": "He conceived and directed the popular Greater Bangor/Brewer Walter Hunt Memorial Fourth of July 3K Road Race, which celebrated its 30th anniversary in 2010.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Central Maine Striders",
+          "sentence": "By April 1978 he had joined the Central Maine Striders (shocked that Hall-of-Famer Fred Judkins had actually asked him); in July he ran his first Paul Bunyan Marathon; in October he opened his own Phidippides Running Centers in Bangor and Portland.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Coached Dedham Demons girls to consecutive Frenchman's Bay Middle School cross-country championships",
+          "year": null,
+          "count": null,
+          "sentence": "Bob coached the Dedham Demons girls' cross-country team to consecutive Frenchman's Bay Middle School championships, and coached Bangor High School distance runners in spring track for two seasons.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Skylon Marathon, Niagara Falls",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:57:42",
+          "time_s": 10662,
+          "year": 1981,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He finally broke that mystical 3 hours in his 13th try, a 2:57:42 in the mist of Niagara Falls, at the Skylon Marathon in October 1981.",
+          "verified": true
+        },
+        {
+          "event": "Paul Bunyan Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:53:26",
+          "time_s": 10406,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He ran his personal record (PR) in the 1982 Paul Bunyan Marathon, turning in a 2:53:26.",
+          "verified": true
+        },
+        {
+          "event": "Bar Harbor Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:21:27",
+          "time_s": 4887,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "In September, 1981 he ran a PR in the Bar Harbor Half Marathon, finishing in a tie with Hall-of Famer Deke Talbot in 1:21:27.",
+          "verified": true
+        },
+        {
+          "event": "Kingfield 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "35:00",
+          "time_s": 2100,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob's best 10K was at Kingfield in 1981, 35 minutes flat.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Published the first issue of what became Maine Running and Outing Magazine in March 1980, chronicling race schedules and results monthly",
+        "Opened Phidippides Running Centers in Bangor and Portland in October 1978",
+        "Directed the first Maine Running Camp in 1979 and started Maine Running Camp for Adults in 1984",
+        "Directed the Bangor Labor Day Road Race 1979-1987 and conceived the Walter Hunt Memorial Fourth of July 3K, 30 years old in 2010",
+        "Finished 23 marathons; broke 3 hours on his 13th try (2:57:42, Skylon 1981); marathon PR 2:53:26 at Paul Bunyan 1982",
+        "Son of Brewer High School's Ivan 'Buster' Booker; did not run from 1964 until his first road race, the 1977 Bangor Labor Day Road Race"
+      ],
+      "scalars_verified": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 356,
+      "name": "Jim Wescott",
+      "kind": "person",
+      "class_year": 2010,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1943,
+      "died_year": null,
+      "hometown": {
+        "town": "Belfast",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Jim and his wife, Jo, live in Belfast, Maine, where they have refurbished an 1845 Greek Revival home.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Dover",
+          "state": "NH",
+          "kind": "grew_up",
+          "years": "1961",
+          "sentence": "Wescott graduated from Dover, New Hampshire, High School in 1961, captaining the basketball and track and field teams, and capturing the 1961 New Hampshire Decathlon title.",
+          "verified": true
+        },
+        {
+          "town": "East Vassalboro",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1978",
+          "sentence": "Jim's young family moved to East Vassalboro, where he started the Bert & I Road Race in the summer of 1979.",
+          "verified": true,
+          "why": "year 1978 is inferred: the move follows his spring 1978 move to Colby and precedes the summer 1979 race; the bio does not state it"
+        },
+        {
+          "town": "Belfast",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Jim and his wife, Jo, live in Belfast, Maine, where they have refurbished an 1845 Greek Revival home.",
+          "verified": true
+        },
+        {
+          "town": "Christchurch",
+          "state": null,
+          "country": "New Zealand",
+          "kind": "residence",
+          "years": "1996-1997",
+          "sentence": "A sabbatical year in New Zealand in 1996-1997 gave him a glimpse into the world of legendary coach Arthur Lydiard. Bare feet on grass tracks, endless running trails through ancient forests, narrow switchback trails on the sides of a long-extinct volcano, were all part of the running scene in Christchurch.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Dover High School",
+          "town": "Dover, New Hampshire",
+          "years": "1961",
+          "sentence": "Wescott graduated from Dover, New Hampshire, High School in 1961, captaining the basketball and track and field teams, and capturing the 1961 New Hampshire Decathlon title.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Plymouth State College",
+          "years": null,
+          "degree": null,
+          "sentence": "At Plymouth State College, with an eye on a coaching career, Wescott played basketball and started a club track and field team.",
+          "verified": true
+        },
+        {
+          "name": "Indiana University",
+          "years": "1966",
+          "degree": "Master's degree",
+          "sentence": "While finishing his master's degree at Indiana University in 1966, he was hired that fall as an instructor of physical education and assistant coach of cross-country and track and field at North Carolina State University.",
+          "verified": true
+        }
+      ],
+      "occupation": "College cross-country and track and field coach (North Carolina State, then Colby College; 37 years, 111 seasons)",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "North Carolina State University (instructor of physical education and assistant coach of cross-country and track and field)",
+          "years": "1966-1969",
+          "sentence": "While finishing his master's degree at Indiana University in 1966, he was hired that fall as an instructor of physical education and assistant coach of cross-country and track and field at North Carolina State University.",
+          "verified": true,
+          "why": "assistant-coach years ended 1969, when 'three years later' he became the first full-time coach; 1966-1978 was the full-time role's span"
+        },
+        {
+          "role": "coach",
+          "where": "North Carolina State University (first full-time coach and director of men's and women's cross-country and track and field)",
+          "years": "1969-1978",
+          "sentence": "Three years later, he became NC State's first full-time coach and director of men's and women's cross-country and track and field.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Colby College",
+          "years": "1978-2003",
+          "sentence": "In the spring of 1978, at age 35, Jim was ready for a change. Returning to New England and coaching Colby College looked inviting. The next 25 years were blissful.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Bert & I Road Race, East Vassalboro",
+          "years": "1979",
+          "sentence": "Jim's young family moved to East Vassalboro, where he started the Bert & I Road Race in the summer of 1979.",
+          "verified": true
+        },
+        {
+          "role": "camp_director",
+          "where": "Colby College Cross-Country Camp for junior high and high school girls and boys",
+          "years": "1984-",
+          "sentence": "In 1984, Wescott started the Colby College Cross-Country Camp for junior high and high school girls and boys, now directed by Debbie.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Captain Albert Stevens Elementary School (mentor)",
+          "years": null,
+          "sentence": "Jim mentors at the Captain Albert Stevens Elementary School, serves on the board of trustees at the Waldo County YMCA, and finds time to swim, snowboard, compete at Maine Rowing Association regattas, and of course, officiate at track and field meets.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Waldo County YMCA board of trustees",
+          "years": null,
+          "sentence": "Jim mentors at the Captain Albert Stevens Elementary School, serves on the board of trustees at the Waldo County YMCA, and finds time to swim, snowboard, compete at Maine Rowing Association regattas, and of course, officiate at track and field meets.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Track and field meets",
+          "years": null,
+          "sentence": "Jim mentors at the Captain Albert Stevens Elementary School, serves on the board of trustees at the Waldo County YMCA, and finds time to swim, snowboard, compete at Maine Rowing Association regattas, and of course, officiate at track and field meets.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "New Hampshire Decathlon title",
+          "year": 1961,
+          "count": null,
+          "sentence": "Wescott graduated from Dover, New Hampshire, High School in 1961, captaining the basketball and track and field teams, and capturing the 1961 New Hampshire Decathlon title.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "NC State men's teams second in the Atlantic Coast Conference cross-country, indoor and outdoor championships in his last year",
+          "year": null,
+          "count": null,
+          "sentence": "In his last year at NC State, the men's teams placed second in the Atlantic Coast Conference cross- country, indoor and outdoor track championships, to duke and maryland respectively.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Colby women's team third at the inaugural NCAA Division III Indoor Track and Field Championships",
+          "year": 1985,
+          "count": null,
+          "sentence": "While Jim's women's teams had previously competed in the Maine Association of Intercollegiate Athletics for Women on a club basis, the 1985 team placed third at the inaugural NCAA Division III Indoor Track and Field Championships, demonstrating to Colby's administration that the time had come to hire a full-time head coach.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Coached two U.S. Olympic Trials competitors at NC State: Jim Wilkins (1972, 3:42.9 1500 meters) and Bob Medlin (1976, 65 feet 4-1/2 inches shot put)",
+          "year": null,
+          "count": 2,
+          "sentence": "Wescott coached two U.S. Olympic Trials competitors: Jim Wilkins, 1972, with a 3:42.9 in the 1500 meters, and Bob Medlin, 1976, with a 65'4-1/2\" shot put performance.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Coached Todd Coffin, Colby's first NCAA champion in any sport (1983 3000-meter steeplechase), and Jamie Brewster, NCAA Division III hammer throw champion 1997, 1998 and 2000",
+          "year": 1983,
+          "count": null,
+          "sentence": "In 1983, Todd Coffin became Colby's first NCAA champion in any sport. His 3000-meter steeplechase victory led the way for Jamie Brewster, who would win the NCAA Division III hammer throw titles in 1997, 1998, and 2000.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Coached 37 years and 111 seasons of collegiate cross-country and track and field, at NC State (1966-1978) and Colby College (25 years from 1978)",
+        "Coached two U.S. Olympic Trials competitors at NC State: Jim Wilkins (1972, 3:42.9 1500m) and Bob Medlin (1976, 65'4-1/2\" shot put)",
+        "Coached Todd Coffin, Colby's first NCAA champion in any sport, 1983 steeplechase; Jamie Brewster won NCAA Division III hammer titles in 1997, 1998 and 2000",
+        "Started the Bert & I Road Race in East Vassalboro in 1979 and the Colby College Cross-Country Camp in 1984",
+        "Colby hosted the NCAA Division III Track and Field Championships for men and women in 1992",
+        "Sabbatical year in Christchurch, New Zealand 1996-1997 in the world of coach Arthur Lydiard; son Seth has two Olympic gold medals in snowboard cross"
+      ],
+      "scalars_verified": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 352,
+      "name": "Joel Croteau",
+      "kind": "person",
+      "class_year": 2010,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Biddeford",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "Joel is such a legend on the streets of Biddeford and a fixture on the Maine running scene, that it is hard to believe that he did not start until age 38.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Biddeford",
+          "state": "ME",
+          "kind": "unclear",
+          "years": null,
+          "sentence": "Joel is such a legend on the streets of Biddeford and a fixture on the Maine running scene, that it is hard to believe that he did not start until age 38.",
+          "verified": true,
+          "why": "kind changed from residence to unclear: 'a legend on the streets of Biddeford' does not say he lives there (matches the hometown entry's own kind)"
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Maremont race series (for Special Olympics)",
+          "years": "1980s",
+          "sentence": "In the 1980s Joel led efforts to raise thousands of dollars for Special Olympics, through the highly successful Maremont race series.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Mary's Walk/Kerryman Pub 5K Race",
+          "years": "late 1990s-",
+          "sentence": "In the late 90s he became involved in the Mary's Walk/Kerryman Pub 5K Race, to raise money and awareness for cancer research in memory of Mary Kerry Libby.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Labor Day Classic 5K (for Duchenne Muscular Dystrophy)",
+          "years": "2007",
+          "sentence": "In 2007 the cause of Duchenne Muscular Dystrophy, inspired by stories of boys with this disease, including two sons of a close running friend, led Joel to the create the Labor Day Classic 5K.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Adviser and volunteer for other race organizers",
+          "years": null,
+          "sentence": "He has been the consummate adviser and volunteer for others, as they have put their races together.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Marathon Sports Running Club",
+          "sentence": "Career highlights include 1981 and 1983 Marathon Sports Running Club Male Runner of the Year, RRCA 10K Championship 1st place Masters Team, Chubb Life Run 10-mile National Championship 1st Place Masters Team, Maine Track Club Senior Runner of the Year, and Maine USA Track and Field Grand Prix Winner, Senior Division.",
+          "verified": true
+        },
+        {
+          "name": "Maine Track Club",
+          "sentence": "Career highlights include 1981 and 1983 Marathon Sports Running Club Male Runner of the Year, RRCA 10K Championship 1st place Masters Team, Chubb Life Run 10-mile National Championship 1st Place Masters Team, Maine Track Club Senior Runner of the Year, and Maine USA Track and Field Grand Prix Winner, Senior Division.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "age_group_wins",
+          "text": "165 age group victories and nine outright wins in 32 years of racing, all after age 38",
+          "year": null,
+          "count": 165,
+          "sentence": "In 32 years of racing he has received hundreds of race awards, 165 age group victories, and nine wins outright, all after the age of 38.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Marathon Sports Running Club Male Runner of the Year, 1981 and 1983",
+          "year": null,
+          "count": 2,
+          "sentence": "Career highlights include 1981 and 1983 Marathon Sports Running Club Male Runner of the Year, RRCA 10K Championship 1st place Masters Team, Chubb Life Run 10-mile National Championship 1st Place Masters Team, Maine Track Club Senior Runner of the Year, and Maine USA Track and Field Grand Prix Winner, Senior Division.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "RRCA 10K Championship 1st place Masters Team",
+          "year": null,
+          "count": null,
+          "sentence": "Career highlights include 1981 and 1983 Marathon Sports Running Club Male Runner of the Year, RRCA 10K Championship 1st place Masters Team, Chubb Life Run 10-mile National Championship 1st Place Masters Team, Maine Track Club Senior Runner of the Year, and Maine USA Track and Field Grand Prix Winner, Senior Division.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Chubb Life Run 10-mile National Championship 1st place Masters Team",
+          "year": null,
+          "count": null,
+          "sentence": "Career highlights include 1981 and 1983 Marathon Sports Running Club Male Runner of the Year, RRCA 10K Championship 1st place Masters Team, Chubb Life Run 10-mile National Championship 1st Place Masters Team, Maine Track Club Senior Runner of the Year, and Maine USA Track and Field Grand Prix Winner, Senior Division.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club Senior Runner of the Year",
+          "year": null,
+          "count": null,
+          "sentence": "Career highlights include 1981 and 1983 Marathon Sports Running Club Male Runner of the Year, RRCA 10K Championship 1st place Masters Team, Chubb Life Run 10-mile National Championship 1st Place Masters Team, Maine Track Club Senior Runner of the Year, and Maine USA Track and Field Grand Prix Winner, Senior Division.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine USA Track and Field Grand Prix Winner, Senior Division",
+          "year": null,
+          "count": null,
+          "sentence": "Career highlights include 1981 and 1983 Marathon Sports Running Club Male Runner of the Year, RRCA 10K Championship 1st place Masters Team, Chubb Life Run 10-mile National Championship 1st Place Masters Team, Maine Track Club Senior Runner of the Year, and Maine USA Track and Field Grand Prix Winner, Senior Division.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "15:58",
+          "time_s": 958,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "16:13",
+          "time_s": 973,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "21:26",
+          "time_s": 1286,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:51",
+          "time_s": 1611,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:13",
+          "time_s": 2053,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "53:13",
+          "time_s": 3193,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "57:30",
+          "time_s": 3450,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:17",
+          "time_s": 4620,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:45",
+          "time_s": 9900,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PRs include 15:58 for 3 miles, 16:13 5K, 21:26 for 4 miles, 26:51 5 miles, 34:13 10K, 15 K of 53:13, 57:30 10 miles, 1:17 half-marathon, and 2:45 marathon; almost all run in his 40s.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started running at age 38, running the length of four telephone poles in Chippewa boots; by Mother's Day he ran the Biddeford 15-Miler",
+        "165 age group victories and nine outright wins in 32 years of racing, all after age 38",
+        "PRs of 16:13 5K, 34:13 10K, 1:17 half marathon and 2:45 marathon, almost all run in his 40s",
+        "Led the Maremont race series for Special Olympics in the 1980s; Mary's Walk/Kerryman Pub 5K has raised $1.5 million for cancer research",
+        "Created the Labor Day Classic 5K in 2007 for Duchenne Muscular Dystrophy",
+        "Marathon Sports Running Club Male Runner of the Year 1981 and 1983; Maine Track Club Senior Runner of the Year"
+      ],
+      "scalars_verified": {}
+    }
+  ],
+  "verified_by": "skeptic pass, batch 10",
+  "counts": {
+    "checked": 171,
+    "refuted": 1,
+    "corrected": 6,
+    "added": 12
+  }
+}

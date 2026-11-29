@@ -1,0 +1,617 @@
+{
+ "53": {
+  "name": "Andrew Sockalexis",
+  "enhanced": "media/photos/andrew_sockalexis.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2014/05/andrewsockalexis.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   737,
+   1122
+  ],
+  "enhanced_size": [
+   788,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "10": {
+  "name": "Bruce Bickford",
+  "enhanced": "media/photos/bruce_bickford.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2014/05/brucebickfordr.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   1000,
+   1377
+  ],
+  "enhanced_size": [
+   1000,
+   1377
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "44": {
+  "name": "Ed Shepard",
+  "enhanced": "media/photos/ed_shepard.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2021/06/46245427-e1e8-46f7-828d-9dc949c5d0a8.png",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   1002,
+   1410
+  ],
+  "enhanced_size": [
+   1002,
+   1410
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "144": {
+  "name": "Bob Winn",
+  "enhanced": "media/photos/bob_winn.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2021/04/bob-winn.png",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   928,
+   1438
+  ],
+  "enhanced_size": [
+   928,
+   1438
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "444": {
+  "name": "Gretchen Read",
+  "enhanced": "media/photos/gretchen_read.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/gretchen-picture.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   1024,
+   690
+  ],
+  "enhanced_size": [
+   1200,
+   809
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "422": {
+  "name": "Lawrence (Larry) Allen",
+  "enhanced": "media/photos/lawrence_larry_allen.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/larry-allen.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   460,
+   768
+  ],
+  "enhanced_size": [
+   719,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "425": {
+  "name": "Michael Westphal",
+  "enhanced": "media/photos/michael_westphal.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/westphal.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   647,
+   852
+  ],
+  "enhanced_size": [
+   911,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "434": {
+  "name": "Phil Pierce",
+  "enhanced": "media/photos/phil_pierce.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/phil-pierce.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   640,
+   960
+  ],
+  "enhanced_size": [
+   800,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "431": {
+  "name": "Robert Ashby",
+  "enhanced": "media/photos/robert_ashby.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/photob2b-2016-rob-hb.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   717,
+   768
+  ],
+  "enhanced_size": [
+   1120,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "440": {
+  "name": "Steve Podgajny",
+  "enhanced": "media/photos/steve_podgajny.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/steve-podgajny.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   960,
+   744
+  ],
+  "enhanced_size": [
+   1200,
+   930
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "447": {
+  "name": "William \"Bill\" Reilly",
+  "enhanced": "media/photos/william_bill_reilly.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/bill-reilly.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   500,
+   768
+  ],
+  "enhanced_size": [
+   781,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "437": {
+  "name": "Great Pumpkin Race 10K",
+  "enhanced": "media/photos/great_pumpkin_race_10k.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/great-pumpkin.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   415,
+   415
+  ],
+  "enhanced_size": [
+   1660,
+   1660
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "428": {
+  "name": "Pat's Pizza Clam Festival Classic Five Mile Race",
+  "enhanced": "media/photos/pat_s_pizza_clam_festival_classic_five_mile_race.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/07/clam-fest.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   789,
+   526
+  ],
+  "enhanced_size": [
+   1200,
+   800
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "496": {
+  "name": "Colin Peddie",
+  "enhanced": "media/photos/colin_peddie.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/colin-peddie-photo.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   344,
+   493
+  ],
+  "enhanced_size": [
+   1376,
+   1972
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "507": {
+  "name": "Ed Rice",
+  "enhanced": "media/photos/ed_rice.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/ed-rice-cropped.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   673,
+   571
+  ],
+  "enhanced_size": [
+   1200,
+   1018
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "489": {
+  "name": "Faye Gagnon",
+  "enhanced": "media/photos/faye_gagnon.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/faye-gagnon.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   511,
+   768
+  ],
+  "enhanced_size": [
+   798,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "477": {
+  "name": "Gary Allen",
+  "enhanced": "media/photos/gary_allen.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/gary-allen.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   562,
+   768
+  ],
+  "enhanced_size": [
+   878,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "486": {
+  "name": "Pete Bottomley",
+  "enhanced": "media/photos/pete_bottomley.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/pete-bottomley.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   852,
+   768
+  ],
+  "enhanced_size": [
+   1200,
+   1082
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "493": {
+  "name": "Rock Green",
+  "enhanced": "media/photos/rock_green.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/rock-e-green.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   576,
+   768
+  ],
+  "enhanced_size": [
+   900,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "503": {
+  "name": "Steve Reed",
+  "enhanced": "media/photos/steve_reed.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/steve-reed.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   576,
+   768
+  ],
+  "enhanced_size": [
+   900,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "482": {
+  "name": "Tom Blake",
+  "enhanced": "media/photos/tom_blake.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/tom-blake.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   768,
+   1024
+  ],
+  "enhanced_size": [
+   900,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "511": {
+  "name": "Mid Winter 10 Mile Classic",
+  "enhanced": "media/photos/mid_winter_10_mile_classic.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/mwc-logo1.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   402,
+   357
+  ],
+  "enhanced_size": [
+   1608,
+   1428
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "518": {
+  "name": "Mount Desert Island Marathon and Half",
+  "enhanced": "media/photos/mount_desert_island_marathon_and_half.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2018/12/mdi-logo.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   412,
+   412
+  ],
+  "enhanced_size": [
+   1648,
+   1648
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "583": {
+  "name": "Andrew Spaulding",
+  "enhanced": "media/photos/andrew_spaulding.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/2002_b2b_andy_spaulding.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   367,
+   594
+  ],
+  "enhanced_size": [
+   1468,
+   2376
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "573": {
+  "name": "Gladys Ganiel O'Neill",
+  "enhanced": "media/photos/gladys_ganiel_o_neill.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/ganiel_2-1.png",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   720,
+   600
+  ],
+  "enhanced_size": [
+   1200,
+   1000
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "578": {
+  "name": "Glendon Rand",
+  "enhanced": "media/photos/glendon_rand.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/glendon-rand.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   2694,
+   3456
+  ],
+  "enhanced_size": [
+   2694,
+   3456
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "606": {
+  "name": "Kelly Bennett Brown",
+  "enhanced": "media/photos/kelly_bennett_brown.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/kelly-bennett-brown.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   428,
+   640
+  ],
+  "enhanced_size": [
+   802,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "611": {
+  "name": "Kevin McDonald",
+  "enhanced": "media/photos/kevin_mcdonald.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/kevin-mcdonald.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   952,
+   768
+  ],
+  "enhanced_size": [
+   1200,
+   968
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "600": {
+  "name": "Louie Luchini",
+  "enhanced": "media/photos/louie_luchini.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/louie-luchini.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   272,
+   369
+  ],
+  "enhanced_size": [
+   1088,
+   1476
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "621": {
+  "name": "Maureen Sproul",
+  "enhanced": "media/photos/maureen_sproul.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/maureen-sproul-houston-half-marathon-2012.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   2784,
+   4000
+  ],
+  "enhanced_size": [
+   2784,
+   4000
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "562": {
+  "name": "Ralph Fletcher",
+  "enhanced": "media/photos/ralph_fletcher.jpg",
+  "original": "https://i0.wp.com/mainerunninghof.wordpress.com/wp-content/uploads/2022/09/ralph-fletcher_1.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   6016,
+   3992
+  ],
+  "enhanced_size": [
+   6016,
+   3992
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "589": {
+  "name": "Tim Wakeland",
+  "enhanced": "media/photos/tim_wakeland.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/09/tim-wakeland.jpg",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   2080,
+   4160
+  ],
+  "enhanced_size": [
+   2080,
+   4160
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "646": {
+  "name": "Casco Bay Marathon / Maine Marathon",
+  "enhanced": "media/photos/casco_bay_marathon_maine_marathon.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2022/11/mainemarathon-logo.png",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   165,
+   166
+  ],
+  "enhanced_size": [
+   1193,
+   1200
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "691": {
+  "name": "Jeremy Lisee",
+  "enhanced": "media/photos/jeremy_lisee.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image-3.png",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   116,
+   144
+  ],
+  "enhanced_size": [
+   967,
+   1200
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "694": {
+  "name": "Jim Newett",
+  "enhanced": "media/photos/jim_newett.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image-4.png",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   129,
+   164
+  ],
+  "enhanced_size": [
+   944,
+   1200
+  ],
+  "method": "Real-ESRGAN x4 upscale (one pass), then light finishing"
+ },
+ "697": {
+  "name": "Mike Payson",
+  "enhanced": "media/photos/mike_payson.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image-5.png",
+  "source": "the Hall's site, full size",
+  "source_size": [
+   117,
+   154
+  ],
+  "enhanced_size": [
+   912,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "703": {
+  "name": "Ray Shevenell",
+  "enhanced": "media/photos/ray_shevenell.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image-7.png",
+  "source": "22nd Induction of the Maine Running Hall of Fame, November 10, 2024 (Digital Maine item 26), page 13 (colour from the website copy, detail from the programme)",
+  "source_size": [
+   752,
+   1104
+  ],
+  "enhanced_size": [
+   817,
+   1200
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "683": {
+  "name": "Ric Lamoureux",
+  "enhanced": "media/photos/ric_lamoureux.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image-2.png",
+  "source": "22nd Induction of the Maine Running Hall of Fame, November 10, 2024 (Digital Maine item 26), page 8 (colour from the website copy, detail from the programme)",
+  "source_size": [
+   992,
+   1664
+  ],
+  "enhanced_size": [
+   992,
+   1664
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "700": {
+  "name": "Robert Randall",
+  "enhanced": "media/photos/robert_randall.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image-6.png",
+  "source": "22nd Induction of the Maine Running Hall of Fame, November 10, 2024 (Digital Maine item 26), page 12 (colour from the website copy, detail from the programme)",
+  "source_size": [
+   1136,
+   1448
+  ],
+  "enhanced_size": [
+   1136,
+   1448
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "706": {
+  "name": "Stephen Turner",
+  "enhanced": "media/photos/stephen_turner.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image-8.png",
+  "source": "22nd Induction of the Maine Running Hall of Fame, November 10, 2024 (Digital Maine item 26), page 14 (programme photo)",
+  "source_size": [
+   1192,
+   1352
+  ],
+  "enhanced_size": [
+   1192,
+   1352
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ },
+ "677": {
+  "name": "Stu Hogan",
+  "enhanced": "media/photos/stu_hogan.jpg",
+  "original": "https://mainerunninghof.wordpress.com/wp-content/uploads/2026/07/image.png",
+  "source": "22nd Induction of the Maine Running Hall of Fame, November 10, 2024 (Digital Maine item 26), page 7 (programme photo)",
+  "source_size": [
+   880,
+   1248
+  ],
+  "enhanced_size": [
+   880,
+   1248
+  ],
+  "method": "enlarged, denoised, local contrast, sharpened"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "mrhof-badges-v1",
+ "title": "Maine Running Hall of Fame: Badges and marks on the Hall's plates",
+ "issue": "PlotBot2023/maine-running-hof#1",
+ "question": "Which badge style should the Hall use?",
+ "context": "Built 2026-11-29 on real data for readers 65 to 90: no text under 22 px, controls at least 56 px, no scrolling, the Maine palette and a running feel, photos leading, positive words only. Judges not run.",
+ "options": [
+  {
+   "key": "A",
+   "title": "Crests",
+   "summary": "Drawn crests: wreaths for honours, shields for roles, gems for running style, with glyphs and finishes, in the manner of the NFL archetype crests. Judges not run.",
+   "files": [
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/badges_A_1920.png",
+     "caption": "1920 by 1080"
+    },
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/badges_A_1366.png",
+     "caption": "1366 by 768"
+    }
+   ]
+  },
+  {
+   "key": "B",
+   "title": "Pins and medals",
+   "summary": "Enamel pins and ribboned medals in gold, silver and bronze tiers, with a pin list for the open inductee. Judges not run.",
+   "files": [
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/badges_B_1920.png",
+     "caption": "1920 by 1080"
+    },
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/badges_B_1366.png",
+     "caption": "1366 by 768"
+    }
+   ]
+  },
+  {
+   "key": "C",
+   "title": "Bibs and patches",
+   "summary": "Stitched club patches and race bibs, with a ranked list of how many inductees wear each patch. Judges not run.",
+   "files": [
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/badges_C_1920.png",
+     "caption": "1920 by 1080"
+    },
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/badges_C_1366.png",
+     "caption": "1366 by 768"
+    }
+   ]
+  }
+ ]
+}

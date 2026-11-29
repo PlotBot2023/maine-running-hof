@@ -1,0 +1,257 @@
+{
+ "1999": {
+  "pages": 354,
+  "races": 35,
+  "rows": 11979,
+  "rows_with_time": 11979,
+  "rows_with_age": 10302,
+  "rows_with_two_word_name": 11961,
+  "races_dated": 34,
+  "races_with_distance": 28,
+  "methods": {
+   "ruler": 34,
+   "header": 0,
+   "tokens": 1
+  }
+ },
+ "2000": {
+  "pages": 461,
+  "races": 91,
+  "rows": 17692,
+  "rows_with_time": 17692,
+  "rows_with_age": 15871,
+  "rows_with_two_word_name": 17682,
+  "races_dated": 89,
+  "races_with_distance": 45,
+  "methods": {
+   "ruler": 91,
+   "header": 0,
+   "tokens": 0
+  }
+ },
+ "2001": {
+  "pages": 509,
+  "races": 59,
+  "rows": 20087,
+  "rows_with_time": 20087,
+  "rows_with_age": 15023,
+  "rows_with_two_word_name": 20074,
+  "races_dated": 56,
+  "races_with_distance": 45,
+  "methods": {
+   "ruler": 58,
+   "header": 1,
+   "tokens": 0
+  }
+ },
+ "2002": {
+  "pages": 705,
+  "races": 89,
+  "rows": 24968,
+  "rows_with_time": 24965,
+  "rows_with_age": 18615,
+  "rows_with_two_word_name": 24949,
+  "races_dated": 84,
+  "races_with_distance": 65,
+  "methods": {
+   "ruler": 86,
+   "header": 3,
+   "tokens": 0
+  }
+ },
+ "2003": {
+  "pages": 896,
+  "races": 106,
+  "rows": 28125,
+  "rows_with_time": 28111,
+  "rows_with_age": 17409,
+  "rows_with_two_word_name": 27946,
+  "races_dated": 97,
+  "races_with_distance": 80,
+  "methods": {
+   "ruler": 105,
+   "header": 0,
+   "tokens": 1
+  }
+ },
+ "2004": {
+  "pages": 1067,
+  "races": 95,
+  "rows": 29382,
+  "rows_with_time": 29382,
+  "rows_with_age": 18913,
+  "rows_with_two_word_name": 29303,
+  "races_dated": 89,
+  "races_with_distance": 73,
+  "methods": {
+   "ruler": 93,
+   "header": 1,
+   "tokens": 1
+  }
+ },
+ "2005": {
+  "pages": 965,
+  "races": 99,
+  "rows": 29301,
+  "rows_with_time": 29301,
+  "rows_with_age": 19439,
+  "rows_with_two_word_name": 29202,
+  "races_dated": 92,
+  "races_with_distance": 78,
+  "methods": {
+   "ruler": 98,
+   "header": 1,
+   "tokens": 0
+  }
+ },
+ "2006": {
+  "pages": 1087,
+  "races": 135,
+  "rows": 34794,
+  "rows_with_time": 34794,
+  "rows_with_age": 26624,
+  "rows_with_two_word_name": 34624,
+  "races_dated": 118,
+  "races_with_distance": 109,
+  "methods": {
+   "ruler": 133,
+   "header": 2,
+   "tokens": 0
+  }
+ },
+ "2007": {
+  "pages": 1399,
+  "races": 158,
+  "rows": 39954,
+  "rows_with_time": 39954,
+  "rows_with_age": 31531,
+  "rows_with_two_word_name": 39649,
+  "races_dated": 141,
+  "races_with_distance": 128,
+  "methods": {
+   "ruler": 153,
+   "header": 3,
+   "tokens": 2
+  }
+ },
+ "2008": {
+  "pages": 1208,
+  "races": 144,
+  "rows": 40235,
+  "rows_with_time": 40235,
+  "rows_with_age": 34857,
+  "rows_with_two_word_name": 40069,
+  "races_dated": 123,
+  "races_with_distance": 113,
+  "methods": {
+   "ruler": 143,
+   "header": 1,
+   "tokens": 0
+  }
+ },
+ "2009": {
+  "pages": 1304,
+  "races": 210,
+  "rows": 44581,
+  "rows_with_time": 44581,
+  "rows_with_age": 35230,
+  "rows_with_two_word_name": 44488,
+  "races_dated": 171,
+  "races_with_distance": 161,
+  "methods": {
+   "ruler": 210,
+   "header": 0,
+   "tokens": 0
+  }
+ },
+ "2010": {
+  "pages": 1687,
+  "races": 227,
+  "rows": 51453,
+  "rows_with_time": 51453,
+  "rows_with_age": 44896,
+  "rows_with_two_word_name": 51367,
+  "races_dated": 191,
+  "races_with_distance": 185,
+  "methods": {
+   "ruler": 227,
+   "header": 0,
+   "tokens": 0
+  }
+ },
+ "2011": {
+  "pages": 898,
+  "races": 81,
+  "rows": 33207,
+  "rows_with_time": 33207,
+  "rows_with_age": 31424,
+  "rows_with_two_word_name": 33196,
+  "races_dated": 74,
+  "races_with_distance": 66,
+  "methods": {
+   "ruler": 81,
+   "header": 0,
+   "tokens": 0
+  }
+ },
+ "2012": {
+  "pages": 1891,
+  "races": 232,
+  "rows": 56217,
+  "rows_with_time": 56211,
+  "rows_with_age": 49807,
+  "rows_with_two_word_name": 55602,
+  "races_dated": 204,
+  "races_with_distance": 187,
+  "methods": {
+   "ruler": 232,
+   "header": 0,
+   "tokens": 0
+  }
+ },
+ "2013": {
+  "pages": 1510,
+  "races": 211,
+  "rows": 50829,
+  "rows_with_time": 50829,
+  "rows_with_age": 46672,
+  "rows_with_two_word_name": 50608,
+  "races_dated": 185,
+  "races_with_distance": 172,
+  "methods": {
+   "ruler": 211,
+   "header": 0,
+   "tokens": 0
+  }
+ },
+ "2014": {
+  "pages": 2013,
+  "races": 291,
+  "rows": 62727,
+  "rows_with_time": 62727,
+  "rows_with_age": 53045,
+  "rows_with_two_word_name": 62573,
+  "races_dated": 267,
+  "races_with_distance": 251,
+  "methods": {
+   "ruler": 291,
+   "header": 0,
+   "tokens": 0
+  }
+ },
+ "2015": {
+  "pages": 133,
+  "races": 30,
+  "rows": 4018,
+  "rows_with_time": 4018,
+  "rows_with_age": 3751,
+  "rows_with_two_word_name": 4015,
+  "races_dated": 23,
+  "races_with_distance": 26,
+  "methods": {
+   "ruler": 30,
+   "header": 0,
+   "tokens": 0
+  }
+ }
+}

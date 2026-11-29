@@ -1,0 +1,422 @@
+{
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000",
+"url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"years": {
+"1897": {
+"finishers": 10,
+"maine": 0
+},
+"1898": {
+"finishers": 15,
+"maine": 0
+},
+"1899": {
+"finishers": 11,
+"maine": 0
+},
+"1900": {
+"finishers": 26,
+"maine": 0
+},
+"1901": {
+"finishers": 10,
+"maine": 0
+},
+"1902": {
+"finishers": 12,
+"maine": 0
+},
+"1903": {
+"finishers": 10,
+"maine": 0
+},
+"1904": {
+"finishers": 10,
+"maine": 0
+},
+"1905": {
+"finishers": 10,
+"maine": 0
+},
+"1906": {
+"finishers": 13,
+"maine": 0
+},
+"1907": {
+"finishers": 10,
+"maine": 0
+},
+"1908": {
+"finishers": 10,
+"maine": 0
+},
+"1909": {
+"finishers": 36,
+"maine": 0
+},
+"1910": {
+"finishers": 40,
+"maine": 0
+},
+"1911": {
+"finishers": 37,
+"maine": 2
+},
+"1912": {
+"finishers": 43,
+"maine": 1
+},
+"1913": {
+"finishers": 35,
+"maine": 1
+},
+"1914": {
+"finishers": 37,
+"maine": 0
+},
+"1915": {
+"finishers": 34,
+"maine": 0
+},
+"1916": {
+"finishers": 33,
+"maine": 1
+},
+"1917": {
+"finishers": 34,
+"maine": 0
+},
+"1918": {
+"finishers": 8,
+"maine": 0
+},
+"1919": {
+"finishers": 25,
+"maine": 1
+},
+"1920": {
+"finishers": 33,
+"maine": 0
+},
+"1921": {
+"finishers": 32,
+"maine": 1
+},
+"1922": {
+"finishers": 39,
+"maine": 0
+},
+"1923": {
+"finishers": 33,
+"maine": 0
+},
+"1924": {
+"finishers": 35,
+"maine": 0
+},
+"1925": {
+"finishers": 37,
+"maine": 0
+},
+"1926": {
+"finishers": 35,
+"maine": 0
+},
+"1927": {
+"finishers": 35,
+"maine": 0
+},
+"1928": {
+"finishers": 54,
+"maine": 1
+},
+"1929": {
+"finishers": 41,
+"maine": 0
+},
+"1930": {
+"finishers": 39,
+"maine": 0
+},
+"1931": {
+"finishers": 40,
+"maine": 1
+},
+"1932": {
+"finishers": 33,
+"maine": 0
+},
+"1933": {
+"finishers": 44,
+"maine": 0
+},
+"1934": {
+"finishers": 33,
+"maine": 0
+},
+"1935": {
+"finishers": 60,
+"maine": 1
+},
+"1936": {
+"finishers": 70,
+"maine": 1
+},
+"1937": {
+"finishers": 85,
+"maine": 3
+},
+"1938": {
+"finishers": 61,
+"maine": 0
+},
+"1939": {
+"finishers": 66,
+"maine": 0
+},
+"1940": {
+"finishers": 90,
+"maine": 1
+},
+"1941": {
+"finishers": 59,
+"maine": 0
+},
+"1942": {
+"finishers": 60,
+"maine": 1
+},
+"1943": {
+"finishers": 41,
+"maine": 1
+},
+"1944": {
+"finishers": 33,
+"maine": 2
+},
+"1945": {
+"finishers": 33,
+"maine": 0
+},
+"1946": {
+"finishers": 33,
+"maine": 3
+},
+"1947": {
+"finishers": 51,
+"maine": 1
+},
+"1948": {
+"finishers": 51,
+"maine": 1
+},
+"1949": {
+"finishers": 63,
+"maine": 1
+},
+"1950": {
+"finishers": 50,
+"maine": 0
+},
+"1951": {
+"finishers": 89,
+"maine": 0
+},
+"1952": {
+"finishers": 36,
+"maine": 0
+},
+"1953": {
+"finishers": 35,
+"maine": 0
+},
+"1954": {
+"finishers": 100,
+"maine": 2
+},
+"1955": {
+"finishers": 35,
+"maine": 0
+},
+"1956": {
+"finishers": 52,
+"maine": 1
+},
+"1957": {
+"finishers": 72,
+"maine": 3
+},
+"1958": {
+"finishers": 50,
+"maine": 0
+},
+"1959": {
+"finishers": 25,
+"maine": 0
+},
+"1960": {
+"finishers": 35,
+"maine": 0
+},
+"1961": {
+"finishers": 102,
+"maine": 4
+},
+"1962": {
+"finishers": 113,
+"maine": 0
+},
+"1963": {
+"finishers": 128,
+"maine": 0
+},
+"1964": {
+"finishers": 100,
+"maine": 0
+},
+"1965": {
+"finishers": 100,
+"maine": 0
+},
+"1966": {
+"finishers": 50,
+"maine": 0
+},
+"1967": {
+"finishers": 100,
+"maine": 0
+},
+"1968": {
+"finishers": 100,
+"maine": 1
+},
+"1969": {
+"finishers": 91,
+"maine": 0
+},
+"1970": {
+"finishers": 100,
+"maine": 0
+},
+"1971": {
+"finishers": 101,
+"maine": 1
+},
+"1972": {
+"finishers": 285,
+"maine": 2
+},
+"1973": {
+"finishers": 160,
+"maine": 1
+},
+"1974": {
+"finishers": 180,
+"maine": 0
+},
+"1975": {
+"finishers": 1846,
+"maine": 8
+},
+"1976": {
+"finishers": 1161,
+"maine": 5
+},
+"1977": {
+"finishers": 2321,
+"maine": 5
+},
+"1978": {
+"finishers": 4058,
+"maine": 34
+},
+"1979": {
+"finishers": 5975,
+"maine": 57
+},
+"1980": {
+"finishers": 3652,
+"maine": 29
+},
+"1981": {
+"finishers": 5593,
+"maine": 53
+},
+"1982": {
+"finishers": 5046,
+"maine": 56
+},
+"1983": {
+"finishers": 5388,
+"maine": 67
+},
+"1984": {
+"finishers": 5309,
+"maine": 60
+},
+"1985": {
+"finishers": 3954,
+"maine": 43
+},
+"1986": {
+"finishers": 3784,
+"maine": 50
+},
+"1987": {
+"finishers": 5369,
+"maine": 65
+},
+"1988": {
+"finishers": 5306,
+"maine": 64
+},
+"1989": {
+"finishers": 5150,
+"maine": 38
+},
+"1990": {
+"finishers": 7994,
+"maine": 91
+},
+"1991": {
+"finishers": 7565,
+"maine": 98
+},
+"1992": {
+"finishers": 8189,
+"maine": 92
+},
+"1993": {
+"finishers": 7528,
+"maine": 76
+},
+"1994": {
+"finishers": 8094,
+"maine": 87
+},
+"1995": {
+"finishers": 8347,
+"maine": 72
+},
+"1996": {
+"finishers": 35810,
+"maine": 297
+},
+"1997": {
+"finishers": 10545,
+"maine": 99
+},
+"1998": {
+"finishers": 11565,
+"maine": 100
+},
+"1999": {
+"finishers": 11293,
+"maine": 105
+},
+"2000": {
+"finishers": 15668,
+"maine": 131
+}
+}
+}

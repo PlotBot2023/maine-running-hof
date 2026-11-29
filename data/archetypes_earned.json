@@ -1,0 +1,714 @@
+{
+ "53": [],
+ "10": [],
+ "23": [],
+ "14": [],
+ "16": [],
+ "35": [],
+ "31": [],
+ "29": [],
+ "33": [],
+ "48": [],
+ "40": [],
+ "46": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced cold, snow, wind"
+   ]
+  }
+ ],
+ "44": [],
+ "42": [],
+ "68": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "63 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "70": [],
+ "72": [],
+ "74": [],
+ "77": [],
+ "92": [],
+ "86": [],
+ "90": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "5 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "88": [],
+ "108": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "15 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "100": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "4 hard-weather races",
+    "faced heat, cold, wind"
+   ]
+  }
+ ],
+ "102": [],
+ "104": [],
+ "106": [],
+ "134": [],
+ "136": [],
+ "138": [],
+ "132": [],
+ "140": [],
+ "142": [],
+ "144": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "14 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "SEA to SUMMIT ROAD RACE & WALKATHON 2003"
+   ]
+  }
+ ],
+ "146": [],
+ "150": [],
+ "148": [],
+ "152": [],
+ "163": [],
+ "155": [],
+ "157": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "26 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "159": [],
+ "161": [],
+ "178": [],
+ "176": [],
+ "174": [],
+ "170": [],
+ "172": [],
+ "180": [],
+ "182": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "7 hard-weather races",
+    "faced heat, cold, rain"
+   ]
+  }
+ ],
+ "184": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "6 hard-weather races",
+    "faced heat, rain, wind"
+   ]
+  }
+ ],
+ "186": [],
+ "188": [],
+ "204": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "2 hard-weather races",
+    "faced cold, rain, wind"
+   ]
+  }
+ ],
+ "206": [],
+ "208": [],
+ "210": [],
+ "212": [],
+ "214": [],
+ "216": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "24 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "218": [],
+ "220": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced cold, rain, snow"
+   ]
+  }
+ ],
+ "222": [],
+ "224": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "25 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "SEA to SUMMIT ROAD RACE & WALKATHON 2002"
+   ]
+  }
+ ],
+ "226": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "21 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "228": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "22 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "230": [],
+ "232": [],
+ "234": [],
+ "236": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "8 hard-weather races",
+    "faced heat, rain, wind"
+   ]
+  }
+ ],
+ "238": [],
+ "240": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "8 hard-weather races",
+    "faced heat, cold, rain"
+   ]
+  }
+ ],
+ "242": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "40 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "350": [],
+ "356": [],
+ "352": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "31 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "358": [],
+ "360": [],
+ "354": [],
+ "342": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "30 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "344": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "6 hard-weather races",
+    "faced cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "329": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "25 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "340": [],
+ "338": [],
+ "336": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "41 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "389": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "51 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "399": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "36 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "386": [],
+ "383": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "62 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "391": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "16 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "379": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "7 hard-weather races",
+    "faced heat, rain, snow"
+   ]
+  }
+ ],
+ "401": [],
+ "403": [],
+ "444": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "19 hard-weather races",
+    "faced heat, rain, wind"
+   ]
+  }
+ ],
+ "422": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced heat, rain, wind"
+   ]
+  }
+ ],
+ "425": [],
+ "434": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "69 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "431": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "23 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "440": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "4 hard-weather races",
+    "faced heat, cold, rain"
+   ]
+  }
+ ],
+ "447": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "42 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "MT. AGAMENTICUS CHALLENGE 2003",
+    "SEA to SUMMIT ROAD RACE & WALKATHON 2002"
+   ]
+  }
+ ],
+ "437": [],
+ "428": [],
+ "496": [
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "SEA to SUMMIT ROAD RACE & WALKATHON 2002"
+   ]
+  }
+ ],
+ "507": [],
+ "489": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "20 hard-weather races",
+    "faced heat, rain"
+   ]
+  }
+ ],
+ "477": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "16 hard-weather races",
+    "faced heat, rain, wind"
+   ]
+  }
+ ],
+ "486": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "38 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "493": [],
+ "503": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "26 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "482": [],
+ "511": [],
+ "518": [],
+ "583": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "27 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "573": [],
+ "578": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced heat, cold, rain"
+   ]
+  }
+ ],
+ "606": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "19 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "611": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "11 hard-weather races",
+    "faced heat, rain"
+   ]
+  }
+ ],
+ "600": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced heat, rain, wind"
+   ]
+  }
+ ],
+ "621": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "25 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "562": [],
+ "589": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced cold, rain, wind"
+   ]
+  }
+ ],
+ "646": [],
+ "691": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "4 hard-weather races",
+    "faced heat, cold, wind"
+   ]
+  }
+ ],
+ "694": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "16 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "697": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "32 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "703": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "8 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "683": [],
+ "700": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "31 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "SEA to SUMMIT ROAD RACE & WALKATHON 2002"
+   ]
+  }
+ ],
+ "706": [],
+ "677": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "18 hard-weather races",
+    "faced heat, cold, rain, snow, wind"
+   ]
+  }
+ ],
+ "711": [],
+ "709": [],
+ "900001": [],
+ "900002": [],
+ "900003": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "21 hard-weather races",
+    "faced heat, cold, rain, wind"
+   ]
+  }
+ ],
+ "900004": [],
+ "900005": [],
+ "900006": [],
+ "900007": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "7 hard-weather races",
+    "faced cold, rain, snow"
+   ]
+  }
+ ]
+}

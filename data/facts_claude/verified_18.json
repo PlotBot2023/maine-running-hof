@@ -1,0 +1,1516 @@
+{
+  "batch": 18,
+  "inductees": [
+    {
+      "page_id": 703,
+      "name": "Ray Shevenell",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Born and raised in Portland, Ray remembers running as a teenager – not yet running for a school team – but racing from his part-time job on Sewall Street to get home in time for dinner!",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Born and raised in Portland, Ray remembers running as a teenager – not yet running for a school team – but racing from his part-time job on Sewall Street to get home in time for dinner!",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Cheverus High School",
+          "town": null,
+          "years": null,
+          "sentence": "Those runs across Libbytown prepared him to become a standout cross-country and track runner for Cheverus High School earning a full four-year track scholarship to Georgetown University.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Georgetown University",
+          "years": null,
+          "degree": null,
+          "sentence": "Those runs across Libbytown prepared him to become a standout cross-country and track runner for Cheverus High School earning a full four-year track scholarship to Georgetown University.",
+          "verified": true
+        }
+      ],
+      "occupation": "UNUM employee (member of UNUM's corporate track team from 1999)",
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "race not named; honoured by the Maine Track Club as Race Director of the Year",
+          "years": "2000, 2003",
+          "sentence": "Won Maine Track Club's \"Most Outstanding 50-59 Runner of the Year\" (1994) and \"Outstanding Race Director/Race Director of the Year (2000 and 2003).",
+          "verified": true,
+          "why": "fixed where: the bio gives the awarding club, not the race he directed"
+        },
+        {
+          "role": "coach",
+          "where": "UNUM track team (assistant coach)",
+          "years": "after 2007",
+          "sentence": "He continued to serve the sport of running in capacities such as assistant coach to the UNUM track team and volunteer at corporate track meets and local road races.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "corporate track meets and local road races",
+          "years": "after 2007",
+          "sentence": "He continued to serve the sport of running in capacities such as assistant coach to the UNUM track team and volunteer at corporate track meets and local road races.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Georgetown University, trainer of the first Peace Corps class in physical fitness",
+          "years": null,
+          "sentence": "At Georgetown, trained the inaugural class of Peace Corps volunteers in physical fitness; completed President Kennedy's 50-Mile Hike Challenge with one of the fastest times in the nation.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "An active member of the Maine Track Club, Ray had recorded over 36,000 miles of training runs and races, when his running career was abruptly interrupted.",
+          "verified": true
+        },
+        {
+          "name": "UNUM corporate track team",
+          "sentence": "Joining UNUM's corporate track team in 1999, competed in sprints and distance running, winning several UNUM and Maine Corporate Track Association awards, including MECTA's Tim Smith Award.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Helped lead Cheverus to the New England track title at the Class B New England Catholic Track Championships",
+          "year": null,
+          "count": null,
+          "sentence": "Helped lead Cheverus to New England track title at Class B New England Catholic Track Championships; set record in the 1000-yard run in 1959 at Portland Expo.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Set the 1000-yard run record at the Portland Expo",
+          "year": 1959,
+          "count": null,
+          "sentence": "Helped lead Cheverus to New England track title at Class B New England Catholic Track Championships; set record in the 1000-yard run in 1959 at Portland Expo.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Completed President Kennedy's 50-Mile Hike Challenge with one of the fastest times in the nation",
+          "year": null,
+          "count": null,
+          "sentence": "At Georgetown, trained the inaugural class of Peace Corps volunteers in physical fitness; completed President Kennedy's 50-Mile Hike Challenge with one of the fastest times in the nation.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Age-group wins at the Forest Avenue Mile, UNE Maine Coast 5K and Mid-Winter 10-Mile Classic, 1977-2007",
+          "year": null,
+          "count": null,
+          "sentence": "From 1977-2007, competed in hundreds of road races throughout Maine, winning first place in age group at a variety of distances, including the Forest Avenue Mile, UNE Maine Coast 5K and Mid-Winter 10-Mile Cassic; ran Chebeague Island 4th of July Road Race for 27 years, winning 1st place overall twice, and 1st place in age group every year except one; ran four marathons including Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Chebeague Island 4th of July Road Race overall twice in 27 years running it",
+          "year": null,
+          "count": 2,
+          "sentence": "From 1977-2007, competed in hundreds of road races throughout Maine, winning first place in age group at a variety of distances, including the Forest Avenue Mile, UNE Maine Coast 5K and Mid-Winter 10-Mile Cassic; ran Chebeague Island 4th of July Road Race for 27 years, winning 1st place overall twice, and 1st place in age group every year except one; ran four marathons including Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran four marathons including Boston",
+          "year": null,
+          "count": null,
+          "sentence": "From 1977-2007, competed in hundreds of road races throughout Maine, winning first place in age group at a variety of distances, including the Forest Avenue Mile, UNE Maine Coast 5K and Mid-Winter 10-Mile Cassic; ran Chebeague Island 4th of July Road Race for 27 years, winning 1st place overall twice, and 1st place in age group every year except one; ran four marathons including Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club Most Outstanding 50-59 Runner of the Year",
+          "year": 1994,
+          "count": null,
+          "sentence": "Won Maine Track Club's \"Most Outstanding 50-59 Runner of the Year\" (1994) and \"Outstanding Race Director/Race Director of the Year (2000 and 2003).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track Club Race Director of the Year, 2000 and 2003",
+          "year": null,
+          "count": 2,
+          "sentence": "Won Maine Track Club's \"Most Outstanding 50-59 Runner of the Year\" (1994) and \"Outstanding Race Director/Race Director of the Year (2000 and 2003).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Corporate Track Association Tim Smith Award and several UNUM awards",
+          "year": null,
+          "count": null,
+          "sentence": "Joining UNUM's corporate track team in 1999, competed in sprints and distance running, winning several UNUM and Maine Corporate Track Association awards, including MECTA's Tim Smith Award.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented Maine at the National Corporate Track Championships eight times, winning 14 medals",
+          "year": null,
+          "count": 14,
+          "sentence": "With the UNUM team, represented Maine at National Corporate Track Championships eight times, winning 14 medals.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "UNUM Mike Kita Award and Maine Corporate Track Association Peter Cooley Award",
+          "year": 2008,
+          "count": null,
+          "sentence": "In 2008, he was recognized with UNUM's Mike Kita Award and the Maine Corporate Track Association's Peter Cooley Award.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "1st in age group at the Chebeague Island 4th of July Road Race every year except one over 27 years",
+          "year": null,
+          "count": 26,
+          "sentence": "ran Chebeague Island 4th of July Road Race for 27 years, winning 1st place overall twice, and 1st place in age group every year except one",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Born and raised in Portland; ran from his Sewall Street job across Libbytown to make dinner before he ran for a school team",
+        "Full four-year track scholarship to Georgetown University from Cheverus High School",
+        "Trained the first class of Peace Corps volunteers in physical fitness while at Georgetown",
+        "Over 36,000 miles of training runs and races logged before a thoracic aortic dissection on December 15, 2007 and back-to-back open-heart surgeries",
+        "Surgeons said the shape he was in was the only reason he survived",
+        "In 2015 walked nearly 200 miles from Compton, Quebec to Biddeford, Maine, retracing his great-great-grandfather's 1845 journey; the trek became a documentary film"
+      ],
+      "scalar_checks": {
+        "occupation": {
+          "verified": true,
+          "why": "employer inferred from membership of UNUM's corporate track team; the bio never names his job"
+        }
+      }
+    },
+    {
+      "page_id": 683,
+      "name": "Ric Lamoureux",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1948,
+      "died_year": null,
+      "hometown": {
+        "town": "unnamed town in Downeast Maine",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "In 1978 a swimmer from Rhode Island moves his family and job 465 miles to a little town in Downeast Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Rhode Island (town not named)",
+          "state": "RI",
+          "kind": "residence",
+          "years": "to 1978",
+          "sentence": "In 1978 a swimmer from Rhode Island moves his family and job 465 miles to a little town in Downeast Maine.",
+          "verified": true
+        },
+        {
+          "town": "unnamed town in Downeast Maine",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1978",
+          "sentence": "In 1978 a swimmer from Rhode Island moves his family and job 465 miles to a little town in Downeast Maine.",
+          "verified": true
+        },
+        {
+          "town": "unnamed town in Downeast Maine (1870s farmhouse)",
+          "state": "ME",
+          "kind": "residence",
+          "years": "46 years",
+          "sentence": "Today me and \"the girl\" are retired in the same 1870's farmhouse we bought 46 years ago.",
+          "verified": true,
+          "why": "fixed town: the bio never places the farmhouse in Washington or Hancock county; those are the counties he bikes in"
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "New England Telephone, 38-year career starting in 1968",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "high school cross-country at a small regional school (his daughter's team)",
+          "years": "1987 onward, 8 years",
+          "sentence": "1987 my daughter comes home from preseason cross-country practice all upset because they have no coach and probably no season. I make a deal with the powers that be to come in an hour early and work through lunch so I can get out early to coach.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Qualified with a 2:50 at the 1982 Maine Coast Marathon and ran Boston in 1983",
+          "year": 1983,
+          "count": null,
+          "sentence": "After four failed attempts at the 2:50 I try a spring marathon, 1982 Maine coast marathon. Finally make it. 1983 Boston, overwhelmed by the numbers, the crowd noise in town.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Race victories: Jonesport 4th of July Race, Sunrise Run for CF, Millbridge Days 3 Miler, Jonesport 5 Miles, Cherryfield Salmon Run, Monroe Stampede 10K, Lubec Quoddy Head 5 Miler, St. Andrew's Father's Day 5 Miler, Milbridge 5 Miler",
+          "year": null,
+          "count": 9,
+          "sentence": "Race Victories: Jonesport 4th of July Race, Sunrise Run for CF, Millbridge Days 3 Miler, Jonesport 5 Miles, Cherryfield Salmon Run, Monroe Stampede 10K, Lubec Quoddy Head 5 Miler, St. Andrew's Father's Day 5 Miler, Milbridge 5 Miler.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Three-time DAC Coach of the Year",
+          "year": null,
+          "count": 3,
+          "sentence": "Coaching Highlights (over 8 years) 3-time DAC Coach of the Year, Boys: 8 DAC Runner-ups, 6 state qualifiers, Girls: 1 DAC Runner-up, 7 DAC Champs, 3 season Eastern Maine runners-up, 2 Eastern Maine Champs, 1 State Champ, I runner-up, 1 3rd.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "As coach: girls 7 DAC championships, 2 Eastern Maine championships, 1 state champion; boys 8 DAC runner-ups, 6 state qualifiers",
+          "year": null,
+          "count": null,
+          "sentence": "Coaching Highlights (over 8 years) 3-time DAC Coach of the Year, Boys: 8 DAC Runner-ups, 6 state qualifiers, Girls: 1 DAC Runner-up, 7 DAC Champs, 3 season Eastern Maine runners-up, 2 Eastern Maine Champs, 1 State Champ, I runner-up, 1 3rd.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Cherryfield Salmon Run",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "16:31",
+          "time_s": 991,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Running PR's: 5 K – 16:31 Cherryfield Salmon Run, 5 miles – 27:35 Northeast Harbor, 10K – 34:58 Benjamin's, 7.2 miles – 40.32 Perry to Eastport, 10 miles – 61:00 Hancock Point, Half-marathon 1:18:00 Bar Harbo and Augusta Veteran's Day, 15 K – 52:59 Sugarloaf, Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        },
+        {
+          "event": "Northeast Harbor",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "27:35",
+          "time_s": 1655,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Running PR's: 5 K – 16:31 Cherryfield Salmon Run, 5 miles – 27:35 Northeast Harbor, 10K – 34:58 Benjamin's, 7.2 miles – 40.32 Perry to Eastport, 10 miles – 61:00 Hancock Point, Half-marathon 1:18:00 Bar Harbo and Augusta Veteran's Day, 15 K – 52:59 Sugarloaf, Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        },
+        {
+          "event": "Benjamin's",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:58",
+          "time_s": 2098,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Running PR's: 5 K – 16:31 Cherryfield Salmon Run, 5 miles – 27:35 Northeast Harbor, 10K – 34:58 Benjamin's, 7.2 miles – 40.32 Perry to Eastport, 10 miles – 61:00 Hancock Point, Half-marathon 1:18:00 Bar Harbo and Augusta Veteran's Day, 15 K – 52:59 Sugarloaf, Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        },
+        {
+          "event": "Perry to Eastport",
+          "distance_text": "7.2 mile",
+          "distance_km": 11.587,
+          "time_text": "40:32",
+          "time_s": 2432,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Running PR's: 5 K – 16:31 Cherryfield Salmon Run, 5 miles – 27:35 Northeast Harbor, 10K – 34:58 Benjamin's, 7.2 miles – 40.32 Perry to Eastport, 10 miles – 61:00 Hancock Point, Half-marathon 1:18:00 Bar Harbo and Augusta Veteran's Day, 15 K – 52:59 Sugarloaf, Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        },
+        {
+          "event": "Hancock Point",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "61:00",
+          "time_s": 3660,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Running PR's: 5 K – 16:31 Cherryfield Salmon Run, 5 miles – 27:35 Northeast Harbor, 10K – 34:58 Benjamin's, 7.2 miles – 40.32 Perry to Eastport, 10 miles – 61:00 Hancock Point, Half-marathon 1:18:00 Bar Harbo and Augusta Veteran's Day, 15 K – 52:59 Sugarloaf, Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        },
+        {
+          "event": "Bar Harbor and Augusta Veteran's Day",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:18:00",
+          "time_s": 4680,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Running PR's: 5 K – 16:31 Cherryfield Salmon Run, 5 miles – 27:35 Northeast Harbor, 10K – 34:58 Benjamin's, 7.2 miles – 40.32 Perry to Eastport, 10 miles – 61:00 Hancock Point, Half-marathon 1:18:00 Bar Harbo and Augusta Veteran's Day, 15 K – 52:59 Sugarloaf, Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "52:59",
+          "time_s": 3179,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Running PR's: 5 K – 16:31 Cherryfield Salmon Run, 5 miles – 27:35 Northeast Harbor, 10K – 34:58 Benjamin's, 7.2 miles – 40.32 Perry to Eastport, 10 miles – 61:00 Hancock Point, Half-marathon 1:18:00 Bar Harbo and Augusta Veteran's Day, 15 K – 52:59 Sugarloaf, Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        },
+        {
+          "event": "Maine Coast Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:50:00",
+          "time_s": 10200,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "After four failed attempts at the 2:50 I try a spring marathon, 1982 Maine coast marathon. Finally make it. [...] Marathon – 2:50:00 Maine Coast",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Born July 14, 1948; a swimmer from Rhode Island who moved his family and job 465 miles to a Downeast Maine town in 1978 and took up running because the town had no pool",
+        "Entered his first race, a 10K in Franklin, in 1979 at a co-worker's urging; the tall runner who told him about Machias-area races was fellow inductee Deke Talbot",
+        "Made the 2:50 Boston qualifier at the 1982 Maine Coast Marathon after four failed attempts and ran Boston in 1983",
+        "Coached his daughter's small regional school cross-country team for 8 years from 1987, arranging his telephone-company hours to get out early; his 'kidz' stay in touch",
+        "38-year career with New England Telephone from 1968; married 'the girl' Mary in 1969",
+        "Now retired in the 1870s farmhouse bought 46 years ago; bikes the roads of Washington and Hancock counties with Deke Talbot"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 700,
+      "name": "Robert Randall",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Sanford",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "Robert graduated from Sanford High School in 1955 where he played sports but did not run, although he ran a 1-mile race to help the track team. [...] He is currently helping with the YMCA 5k trail run in Sanford.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Sanford",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": "to 1955",
+          "sentence": "Robert graduated from Sanford High School in 1955 where he played sports but did not run, although he ran a 1-mile race to help the track team.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Sanford High School",
+          "town": "Sanford",
+          "years": "graduated 1955",
+          "sentence": "Robert graduated from Sanford High School in 1955 where he played sports but did not run, although he ran a 1-mile race to help the track team.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "club_founder",
+          "where": "Winner's Circle Running Club of Salisbury, Massachusetts",
+          "years": null,
+          "sentence": "He was a founder of the Winner's Circle Running Club of Salisbury Mass and has been a member of the Maine Track Club, Rochester runner's club, NE 65 plus runner's club and the Sanford Tuesday night Runner's.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "various running events including the Run For The Gym, renamed in his honor",
+          "years": null,
+          "sentence": "Randall started and was race director of various running events, including the \"Run For The Gym\", renamed in his honor, that is still going today.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Run For The Gym and other running events",
+          "years": null,
+          "sentence": "Randall started and was race director of various running events, including the \"Run For The Gym\", renamed in his honor, that is still going today.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "YMCA 5k trail run in Sanford and finish lines across southern Maine",
+          "years": "current",
+          "sentence": "He is currently helping with the YMCA 5k trail run in Sanford. It is rare to be at a race in southern Maine and not see him around the finish line area, volunteering, freely offering up his help and experience.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Winner's Circle Running Club (Salisbury, Mass.)",
+          "sentence": "He was a founder of the Winner's Circle Running Club of Salisbury Mass and has been a member of the Maine Track Club, Rochester runner's club, NE 65 plus runner's club and the Sanford Tuesday night Runner's.",
+          "verified": true
+        },
+        {
+          "name": "Maine Track Club",
+          "sentence": "He was a founder of the Winner's Circle Running Club of Salisbury Mass and has been a member of the Maine Track Club, Rochester runner's club, NE 65 plus runner's club and the Sanford Tuesday night Runner's.",
+          "verified": true
+        },
+        {
+          "name": "Rochester Runner's Club",
+          "sentence": "He was a founder of the Winner's Circle Running Club of Salisbury Mass and has been a member of the Maine Track Club, Rochester runner's club, NE 65 plus runner's club and the Sanford Tuesday night Runner's.",
+          "verified": true
+        },
+        {
+          "name": "NE 65 Plus Runner's Club",
+          "sentence": "He was a founder of the Winner's Circle Running Club of Salisbury Mass and has been a member of the Maine Track Club, Rochester runner's club, NE 65 plus runner's club and the Sanford Tuesday night Runner's.",
+          "verified": true
+        },
+        {
+          "name": "Sanford Tuesday Night Runner's",
+          "sentence": "He was a founder of the Winner's Circle Running Club of Salisbury Mass and has been a member of the Maine Track Club, Rochester runner's club, NE 65 plus runner's club and the Sanford Tuesday night Runner's.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "age_group_wins",
+          "text": "1st in his division at the Beach to Beacon at 65; also 2nd, 4th and 5th there",
+          "year": null,
+          "count": null,
+          "sentence": "He placed 1st in his division at the Beach to Beacon at 65, and also placed 2nd, 4th, and 5th in that event.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "1st in his division at the Connecticut national state games",
+          "year": 2004,
+          "count": null,
+          "sentence": "Robert medaled in his division placing 1st at the Connecticut national state games in 2004.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club comeback runner of the year after knee surgery",
+          "year": null,
+          "count": null,
+          "sentence": "The operation was so successful he was able to run four months later competing in a 5K on Feb. 10, 2007. For his efforts he was named the Maine Track club comeback runner of the year.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "40 marathons including 13 Bostons",
+          "year": null,
+          "count": 13,
+          "sentence": "Robert has run Mt Washington 15 times and has run 40 marathons including 13 Boston's.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran Mt Washington 15 times",
+          "year": null,
+          "count": 15,
+          "sentence": "Robert has run Mt Washington 15 times and has run 40 marathons including 13 Boston's.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "USATF New England championship: first in the 5K, 5 miles and 10K at 87, winning the New England championship award",
+          "year": 2024,
+          "count": 3,
+          "sentence": "Robert competed in the 2024 USAT&F New England championship, placing first in the 5K, 5 miles, and 10K, at 87 years old, winning the New England championship award.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "USATF National Championship in Sacramento: 1st in the 5K, 2nd in the 1500, 3rd in the 400 and 800 meters",
+          "year": null,
+          "count": null,
+          "sentence": "As he was being considered for induction, he was running in the USAT&F National Championship in Sacramento, California, placing 1st in the 5K, 2nd in the 1500, and 3rd in the 400 & 800 meters.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "World record as a member of a 4x800 meter relay at the USATF National Championship",
+          "year": null,
+          "count": null,
+          "sentence": "He topped that off by competing as a member of a 4×800 meter relay, setting a world record.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "5:39",
+          "time_s": 339,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "11:30",
+          "time_s": 690,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "17:00",
+          "time_s": 1020,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "29:10",
+          "time_s": 1750,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "36:00",
+          "time_s": 2160,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "60:20",
+          "time_s": 3620,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:25:02",
+          "time_s": 5102,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:58:01",
+          "time_s": 10681,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Robert's accomplishments are 1 mile, 5:39, 2 miles, 11:30, 5K, 17:00, 5 miles, 29:10, 10K 36:00, 10 mile, 60:20, Half Marathon, 1:25:02, and Marathon 2:58:01. These personal records were set while Robert was in his 40's and 50's.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started running in 1978 at over 200 pounds after a blizzard snowbank push he mistook for a heart attack (torn muscles)",
+        "Founder of the Winner's Circle Running Club of Salisbury, Mass.; started and directed the Run For The Gym, renamed in his honor and still going",
+        "All personal records set in his 40s and 50s; 40 marathons including 13 Bostons and 15 Mt Washington climbs",
+        "Knee cartilage surgery at Brigham and Women's in November 2006, racing a 5K again on Feb. 10, 2007; Maine Track Club comeback runner of the year",
+        "At 87 won the 5K, 5 miles and 10K at the 2024 USATF New England championship",
+        "At the USATF National Championship in Sacramento, 1st in the 5K and a world record in the 4x800 meter relay, while his induction was being considered"
+      ]
+    },
+    {
+      "page_id": 706,
+      "name": "Stephen Turner",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [
+        "Steve"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Oakland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Stephen Turner played baseball and football for Williams High School in Oakland, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Oakland",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": "to 1965",
+          "sentence": "Stephen Turner played baseball and football for Williams High School in Oakland, Maine.",
+          "verified": true,
+          "why": "fixed years: he played baseball and football at Williams before the fall-1964 switch to running, and left for Orono in fall 1965; the start is not stated"
+        },
+        {
+          "town": "Orono",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1965-1969",
+          "sentence": "He enrolled at the University of Maine at Orono in the fall of 1965.",
+          "verified": true
+        },
+        {
+          "town": "Maine (town not named)",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "after 2002 retirement",
+          "sentence": "Upon return to Maine, Steve began his second career on the track – this time as a volunteer meet official at Bowdoin College, including timing, field events and meet clerk.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Williams High School",
+          "town": "Oakland",
+          "years": "1964-1965",
+          "sentence": "Stephen Turner played baseball and football for Williams High School in Oakland, Maine. In the fall of 1964, he injured his upper arm and had to drop out of football switching to XC running.",
+          "verified": true,
+          "why": "1964-1965 is the documented running span; the bio does not say when he entered Williams"
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine at Orono",
+          "years": "1965-1969",
+          "degree": null,
+          "sentence": "He enrolled at the University of Maine at Orono in the fall of 1965.",
+          "verified": true
+        }
+      ],
+      "occupation": "Retired in 2002; ran on the Babson College relay teams (occupation not stated)",
+      "roles": [
+        {
+          "role": "official",
+          "where": "Bowdoin College track meets (timing, field events, meet clerk) for Coach Peter Slovenski",
+          "years": "over 10 years",
+          "sentence": "Upon return to Maine, Steve began his second career on the track – this time as a volunteer meet official at Bowdoin College, including timing, field events and meet clerk. He volunteered for over 10 years and was an invaluable resource to Coach Peter Slovenski and the numerous athletes who sought his advice and steady confidence",
+          "verified": true
+        },
+        {
+          "role": "timer",
+          "where": "Bowdoin College track meets",
+          "years": "over 10 years",
+          "sentence": "Upon return to Maine, Steve began his second career on the track – this time as a volunteer meet official at Bowdoin College, including timing, field events and meet clerk.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Captain of the University of Maine cross-country, indoor track and outdoor track teams in his senior year",
+          "years": "1968-1969",
+          "sentence": "As a member of the varsity teams, he set the University's indoor mile record, captained all three teams in his senior year (cross-country, indoor track, and outdoor track), and was state champion in cross-country, and the indoor mile.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Babson College relay teams (Plymouth to Provincetown and Lake Winnipesaukee relays)",
+          "sentence": "Later in his life he ran the Clarence DeMar, Peace, and Boston marathons (3:15 at age 41) and was on the Babson College teams competing in the Plymouth to Provincetown and Lake Winnipesaukee relays.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Won every high school cross-country dual meet he entered and the regional championship",
+          "year": null,
+          "count": null,
+          "sentence": "Through excellent coaching, he won all dual meets he entered and finished by winning the regional championship.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Class M Maine State Championship two-mile win in Bangor",
+          "year": null,
+          "count": null,
+          "sentence": "He ended with a win at the Class M Maine State Championship in Bangor.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "University of Maine freshman records: indoor half mile and two-mile; outdoor half-mile, mile and two-mile",
+          "year": null,
+          "count": 5,
+          "sentence": "In those days, freshmen could not compete in varsity sports, but he ended the year breaking two freshman records on the indoor track (half mile and two-mile) and three on the outdoor track (half-mile, mile and two-mile).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Anchored the freshman medley relay that broke a 25-year-old record at the Collegiate State championship at Bowdoin College",
+          "year": null,
+          "count": null,
+          "sentence": "That spring, Bowdoin College hosted the Collegiate State championship where the medley relay was the only event open to freshmen. He ran the anchor leg for the team, and they broke a 25-year-old record.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Set the University of Maine indoor mile record",
+          "year": null,
+          "count": null,
+          "sentence": "As a member of the varsity teams, he set the University's indoor mile record, captained all three teams in his senior year (cross-country, indoor track, and outdoor track), and was state champion in cross-country, and the indoor mile.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Collegiate state champion in cross-country and the indoor mile",
+          "year": null,
+          "count": 2,
+          "sentence": "As a member of the varsity teams, he set the University's indoor mile record, captained all three teams in his senior year (cross-country, indoor track, and outdoor track), and was state champion in cross-country, and the indoor mile.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Listed in the 1969 edition of Outstanding College Athletes of America",
+          "year": 1969,
+          "count": null,
+          "sentence": "He is listed in the 1969 edition of Outstanding College Athletes of America.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran the Boston Marathon in 3:15 at age 41, plus the Clarence DeMar and Peace marathons",
+          "year": null,
+          "count": null,
+          "sentence": "Later in his life he ran the Clarence DeMar, Peace, and Boston marathons (3:15 at age 41) and was on the Babson College teams competing in the Plymouth to Provincetown and Lake Winnipesaukee relays.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Given the Babson relay team's Ugly Green Hat at his 2002 retirement party, ending the tradition",
+          "year": 2002,
+          "count": null,
+          "sentence": "The UGH tradition ended when the hat was given to Turner at his retirement party in 2002. It remains one of his treasured possessions.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "New England Championship",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:58",
+          "time_s": 598,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His short high-school career culminated with setting a PR of 9:58 in the New England Championship.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:15:00",
+          "time_s": 11700,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Later in his life he ran the Clarence DeMar, Peace, and Boston marathons (3:15 at age 41) and was on the Babson College teams competing in the Plymouth to Provincetown and Lake Winnipesaukee relays.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Switched from football to cross-country at Williams High School in Oakland after an upper-arm injury in the fall of 1964; trained on streets and hills because the school had no track",
+        "Won the Class M state two-mile title in Bangor and ran a 9:58 PR at the New England Championship in a one-year high school running career",
+        "At the University of Maine broke five freshman records and anchored a medley relay that broke a 25-year-old record",
+        "Set the UMaine indoor mile record, captained cross-country, indoor and outdoor track as a senior, and was state champion in cross-country and the indoor mile",
+        "Ran Boston in 3:15 at age 41; keeper of the Babson relay team's Ugly Green Hat since his 2002 retirement",
+        "Over 10 years as a volunteer meet official (timing, field events, meet clerk) at Bowdoin College for Coach Peter Slovenski"
+      ],
+      "scalar_checks": {
+        "occupation": {
+          "verified": true,
+          "why": "the bio gives no job; Babson College relay teams and a 2002 retirement are all it says"
+        }
+      }
+    },
+    {
+      "page_id": 677,
+      "name": "Stu Hogan",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Old Orchard Beach",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "What started in 1974 as a past time with an older friend, blossomed into a life spent on the track, on the roads, and on the trails for Stu Hogan, 62, of Old Orchard Beach.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Old Orchard Beach",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "What started in 1974 as a past time with an older friend, blossomed into a life spent on the track, on the roads, and on the trails for Stu Hogan, 62, of Old Orchard Beach.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Old Orchard Beach High School",
+          "town": "Old Orchard Beach",
+          "years": "1977-1979",
+          "sentence": "Undefeated in Cross Country 77-79 @ OOBHS while juggling between full time CC and football (All conference Defensive back) – 3rd in Mile, 2 Mile 1978 Class C States @ OOBHS – York County HS Invitational Co-MVP 1979 (3200, 1600, 800m) – Apart of 1st State Championship qualifier team in 20 years at Thornton Academy.",
+          "verified": true
+        },
+        {
+          "name": "Thornton Academy",
+          "town": null,
+          "years": null,
+          "sentence": "Undefeated in Cross Country 77-79 @ OOBHS while juggling between full time CC and football (All conference Defensive back) – 3rd in Mile, 2 Mile 1978 Class C States @ OOBHS – York County HS Invitational Co-MVP 1979 (3200, 1600, 800m) – Apart of 1st State Championship qualifier team in 20 years at Thornton Academy.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Northeastern University",
+          "years": "1980",
+          "degree": null,
+          "sentence": "Only member of Northeastern CC team to place @ New England Championships (1980).",
+          "verified": true
+        },
+        {
+          "name": "Saint Joseph's College of Maine",
+          "years": "1981-1983",
+          "degree": null,
+          "sentence": "#1 Runner on St Joes CC Team from 1981-1983 – Competed at NAIA Nationals at Kenosha, Wisconsin in 1981, NCAA Nationals @ Fredonia, NY in 1982, at Newport News, Virginia in 1983 – Team MVP 1981, 1982, 1983 – 1983 – All League, All State, All New England Team – Team was 77-0 in Competition from 1981-1983 – St Joseph's Athletic Hall of Fame: 2006 Class",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Saint Joseph's College, first women's cross-country coach in SJC history",
+          "years": "1984",
+          "sentence": "First Women's Cross-Country Coach in SJC History (1984) – Westbrook College (UNE) – Assistant Coach for CC (1985) – OOBHS Indoor & Outdoor Track Assistant (1989-1991)",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Westbrook College (UNE), assistant cross-country coach",
+          "years": "1985",
+          "sentence": "First Women's Cross-Country Coach in SJC History (1984) – Westbrook College (UNE) – Assistant Coach for CC (1985) – OOBHS Indoor & Outdoor Track Assistant (1989-1991)",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Old Orchard Beach High School indoor and outdoor track assistant",
+          "years": "1989-1991",
+          "sentence": "First Women's Cross-Country Coach in SJC History (1984) – Westbrook College (UNE) – Assistant Coach for CC (1985) – OOBHS Indoor & Outdoor Track Assistant (1989-1991)",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Breakaway 5k, Old Orchard Beach (co-founder)",
+          "years": "1996",
+          "sentence": "Co-founder of Breakaway 5k in 1996, which has been held for in Old Orchard Beach for 28 years contributing scholarship money to HS students.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "race directing in the back half of his career",
+          "years": null,
+          "sentence": "...to numerous road running victories among top competition, and later coaching and race directing for the back half of his career.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "middle school events",
+          "years": "current",
+          "sentence": "Although a health ailment has kept him off the road as much as he would like, running is very much still a part of his life and with the spare time he has, you can find him at middle school events as an official, and as a consultant to coaches in the area for their programs.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "consultant to area coaches for their programs",
+          "years": "current",
+          "sentence": "you can find him at middle school events as an official, and as a consultant to coaches in the area for their programs.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Undefeated in cross-country 1977-79 at Old Orchard Beach High School while also playing football (all-conference defensive back)",
+          "year": null,
+          "count": null,
+          "sentence": "Undefeated in Cross Country 77-79 @ OOBHS while juggling between full time CC and football (All conference Defensive back) – 3rd in Mile, 2 Mile 1978 Class C States @ OOBHS – York County HS Invitational Co-MVP 1979 (3200, 1600, 800m) – Apart of 1st State Championship qualifier team in 20 years at Thornton Academy.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd in the mile and 2 mile at the 1978 Class C state meet",
+          "year": 1978,
+          "count": null,
+          "sentence": "Undefeated in Cross Country 77-79 @ OOBHS while juggling between full time CC and football (All conference Defensive back) – 3rd in Mile, 2 Mile 1978 Class C States @ OOBHS – York County HS Invitational Co-MVP 1979 (3200, 1600, 800m) – Apart of 1st State Championship qualifier team in 20 years at Thornton Academy.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "York County HS Invitational Co-MVP (3200, 1600, 800m)",
+          "year": 1979,
+          "count": null,
+          "sentence": "Undefeated in Cross Country 77-79 @ OOBHS while juggling between full time CC and football (All conference Defensive back) – 3rd in Mile, 2 Mile 1978 Class C States @ OOBHS – York County HS Invitational Co-MVP 1979 (3200, 1600, 800m) – Apart of 1st State Championship qualifier team in 20 years at Thornton Academy.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Old Orchard Beach High School records in the 2 mile, 3200, mile, 1600m and 800m",
+          "year": null,
+          "count": 5,
+          "sentence": "2 Mile 9:43:00, 3200 9:41, 1 Mile 4:29, 1600m 4:27, 800m, 2:01, all OOBHS Records.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Only member of the Northeastern cross-country team to place at the New England Championships",
+          "year": 1980,
+          "count": null,
+          "sentence": "Only member of Northeastern CC team to place @ New England Championships (1980).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Saint Joseph's cross-country team MVP 1981, 1982 and 1983; #1 runner 1981-1983",
+          "year": null,
+          "count": 3,
+          "sentence": "#1 Runner on St Joes CC Team from 1981-1983 – Competed at NAIA Nationals at Kenosha, Wisconsin in 1981, NCAA Nationals @ Fredonia, NY in 1982, at Newport News, Virginia in 1983 – Team MVP 1981, 1982, 1983 – 1983 – All League, All State, All New England Team – Team was 77-0 in Competition from 1981-1983 – St Joseph's Athletic Hall of Fame: 2006 Class",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Competed at NAIA Nationals (Kenosha, 1981) and NCAA Nationals (Fredonia 1982, Newport News 1983)",
+          "year": null,
+          "count": 3,
+          "sentence": "#1 Runner on St Joes CC Team from 1981-1983 – Competed at NAIA Nationals at Kenosha, Wisconsin in 1981, NCAA Nationals @ Fredonia, NY in 1982, at Newport News, Virginia in 1983 – Team MVP 1981, 1982, 1983 – 1983 – All League, All State, All New England Team – Team was 77-0 in Competition from 1981-1983 – St Joseph's Athletic Hall of Fame: 2006 Class",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "All League, All State and All New England team",
+          "year": 1983,
+          "count": null,
+          "sentence": "#1 Runner on St Joes CC Team from 1981-1983 – Competed at NAIA Nationals at Kenosha, Wisconsin in 1981, NCAA Nationals @ Fredonia, NY in 1982, at Newport News, Virginia in 1983 – Team MVP 1981, 1982, 1983 – 1983 – All League, All State, All New England Team – Team was 77-0 in Competition from 1981-1983 – St Joseph's Athletic Hall of Fame: 2006 Class",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Saint Joseph's cross-country team went 77-0 in competition 1981-1983",
+          "year": null,
+          "count": null,
+          "sentence": "#1 Runner on St Joes CC Team from 1981-1983 – Competed at NAIA Nationals at Kenosha, Wisconsin in 1981, NCAA Nationals @ Fredonia, NY in 1982, at Newport News, Virginia in 1983 – Team MVP 1981, 1982, 1983 – 1983 – All League, All State, All New England Team – Team was 77-0 in Competition from 1981-1983 – St Joseph's Athletic Hall of Fame: 2006 Class",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Saint Joseph's Athletic Hall of Fame, class of 2006",
+          "year": 2006,
+          "count": null,
+          "sentence": "#1 Runner on St Joes CC Team from 1981-1983 – Competed at NAIA Nationals at Kenosha, Wisconsin in 1981, NCAA Nationals @ Fredonia, NY in 1982, at Newport News, Virginia in 1983 – Team MVP 1981, 1982, 1983 – 1983 – All League, All State, All New England Team – Team was 77-0 in Competition from 1981-1983 – St Joseph's Athletic Hall of Fame: 2006 Class",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Part of Thornton Academy's first state championship qualifying team in 20 years",
+          "year": null,
+          "count": null,
+          "sentence": "Apart of 1st State Championship qualifier team in 20 years at Thornton Academy.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:49:00",
+          "time_s": 10140,
+          "year": 1994,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Marathon 2:49:00 (Maine Marathon, 1994)",
+          "verified": true
+        },
+        {
+          "event": "Maine Coast Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:08:11",
+          "time_s": 4091,
+          "year": 1986,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Half Marathon 1:08:11 (Maine Coast Half Marathon, 1986)",
+          "verified": true
+        },
+        {
+          "event": "Benjamin's 10k",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "30:39",
+          "time_s": 1839,
+          "year": 1986,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K 30:39 (Benjamin's 10k, 1986)",
+          "verified": true
+        },
+        {
+          "event": "Ocean Breeze",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:49",
+          "time_s": 889,
+          "year": 1985,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5K 14:49 (Ocean Breeze, 1985)",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:43",
+          "time_s": 583,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "2 Mile 9:43:00, 3200 9:41, 1 Mile 4:29, 1600m 4:27, 800m, 2:01, all OOBHS Records.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3200m",
+          "distance_km": 3.2,
+          "time_text": "9:41",
+          "time_s": 581,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "2 Mile 9:43:00, 3200 9:41, 1 Mile 4:29, 1600m 4:27, 800m, 2:01, all OOBHS Records.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:29",
+          "time_s": 269,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "2 Mile 9:43:00, 3200 9:41, 1 Mile 4:29, 1600m 4:27, 800m, 2:01, all OOBHS Records.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "1600m",
+          "distance_km": 1.6,
+          "time_text": "4:27",
+          "time_s": 267,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "2 Mile 9:43:00, 3200 9:41, 1 Mile 4:29, 1600m 4:27, 800m, 2:01, all OOBHS Records.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "2:01",
+          "time_s": 121,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "2 Mile 9:43:00, 3200 9:41, 1 Mile 4:29, 1600m 4:27, 800m, 2:01, all OOBHS Records.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started running in 1974 as a pastime with an older friend; passed 50 years of running in 2024, age 62, of Old Orchard Beach",
+        "Undefeated in cross-country 1977-79 at Old Orchard Beach High School while playing all-conference defensive back; holds OOBHS records from 800m to 2 mile",
+        "#1 runner on a Saint Joseph's College team that went 77-0 from 1981-1983; three-time team MVP; SJC Athletic Hall of Fame class of 2006",
+        "Half marathon 1:08:11 (Maine Coast, 1986), 10K 30:39 (Benjamin's, 1986), 5K 14:49 (Ocean Breeze, 1985)",
+        "First women's cross-country coach in Saint Joseph's history (1984); co-founded the Breakaway 5k in Old Orchard Beach in 1996, 28 years of scholarship money for high school students",
+        "Sons named Erik Miles (for miles run) and Ryun (after Jim Ryun); met wife Christine while running for St. Joe's"
+      ]
+    },
+    {
+      "page_id": 711,
+      "name": "The Charles E Davis Independence Run",
+      "kind": "race",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1970,
+      "died_year": null,
+      "hometown": {
+        "town": "Eastport",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The Charles E Davis Independence Run, a 7-mile road race from Perry/Sipayik to Eastport is the 4th oldest road race in the state of Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Perry/Sipayik",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1970-present",
+          "sentence": "The Charles E Davis Independence Run, a 7-mile road race from Perry/Sipayik to Eastport is the 4th oldest road race in the state of Maine.",
+          "verified": true
+        },
+        {
+          "town": "Eastport",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1970-present",
+          "sentence": "The City of Eastport's July 4th Committee has made the race an integral part of its Independence Day festivities with local, statewide, and US Navy participation comprising up to 100 runners and walkers.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Dale Lincoln, Maine Running Hall of Fame inductee, founded the race",
+          "years": "1970",
+          "sentence": "Dale Lincoln, a Maine Running Hall of Fame (MRHOF) inductee, founded the event, and the race achieved its prominence under the organizing skills of Charles E Davis.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Charles E Davis",
+          "years": "1970-1993",
+          "sentence": "There have been three Race Directors who have kept the spirit alive with their involvement – Charles E Davis (1970-1993), John Marshall (1994-2022), and Philip Krajewski (2023-present).",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "John Marshall",
+          "years": "1994-2022",
+          "sentence": "There have been three Race Directors who have kept the spirit alive with their involvement – Charles E Davis (1970-1993), John Marshall (1994-2022), and Philip Krajewski (2023-present).",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Philip Krajewski",
+          "years": "2023-present",
+          "sentence": "There have been three Race Directors who have kept the spirit alive with their involvement – Charles E Davis (1970-1993), John Marshall (1994-2022), and Philip Krajewski (2023-present).",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Men's course record 36:27 by five-time winner William Pike",
+          "year": 1982,
+          "count": null,
+          "sentence": "Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Women's course record 44:41 by Robin Emery",
+          "year": 1984,
+          "count": null,
+          "sentence": "Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Robert Ashby leads the men's winners with 14 first-place finishes",
+          "year": null,
+          "count": 14,
+          "sentence": "Past winners have included MRHOF inductees Ralph Thomas, Deke Talbot, Robin Emery (3), Rick Krause, and Robert Ashby (14). Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984). While Robert Ashby leads the men winners with 14 first place finishes, local runner Stephanie Allard has won the woman's race 6 times.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Stephanie Allard has won the women's race 6 times",
+          "year": null,
+          "count": 6,
+          "sentence": "Past winners have included MRHOF inductees Ralph Thomas, Deke Talbot, Robin Emery (3), Rick Krause, and Robert Ashby (14). Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984). While Robert Ashby leads the men winners with 14 first place finishes, local runner Stephanie Allard has won the woman's race 6 times.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "William Pike won the race five times",
+          "year": null,
+          "count": 5,
+          "sentence": "Past winners have included MRHOF inductees Ralph Thomas, Deke Talbot, Robin Emery (3), Rick Krause, and Robert Ashby (14). Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984). While Robert Ashby leads the men winners with 14 first place finishes, local runner Stephanie Allard has won the woman's race 6 times.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Past winners include Hall of Fame inductees Ralph Thomas, Deke Talbot, Robin Emery (3 wins), Rick Krause and Robert Ashby (14 wins)",
+          "year": null,
+          "count": null,
+          "sentence": "Past winners have included MRHOF inductees Ralph Thomas, Deke Talbot, Robin Emery (3), Rick Krause, and Robert Ashby (14). Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984). While Robert Ashby leads the men winners with 14 first place finishes, local runner Stephanie Allard has won the woman's race 6 times.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "4th oldest road race in the state of Maine; first run July 5, 1970, with 2025 its 55th year",
+          "year": 1970,
+          "count": null,
+          "sentence": "The Charles E Davis Independence Run, a 7-mile road race from Perry/Sipayik to Eastport is the 4th oldest road race in the state of Maine. This race was first run on July 5, 1970 and 2025 will represent the 55th year of the race.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Charles E Davis Independence Run (William Pike, men's course record)",
+          "distance_text": "7 mile",
+          "distance_km": 11.265,
+          "time_text": "36:27",
+          "time_s": 2187,
+          "year": 1982,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984).",
+          "verified": true
+        },
+        {
+          "event": "Charles E Davis Independence Run (Robin Emery, women's course record)",
+          "distance_text": "7 mile",
+          "distance_km": 11.265,
+          "time_text": "44:41",
+          "time_s": 2681,
+          "year": 1984,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Course records are held by five-time winner William Pike (36:27 in 1982) and Robin Emery (44:41 in 1984).",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "7-mile road race from Perry/Sipayik to Eastport, first run July 5, 1970; the 4th oldest road race in Maine, with 2025 its 55th year",
+        "Founded by Hall of Fame inductee Dale Lincoln; its namesake Charles E Davis, who built its prominence, was a non-runner",
+        "Part of Eastport's July 4th festivities with local, statewide and US Navy participation of up to 100 runners and walkers",
+        "Past winners include inductees Ralph Thomas, Deke Talbot, Robin Emery (3 wins), Rick Krause and Robert Ashby (14 wins); Stephanie Allard has won the women's race 6 times",
+        "Course records: William Pike 36:27 (1982), Robin Emery 44:41 (1984)",
+        "Three race directors: Charles E Davis (1970-1993), John Marshall (1994-2022), Philip Krajewski (2023-present)"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 709,
+      "name": "The Irish Road Rover 5K",
+      "kind": "race",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [
+        "The Rover"
+      ],
+      "born_year": 1997,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The Irish Road Rover 5K started in 1997 as the first 5K of the Spring schedule in Portland, Maine with 278 finishers in its first year.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1997-present",
+          "sentence": "The Irish Road Rover 5K started in 1997 as the first 5K of the Spring schedule in Portland, Maine with 278 finishers in its first year.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Dan McKeown, current race director",
+          "years": "current",
+          "sentence": "It's tradition however, hails back to the 1970s when Tom McKeown, brother of current race director, Dan McKeown, would race his friends on St. Patrick's Day morning.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Tony Myatt, directed the race for some years",
+          "years": null,
+          "sentence": "Since 1997 the race has hosted over 14,000 runners including 24 Maine Running Hall of Fame inductees and Maine running community stars such as Don Penta, Ethan Hemphill, Byrne Decker, Mike Brooks, Julius Marzul, Chris Harmon, Tom Ryan and Tony Myatt (who also directed the race for some years).",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Tom McKeown, whose 1970s St. Patrick's Day morning races with friends began the tradition",
+          "years": "1970s",
+          "sentence": "It's tradition however, hails back to the 1970s when Tom McKeown, brother of current race director, Dan McKeown, would race his friends on St. Patrick's Day morning.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Hosted over 14,000 runners since 1997, including 24 Maine Running Hall of Fame inductees",
+          "year": null,
+          "count": 14000,
+          "sentence": "Since 1997 the race has hosted over 14,000 runners including 24 Maine Running Hall of Fame inductees and Maine running community stars such as Don Penta, Ethan Hemphill, Byrne Decker, Mike Brooks, Julius Marzul, Chris Harmon, Tom Ryan and Tony Myatt (who also directed the race for some years).",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Has given well into the hundreds of thousands of dollars to Habitat for Humanity of Greater Portland",
+          "year": null,
+          "count": null,
+          "sentence": "The Irish Road Rover 5K with the help of its runners and donors has proudly supported Habitat for Humanity of Greater Portland and has been able to give well into the hundreds of thousands of dollars to support their efforts.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Started in 1997 as the first 5K of the spring schedule in Portland, Maine, with 278 finishers in its first year",
+        "Tradition goes back to the 1970s, when Tom McKeown, brother of current race director Dan McKeown, raced his friends on St. Patrick's Day morning",
+        "Over 14,000 runners since 1997, including 24 Maine Running Hall of Fame inductees",
+        "Runners have included Don Penta, Ethan Hemphill, Byrne Decker, Mike Brooks, Julius Marzul, Chris Harmon, Tom Ryan and Tony Myatt, who also directed the race for some years",
+        "Has given well into the hundreds of thousands of dollars to Habitat for Humanity of Greater Portland",
+        "Race motto: a toast to running, good health and good friends old and new"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        }
+      }
+    }
+  ],
+  "verification": {
+    "batch": 18,
+    "checked": 140,
+    "refuted": 0,
+    "corrected": 3,
+    "added": 10
+  }
+}

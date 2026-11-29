@@ -1,0 +1,2227 @@
+{
+ "batch": 8,
+ "inductees": [
+  {
+   "page_id": 208,
+   "name": "Hank Pfeifle",
+   "kind": "person",
+   "class_year": 2002,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [
+    {
+     "town": "Dallas",
+     "state": "TX",
+     "kind": "moved_to",
+     "years": null,
+     "sentence": "After graduation from UVM he and wife Beth eventually moved to Dallas where, in a strange twist, he ended up in Ken Cooper’s 1975 legendary study on American distance runners featuring other subjects such as Frank Shorter and Steve Prefontaine.",
+     "verified": true
+    }
+   ],
+   "high_schools": [],
+   "colleges": [
+    {
+     "name": "University of Vermont",
+     "years": null,
+     "degree": null,
+     "sentence": "He has been thought “an athletic work in progress” from his days as a skier and runner at the University of Vermont through his road racing career and finally as a bike racer.",
+     "verified": true
+    }
+   ],
+   "occupation": "Management positions with Nike and now Cole Hahn",
+   "roles": [],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "runner_of_the_year",
+     "text": "Maine Runner of the Year 1981, 1982 and 1983",
+     "year": null,
+     "count": 3,
+     "sentence": "In an era when winning times for local l0-Ks were routinely under 31:00, Pfeifle scored three Maine Runner of the Year awards in 1981, 1982 and 1983.",
+     "verified": true
+    },
+    {
+     "award_type": "olympic_trials",
+     "text": "Olympic Trials qualifying time at the 1980 Boston Marathon",
+     "year": 1980,
+     "count": null,
+     "sentence": "The last four miles saw Hank move from 35th to 21st and to achieve an Olympic Trials qualifying time.",
+     "verified": true
+    },
+    {
+     "award_type": "boston_marathon",
+     "text": "21st at the 1980 Boston Marathon in 2:20:34",
+     "year": 1980,
+     "count": null,
+     "sentence": "As for his most memorable race he picks the 1980 Boston Marathon (21st in 2:20:34) for achieving some clear goals and in the way the race unfolded.",
+     "verified": true
+    },
+    {
+     "award_type": "american_record",
+     "text": "60:41 for 20-K at New Haven, a national record for a 31-year-old",
+     "year": 1982,
+     "count": null,
+     "sentence": "Later, upon hearing that Pfeifle ran 60:41 for 20-K at New Haven, a then national record for a 31-year-old, the exercise physiologist exclaimed “That’s impossible: he doesn’t have the values!”",
+     "verified": true,
+     "why": "fix: year set to 1982 from the PR list (20-K 1:00:41 New Haven 20-K 1982, the same run)"
+    },
+    {
+     "award_type": "course_record",
+     "text": "Course record 38:39 at the Stowe Distance Classic (8 miles)",
+     "year": null,
+     "count": null,
+     "sentence": "The Maple Leaf time was the 3rd fastest in the U.S. for the year while Stowe was a course record in 38:39.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "1978 Maple Leaf Half Marathon time was the 3rd fastest in the U.S. that year",
+     "year": 1978,
+     "count": null,
+     "sentence": "The Maple Leaf time was the 3rd fastest in the U.S. for the year while Stowe was a course record in 38:39.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Upgraded to Category 1 bike racer at age 48",
+     "year": null,
+     "count": null,
+     "sentence": "He upgraded to a Category 1 racer at age 48.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "BU Invitational",
+     "distance_text": "3K",
+     "distance_km": 3.0,
+     "time_text": "8:03",
+     "time_s": 483,
+     "year": 1983,
+     "place": null,
+     "pr": true,
+     "surface": "indoor",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "BU Invitational",
+     "distance_text": "5K",
+     "distance_km": 5.0,
+     "time_text": "14:05",
+     "time_s": 845,
+     "year": 1984,
+     "place": null,
+     "pr": true,
+     "surface": "indoor",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "Sub 4 8-K Championship",
+     "distance_text": "8K",
+     "distance_km": 8.0,
+     "time_text": "22:53",
+     "time_s": 1373,
+     "year": 1983,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "Natural Lite 10-K",
+     "distance_text": "10K",
+     "distance_km": 10.0,
+     "time_text": "28:46",
+     "time_s": 1726,
+     "year": 1981,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "Tulsa 15-K",
+     "distance_text": "15K",
+     "distance_km": 15.0,
+     "time_text": "45:32",
+     "time_s": 2732,
+     "year": 1985,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "New Jersey 10 Mile",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "48:42",
+     "time_s": 2922,
+     "year": 1982,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "New Haven 20-K",
+     "distance_text": "20K",
+     "distance_km": 20.0,
+     "time_text": "1:00:41",
+     "time_s": 3641,
+     "year": 1982,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "Philadelphia Half Marathon",
+     "distance_text": "Half marathon",
+     "distance_km": 21.0975,
+     "time_text": "1:04:37",
+     "time_s": 3877,
+     "year": 1982,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "Albany 30-K",
+     "distance_text": "30K",
+     "distance_km": 30.0,
+     "time_text": "1:35:34",
+     "time_s": 5734,
+     "year": 1981,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "Houston-Tenneco Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:16:27",
+     "time_s": 8187,
+     "year": 1985,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His personal bests include: 3-K (indoors) – 8:03, BU Invitational 1983; 5-K (indoors) – 14:05, BU Invitational 1984; 8-K – 22:53, Sub 4 8-K Championship 1983; 10-K – 28:46 Natural Lite 10-K 1981; 15-K – 45:32, Tulsa 15-K 1985; 10 miles – 48:42 New Jersey 10 Mile 1982; 20-K – 1:00:41 New Haven 20-K 1982; Half Marathon – 1:04:37 Philadelphia Half Marathon 1982; 30-K – 1:35.34 Albany 30-K 1981; Marathon – 2:16.27 Houston-Tenneco 1985.",
+     "verified": true
+    },
+    {
+     "event": "Boston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:20:34",
+     "time_s": 8434,
+     "year": 1980,
+     "place": 21,
+     "pr": false,
+     "surface": "road",
+     "sentence": "As for his most memorable race he picks the 1980 Boston Marathon (21st in 2:20:34) for achieving some clear goals and in the way the race unfolded.",
+     "verified": true
+    },
+    {
+     "event": "Stowe Distance Classic",
+     "distance_text": "8 mile",
+     "distance_km": 12.875,
+     "time_text": "38:39",
+     "time_s": 2319,
+     "year": null,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "The Maple Leaf time was the 3rd fastest in the U.S. for the year while Stowe was a course record in 38:39.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Three Maine Runner of the Year awards, 1981, 1982 and 1983",
+    "Marathon best of 2:16:27 at Houston-Tenneco in 1985",
+    "Ran 60:41 for 20-K at New Haven, then a national record for a 31-year-old",
+    "Beat Bruce Bickford, Bill Rodgers and Andy Palmer at various times in his career",
+    "A subject in Ken Cooper's 1975 study on American distance runners",
+    "Took up bike racing in his 40s and upgraded to Category 1 at age 48"
+   ],
+   "occupation_verified": true
+  },
+  {
+   "page_id": 210,
+   "name": "Jane Dolley",
+   "kind": "person",
+   "class_year": 2002,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [
+    {
+     "town": null,
+     "state": "NC",
+     "kind": "moved_to",
+     "years": "2000",
+     "sentence": "Jane and Ken moved to North Carolina in October, 2000, and built a home in a golf and boating community.",
+     "verified": true
+    }
+   ],
+   "high_schools": [],
+   "colleges": [],
+   "occupation": null,
+   "roles": [
+    {
+     "role": "volunteer",
+     "where": "Inaugural Casco Bay Marathon",
+     "years": "1978",
+     "sentence": "It was also the year she volunteered at the inaugural Casco Bay Marathon and set her first running goal: to run a marathon.",
+     "verified": true
+    },
+    {
+     "role": "founder",
+     "where": "Cape Challenge Half Marathon (co-founder and co-race director, with Barbara Hintze)",
+     "years": "1984-1989",
+     "sentence": "Jane’s involvement as a volunteer started in 1984 when she and Barbara founded and directed the Cape Challenge Half Marathon.",
+     "verified": true
+    },
+    {
+     "role": "race_director",
+     "where": "Cape Challenge Half-Marathon (co-race director)",
+     "years": "1984-1989",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Maine Track Club, vice president",
+     "years": "1985",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Maine Track Club, president (first female president)",
+     "years": "1986",
+     "sentence": "Leadership roles on the local and national levels ranged from becoming the first female president of the Maine Track Club to becoming president of the Road Runners Club of America.",
+     "verified": true
+    },
+    {
+     "role": "race_director",
+     "where": "RRCA 10-K National Championship, Portland",
+     "years": "1986",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Road Runners Club of America, eastern regional director",
+     "years": "1987-1990",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Maine USATF vice president and chair, Women's LDR",
+     "years": "1988-1990",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Faculty, road race management race director's meeting, Washington, DC",
+     "years": "1988",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Maine Ekiden men's team manager, New York City",
+     "years": "1988-1989",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Road Runners Club of America, president",
+     "years": "1990-1992",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "USATF Ekiden Women's Coach, Chiba, Japan",
+     "years": "1991",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Faculty, race director's meeting, Portland, Oregon",
+     "years": "1991",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "United States Corporate Athletics Association (USCAA), director",
+     "years": "1995-1997",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "founder",
+     "where": "Peoples Bank Beach to Beacon 10-K (created with Joan Benoit Samuelson)",
+     "years": "1997",
+     "sentence": "In 1997, she worked with Joan Benoit Samuelson to create the Peoples Bank Beach to Beacon 10-K Race, serving as race director and president of the board of directors.",
+     "verified": true
+    },
+    {
+     "role": "race_director",
+     "where": "Peoples Beach to Beacon 10-K, race director and president of the board of directors",
+     "years": "1998",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Peoples Beach to Beacon 10-K, medical operations manager",
+     "years": "1998-present",
+     "sentence": "Jane’s running managerial positions include: 1998-present – medical operations manager, Peoples Beach to Beacon 10-K; 1998 – race director & president, board of directors, Peoples Beach to Beacon 10-K; 1995-1997 – director, United States Corporate Athletics Association (USCAA); 1991 – USATF, Ekiden Women’s Coach, Chiba, Japan; 1991 – faculty, race director’s meeting, Portland, Oregon; 1990-1992: president, Road Runners Club of America (RRCA); 1988-1990 – Maine USATF vice president and chair, Women’s LDR; 1988 – faculty, road race management race director’s meeting, Washington, DC; 1988-1989 – Maine Ekiden men’s team manager, New York City; 1987-1990 – eastern regional director, RRCA; 1986 – race director, RRCA 10-K National Championship, Portland; 1986 – president, Maine Track Club; 1985 – vice president, Maine Track Club; 1984-1989 – co-founder and co-race director, Cape Challenge Half-Marathon.",
+     "verified": true
+    },
+    {
+     "role": "writer",
+     "where": "Road Race Management, article “Setting Up the Medical Operation for a Hot Weather 10-K”",
+     "years": "1999",
+     "sentence": "For the October, 1999, issue of Road Race Management, she wrote an article entitled: “Setting Up the Medical Operation for a Hot Weather 10-K.”",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Maine Track Club",
+     "sentence": "In fact, 1978 became a significant year for Jane: she met Barbara (Coughlin) Hintze, her best friend and running companion; joined the Maine Track Club; and married Ken Dolley.",
+     "verified": true
+    },
+    {
+     "name": "Unum Corporate track team",
+     "sentence": "In the early ‘80s, Jane joined the Unum Corporate track team and found enjoyment in the shorter races, too.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "boston_marathon",
+     "text": "Qualified for the 1989 Boston Marathon with a 3:21:22 at Twin Cities",
+     "year": 1988,
+     "count": null,
+     "sentence": "In October of that year, she competed as a master in the Twin Cities Marathon, with a PR of 3:21:22 that qualified her for the 1989 Boston Marathon.",
+     "verified": true
+    },
+    {
+     "award_type": "boston_marathon",
+     "text": "Ran the 100th Boston Marathon, her last marathon",
+     "year": 1996,
+     "count": null,
+     "sentence": "Her last marathon was the 100th Boston in April, 1996, just one year after donating a kidney to her stepson, Scott.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Age group record 20:02 at the 1988 Corporate National Championship 5-K, stood over 10 years",
+     "year": 1988,
+     "count": null,
+     "sentence": "In fact, her 5-K time of 20:02 set an age group record in the 1988 Corporate National Championship 5-K road race, a record that stood for over 10 years.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Runner's World Golden Shoe Award for contribution to running",
+     "year": 1989,
+     "count": null,
+     "sentence": "Awards Jane has won include: 1989 – Runner’s World “Golden Shoe Award” for contribution to running; 1987 – Scott Hamilton Award, Outstanding National Chapter President, RRCA; 1986 – Race Director of the Year, Maine Track Club; 1988 – Most Outstanding Runner 40-49, Maine Track Club; 1985 – Female Runner of the Year, Maine Track Club; 1984 – Outstanding Race Director, Maine Track Club; 1983 – Most Improved Runner, 30-39.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Scott Hamilton Award, Outstanding National Chapter President, RRCA",
+     "year": 1987,
+     "count": null,
+     "sentence": "Awards Jane has won include: 1989 – Runner’s World “Golden Shoe Award” for contribution to running; 1987 – Scott Hamilton Award, Outstanding National Chapter President, RRCA; 1986 – Race Director of the Year, Maine Track Club; 1988 – Most Outstanding Runner 40-49, Maine Track Club; 1985 – Female Runner of the Year, Maine Track Club; 1984 – Outstanding Race Director, Maine Track Club; 1983 – Most Improved Runner, 30-39.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Race Director of the Year, Maine Track Club",
+     "year": 1986,
+     "count": null,
+     "sentence": "Awards Jane has won include: 1989 – Runner’s World “Golden Shoe Award” for contribution to running; 1987 – Scott Hamilton Award, Outstanding National Chapter President, RRCA; 1986 – Race Director of the Year, Maine Track Club; 1988 – Most Outstanding Runner 40-49, Maine Track Club; 1985 – Female Runner of the Year, Maine Track Club; 1984 – Outstanding Race Director, Maine Track Club; 1983 – Most Improved Runner, 30-39.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Most Outstanding Runner 40-49, Maine Track Club",
+     "year": 1988,
+     "count": null,
+     "sentence": "Awards Jane has won include: 1989 – Runner’s World “Golden Shoe Award” for contribution to running; 1987 – Scott Hamilton Award, Outstanding National Chapter President, RRCA; 1986 – Race Director of the Year, Maine Track Club; 1988 – Most Outstanding Runner 40-49, Maine Track Club; 1985 – Female Runner of the Year, Maine Track Club; 1984 – Outstanding Race Director, Maine Track Club; 1983 – Most Improved Runner, 30-39.",
+     "verified": true
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "Female Runner of the Year, Maine Track Club",
+     "year": 1985,
+     "count": null,
+     "sentence": "Awards Jane has won include: 1989 – Runner’s World “Golden Shoe Award” for contribution to running; 1987 – Scott Hamilton Award, Outstanding National Chapter President, RRCA; 1986 – Race Director of the Year, Maine Track Club; 1988 – Most Outstanding Runner 40-49, Maine Track Club; 1985 – Female Runner of the Year, Maine Track Club; 1984 – Outstanding Race Director, Maine Track Club; 1983 – Most Improved Runner, 30-39.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Outstanding Race Director, Maine Track Club",
+     "year": 1984,
+     "count": null,
+     "sentence": "Awards Jane has won include: 1989 – Runner’s World “Golden Shoe Award” for contribution to running; 1987 – Scott Hamilton Award, Outstanding National Chapter President, RRCA; 1986 – Race Director of the Year, Maine Track Club; 1988 – Most Outstanding Runner 40-49, Maine Track Club; 1985 – Female Runner of the Year, Maine Track Club; 1984 – Outstanding Race Director, Maine Track Club; 1983 – Most Improved Runner, 30-39.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Most Improved Runner, 30-39",
+     "year": 1983,
+     "count": null,
+     "sentence": "Awards Jane has won include: 1989 – Runner’s World “Golden Shoe Award” for contribution to running; 1987 – Scott Hamilton Award, Outstanding National Chapter President, RRCA; 1986 – Race Director of the Year, Maine Track Club; 1988 – Most Outstanding Runner 40-49, Maine Track Club; 1985 – Female Runner of the Year, Maine Track Club; 1984 – Outstanding Race Director, Maine Track Club; 1983 – Most Improved Runner, 30-39.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Casco Bay Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "4:06:08",
+     "time_s": 14768,
+     "year": 1979,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "The 1979 Casco Bay Marathon remains a very special memory for Jane as she recalls her father cheering as she finished her first marathon in 4:06:08.",
+     "verified": true
+    },
+    {
+     "event": "Twin Cities Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "3:21:22",
+     "time_s": 12082,
+     "year": 1988,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "In October of that year, she competed as a master in the Twin Cities Marathon, with a PR of 3:21:22 that qualified her for the 1989 Boston Marathon.",
+     "verified": true
+    },
+    {
+     "event": "Corporate National Championship 5-K",
+     "distance_text": "5K",
+     "distance_km": 5.0,
+     "time_text": "20:02",
+     "time_s": 1202,
+     "year": 1988,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "In fact, her 5-K time of 20:02 set an age group record in the 1988 Corporate National Championship 5-K road race, a record that stood for over 10 years.",
+     "verified": true
+    },
+    {
+     "event": "Bowdoin and Back 10 Miler",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "68:39",
+     "time_s": 4119,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Jane’s career personal bests include: Marathon – 3:21:22, Twin Cities, Minneapolis; 10 miles – 68:39, Bowdoin and Back 10 Miler; 10-K – 41:54, Cow Harbor 10-K, Northport, N.Y.; 5-K – 20:22, USCAA National Championships, Palo Alto, Calif.; 1 mile – 5:54, Maine Corporate Track.",
+     "verified": true
+    },
+    {
+     "event": "Cow Harbor 10-K, Northport, N.Y.",
+     "distance_text": "10K",
+     "distance_km": 10.0,
+     "time_text": "41:54",
+     "time_s": 2514,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Jane’s career personal bests include: Marathon – 3:21:22, Twin Cities, Minneapolis; 10 miles – 68:39, Bowdoin and Back 10 Miler; 10-K – 41:54, Cow Harbor 10-K, Northport, N.Y.; 5-K – 20:22, USCAA National Championships, Palo Alto, Calif.; 1 mile – 5:54, Maine Corporate Track.",
+     "verified": true
+    },
+    {
+     "event": "USCAA National Championships, Palo Alto, Calif.",
+     "distance_text": "5K",
+     "distance_km": 5.0,
+     "time_text": "20:22",
+     "time_s": 1222,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Jane’s career personal bests include: Marathon – 3:21:22, Twin Cities, Minneapolis; 10 miles – 68:39, Bowdoin and Back 10 Miler; 10-K – 41:54, Cow Harbor 10-K, Northport, N.Y.; 5-K – 20:22, USCAA National Championships, Palo Alto, Calif.; 1 mile – 5:54, Maine Corporate Track.",
+     "verified": true
+    },
+    {
+     "event": "Maine Corporate Track",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "5:54",
+     "time_s": 354,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Jane’s career personal bests include: Marathon – 3:21:22, Twin Cities, Minneapolis; 10 miles – 68:39, Bowdoin and Back 10 Miler; 10-K – 41:54, Cow Harbor 10-K, Northport, N.Y.; 5-K – 20:22, USCAA National Championships, Palo Alto, Calif.; 1 mile – 5:54, Maine Corporate Track.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Began running in 1978 at age 30 and had run over 25 marathons by 1988",
+    "First female president of the Maine Track Club; president of the Road Runners Club of America 1990-1992",
+    "Co-founded and co-directed the Cape Challenge Half Marathon with Barbara Hintze from 1984",
+    "Worked with Joan Benoit Samuelson to create the Beach to Beacon 10-K; its first race director, then medical operations manager",
+    "Coached the USA women's team at the International Ekiden relay in Chiba, Japan, 1991",
+    "Last marathon was the 100th Boston in 1996, one year after donating a kidney to her stepson"
+   ]
+  },
+  {
+   "page_id": 212,
+   "name": "Paul Hammond",
+   "kind": "person",
+   "class_year": 2002,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": {
+    "town": "Westbrook",
+    "state": "ME",
+    "country": "USA",
+    "kind": "unclear",
+    "sentence": "In his senior year, Westbrook was the Class A state cross country champions, beating Cheverus.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Auburn",
+     "state": "ME",
+     "kind": "worked",
+     "years": null,
+     "sentence": "After graduating from Bates, Paul worked at the Auburn Athletic Attic and race directed the Solstice Strut.",
+     "verified": true
+    },
+    {
+     "town": null,
+     "state": "MA",
+     "kind": "moved_to",
+     "years": null,
+     "sentence": "Paul then moved to Massachusetts, got married, saw his wife through the end of law school, had two children (Bobby and Caroline), and went to law school himself at night.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Westbrook High School",
+     "town": "Westbrook",
+     "years": null,
+     "sentence": "Paul graduated from Westbrook with PRs of 9:29 for the 2-mile his junior year, when he was state Class A champion and 6th at New England’s, and a 4:21 mile his senior year, when he was state Class A indoor and outdoor champion.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Bates College",
+     "years": null,
+     "degree": null,
+     "sentence": "He followed brother Kenny to Bates College where Coach Walter Slovenski had allowed him to run their cross country race his senior year of high school.",
+     "verified": true
+    },
+    {
+     "name": "Law school (unnamed, at night)",
+     "years": null,
+     "degree": null,
+     "sentence": "Paul then moved to Massachusetts, got married, saw his wife through the end of law school, had two children (Bobby and Caroline), and went to law school himself at night.",
+     "verified": true
+    }
+   ],
+   "occupation": "Worked at the Auburn Athletic Attic after Bates; later went to law school at night",
+   "roles": [
+    {
+     "role": "race_director",
+     "where": "Solstice Strut",
+     "years": null,
+     "sentence": "After graduating from Bates, Paul worked at the Auburn Athletic Attic and race directed the Solstice Strut.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Whirlaway Racing Team",
+     "sentence": "He runs on the Whirlaway Racing Team.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "team_championship",
+     "text": "Westbrook Class A state cross country champions, his senior year",
+     "year": null,
+     "count": null,
+     "sentence": "In his senior year, Westbrook was the Class A state cross country champions, beating Cheverus.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "State Class A 2-mile champion, junior year; 6th at New England's",
+     "year": null,
+     "count": null,
+     "sentence": "Paul graduated from Westbrook with PRs of 9:29 for the 2-mile his junior year, when he was state Class A champion and 6th at New England’s, and a 4:21 mile his senior year, when he was state Class A indoor and outdoor champion.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "State Class A indoor and outdoor mile champion, senior year",
+     "year": null,
+     "count": null,
+     "sentence": "Paul graduated from Westbrook with PRs of 9:29 for the 2-mile his junior year, when he was state Class A champion and 6th at New England’s, and a 4:21 mile his senior year, when he was state Class A indoor and outdoor champion.",
+     "verified": true
+    },
+    {
+     "award_type": "all_american",
+     "text": "NCAA Division III All-American three times (steeplechase, 5,000m, 1980 cross country)",
+     "year": null,
+     "count": 3,
+     "sentence": "Twice he earned all-American honors, once in the 3,000-meter steeplechase and once in the 5,000 meter run. He also participated in the 1980 NCAA Div. III Cross Country Championships and again was selected to the All-American team.",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Seven individual state meet championships at Bates",
+     "year": null,
+     "count": 7,
+     "sentence": "Paul won seven individual state meet championships.",
+     "verified": true
+    },
+    {
+     "award_type": "new_england_champion",
+     "text": "New England Division III indoor 3,000 meters champion, 8:23.2 (meet and MIT field house record)",
+     "year": null,
+     "count": null,
+     "sentence": "Another memorable meet his senior year was one where he outkicked Todd Coffin, his main adversary for the past 25 years to win the New England Division III indoor 3,000 meters in 8:23.2 (meet and MIT field house record).",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Bates College records in the indoor mile, 1500m, 1,000m, distance medley relay and 3,000m, and outdoor steeplechase and 1500m",
+     "year": null,
+     "count": null,
+     "sentence": "His freshman, sophomore, and junior year indoors he ran the following: Mile in 4:08.5 (Bates College record), 1500 meters in 3:55.7 (Bates College record), 1,000 meters in 2:31.37 (Bates College record), distance medley relay in 10:07.8 (Bates College record – anchor leg) and the 4×800 meter relay. He also ran the 3,000 meters his senior year in 8:20.36, also a Bates College record.",
+     "verified": true
+    },
+    {
+     "award_type": "world_record",
+     "text": "World Masters 4x1600 Relay Record 17:44.35 with Whirlaway Racing Team",
+     "year": 2002,
+     "count": null,
+     "sentence": "One brother-in-law, Doug Martyn, has gotten so into running that he joined Paul on the Whirlaway Racing Team and together with Craig Fram and Mike Cooney they set the World Masters 4xl600 Relay Record of 17:44.35 on Feb. 9, 2002.",
+     "verified": true
+    },
+    {
+     "award_type": "boston_marathon",
+     "text": "6th master at the 2000 Boston Marathon in 2:29:04",
+     "year": 2000,
+     "count": null,
+     "sentence": "Doug also ran with him some when he turned 40 in the 2000 Boston Marathon, where he was the 6th master in 2:29.04, and went with him to New York this past year to run the indoor nationals (where he ran a 4:26 mile).",
+     "verified": true
+    },
+    {
+     "award_type": "state_champion",
+     "text": "Won the mile and the 1,000 meters at the January 31, 1981 state meet",
+     "year": 1981,
+     "count": 2,
+     "sentence": "His favorite meet ever was the January 31, 1981 state meet when he out kicked Doug Ingersoll to win the mile and then kicked from way back to beat Bob Brown at the wire to win the 1,000 meters.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "other",
+     "text": "Competed in all four NCAA Division III Outdoor Championships",
+     "year": null,
+     "count": 4,
+     "sentence": "He participated in all four NCAA Division III Outdoor Championships.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "other",
+     "text": "Won the Portland Boys' Club race, outkicking Stan Bickford",
+     "year": null,
+     "count": null,
+     "sentence": "Another favorite race was the Portland Boy’s Club, when he outkicked Stan Bickford to win the Portland Boy’s club race.",
+     "verified": true,
+     "added": true
+    }
+   ],
+   "results": [
+    {
+     "event": "High school, junior year",
+     "distance_text": "2 mile",
+     "distance_km": 3.219,
+     "time_text": "9:29",
+     "time_s": 569,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Paul graduated from Westbrook with PRs of 9:29 for the 2-mile his junior year, when he was state Class A champion and 6th at New England’s, and a 4:21 mile his senior year, when he was state Class A indoor and outdoor champion.",
+     "verified": true,
+     "why": "fix: bio ties the 9:29 PR to his junior year (when he was state Class A champion), not to the state meet itself; event and place generalised"
+    },
+    {
+     "event": "High school, senior year",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:21",
+     "time_s": 261,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Paul graduated from Westbrook with PRs of 9:29 for the 2-mile his junior year, when he was state Class A champion and 6th at New England’s, and a 4:21 mile his senior year, when he was state Class A indoor and outdoor champion.",
+     "verified": true,
+     "why": "fix: bio ties the 4:21 PR to his senior year, not to the state meet itself"
+    },
+    {
+     "event": "Bates College (indoor)",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:08.5",
+     "time_s": 248,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "indoor",
+     "sentence": "His freshman, sophomore, and junior year indoors he ran the following: Mile in 4:08.5 (Bates College record), 1500 meters in 3:55.7 (Bates College record), 1,000 meters in 2:31.37 (Bates College record), distance medley relay in 10:07.8 (Bates College record – anchor leg) and the 4×800 meter relay. He also ran the 3,000 meters his senior year in 8:20.36, also a Bates College record.",
+     "verified": true
+    },
+    {
+     "event": "Bates College (indoor)",
+     "distance_text": "1500m",
+     "distance_km": 1.5,
+     "time_text": "3:55.7",
+     "time_s": 235,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "indoor",
+     "sentence": "His freshman, sophomore, and junior year indoors he ran the following: Mile in 4:08.5 (Bates College record), 1500 meters in 3:55.7 (Bates College record), 1,000 meters in 2:31.37 (Bates College record), distance medley relay in 10:07.8 (Bates College record – anchor leg) and the 4×800 meter relay. He also ran the 3,000 meters his senior year in 8:20.36, also a Bates College record.",
+     "verified": true
+    },
+    {
+     "event": "Bates College (indoor)",
+     "distance_text": "1000m",
+     "distance_km": 1.0,
+     "time_text": "2:31.37",
+     "time_s": 151,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "indoor",
+     "sentence": "His freshman, sophomore, and junior year indoors he ran the following: Mile in 4:08.5 (Bates College record), 1500 meters in 3:55.7 (Bates College record), 1,000 meters in 2:31.37 (Bates College record), distance medley relay in 10:07.8 (Bates College record – anchor leg) and the 4×800 meter relay. He also ran the 3,000 meters his senior year in 8:20.36, also a Bates College record.",
+     "verified": true
+    },
+    {
+     "event": "Bates College (indoor, distance medley relay anchor)",
+     "distance_text": null,
+     "distance_km": null,
+     "time_text": "10:07.8",
+     "time_s": 607,
+     "year": null,
+     "place": null,
+     "pr": false,
+     "surface": "indoor",
+     "sentence": "His freshman, sophomore, and junior year indoors he ran the following: Mile in 4:08.5 (Bates College record), 1500 meters in 3:55.7 (Bates College record), 1,000 meters in 2:31.37 (Bates College record), distance medley relay in 10:07.8 (Bates College record – anchor leg) and the 4×800 meter relay. He also ran the 3,000 meters his senior year in 8:20.36, also a Bates College record.",
+     "verified": true
+    },
+    {
+     "event": "Bates College (indoor, senior year)",
+     "distance_text": "3000m",
+     "distance_km": 3.0,
+     "time_text": "8:20.36",
+     "time_s": 500,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "indoor",
+     "sentence": "His freshman, sophomore, and junior year indoors he ran the following: Mile in 4:08.5 (Bates College record), 1500 meters in 3:55.7 (Bates College record), 1,000 meters in 2:31.37 (Bates College record), distance medley relay in 10:07.8 (Bates College record – anchor leg) and the 4×800 meter relay. He also ran the 3,000 meters his senior year in 8:20.36, also a Bates College record.",
+     "verified": true
+    },
+    {
+     "event": "Bates College (outdoor)",
+     "distance_text": "Steeplechase",
+     "distance_km": null,
+     "time_text": "9:10.4",
+     "time_s": 550,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "In outdoor track he ran: the steeplechase in 9:10.4 (Bates College Record) and the 1500 meters in 3:49.10 (Bates College record).",
+     "verified": true
+    },
+    {
+     "event": "Bates College (outdoor)",
+     "distance_text": "1500m",
+     "distance_km": 1.5,
+     "time_text": "3:49.10",
+     "time_s": 229,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "In outdoor track he ran: the steeplechase in 9:10.4 (Bates College Record) and the 1500 meters in 3:49.10 (Bates College record).",
+     "verified": true
+    },
+    {
+     "event": "New England Division III indoor championships",
+     "distance_text": "3000m",
+     "distance_km": 3.0,
+     "time_text": "8:23.2",
+     "time_s": 503,
+     "year": null,
+     "place": 1,
+     "pr": false,
+     "surface": "indoor",
+     "sentence": "Another memorable meet his senior year was one where he outkicked Todd Coffin, his main adversary for the past 25 years to win the New England Division III indoor 3,000 meters in 8:23.2 (meet and MIT field house record).",
+     "verified": true
+    },
+    {
+     "event": "Demers Track Classic 5,000 meters",
+     "distance_text": "5K",
+     "distance_km": 5.0,
+     "time_text": "14:19",
+     "time_s": 859,
+     "year": null,
+     "place": 1,
+     "pr": true,
+     "surface": "indoor",
+     "sentence": "Averaging 100 miles a week in training, he ran his 14:19 5-K PR out kicking Doug Sweazy on the Bates indoor track to win the Demers Track classic 5,000 meters.",
+     "verified": true
+    },
+    {
+     "event": "Agawam 5 Miler",
+     "distance_text": "5 mile",
+     "distance_km": 8.047,
+     "time_text": "23:19",
+     "time_s": 1399,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "He set a PR of 23:19 at the Agawam 5 Miler chasing Hank Pfiefle in vain the night Bruce Bickford set the American record.",
+     "verified": true
+    },
+    {
+     "event": "Bostonfest Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:21:31",
+     "time_s": 8491,
+     "year": 1984,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "One of his favorite running stories comes from Bostonfest in 1984, in his marathon PR of 2:21:31.",
+     "verified": true
+    },
+    {
+     "event": "World Masters 4x1600 Relay (Whirlaway Racing Team)",
+     "distance_text": null,
+     "distance_km": null,
+     "time_text": "17:44.35",
+     "time_s": 1064,
+     "year": 2002,
+     "place": null,
+     "pr": false,
+     "surface": "unclear",
+     "sentence": "One brother-in-law, Doug Martyn, has gotten so into running that he joined Paul on the Whirlaway Racing Team and together with Craig Fram and Mike Cooney they set the World Masters 4xl600 Relay Record of 17:44.35 on Feb. 9, 2002.",
+     "verified": true,
+     "why": "fix: bio gives the date (Feb. 9, 2002) but not the surface"
+    },
+    {
+     "event": "Boston Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:29:04",
+     "time_s": 8944,
+     "year": 2000,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "Doug also ran with him some when he turned 40 in the 2000 Boston Marathon, where he was the 6th master in 2:29.04, and went with him to New York this past year to run the indoor nationals (where he ran a 4:26 mile).",
+     "verified": true
+    },
+    {
+     "event": "Indoor nationals, New York",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:26",
+     "time_s": 266,
+     "year": null,
+     "place": null,
+     "pr": false,
+     "surface": "indoor",
+     "sentence": "Doug also ran with him some when he turned 40 in the 2000 Boston Marathon, where he was the 6th master in 2:29.04, and went with him to New York this past year to run the indoor nationals (where he ran a 4:26 mile).",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Westbrook Class A state cross country champions his senior year; state Class A champion at 2 miles and the mile",
+    "Three-time NCAA Division III All-American at Bates (steeplechase, 5,000m and 1980 cross country); seven individual state meet titles",
+    "Bates College records from 1,000m to the steeplechase, including a 4:08.5 indoor mile",
+    "Marathon PR 2:21:31 at Bostonfest 1984, running 13 miles with Andy Palmer",
+    "World Masters 4x1600 relay record 17:44.35 with the Whirlaway Racing Team, February 9, 2002",
+    "6th master at the 2000 Boston Marathon in 2:29:04"
+   ],
+   "occupation_verified": true
+  },
+  {
+   "page_id": 214,
+   "name": "Red Dean",
+   "kind": "person",
+   "class_year": 2002,
+   "formal_name": "Warren N. Dean",
+   "nicknames": [
+    "Red"
+   ],
+   "born_year": 1936,
+   "died_year": 2001,
+   "hometown": {
+    "town": "West Paris",
+    "state": "ME",
+    "country": "USA",
+    "kind": "birthplace",
+    "sentence": "Warren N. “Red” Dean was born in West Paris, on January 27, 1936. He graduated from Greenville High School in 1954 and from Farmington State Teachers College in 1961, also getting his master’s degree there in 1968.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "West Paris",
+     "state": "ME",
+     "kind": "birthplace",
+     "years": "1936",
+     "sentence": "Warren N. “Red” Dean was born in West Paris, on January 27, 1936. He graduated from Greenville High School in 1954 and from Farmington State Teachers College in 1961, also getting his master’s degree there in 1968.",
+     "verified": true
+    },
+    {
+     "town": "Greenville",
+     "state": "ME",
+     "kind": "grew_up",
+     "years": null,
+     "sentence": "Warren N. “Red” Dean was born in West Paris, on January 27, 1936. He graduated from Greenville High School in 1954 and from Farmington State Teachers College in 1961, also getting his master’s degree there in 1968.",
+     "verified": true
+    },
+    {
+     "town": "Farmington",
+     "state": "ME",
+     "kind": "worked",
+     "years": null,
+     "sentence": "He coached these sports and taught mathematics in the SAD9 Wilton-Farmington system where he passed on the lessons of hard work and that a job worth doing was worth doing well.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Greenville High School",
+     "town": "Greenville",
+     "years": "1954",
+     "sentence": "Warren N. “Red” Dean was born in West Paris, on January 27, 1936. He graduated from Greenville High School in 1954 and from Farmington State Teachers College in 1961, also getting his master’s degree there in 1968.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Farmington State Teachers College",
+     "years": "1961; master's 1968",
+     "degree": "Bachelor's 1961, master's degree 1968",
+     "sentence": "Warren N. “Red” Dean was born in West Paris, on January 27, 1936. He graduated from Greenville High School in 1954 and from Farmington State Teachers College in 1961, also getting his master’s degree there in 1968.",
+     "verified": true
+    }
+   ],
+   "occupation": "Mathematics teacher and coach in the SAD9 Wilton-Farmington school system (Mount Blue High School)",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "Baseball, football and basketball, SAD9 Wilton-Farmington",
+     "years": null,
+     "sentence": "He coached these sports and taught mathematics in the SAD9 Wilton-Farmington system where he passed on the lessons of hard work and that a job worth doing was worth doing well.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Helped organize running events in the Farmington area, such as the Northern Lights 5 Mile Run",
+     "years": null,
+     "sentence": "He was always there when runners came to the Farmington area, whether it was to welcome them to running events he helped organize, such as the Northern Lights 5 Mile Run, or to go on a training run with the Sandy River Runners.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Sandy River Runners",
+     "sentence": "He was always there when runners came to the Farmington area, whether it was to welcome them to running events he helped organize, such as the Northern Lights 5 Mile Run, or to go on a training run with the Sandy River Runners.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "other_hall_of_fame",
+     "text": "Maine Baseball Hall of Fame; played for the Milwaukee Braves",
+     "year": null,
+     "count": null,
+     "sentence": "He excelled in the popular sports of baseball, football, and basketball, including playing for the Milwaukee Braves and being inducted into the Maine Baseball Hall of Fame.",
+     "verified": true
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "Central Maine Strider Runner of the Year",
+     "year": 1986,
+     "count": null,
+     "sentence": "Among his achievements: Central Maine Strider Runner of the Year 1986; Maine Running & Outing Runner of the Year 1988; Maine Track Club Runner of the Year 1989; and New England Sports Publication Maine Runner of the Year 1989.",
+     "verified": true
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "Maine Running & Outing Runner of the Year",
+     "year": 1988,
+     "count": null,
+     "sentence": "Among his achievements: Central Maine Strider Runner of the Year 1986; Maine Running & Outing Runner of the Year 1988; Maine Track Club Runner of the Year 1989; and New England Sports Publication Maine Runner of the Year 1989.",
+     "verified": true
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "Maine Track Club Runner of the Year",
+     "year": 1989,
+     "count": null,
+     "sentence": "Among his achievements: Central Maine Strider Runner of the Year 1986; Maine Running & Outing Runner of the Year 1988; Maine Track Club Runner of the Year 1989; and New England Sports Publication Maine Runner of the Year 1989.",
+     "verified": true
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "New England Sports Publication Maine Runner of the Year",
+     "year": 1989,
+     "count": null,
+     "sentence": "Among his achievements: Central Maine Strider Runner of the Year 1986; Maine Running & Outing Runner of the Year 1988; Maine Track Club Runner of the Year 1989; and New England Sports Publication Maine Runner of the Year 1989.",
+     "verified": true
+    },
+    {
+     "award_type": "masters_champion",
+     "text": "1st 50+ at the New England AC 15-K Championship",
+     "year": 1988,
+     "count": null,
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "award_type": "masters_champion",
+     "text": "1st 50+ at the New England AC 10-K Championship",
+     "year": 1988,
+     "count": null,
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "award_type": "masters_champion",
+     "text": "Nearly unbeatable in the 50 and over age group in Maine, New England and the country",
+     "year": null,
+     "count": null,
+     "sentence": "When he reached the 50 and over age group he showed he was nearly unbeatable in Maine, New England, and the country.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "2nd in his first race, in Greenville",
+     "year": null,
+     "count": null,
+     "sentence": "He even got Red to run his first race in Greenville, where he finished 2nd.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "masters_champion",
+     "text": "2nd 50+ at the New England AC 8-K Championship, Lowell, Mass.",
+     "year": 1988,
+     "count": null,
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "age_group_wins",
+     "text": "1st 50+ at the Forest Avenue Mile, Portland Boys Club 5 Mile, Terry Fox 5-K, Doc's Tavern and Bowdoin & Back 10 Mile",
+     "year": 1988,
+     "count": 5,
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "other",
+     "text": "5th 45-50 at the USRA Masters National 8-K Championship, Naples, Fla.",
+     "year": 1989,
+     "count": null,
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true,
+     "added": true
+    }
+   ],
+   "results": [
+    {
+     "event": "New England AC 15-K Championship, Wilton, N.H.",
+     "distance_text": "15K",
+     "distance_km": 15.0,
+     "time_text": "56:22",
+     "time_s": 3382,
+     "year": 1988,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "New England AC 10-K Championship, Smithfield, R.I.",
+     "distance_text": "10K",
+     "distance_km": 10.0,
+     "time_text": "37:48",
+     "time_s": 2268,
+     "year": 1988,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "New England AC 8-K Championship, Lowell, Mass.",
+     "distance_text": "8K",
+     "distance_km": 8.0,
+     "time_text": "28:34",
+     "time_s": 1714,
+     "year": 1988,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "Forest Avenue Mile, Portland",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:51",
+     "time_s": 291,
+     "year": 1988,
+     "place": 8,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "Portland Boys Club 5 Mile",
+     "distance_text": "5 mile",
+     "distance_km": 8.047,
+     "time_text": "28:58",
+     "time_s": 1738,
+     "year": 1988,
+     "place": 46,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "Terry Fox 5-K, Bangor",
+     "distance_text": "5K",
+     "distance_km": 5.0,
+     "time_text": "17:21",
+     "time_s": 1041,
+     "year": 1988,
+     "place": 16,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "Doc's Tavern, Biddeford",
+     "distance_text": null,
+     "distance_km": null,
+     "time_text": "16:18",
+     "time_s": 978,
+     "year": 1988,
+     "place": 12,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "Bowdoin & Back 10 Mile",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "57:47",
+     "time_s": 3467,
+     "year": 1988,
+     "place": 8,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    },
+    {
+     "event": "USRA Masters National 8-K Championship, Naples, Fla.",
+     "distance_text": "8K",
+     "distance_km": 8.0,
+     "time_text": "28:32",
+     "time_s": 1712,
+     "year": 1989,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "His PRs include: New England AC 15-K Championship, Wilton, N.H., 1st 50+ (56:22) 1988; New England AC 10-K Championship, Smithfield, R.I., 1st 50+ (37:48) 1988; New England AC 8-K Championship, Lowell, Mass., 2nd 50+ (28:34) 1988; Forest Avenue Mile, Portland, 1st 50+, 8th place (4:51) 1988; Portland Boys Club 5 Mile, 1st 50+, 46/600 runners (28:58) 1988; Terry Fox 5-K, Bangor, 1st 50+,16/350 runners (17:21) 1988; Doc’s Tavern, Biddeford, 1st 50+,12/300 runners (16:18) 1988; Bowdoin & Back 10 Mile, 1st 50+, 8/275 runners (57:47) 1988; lC1-USRA Masters National 8-K Championship, Naples, Fla., 5th 45-50 (28:32) 1989.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Played for the Milwaukee Braves and is in the Maine Baseball Hall of Fame before he ever ran",
+    "Taught mathematics and coached at Mount Blue High School; began running after challenging colleagues Dennis Morrill and Dick Brown",
+    "Finished 2nd in his first race, in Greenville, after training with Danny Paul",
+    "Runner of the Year four times: Central Maine Striders 1986, Maine Running & Outing 1988, Maine Track Club 1989, NE Sports Publication 1989",
+    "1st 50+ at the 1988 New England AC 15-K (56:22) and 10-K (37:48) championships",
+    "Died of complications following surgery on February 7, 2001"
+   ],
+   "born_year_verified": true,
+   "died_year_verified": true,
+   "formal_name_verified": true,
+   "occupation_verified": true
+  },
+  {
+   "page_id": 216,
+   "name": "Carol Weeks",
+   "kind": "person",
+   "class_year": 2004,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": {
+    "town": "Portland",
+    "state": "ME",
+    "country": "USA",
+    "kind": "residence",
+    "sentence": "“Carol Weeks, 46, of Portland, is one of those long-standing, serious runners who will likely find herself some day in the Maine Running Hall of Fame…”",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Bangor",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "She began her running career in Bangor and ran with the Central Maine Striders.",
+     "verified": true
+    },
+    {
+     "town": "Portland",
+     "state": "ME",
+     "kind": "moved_to",
+     "years": null,
+     "sentence": "After moving to the Portland area, Weeks became a member of the Maine Track Club and joined the newly formed Run to Win Ladies Team, coached by Brian Gillespie.",
+     "verified": true
+    }
+   ],
+   "high_schools": [],
+   "colleges": [],
+   "occupation": null,
+   "roles": [
+    {
+     "role": "board",
+     "where": "Maine Track Club, co-president",
+     "years": "1992",
+     "sentence": "She was co-president of the Maine Track Club in 1992. She also co-directed the Peaks Island Road Race. Carol has served on the Board of Directors of the Maine Running Hall of Fame and the Maine Track Club.",
+     "verified": true
+    },
+    {
+     "role": "race_director",
+     "where": "Peaks Island Road Race (co-director)",
+     "years": null,
+     "sentence": "She was co-president of the Maine Track Club in 1992. She also co-directed the Peaks Island Road Race. Carol has served on the Board of Directors of the Maine Running Hall of Fame and the Maine Track Club.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Board of Directors, Maine Running Hall of Fame and Maine Track Club",
+     "years": null,
+     "sentence": "She was co-president of the Maine Track Club in 1992. She also co-directed the Peaks Island Road Race. Carol has served on the Board of Directors of the Maine Running Hall of Fame and the Maine Track Club.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "University of New England Running Camps",
+     "years": null,
+     "sentence": "She has also coached and participated at the University of New England Running Camps.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Central Maine Striders",
+     "sentence": "She began her running career in Bangor and ran with the Central Maine Striders.",
+     "verified": true
+    },
+    {
+     "name": "Maine Track Club",
+     "sentence": "After moving to the Portland area, Weeks became a member of the Maine Track Club and joined the newly formed Run to Win Ladies Team, coached by Brian Gillespie.",
+     "verified": true
+    },
+    {
+     "name": "Run to Win Ladies Team",
+     "sentence": "After moving to the Portland area, Weeks became a member of the Maine Track Club and joined the newly formed Run to Win Ladies Team, coached by Brian Gillespie.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "other",
+     "text": "Won the Paul Bunyan Marathon three years in a row, 1979-1981",
+     "year": null,
+     "count": 3,
+     "sentence": "She became one of Maine’s best female marathoners, winning the Paul Bunyan Marathon three years in a row from 1979-1981.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Sonesta Women's 5-K State Championship with Run to Win Ladies Team",
+     "year": 1992,
+     "count": null,
+     "sentence": "In 1992, they won the Sonesta Women’s 5-K State Championship and were third in the National Masters 8-K Women’s Cross Country Championship in 1992, 1993, and 1994. They won the Maine State TAC 5-K Women’s Championship in 1993. In 1994, they won the New England Masters 5-K Series Championship and the Maine Women’s 5-K Distance Festival Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Third at the National Masters 8-K Women's Cross Country Championship 1992, 1993 and 1994",
+     "year": null,
+     "count": 3,
+     "sentence": "In 1992, they won the Sonesta Women’s 5-K State Championship and were third in the National Masters 8-K Women’s Cross Country Championship in 1992, 1993, and 1994. They won the Maine State TAC 5-K Women’s Championship in 1993. In 1994, they won the New England Masters 5-K Series Championship and the Maine Women’s 5-K Distance Festival Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Maine State TAC 5-K Women's Championship",
+     "year": 1993,
+     "count": null,
+     "sentence": "In 1992, they won the Sonesta Women’s 5-K State Championship and were third in the National Masters 8-K Women’s Cross Country Championship in 1992, 1993, and 1994. They won the Maine State TAC 5-K Women’s Championship in 1993. In 1994, they won the New England Masters 5-K Series Championship and the Maine Women’s 5-K Distance Festival Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "New England Masters 5-K Series Championship",
+     "year": 1994,
+     "count": null,
+     "sentence": "In 1992, they won the Sonesta Women’s 5-K State Championship and were third in the National Masters 8-K Women’s Cross Country Championship in 1992, 1993, and 1994. They won the Maine State TAC 5-K Women’s Championship in 1993. In 1994, they won the New England Masters 5-K Series Championship and the Maine Women’s 5-K Distance Festival Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Maine Women's 5-K Distance Festival Championship",
+     "year": 1994,
+     "count": null,
+     "sentence": "In 1992, they won the Sonesta Women’s 5-K State Championship and were third in the National Masters 8-K Women’s Cross Country Championship in 1992, 1993, and 1994. They won the Maine State TAC 5-K Women’s Championship in 1993. In 1994, they won the New England Masters 5-K Series Championship and the Maine Women’s 5-K Distance Festival Championship.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Second overall in the New England Championship Series individual scoring of three races",
+     "year": null,
+     "count": null,
+     "sentence": "In the New England Championship Series, Weeks finished second overall through individual scoring of three races.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Member of the Winnepausaukee Relay Masters record-setting team",
+     "year": null,
+     "count": null,
+     "sentence": "She was a member of the Winnepausaukee Relay Masters record-setting team.",
+     "verified": true
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "Runner of the Year for both the Central Maine Striders and the Maine Track Club",
+     "year": null,
+     "count": 2,
+     "sentence": "She has also been Runner of the Year for both the Central Maine Striders and the Maine Track Club.",
+     "verified": true
+    },
+    {
+     "award_type": "age_group_wins",
+     "text": "Age division win at the Beach to Beacon 10-K, August 2004",
+     "year": 2004,
+     "count": null,
+     "sentence": "There is no doubt that she will continue to be an outstanding master runner in years to come, as evidenced by her recent age division win in the prestigious Beach to Beacon 10-K in August of 2004.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Ranked in the top 10 in her age group in New England numerous times",
+     "year": null,
+     "count": null,
+     "sentence": "Throughout her racing career, Weeks has ranked in the top 10 in her age group in New England numerous times.",
+     "verified": true,
+     "added": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Casco Bay Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "3:01",
+     "time_s": 10860,
+     "year": 1981,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Her best marathon time of 3:01 was run in 1981 at Casco Bay.",
+     "verified": true
+    },
+    {
+     "event": "New York Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "3:11",
+     "time_s": 11460,
+     "year": 1983,
+     "place": null,
+     "pr": false,
+     "surface": "road",
+     "sentence": "In 1983, Weeks ran the New York Marathon in 3:11.",
+     "verified": true
+    },
+    {
+     "event": "Bowdoin and Back 10-Miler, Brunswick",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "66:05",
+     "time_s": 3965,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Her best time for the race was 66:05. Other PRs include: 5-K — 19:27; 5 miles — 31:45; 10-K — 39:56; half marathon — 1:29.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "5K",
+     "distance_km": 5.0,
+     "time_text": "19:27",
+     "time_s": 1167,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Her best time for the race was 66:05. Other PRs include: 5-K — 19:27; 5 miles — 31:45; 10-K — 39:56; half marathon — 1:29.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "5 mile",
+     "distance_km": 8.047,
+     "time_text": "31:45",
+     "time_s": 1905,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Her best time for the race was 66:05. Other PRs include: 5-K — 19:27; 5 miles — 31:45; 10-K — 39:56; half marathon — 1:29.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "10K",
+     "distance_km": 10.0,
+     "time_text": "39:56",
+     "time_s": 2396,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "She became one of the team’s best runners and was able to improve her 10-K time by over two minutes to 39:56.",
+     "verified": true
+    },
+    {
+     "event": null,
+     "distance_text": "Half marathon",
+     "distance_km": 21.0975,
+     "time_text": "1:29",
+     "time_s": 5340,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Her best time for the race was 66:05. Other PRs include: 5-K — 19:27; 5 miles — 31:45; 10-K — 39:56; half marathon — 1:29.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Won the Paul Bunyan Marathon three years in a row, 1979-1981; marathon best 3:01 at Casco Bay 1981",
+    "Has run 28 marathons, including Boston, New York, New Orleans, Prince Edward Island and Montreal",
+    "Key runner on the Run to Win Ladies Team, one of New England's best masters teams, coached by Brian Gillespie",
+    "Runner of the Year for both the Central Maine Striders and the Maine Track Club",
+    "Co-president of the Maine Track Club in 1992; co-directed the Peaks Island Road Race",
+    "A 1995 New England Runner article predicted her Hall of Fame induction; inducted November 7, 2004"
+   ]
+  },
+  {
+   "page_id": 218,
+   "name": "Deke Talbot",
+   "kind": "person",
+   "class_year": 2004,
+   "formal_name": null,
+   "nicknames": [
+    "Deke"
+   ],
+   "born_year": 1949,
+   "died_year": null,
+   "hometown": {
+    "town": "East Machias",
+    "state": "ME",
+    "country": "USA",
+    "kind": "grew_up",
+    "sentence": "Talbot grew up in basketball-mad East Machias, Maine, a seventh-generation Downeaster, and only began running in a formal program at age 15.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Bangor",
+     "state": "ME",
+     "kind": "birthplace",
+     "years": "1949",
+     "sentence": "On June 27, 1949 in Bangor, Deke Talbot received his nickname at the tender age of 5 minutes… His mother, taking one look at the wizened little old man beside her, was reminded of the stern pictures of the family deacons in the vestibule of the local church, and exclaimed, “Well, look at the little deacon!” This was quickly shortened to Deke and stuck ever after.",
+     "verified": true
+    },
+    {
+     "town": "East Machias",
+     "state": "ME",
+     "kind": "grew_up",
+     "years": null,
+     "sentence": "Talbot grew up in basketball-mad East Machias, Maine, a seventh-generation Downeaster, and only began running in a formal program at age 15.",
+     "verified": true
+    },
+    {
+     "town": "Portland",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "After graduation from Bowdoin, Talbot went to the University of Maine Law School in Portland, where he was one of the regulars of the Portland road-race circuit along with Ralph Thomas, Bob Hillgrove, Chris Chambers, Ken Flanders, Dick Goodie, Jerry Crommett, Gene Coffin and many others.",
+     "verified": true
+    },
+    {
+     "town": "Machias",
+     "state": "ME",
+     "kind": "worked",
+     "years": null,
+     "sentence": "Following his return to Machias, Talbot entered his father’s law practice where, as he puts it, “It took me about 25 years to realize that I was being paid to write.”",
+     "verified": true
+    },
+    {
+     "town": "East Machias",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "After years of adventure, Deke Talbot married Nancy Manchester and settled in East Machias, where they live with their two children, Ally and Matt, and their pet cockatiel, Kuku.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Washington Academy",
+     "town": null,
+     "years": null,
+     "sentence": "In his first year of cross country, the Washington Academy Raiders won the state Class S championship, but Deke was forced to the sidelines by a foot infection.",
+     "verified": true
+    },
+    {
+     "name": "Mount Hermon",
+     "town": null,
+     "years": null,
+     "sentence": "Talbot lettered in cross-country at Mount Hermon (Mass.) and became cross country captain two years in a row at Bowdoin College, where he participated in a state college championship title and the IC4A Championship race at Van Courtlandt Park in New York his senior year.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Bowdoin College",
+     "years": null,
+     "degree": null,
+     "sentence": "Talbot lettered in cross-country at Mount Hermon (Mass.) and became cross country captain two years in a row at Bowdoin College, where he participated in a state college championship title and the IC4A Championship race at Van Courtlandt Park in New York his senior year.",
+     "verified": true
+    },
+    {
+     "name": "University of Maine Law School",
+     "years": null,
+     "degree": "Law",
+     "sentence": "After graduation from Bowdoin, Talbot went to the University of Maine Law School in Portland, where he was one of the regulars of the Portland road-race circuit along with Ralph Thomas, Bob Hillgrove, Chris Chambers, Ken Flanders, Dick Goodie, Jerry Crommett, Gene Coffin and many others.",
+     "verified": true
+    }
+   ],
+   "occupation": "Lawyer in his father's law practice in Machias; running writer",
+   "roles": [
+    {
+     "role": "writer",
+     "where": "Maine Runner, Yankee Runner and Maine Running (articles, travelogues and the Barney Beal fiction The Shoemaker's Tale)",
+     "years": null,
+     "sentence": "In the meantime, he began to write for fun and submit articles first to Rick Krause’s Maine Runner and Rick Bayko’s Yankee Runner, and later for Bob Booker’s Maine Running.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Central Maine Striders, president",
+     "years": "1980",
+     "sentence": "He also served as president of the Central Maine Striders in 1980.",
+     "verified": true
+    },
+    {
+     "role": "volunteer",
+     "where": "American Cancer Society 24-hour relay run, Portland Stadium",
+     "years": "1977",
+     "sentence": "Talbot was one of the stalwart members of the American Cancer Society 24-hour relay run in the Portland Stadium in 1977, along with Joan Benoit, Dick Goodie, Robin Emery, Jim Doane, Bob Scholl and others, and also participated in the Maine Rowdies 400-mile Fort Kent to Kittery relay to benefit the Pineland Center, earning a slot in the coveted “County Rowdy” contingent of the relay for four consecutive years.",
+     "verified": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Central Maine Striders",
+     "sentence": "He also served as president of the Central Maine Striders in 1980.",
+     "verified": true
+    },
+    {
+     "name": "Maine Rowdies",
+     "sentence": "Later, Talbot would take up with the just-as-irrepressible Lawson Noyes, Bill Gayton, Phil Soule, Rock Green and Kim Beaulieu of the Maine Rowdies, and write articles about the footloose, footsore absurdity of the 50-miler.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "team_championship",
+     "text": "Washington Academy Raiders state Class S cross country champions (sidelined by a foot infection)",
+     "year": null,
+     "count": null,
+     "sentence": "In his first year of cross country, the Washington Academy Raiders won the state Class S championship, but Deke was forced to the sidelines by a foot infection.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "State college championship title with Bowdoin cross country",
+     "year": null,
+     "count": null,
+     "sentence": "Talbot lettered in cross-country at Mount Hermon (Mass.) and became cross country captain two years in a row at Bowdoin College, where he participated in a state college championship title and the IC4A Championship race at Van Courtlandt Park in New York his senior year.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "22nd and first American on the Marathon-to-Athens course in 2:41:37",
+     "year": null,
+     "count": null,
+     "sentence": "The first catalyst was a once-in-a-lifetime trip to Greece to run a race over the Marathon-to-Athens course, which Talbot ran in 2:41:37, finishing in 22nd place and as first American, and rubbing shoulders with the irrepressible Walt Stack.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Honorable mention from Amby Burfoot, editor of Runner's World, for The Shoemaker's Tale",
+     "year": null,
+     "count": null,
+     "sentence": "Talbot also took a turn at fiction, giving installments in Maine Running about a mythical Downeast runner named Barney Beal in The Shoemaker’s Tale, which earned an honorable mention from Amby Burfoot, editor of Runner’s World.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Cross country captain two years in a row at Bowdoin College",
+     "year": null,
+     "count": 2,
+     "sentence": "Talbot lettered in cross-country at Mount Hermon (Mass.) and became cross country captain two years in a row at Bowdoin College, where he participated in a state college championship title and the IC4A Championship race at Van Courtlandt Park in New York his senior year.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "other",
+     "text": "Ran the IC4A Championship race at Van Cortlandt Park, New York, his senior year at Bowdoin",
+     "year": null,
+     "count": null,
+     "sentence": "Talbot lettered in cross-country at Mount Hermon (Mass.) and became cross country captain two years in a row at Bowdoin College, where he participated in a state college championship title and the IC4A Championship race at Van Courtlandt Park in New York his senior year.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "other",
+     "text": "Trained for a week with members of the 1972 U.S. Olympic team at Bowdoin before Munich",
+     "year": 1972,
+     "count": null,
+     "sentence": "Just before his senior year at Bowdoin, Talbot had the privilege of meeting and running with members of the 1972 Olympic team for a week while the team trained on campus before heading to Munich.",
+     "verified": true,
+     "added": true
+    },
+    {
+     "award_type": "other",
+     "text": "County Rowdy contingent of the Maine Rowdies 400-mile Fort Kent to Kittery relay, four consecutive years",
+     "year": null,
+     "count": 4,
+     "sentence": "Talbot was one of the stalwart members of the American Cancer Society 24-hour relay run in the Portland Stadium in 1977, along with Joan Benoit, Dick Goodie, Robin Emery, Jim Doane, Bob Scholl and others, and also participated in the Maine Rowdies 400-mile Fort Kent to Kittery relay to benefit the Pineland Center, earning a slot in the coveted “County Rowdy” contingent of the relay for four consecutive years.",
+     "verified": true,
+     "added": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Marathon-to-Athens, Greece",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:41:37",
+     "time_s": 9697,
+     "year": null,
+     "place": 22,
+     "pr": false,
+     "surface": "road",
+     "sentence": "The first catalyst was a once-in-a-lifetime trip to Greece to run a race over the Marathon-to-Athens course, which Talbot ran in 2:41:37, finishing in 22nd place and as first American, and rubbing shoulders with the irrepressible Walt Stack.",
+     "verified": true
+    },
+    {
+     "event": "MMA Invitational, Castine",
+     "distance_text": "1000 yards",
+     "distance_km": 0.914,
+     "time_text": "2:28.4",
+     "time_s": 148,
+     "year": 1972,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Deke Talbot’s personal records include: 1,000 yards, 2:28.4, MMA Invitational, Castine, 1972; Mile, 4:37.6, UMO Invitational, Orono, 1972; 2-mile, 9:49.2, Bowdoin Intrasquad Meet, Brunswick, 1970; 3 miles, 15:39, AAU Championship, Brunswick, 1973; 5-K, 15:44, Roland Dyer Memorial, Riverside, 1974; 5 miles, 26:06, Portland Boys’ Club, Portland, 1975 (short course); 10-K, 33:15, Roland Dyer Memorial, Riverside, 1975;",
+     "verified": true
+    },
+    {
+     "event": "UMO Invitational, Orono",
+     "distance_text": "Mile",
+     "distance_km": 1.609,
+     "time_text": "4:37.6",
+     "time_s": 277,
+     "year": 1972,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Deke Talbot’s personal records include: 1,000 yards, 2:28.4, MMA Invitational, Castine, 1972; Mile, 4:37.6, UMO Invitational, Orono, 1972; 2-mile, 9:49.2, Bowdoin Intrasquad Meet, Brunswick, 1970; 3 miles, 15:39, AAU Championship, Brunswick, 1973; 5-K, 15:44, Roland Dyer Memorial, Riverside, 1974; 5 miles, 26:06, Portland Boys’ Club, Portland, 1975 (short course); 10-K, 33:15, Roland Dyer Memorial, Riverside, 1975;",
+     "verified": true
+    },
+    {
+     "event": "Bowdoin Intrasquad Meet, Brunswick",
+     "distance_text": "2 mile",
+     "distance_km": 3.219,
+     "time_text": "9:49.2",
+     "time_s": 589,
+     "year": 1970,
+     "place": null,
+     "pr": true,
+     "surface": "track",
+     "sentence": "Deke Talbot’s personal records include: 1,000 yards, 2:28.4, MMA Invitational, Castine, 1972; Mile, 4:37.6, UMO Invitational, Orono, 1972; 2-mile, 9:49.2, Bowdoin Intrasquad Meet, Brunswick, 1970; 3 miles, 15:39, AAU Championship, Brunswick, 1973; 5-K, 15:44, Roland Dyer Memorial, Riverside, 1974; 5 miles, 26:06, Portland Boys’ Club, Portland, 1975 (short course); 10-K, 33:15, Roland Dyer Memorial, Riverside, 1975;",
+     "verified": true
+    },
+    {
+     "event": "AAU Championship, Brunswick",
+     "distance_text": "3 mile",
+     "distance_km": 4.828,
+     "time_text": "15:39",
+     "time_s": 939,
+     "year": 1973,
+     "place": null,
+     "pr": true,
+     "surface": "unclear",
+     "sentence": "Deke Talbot’s personal records include: 1,000 yards, 2:28.4, MMA Invitational, Castine, 1972; Mile, 4:37.6, UMO Invitational, Orono, 1972; 2-mile, 9:49.2, Bowdoin Intrasquad Meet, Brunswick, 1970; 3 miles, 15:39, AAU Championship, Brunswick, 1973; 5-K, 15:44, Roland Dyer Memorial, Riverside, 1974; 5 miles, 26:06, Portland Boys’ Club, Portland, 1975 (short course); 10-K, 33:15, Roland Dyer Memorial, Riverside, 1975;",
+     "verified": true
+    },
+    {
+     "event": "Roland Dyer Memorial, Riverside",
+     "distance_text": "5K",
+     "distance_km": 5.0,
+     "time_text": "15:44",
+     "time_s": 944,
+     "year": 1974,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Deke Talbot’s personal records include: 1,000 yards, 2:28.4, MMA Invitational, Castine, 1972; Mile, 4:37.6, UMO Invitational, Orono, 1972; 2-mile, 9:49.2, Bowdoin Intrasquad Meet, Brunswick, 1970; 3 miles, 15:39, AAU Championship, Brunswick, 1973; 5-K, 15:44, Roland Dyer Memorial, Riverside, 1974; 5 miles, 26:06, Portland Boys’ Club, Portland, 1975 (short course); 10-K, 33:15, Roland Dyer Memorial, Riverside, 1975;",
+     "verified": true
+    },
+    {
+     "event": "Portland Boys' Club, Portland (short course)",
+     "distance_text": "5 mile",
+     "distance_km": 8.047,
+     "time_text": "26:06",
+     "time_s": 1566,
+     "year": 1975,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Deke Talbot’s personal records include: 1,000 yards, 2:28.4, MMA Invitational, Castine, 1972; Mile, 4:37.6, UMO Invitational, Orono, 1972; 2-mile, 9:49.2, Bowdoin Intrasquad Meet, Brunswick, 1970; 3 miles, 15:39, AAU Championship, Brunswick, 1973; 5-K, 15:44, Roland Dyer Memorial, Riverside, 1974; 5 miles, 26:06, Portland Boys’ Club, Portland, 1975 (short course); 10-K, 33:15, Roland Dyer Memorial, Riverside, 1975;",
+     "verified": true
+    },
+    {
+     "event": "Roland Dyer Memorial, Riverside",
+     "distance_text": "10K",
+     "distance_km": 10.0,
+     "time_text": "33:15",
+     "time_s": 1995,
+     "year": 1975,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "Deke Talbot’s personal records include: 1,000 yards, 2:28.4, MMA Invitational, Castine, 1972; Mile, 4:37.6, UMO Invitational, Orono, 1972; 2-mile, 9:49.2, Bowdoin Intrasquad Meet, Brunswick, 1970; 3 miles, 15:39, AAU Championship, Brunswick, 1973; 5-K, 15:44, Roland Dyer Memorial, Riverside, 1974; 5 miles, 26:06, Portland Boys’ Club, Portland, 1975 (short course); 10-K, 33:15, Roland Dyer Memorial, Riverside, 1975;",
+     "verified": true
+    },
+    {
+     "event": "AAU One-Hour Run Championship",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "55:08",
+     "time_s": 3308,
+     "year": 1975,
+     "place": null,
+     "pr": true,
+     "surface": "unclear",
+     "sentence": "10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; and 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    },
+    {
+     "event": "Caribou",
+     "distance_text": "Half marathon",
+     "distance_km": 21.0975,
+     "time_text": "1:17:52",
+     "time_s": 4672,
+     "year": 1981,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; and 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    },
+    {
+     "event": "Casco Bay Marathon, Portland",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "2:40:08",
+     "time_s": 9608,
+     "year": 1980,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; and 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    },
+    {
+     "event": "Rowdy Ultra, Brunswick",
+     "distance_text": "50 mile",
+     "distance_km": 80.467,
+     "time_text": "6:04:58",
+     "time_s": 21898,
+     "year": 1980,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "10 miles, 55:08, AAU One-Hour Run Championship, 1975; Half Marathon, 1:17:52, Caribou, 1981; Marathon, 2:40:08, Casco Bay Marathon, Portland, 1980; and 50 miles, 6:04:58, Rowdy Ultra, Brunswick, 1980.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Has run over 60,000 miles; a self-described 'Forrest Gump of the running boom'",
+    "Cross country captain two years running at Bowdoin; trained for a week with the 1972 U.S. Olympic team on campus",
+    "Ran the Marathon-to-Athens course in 2:41:37, 22nd and first American",
+    "Running writer for Maine Runner, Yankee Runner and Maine Running; his Barney Beal fiction earned an honorable mention from Amby Burfoot",
+    "Ran the Maine Rowdies 400-mile Fort Kent to Kittery relay in the County Rowdy contingent four years running; 50 miles in 6:04:58 at the 1980 Rowdy Ultra",
+    "President of the Central Maine Striders in 1980; marathon best 2:40:08 at Casco Bay 1980"
+   ],
+   "born_year_verified": true,
+   "occupation_verified": true
+  },
+  {
+   "page_id": 220,
+   "name": "Fred Merriam",
+   "kind": "person",
+   "class_year": 2004,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": 1947,
+   "died_year": 2004,
+   "hometown": {
+    "town": "Bucksport",
+    "state": "ME",
+    "country": "USA",
+    "kind": "residence",
+    "sentence": "He and Joan took over the race directors’ reins of the Tour du Lac 10-Mile Race in their hometown of Bucksport in 1986, from Ann and Steve Norton, and that race continues its proud heritage as a 30-year-old racing rite of passage, from spring into late June.",
+    "verified": true
+   },
+   "places": [
+    {
+     "town": "Rockland",
+     "state": "ME",
+     "kind": "birthplace",
+     "years": "1947",
+     "sentence": "Born on August 30,1947 in Rockland, Merriam ran on a strong Rockland High School cross country team, headlined by legendary Maine runner Bob Hillgrove, long a member of the Maine Running Hall of Fame.",
+     "verified": true
+    },
+    {
+     "town": "Bucksport",
+     "state": "ME",
+     "kind": "residence",
+     "years": null,
+     "sentence": "He and Joan took over the race directors’ reins of the Tour du Lac 10-Mile Race in their hometown of Bucksport in 1986, from Ann and Steve Norton, and that race continues its proud heritage as a 30-year-old racing rite of passage, from spring into late June.",
+     "verified": true
+    },
+    {
+     "town": "Bangor",
+     "state": "ME",
+     "kind": "worked",
+     "years": null,
+     "sentence": "And that continued anew when he resumed running, recreationally, in the early 1980s, after serving a four-year stint in the U.S. Coast Guard, earning a degree from Beal College, and putting in the first few years of a 30-year career that would evolve into becoming operations manager and head of technology at Maine Distributors in Bangor It began with his contribution to the Central Maine Striders, remembered Gene Roy, in the early days of Fred’s involvement with that organization.",
+     "verified": true
+    }
+   ],
+   "high_schools": [
+    {
+     "name": "Rockland High School",
+     "town": "Rockland",
+     "years": null,
+     "sentence": "Born on August 30,1947 in Rockland, Merriam ran on a strong Rockland High School cross country team, headlined by legendary Maine runner Bob Hillgrove, long a member of the Maine Running Hall of Fame.",
+     "verified": true
+    }
+   ],
+   "colleges": [
+    {
+     "name": "Beal College",
+     "years": null,
+     "degree": "Degree (unspecified)",
+     "sentence": "And that continued anew when he resumed running, recreationally, in the early 1980s, after serving a four-year stint in the U.S. Coast Guard, earning a degree from Beal College, and putting in the first few years of a 30-year career that would evolve into becoming operations manager and head of technology at Maine Distributors in Bangor It began with his contribution to the Central Maine Striders, remembered Gene Roy, in the early days of Fred’s involvement with that organization.",
+     "verified": true
+    }
+   ],
+   "occupation": "Operations manager and head of technology at Maine Distributors in Bangor; founder of the race-results business “How Did I Do?”",
+   "roles": [
+    {
+     "role": "other",
+     "where": "Central Maine Striders, captain (reporting results, equipment, recruiting)",
+     "years": null,
+     "sentence": "Merriam took on the role of a captain, reporting local results to the president of the club so these could be put into the newsletter, keeping track of or outright storing the club’s equipment, making club members aware of races in the area, and recruiting runners for races that awarded team trophies..",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Sub 5 Track Club, president (maximum three-year term)",
+     "years": null,
+     "sentence": "Not very long after joining, Fred replaced an out-going Sub 5 president.",
+     "verified": true
+    },
+    {
+     "role": "board",
+     "where": "Sub 5 Track Club, membership director and executive board member; produced the newsletter",
+     "years": null,
+     "sentence": "After serving as president, Merriam helped produce the club’s newsletter on computer and served as membership director and executive board member for the club.",
+     "verified": true
+    },
+    {
+     "role": "timer",
+     "where": "Computerized race timing and results across Central Maine",
+     "years": null,
+     "sentence": "He was instrumental in modernizing production of race results in the Central Maine area, by learning computerized timing and teaching it to others in the club; ultimately, he would found his own business “How Did I Do?” results and single-handedly do results for races all over the state.",
+     "verified": true
+    },
+    {
+     "role": "founder",
+     "where": "“How Did I Do?” race results business",
+     "years": null,
+     "sentence": "He was instrumental in modernizing production of race results in the Central Maine area, by learning computerized timing and teaching it to others in the club; ultimately, he would found his own business “How Did I Do?” results and single-handedly do results for races all over the state.",
+     "verified": true
+    },
+    {
+     "role": "race_director",
+     "where": "Tour du Lac 10-Mile Race, Bucksport (with wife Joan, 18 years)",
+     "years": "1986-",
+     "sentence": "Fred and Joan Merriam together logged 18 years putting the race on, and it is presently used as a fund-raiser for the Sub 5 Track Club’s scholarship fund, providing money for college for a deserving student/running athlete in the area, voted upon annually by a committee from the club.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Helped lay the groundwork for the Central Maine race series out of greater Bangor",
+     "years": "mid-1990s",
+     "sentence": "In the mid-1990s, Merriam was an instrumental player in helping to lay the groundwork that has led to the organizing of an extremely popular and successful race series, held annually, that emanates from the greater Bangor area and covers Central Maine.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Captain of the Maine Running Fossils over-50 team at the Cabot Trail relay, Cape Breton",
+     "years": "late 1990s-",
+     "sentence": "In the late 1990s Merriam began to organize and serve as captain for an over 50-years-of-age team that makes the journey to Nova Scotia’s beautiful Cape Breton, to compete in the Cabot Trail 181-mile, 27-hour relay, held annually on Memorial Day weekend.",
+     "verified": true
+    },
+    {
+     "role": "announcer",
+     "where": "“Road Race Report” every Wednesday morning on WZON 620-AM Sports Talk Radio",
+     "years": "1999-",
+     "sentence": "In 1999, Merriam began a “Road Race Report” heard every Wednesday morning on WZON 620-AM, Sports Talk Radio, which continues to this day.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Bangor Labor Day 5-Mile Road Race: helped create a new course and new promotions with Bangor Parks and Recreation director Mike Lucas",
+     "years": null,
+     "sentence": "Working with Bangor Parks and Recreation director Mike Lucas, Merriam helped create a new course and new promotions—such as annually honoring a runner from the race’s storied past.",
+     "verified": true,
+     "why": "fix: bio says he helped create a new course and promotions with the Parks and Recreation director; it does not name him race director"
+    },
+    {
+     "role": "volunteer",
+     "where": "Hosted the “Cabin Fevah Relievah” January group run on the Tour du Lac course",
+     "years": null,
+     "sentence": "For many years they hosted the “Cabin Fevah Relievah,” a weekend group run in January using their beloved Tour du Lac course, followed by a sumptuous potluck dinner.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Helped develop the Sub 5 Track Club web site (recent results and upcoming races), updated regularly",
+     "years": null,
+     "sentence": "He also helped develop a Sub 5 web site, featuring recent results and upcoming races, which he updated regularly.",
+     "verified": true,
+     "added": true
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Central Maine Striders",
+     "sentence": "And that continued anew when he resumed running, recreationally, in the early 1980s, after serving a four-year stint in the U.S. Coast Guard, earning a degree from Beal College, and putting in the first few years of a 30-year career that would evolve into becoming operations manager and head of technology at Maine Distributors in Bangor It began with his contribution to the Central Maine Striders, remembered Gene Roy, in the early days of Fred’s involvement with that organization.",
+     "verified": true
+    },
+    {
+     "name": "Sub 5 Track Club",
+     "sentence": "When Merriam and his wife Joan joined the fledgling Sub 5 Track Club in 1989 they both immediately became instrumental in helping the club to grow membership and prosper as an exciting, innovative organization to promote running.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "military",
+     "text": "Four-year stint in the U.S. Coast Guard",
+     "year": null,
+     "count": null,
+     "sentence": "And that continued anew when he resumed running, recreationally, in the early 1980s, after serving a four-year stint in the U.S. Coast Guard, earning a degree from Beal College, and putting in the first few years of a 30-year career that would evolve into becoming operations manager and head of technology at Maine Distributors in Bangor It began with his contribution to the Central Maine Striders, remembered Gene Roy, in the early days of Fred’s involvement with that organization.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Plaque and prolonged standing ovation from Sub 5 Track Club on stepping down as president",
+     "year": null,
+     "count": null,
+     "sentence": "By the time Fred stepped down from the presidency, after serving the maximum three-year term, he received a plaque and a prolonged standing ovation from members who honored him at the club’s annual banquet for his tireless and extraordinary efforts in the office.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Retired number at the Bangor Labor Day 5-Mile Road Race",
+     "year": null,
+     "count": null,
+     "sentence": "Today, Fred Merriam has a “retired number” at the race, honored for his important role in the race’s history himself.",
+     "verified": true
+    }
+   ],
+   "results": [
+    {
+     "event": "Great Pumpkin race",
+     "distance_text": "10K",
+     "distance_km": 10.0,
+     "time_text": "36:45",
+     "time_s": 2205,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "He had a very credible 36-minute, 45-second 10-K personal best, set at the Great Pumpkin race; a 3-hour, 08-minute Marathon PR, set at Casco Bay; and an excellent 61-minute, 45-second 10-miler, run on his own, very difficult Tour du Lac course.",
+     "verified": true
+    },
+    {
+     "event": "Casco Bay Marathon",
+     "distance_text": "Marathon",
+     "distance_km": 42.195,
+     "time_text": "3:08",
+     "time_s": 11280,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "He had a very credible 36-minute, 45-second 10-K personal best, set at the Great Pumpkin race; a 3-hour, 08-minute Marathon PR, set at Casco Bay; and an excellent 61-minute, 45-second 10-miler, run on his own, very difficult Tour du Lac course.",
+     "verified": true
+    },
+    {
+     "event": "Tour du Lac 10-Mile",
+     "distance_text": "10 mile",
+     "distance_km": 16.093,
+     "time_text": "61:45",
+     "time_s": 3705,
+     "year": null,
+     "place": null,
+     "pr": true,
+     "surface": "road",
+     "sentence": "He had a very credible 36-minute, 45-second 10-K personal best, set at the Great Pumpkin race; a 3-hour, 08-minute Marathon PR, set at Casco Bay; and an excellent 61-minute, 45-second 10-miler, run on his own, very difficult Tour du Lac course.",
+     "verified": true
+    }
+   ],
+   "notable": [
+    "Ran on Rockland High School's cross country team with Bob Hillgrove; resumed running in the early 1980s after four years in the U.S. Coast Guard",
+    "President of the Sub 5 Track Club for the maximum three-year term after joining in 1989",
+    "Modernized computerized race timing in Central Maine and founded the results business “How Did I Do?”",
+    "Directed the Tour du Lac 10-Mile in Bucksport with wife Joan for 18 years, from 1986",
+    "Weekly “Road Race Report” on WZON 620-AM from 1999; helped revive the Bangor Labor Day 5-Mile, where his number is retired",
+    "Died June 29, 2004 of a brain tumor, hours after being elected to the Maine Running Hall of Fame"
+   ],
+   "born_year_verified": true,
+   "died_year_verified": true,
+   "occupation_verified": true
+  }
+ ],
+ "verification": {
+  "checked": 212,
+  "refuted": 0,
+  "corrected": 5,
+  "added": 13
+ }
+}

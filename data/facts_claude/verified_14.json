@@ -1,0 +1,1854 @@
+{
+  "batch": 14,
+  "inductees": [
+    {
+      "page_id": 431,
+      "name": "Robert Ashby",
+      "kind": "person",
+      "class_year": 2016,
+      "formal_name": "Robert Ashby",
+      "nicknames": [
+        "Rob"
+      ],
+      "born_year": 1968,
+      "died_year": null,
+      "hometown": {
+        "town": "Eastport",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Born in 1968 in Eastport his high school yearbook stated \"Robert Ashby has brought honor and glory to Shead High School by his dedication to excellence in running and by his good citizenship in the school and community.\"",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Eastport",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1968",
+          "sentence": "Born in 1968 in Eastport his high school yearbook stated \"Robert Ashby has brought honor and glory to Shead High School by his dedication to excellence in running and by his good citizenship in the school and community.\"",
+          "verified": true
+        },
+        {
+          "town": "Brunswick",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "They live in Brunswick where they have been involved with the running community, including many local races and school running programs.",
+          "verified": true
+        },
+        {
+          "town": "Bath",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "After high school, Rob attended technical school and began his career at Bath Iron Works and started a construction company 14 years ago, all the while continuing his running and participating in 100's of road races.",
+          "verified": true,
+          "why": "Bio names the employer Bath Iron Works; the town Bath follows from the company name only"
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Shead High School",
+          "town": "Eastport",
+          "years": null,
+          "sentence": "Rob's running career began when he was a freshman at Shead.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "technical school",
+          "years": null,
+          "degree": null,
+          "sentence": "After high school, Rob attended technical school and began his career at Bath Iron Works and started a construction company 14 years ago, all the while continuing his running and participating in 100's of road races.",
+          "verified": true
+        }
+      ],
+      "occupation": "Bath Iron Works, then owner of a construction company",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Brunswick Recreation Program",
+          "years": null,
+          "sentence": "When Rob's oldest daughter entered 1st grade, he became an assistant coach for the Brunswick Recreation Program and became head coach two years later, a position he held for four years.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Donna and David Smith Memorial Salmon Run 5k, Cherryfield",
+          "years": null,
+          "sentence": "Along with his wife, Rob has organized the Donna and David Smith Memorial Salmon Run 5k after his brother in-law David's passing in 2006.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "Maine Track Club – 40-49 Male Outstanding Runner for 2012 Maine Track Club – Overall Male Runner for 2013 Maine Corporate Track 5k record holder for sub-master record holder (15:11)",
+          "verified": true,
+          "why": "Bio lists Maine Track Club awards to him (2012, 2013); membership follows from the club awards, not stated outright"
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "DAC conference individual championships",
+          "year": null,
+          "count": null,
+          "sentence": "His high school career proceeded with numerous accomplishments including individual DAC conference championships, two time New England Qualifier, and team member for Eastern Maine Cross Country Championships and State Runner up.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Two-time New England qualifier",
+          "year": null,
+          "count": 2,
+          "sentence": "His high school career proceeded with numerous accomplishments including individual DAC conference championships, two time New England Qualifier, and team member for Eastern Maine Cross Country Championships and State Runner up.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Eastern Maine Cross Country Championships team member; State Runner up",
+          "year": null,
+          "count": null,
+          "sentence": "His high school career proceeded with numerous accomplishments including individual DAC conference championships, two time New England Qualifier, and team member for Eastern Maine Cross Country Championships and State Runner up.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "80th at National USATF XC championships as a senior",
+          "year": null,
+          "count": null,
+          "sentence": "He also qualified to participate in the National USATF XC championships his senior year where he finished 80th.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "First Master, Maine Marathon",
+          "year": null,
+          "count": null,
+          "sentence": "Despite being directed the wrong way, the race gave him his \"bug\" for the marathon, which continues today, with recent victories at Shipyard Maine Coast and Bay of Fundy International Marathon's and as first Master in the Maine Marathon.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won two 50-mile and one 100-mile ultramarathons",
+          "year": null,
+          "count": 3,
+          "sentence": "He has run over forty-five marathons and has won two 50-mile and one 100-mile ultra-marathons.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Corporate Track Tim Smith Award for Outstanding Distance Runner, 1995 and 2009",
+          "year": null,
+          "count": 2,
+          "sentence": "Maine Corporate Track – Tim Smith Award for Outstanding Distance Runner for both 1995 and 2009 Maine Track Club – 40-49 Male Outstanding Runner for 2012 Maine Track Club – Overall Male Runner for 2013 Maine Corporate Track 5k record holder for sub-master record holder (15:11)",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club 40-49 Male Outstanding Runner",
+          "year": 2012,
+          "count": null,
+          "sentence": "Maine Corporate Track – Tim Smith Award for Outstanding Distance Runner for both 1995 and 2009 Maine Track Club – 40-49 Male Outstanding Runner for 2012 Maine Track Club – Overall Male Runner for 2013 Maine Corporate Track 5k record holder for sub-master record holder (15:11)",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club Overall Male Runner",
+          "year": 2013,
+          "count": null,
+          "sentence": "Maine Corporate Track – Tim Smith Award for Outstanding Distance Runner for both 1995 and 2009 Maine Track Club – 40-49 Male Outstanding Runner for 2012 Maine Track Club – Overall Male Runner for 2013 Maine Corporate Track 5k record holder for sub-master record holder (15:11)",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Maine Corporate Track 5k sub-master record holder (15:11)",
+          "year": null,
+          "count": null,
+          "sentence": "Maine Corporate Track – Tim Smith Award for Outstanding Distance Runner for both 1995 and 2009 Maine Track Club – 40-49 Male Outstanding Runner for 2012 Maine Track Club – Overall Male Runner for 2013 Maine Corporate Track 5k record holder for sub-master record holder (15:11)",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Recent marathon wins at Shipyard Maine Coast Marathon and Bay of Fundy International Marathon",
+          "year": null,
+          "count": 2,
+          "sentence": "Despite being directed the wrong way, the race gave him his \"bug\" for the marathon, which continues today, with recent victories at Shipyard Maine Coast and Bay of Fundy International Marathon's and as first Master in the Maine Marathon.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:23",
+          "time_s": 263,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "PRs include: mile – 4:23, 5K – 15:11, 10K – 32:45, Half Marathon – 1:11:48, Marathon – 2:31:22, 50-miler – 5:49:28, and 100-miler – 15:49:04",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:11",
+          "time_s": 911,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "PRs include: mile – 4:23, 5K – 15:11, 10K – 32:45, Half Marathon – 1:11:48, Marathon – 2:31:22, 50-miler – 5:49:28, and 100-miler – 15:49:04",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "32:45",
+          "time_s": 1965,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "PRs include: mile – 4:23, 5K – 15:11, 10K – 32:45, Half Marathon – 1:11:48, Marathon – 2:31:22, 50-miler – 5:49:28, and 100-miler – 15:49:04",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:11:48",
+          "time_s": 4308,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "PRs include: mile – 4:23, 5K – 15:11, 10K – 32:45, Half Marathon – 1:11:48, Marathon – 2:31:22, 50-miler – 5:49:28, and 100-miler – 15:49:04",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:31:22",
+          "time_s": 9082,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "PRs include: mile – 4:23, 5K – 15:11, 10K – 32:45, Half Marathon – 1:11:48, Marathon – 2:31:22, 50-miler – 5:49:28, and 100-miler – 15:49:04",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "50 mile",
+          "distance_km": 80.467,
+          "time_text": "5:49:28",
+          "time_s": 20968,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "PRs include: mile – 4:23, 5K – 15:11, 10K – 32:45, Half Marathon – 1:11:48, Marathon – 2:31:22, 50-miler – 5:49:28, and 100-miler – 15:49:04",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "100 mile",
+          "distance_km": 160.934,
+          "time_text": "15:49:04",
+          "time_s": 56944,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "PRs include: mile – 4:23, 5K – 15:11, 10K – 32:45, Half Marathon – 1:11:48, Marathon – 2:31:22, 50-miler – 5:49:28, and 100-miler – 15:49:04",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Ran his first high school season in basketball shoes and still had success",
+        "Ran his first marathon at nineteen and has run over forty-five marathons",
+        "Recent marathon wins at Shipyard Maine Coast and Bay of Fundy International; first Master at the Maine Marathon",
+        "Grew the Brunswick Recreation running program from twenty-five to sixty-five as head coach",
+        "Organizes the Donna and David Smith Memorial Salmon Run 5k with his wife Fran, part of Cherryfield Days",
+        "Met his wife Fran while running at 5:30 a.m. on Baxter Boulevard in Portland"
+      ],
+      "field_checks": {
+        "born_year": {
+          "value": 1968,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": "Robert Ashby",
+          "verified": true
+        },
+        "occupation": {
+          "value": "Bath Iron Works, then owner of a construction company",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 440,
+      "name": "Steve Podgajny",
+      "kind": "person",
+      "class_year": 2016,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": null,
+        "state": "PA",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Growing up in Pennsylvania, Steve first ran cross country and track as a Senior at St. James High School in 1967.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": null,
+          "state": "PA",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Growing up in Pennsylvania, Steve first ran cross country and track as a Senior at St. James High School in 1967.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1981",
+          "sentence": "Steve arrived in Maine in 1981, and blasted onto the New England running scene with a 34th place finish in the Boston Marathon that year in 2:16:45.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "St. James High School",
+          "town": null,
+          "years": "1967",
+          "sentence": "Growing up in Pennsylvania, Steve first ran cross country and track as a Senior at St. James High School in 1967.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Lock Haven University",
+          "years": null,
+          "degree": null,
+          "sentence": "Steve went on to become Lock Haven University's first All American Distance runner placing 8th in both the NAIA and NCAA College Division championships in 1971.",
+          "verified": true,
+          "why": "years set to null: bio gives 1971 and 1972 championship results at Lock Haven, not attendance years"
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "coach",
+          "where": "volunteer coach",
+          "years": "1990s",
+          "sentence": "It was then that Steve began an exemplary career as a volunteer coach and meet director.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Team Maine, elite runner development program",
+          "years": null,
+          "sentence": "Following four years as founding director of Team Maine, a Maine-based elite runner development program, Steve organized and directed the inaugural Maine Distance Festival in 1994.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Maine Distance Festival",
+          "years": "1994",
+          "sentence": "Following four years as founding director of Team Maine, a Maine-based elite runner development program, Steve organized and directed the inaugural Maine Distance Festival in 1994.",
+          "verified": true,
+          "why": "years set to 1994: bio says he organized and directed the inaugural 1994 Festival; it does not say he directed all ten years"
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "all_american",
+          "text": "Lock Haven University's first All American distance runner; 8th in NAIA and NCAA College Division championships",
+          "year": 1971,
+          "count": null,
+          "sentence": "Steve went on to become Lock Haven University's first All American Distance runner placing 8th in both the NAIA and NCAA College Division championships in 1971.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "All American in track, 5th in NCAA College Division 5,000 meters",
+          "year": 1972,
+          "count": null,
+          "sentence": "Steve also earned All American honors in track and field placing 5th in the 1972 NCAA College Division 5,000 meter run In addition to completing several marathons under 2:22, Steve was among New England's best road runners, running consistently under 31 minutes for 10K.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Course record, Good Sports 10 Miler, Brunswick",
+          "year": 1980,
+          "count": null,
+          "sentence": "Also in 1980, Steve set the course record at the Good Sports 10 Miler in Brunswick winning the steamy August race by a full minute.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Masters records at Kingfield 10K and Morning Sentinel 10K (Waterville)",
+          "year": 1990,
+          "count": 2,
+          "sentence": "When entering the masters' ranks in 1990 he set records at the Kingfield 10K and the Morning Sentinel 10K (Waterville).",
+          "verified": true,
+          "why": "Bio says 'set records' on entering the masters ranks in 1990; 'masters records' follows from that context"
+        }
+      ],
+      "results": [
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:16:45",
+          "time_s": 8205,
+          "year": 1981,
+          "place": 34,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Steve arrived in Maine in 1981, and blasted onto the New England running scene with a 34th place finish in the Boston Marathon that year in 2:16:45.",
+          "verified": true
+        },
+        {
+          "event": "Charlotte Observer Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:20:45",
+          "time_s": 8445,
+          "year": 1981,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "That same year, Steve won the Charlotte Observer Marathon in 2:20:45.",
+          "verified": true
+        },
+        {
+          "event": "Marine Corps Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:19:30",
+          "time_s": 8370,
+          "year": 1980,
+          "place": 4,
+          "pr": false,
+          "surface": "road",
+          "sentence": "These impressive performances followed a 4th place finish in the 1980 Marine Corps Marathon with a time of 2:19:30.",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:47",
+          "time_s": 1907,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He ran 31:47 at the Great Pumpkin and won the Joseph's 5K in Fairfield outright in 15:36.",
+          "verified": true,
+          "why": "Bio does not name the Great Pumpkin distance; 10K follows from the surrounding 10K sentences and from the Great Pumpkin Race bio (page 437)"
+        },
+        {
+          "event": "Joseph's 5K, Fairfield",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:36",
+          "time_s": 936,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He ran 31:47 at the Great Pumpkin and won the Joseph's 5K in Fairfield outright in 15:36.",
+          "verified": true
+        },
+        {
+          "event": "Yarmouth Clam Festival",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "26:42",
+          "time_s": 1602,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Steve ran competitively well into his mid-40s, running the Yarmouth Clam Festival in 26:42 and the Mid-Winter Classic in 57:30, both at the age of 45.",
+          "verified": true,
+          "why": "Distance not stated in this bio (the Clam Festival race bio, page 428, is a five mile race); left null"
+        },
+        {
+          "event": "Mid-Winter Classic",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "57:30",
+          "time_s": 3450,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Steve ran competitively well into his mid-40s, running the Yarmouth Clam Festival in 26:42 and the Mid-Winter Classic in 57:30, both at the age of 45.",
+          "verified": true,
+          "why": "Distance not stated in the bio; left null"
+        },
+        {
+          "event": "New Jersey 10 Miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "49:10",
+          "time_s": 2950,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "It was at the New Jersey 10 Miler where Steve clocked an impressive 49:10.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:14",
+          "time_s": 254,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "PRs: 4:14 Mile",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5000m",
+          "distance_km": 5,
+          "time_text": "14:49",
+          "time_s": 889,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "14:49 5000 meters",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10000m",
+          "distance_km": 10,
+          "time_text": "29:29",
+          "time_s": 1769,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "29:29 10000 meters",
+          "verified": true
+        },
+        {
+          "event": "NCAA College Division cross country championships",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1971,
+          "place": 8,
+          "pr": false,
+          "surface": "cross_country",
+          "sentence": "Steve went on to become Lock Haven University's first All American Distance runner placing 8th in both the NAIA and NCAA College Division championships in 1971.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "NAIA cross country championships",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1971,
+          "place": 8,
+          "pr": false,
+          "surface": "cross_country",
+          "sentence": "Steve went on to become Lock Haven University's first All American Distance runner placing 8th in both the NAIA and NCAA College Division championships in 1971.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "NCAA College Division championships 5,000 meters",
+          "distance_text": "5000m",
+          "distance_km": 5,
+          "time_text": null,
+          "time_s": null,
+          "year": 1972,
+          "place": 5,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Steve also earned All American honors in track and field placing 5th in the 1972 NCAA College Division 5,000 meter run",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "34th at the 1981 Boston Marathon in 2:16:45, his marathon PR",
+        "Son of Major League Baseball pitcher Johnny Podgajny; first raced in high top Converse All Stars as a high school senior in 1967",
+        "Lock Haven University's first All American distance runner",
+        "Founding director of Team Maine, an elite runner development program",
+        "Organized and directed the inaugural Maine Distance Festival in 1994, which ran for ten years",
+        "The Festival saw Regina Jacobs' American records, Jason Pyrah's first sub-4 mile in Maine (1998) and Ben True's Maine high school mile record of 4:15 (2000)"
+      ],
+      "field_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": null,
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 447,
+      "name": "William \"Bill\" Reilly",
+      "kind": "person",
+      "class_year": 2016,
+      "formal_name": "William Reilly",
+      "nicknames": [
+        "Bill"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Brownfield",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "In 1989, he sold his business and home and with wife Judy and daughters, Stacy and Kelly moved to Brownfield, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Brownfield",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1989",
+          "sentence": "In 1989, he sold his business and home and with wife Judy and daughters, Stacy and Kelly moved to Brownfield, Maine.",
+          "verified": true
+        },
+        {
+          "town": "Brownfield",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1989-",
+          "sentence": "They still live in that home today with granddaughters, Lily and Cara, and grandsons, Colin and Finley, visiting them regularly.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Business owner (sold his business in 1989); cross country and track coach",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Fryeburg Academy cross country and track",
+          "years": "1990-",
+          "sentence": "In 1990, Fryeburg Academy asked him to fill in as a coach for the girl's and boys cross country team.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Maine Track Club",
+          "years": null,
+          "sentence": "He has coached at the Maine Track Club for the last 3 years.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "local races and Fryeburg Academy home cross country meets",
+          "years": null,
+          "sentence": "He also has directed a number of local races and his school's home cross country meets.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "He has coached at the Maine Track Club for the last 3 years.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran Boston",
+          "year": 1983,
+          "count": null,
+          "sentence": "He ran Boston in 1983 and PR'ed in 1984 with a 2:43:58.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Coached Fryeburg Academy girls to a state championship",
+          "year": 2002,
+          "count": null,
+          "sentence": "His highlight was the chance to coach both daughters and experience the thrill of the girls winning a state championship in 2002.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine High School Cross Country Class B Coach of the Year",
+          "year": 2002,
+          "count": null,
+          "sentence": "Maine High School Cross Country Class B Coach of the Year 2002",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club age group runner of the year, 5 times",
+          "year": null,
+          "count": 5,
+          "sentence": "5 time Maine Track Club age group runner of the year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "USATF Level 1 and 2 and RRCA certified coach",
+          "year": null,
+          "count": null,
+          "sentence": "He is a Level 1 & 2 USATF and RRCA certified coach plus and is working on Level 3 USATF in Endurance.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "24:02",
+          "time_s": 1442,
+          "year": 1980,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1980 on a whim he entered a 3-mile race with old dungarees and Ked's low-cut basketball sneakers. He ran 24:02; it was an epiphany, he was hooked!",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:43:58",
+          "time_s": 9838,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He ran Boston in 1983 and PR'ed in 1984 with a 2:43:58.",
+          "verified": true,
+          "why": "Bio: 'ran Boston in 1983 and PR'ed in 1984 with a 2:43:58'; the 1984 race is not named, so event stays null"
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "16:59",
+          "time_s": 1019,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5K: 16:59",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "33:41",
+          "time_s": 2021,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K: 33:41 (5K & 10K run same day within 20 minutes of each other)",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "27:21",
+          "time_s": 1641,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5 mile: 27:21",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "52:55",
+          "time_s": 3175,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "15K: 52:55",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "58:26",
+          "time_s": 3506,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 mile: 58:26 (as Master)",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:15:31",
+          "time_s": 4531,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Half Marathon: 1:15:31 (as Master)",
+          "verified": true
+        },
+        {
+          "event": "Marine Corps Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "sub 2:50",
+          "time_s": null,
+          "year": 1982,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He didn't make it but at Marine Corps in 1982 he hit a sub 2:50.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "New York City Marathon (first marathon)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1981,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In November of 1981, he ran his first marathon, New York City, with the hope of qualifying forBoston.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Showed, raced and 3-day evented his horse Darby O'Gill in high school; rode at the old Madison Square Garden horse show in 1963",
+        "Went 9-0 with all pins in wrestling as a high school senior",
+        "First marathon New York City, November 1981; ran sub 2:50 at Marine Corps in 1982",
+        "Has run over 600 races and kept a WAVA 80% plus age-group rating for 30 years",
+        "Coaching cross country at Fryeburg Academy for 27 years, 24 of them also as track coach",
+        "Married to Judy for 47 years; moved to Brownfield in 1989 and built their home starting from a tent"
+      ],
+      "field_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": "William Reilly",
+          "verified": true
+        },
+        "occupation": {
+          "value": "Business owner (sold his business in 1989); cross country and track coach",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 437,
+      "name": "Great Pumpkin Race 10K",
+      "kind": "race",
+      "class_year": 2016,
+      "formal_name": "Great Pumpkin 10K Race",
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Saco",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The race was started by Bob LaNigra and the Marathon Sports Running Club of Saco in November 1978.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Saco",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1978-",
+          "sentence": "The race was started by Bob LaNigra and the Marathon Sports Running Club of Saco in November 1978.",
+          "verified": true,
+          "why": "Bio names Saco as the founding club's town; the race's Saco location is confirmed by the Colin Peddie bio (page 496: 'Great Pumpkin 10K record, Saco, ME')"
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Bob LaNigra and the Marathon Sports Running Club of Saco",
+          "years": "1978",
+          "sentence": "The race was started by Bob LaNigra and the Marathon Sports Running Club of Saco in November 1978.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Marathon Sports Running Club of Saco",
+          "sentence": "The race was started by Bob LaNigra and the Marathon Sports Running Club of Saco in November 1978.",
+          "verified": true
+        },
+        {
+          "name": "Maine Coast Road Runners",
+          "sentence": "The race ended in 1990 when the Maine Coast Road Runners–former Marathon Sports Club—disbanded but was brought back due to popular demand in 1996 and has logged 33 total years of operation.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Men's course record 29:08 by Colin Peddie",
+          "year": 1987,
+          "count": null,
+          "sentence": "But then in 1987, Colin Peddie ran 29:08 to break Bickford's mark, pulling away from Gerry Clapper-29:17-and Bickford's brother Stan—29:30-in the last mile.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Women's course record 32:29 by Gwyn (Hardesty) Coogan",
+          "year": 1990,
+          "count": null,
+          "sentence": "The venerable and famously flat Great Pumpkin 10K Race course records on the out and back route have been owned by Olympians-Bruce Bickford's 29:46 in 1981 and Gywn (Hardesty) Coogan's 32:29 in 1990.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Former men's course record 29:46 by Olympian Bruce Bickford, broken by Colin Peddie in 1987",
+          "year": 1981,
+          "count": null,
+          "sentence": "The venerable and famously flat Great Pumpkin 10K Race course records on the out and back route have been owned by Olympians-Bruce Bickford's 29:46 in 1981 and Gywn (Hardesty) Coogan's 32:29 in 1990.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Great Pumpkin Race (first running, 6 miler)",
+          "distance_text": "6 mile",
+          "distance_km": 9.656,
+          "time_text": "29:59",
+          "time_s": 1799,
+          "year": 1978,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Originally a 6 miler, the first race was won by Ken Flanders in 29:59 and Connie Veilleux in 39:23.",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin Race (first running, 6 miler)",
+          "distance_text": "6 mile",
+          "distance_km": 9.656,
+          "time_text": "39:23",
+          "time_s": 2363,
+          "year": 1978,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Originally a 6 miler, the first race was won by Ken Flanders in 29:59 and Connie Veilleux in 39:23.",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin 10K (Bruce Bickford course record)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:46",
+          "time_s": 1786,
+          "year": 1981,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The venerable and famously flat Great Pumpkin 10K Race course records on the out and back route have been owned by Olympians-Bruce Bickford's 29:46 in 1981 and Gywn (Hardesty) Coogan's 32:29 in 1990.",
+          "verified": true,
+          "why": "place 1 follows from a course record on the day; bio does not say 'won' outright"
+        },
+        {
+          "event": "Great Pumpkin 10K (Gwyn Coogan women's course record)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "32:29",
+          "time_s": 1949,
+          "year": 1990,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The venerable and famously flat Great Pumpkin 10K Race course records on the out and back route have been owned by Olympians-Bruce Bickford's 29:46 in 1981 and Gywn (Hardesty) Coogan's 32:29 in 1990.",
+          "verified": true,
+          "why": "place 1 (women) follows from a women's course record on the day; bio does not say 'won' outright"
+        },
+        {
+          "event": "Great Pumpkin 10K (Colin Peddie course record)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:08",
+          "time_s": 1748,
+          "year": 1987,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "But then in 1987, Colin Peddie ran 29:08 to break Bickford's mark, pulling away from Gerry Clapper-29:17-and Bickford's brother Stan—29:30-in the last mile.",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin 10K (Gerry Clapper)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:17",
+          "time_s": 1757,
+          "year": 1987,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "But then in 1987, Colin Peddie ran 29:08 to break Bickford's mark, pulling away from Gerry Clapper-29:17-and Bickford's brother Stan—29:30-in the last mile.",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin 10K (Stan Bickford)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:30",
+          "time_s": 1770,
+          "year": 1987,
+          "place": 3,
+          "pr": false,
+          "surface": "road",
+          "sentence": "But then in 1987, Colin Peddie ran 29:08 to break Bickford's mark, pulling away from Gerry Clapper-29:17-and Bickford's brother Stan—29:30-in the last mile.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Founded November 1978 in Saco by Bob LaNigra and the Marathon Sports Running Club; originally a 6 miler, a 10K from 1979",
+        "At one point the largest road race in York County; many in the 80's called it the fastest 10K in the state",
+        "Ended in 1990 when the Maine Coast Road Runners disbanded, brought back in 1996; 33 total years of operation",
+        "Course records: Colin Peddie 29:08 (1987) and Gwyn (Hardesty) Coogan 32:29 (1990); in 1989, 21 men ran under 33 minutes",
+        "Held the last Sunday of October around Halloween on a flat out-and-back course",
+        "Proceeds go to the Trek Across Maine for the American Lung Association and the Tina Turcotte Memorial Scholarship Fund"
+      ],
+      "field_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": "Great Pumpkin 10K Race",
+          "verified": true
+        },
+        "occupation": {
+          "value": null,
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 428,
+      "name": "Pat's Pizza Clam Festival Classic Five Mile Race",
+      "kind": "race",
+      "class_year": 2016,
+      "formal_name": "Pat's Pizza Clam Festival Classic Five Mile Race",
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Yarmouth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The race serves as an early morning kick-off to one of the bus iest days of the Yarmouth Clam Festival which also includes a Kid's Fun Run and a Professional Bike Race.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Yarmouth",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1981-",
+          "sentence": "The race serves as an early morning kick-off to one of the bus iest days of the Yarmouth Clam Festival which also includes a Kid's Fun Run and a Professional Bike Race.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Men's course record 23:27 by Ben True",
+          "year": 2009,
+          "count": null,
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Women's course record 27:34 by Erica Jesseman",
+          "year": 2014,
+          "count": null,
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Men's masters record 25:40 by Michael Payson",
+          "year": 2004,
+          "count": null,
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Women's masters record 27:39 by Sheri Piers",
+          "year": 2012,
+          "count": null,
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Joan Benoit Samuelson held both the women's and women's masters records for a number of years",
+          "year": null,
+          "count": null,
+          "sentence": "The race has attracted notable runners; Joan Benoit Samuelson held both Woman's and Woman's Master's records for a number of years.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Pat's Pizza Clam Festival Classic (Ben True course record)",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "23:27",
+          "time_s": 1407,
+          "year": 2009,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true,
+          "why": "place 1 follows from the course record; bio does not say 'won' outright"
+        },
+        {
+          "event": "Pat's Pizza Clam Festival Classic (Erica Jesseman course record)",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "27:34",
+          "time_s": 1654,
+          "year": 2014,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true,
+          "why": "place 1 (women) follows from the course record; bio does not say 'won' outright"
+        },
+        {
+          "event": "Pat's Pizza Clam Festival Classic (Michael Payson masters record)",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "25:40",
+          "time_s": 1540,
+          "year": 2004,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true
+        },
+        {
+          "event": "Pat's Pizza Clam Festival Classic (Sheri Piers masters record)",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "27:39",
+          "time_s": 1659,
+          "year": 2012,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Current course records are held by Ben True (23:27/2009) and Erica Jesseman (27:34/2014) with Master's records held by Michael Payson (25:40/2004) and Sheri Piers (27:39/2012).",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started in November 1981; its 35th running at the time of the 2016 MRHOF recognition",
+        "A five mile road race in Yarmouth, the early morning kick-off to the Yarmouth Clam Festival; elites use it as a tune up for Beach to Beacon",
+        "Starts with an uphill climb and ends with a fast downhill finish in front of the Town Hall",
+        "Proceeds benefit the Yarmouth Chamber of Commerce, youth athletics and poverty relief",
+        "The Leon Gorman Award goes to the first Yarmouth finisher",
+        "Course records: Ben True 23:27 (2009), Erica Jesseman 27:34 (2014); masters Michael Payson 25:40 (2004), Sheri Piers 27:39 (2012)"
+      ],
+      "field_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": "Pat's Pizza Clam Festival Classic Five Mile Race",
+          "verified": true
+        },
+        "occupation": {
+          "value": null,
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 496,
+      "name": "Colin Peddie",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "moved_to",
+        "sentence": "While he won the state mile and two-mile championship the following spring he wanted more, and made the bold decision to move to Portland, Maine and attend Cheverus High School his senior year.",
+        "verified": true,
+        "why": "Bio names Portland only as the town he moved to for his senior year; his earlier hometown is not stated"
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "While he won the state mile and two-mile championship the following spring he wanted more, and made the bold decision to move to Portland, Maine and attend Cheverus High School his senior year.",
+          "verified": true
+        },
+        {
+          "town": "Boston",
+          "state": "MA",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "After college Colin made his way to Boston to train with runners more accomplished than he.",
+          "verified": true
+        },
+        {
+          "town": "Cambridge",
+          "state": "MA",
+          "kind": "worked",
+          "years": "1992-",
+          "sentence": "After hanging up his racing shoes Colin stayed involved in running, and in 1992 purchased a challenged running store in Cambridge, Massachusetts called Marathon Sports.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Cheverus High School",
+          "town": "Portland",
+          "years": "1980-81",
+          "sentence": "While he won the state mile and two-mile championship the following spring he wanted more, and made the bold decision to move to Portland, Maine and attend Cheverus High School his senior year.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Virginia",
+          "years": null,
+          "degree": null,
+          "sentence": "His cross country running, along with a 2nd place in the Eastern States indoor championships (9:11), earned him High School All-American and a scholarship to the University of Virginia, a nationally ranked Division I track team.",
+          "verified": true
+        }
+      ],
+      "occupation": "Owner of Marathon Sports, Sound Runner and Runner's Alley running stores (18 locations)",
+      "roles": [
+        {
+          "role": "other",
+          "where": "Marathon Sports, Cambridge, Massachusetts (owner)",
+          "years": "1992-",
+          "sentence": "After hanging up his racing shoes Colin stayed involved in running, and in 1992 purchased a challenged running store in Cambridge, Massachusetts called Marathon Sports.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "State mile and two-mile champion (junior year)",
+          "year": null,
+          "count": 2,
+          "sentence": "While he won the state mile and two-mile championship the following spring he wanted more, and made the bold decision to move to Portland, Maine and attend Cheverus High School his senior year.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "Tied the 17-year age group national road record for 10K (30:55, Maranacook 10K)",
+          "year": null,
+          "count": null,
+          "sentence": "In the fall of his junior year he took to the roads at the Maranacook 10K and ran 30:55, tying the then 17-year age group national road record for the 10K.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Cheverus Class A State Championships in cross country, indoor and outdoor track, 1980-81",
+          "year": 1981,
+          "count": 3,
+          "sentence": "Colin, along with phenom Brian Pettingill, helped guide Cheverus to 1980-81 Class A State Championships in cross country, indoor and outdoor track.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "East Coast Cross Country Championship team, Van Cortland Park",
+          "year": null,
+          "count": null,
+          "sentence": "He was also part of the East Coast Cross Country Championship team held at Van Cortland Park in New York.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "High School All-American",
+          "year": null,
+          "count": null,
+          "sentence": "His cross country running, along with a 2nd place in the Eastern States indoor championships (9:11), earned him High School All-American and a scholarship to the University of Virginia, a nationally ranked Division I track team.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Six-time Atlantic Coast Conference All Conference Team",
+          "year": null,
+          "count": 6,
+          "sentence": "He was named six times to the Atlantic Coast Conference All Conference Team and earned Division I All-America Cross Country honors in 1985.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "Division I All-America cross country",
+          "year": 1985,
+          "count": null,
+          "sentence": "He was named six times to the Atlantic Coast Conference All Conference Team and earned Division I All-America Cross Country honors in 1985.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Qualified for the 1996 Olympic Trials marathon with 2:20:04",
+          "year": 1996,
+          "count": null,
+          "sentence": "A brief revival in 1996 resulted in a first marathon time of 2:20:04 in Minneapolis, MN, qualifying for the 1996 Olympic Trials.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Great Pumpkin 10K record, Saco, 29:07",
+          "year": null,
+          "count": null,
+          "sentence": "Great Pumpkin 10K record, Saco, ME: 29:07 Bowdoin 10-Miler record: 50:00 Bridgton 4 on the 4th record: 18:47",
+          "verified": true,
+          "why": "Bio says 29:07; the Great Pumpkin Race bio (page 437) gives 29:08 in 1987. Kept as this bio states it"
+        },
+        {
+          "award_type": "course_record",
+          "text": "Bowdoin 10-Miler record, 50:00",
+          "year": null,
+          "count": null,
+          "sentence": "Great Pumpkin 10K record, Saco, ME: 29:07 Bowdoin 10-Miler record: 50:00 Bridgton 4 on the 4th record: 18:47",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Bridgton 4 on the 4th record, 18:47",
+          "year": null,
+          "count": null,
+          "sentence": "Great Pumpkin 10K record, Saco, ME: 29:07 Bowdoin 10-Miler record: 50:00 Bridgton 4 on the 4th record: 18:47",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Multiple regional and national retail awards for his running stores",
+          "year": null,
+          "count": null,
+          "sentence": "Multiple retail awards, both regional and nationally, have acknowledged the commitment to their \"Why\": \"We exist to inspire people to meet and exceed their fitness goals.\"",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Multiple top 10 rankings at various road race distances before retiring from racing in 1989",
+          "year": null,
+          "count": null,
+          "sentence": "Before hanging up the road racing flats in 1989, he recorded multiple top 10 rankings at various road race distances.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Maranacook 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "30:55",
+          "time_s": 1855,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In the fall of his junior year he took to the roads at the Maranacook 10K and ran 30:55, tying the then 17-year age group national road record for the 10K.",
+          "verified": true,
+          "why": "Year not stated; fall of his junior year (sophomore year was 1978) is not written as a year"
+        },
+        {
+          "event": "Eastern States indoor championships",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "9:11",
+          "time_s": 551,
+          "year": null,
+          "place": 2,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "His cross country running, along with a 2nd place in the Eastern States indoor championships (9:11), earned him High School All-American and a scholarship to the University of Virginia, a nationally ranked Division I track team.",
+          "verified": true
+        },
+        {
+          "event": "Minneapolis marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:20:04",
+          "time_s": 8404,
+          "year": 1996,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A brief revival in 1996 resulted in a first marathon time of 2:20:04 in Minneapolis, MN, qualifying for the 1996 Olympic Trials.",
+          "verified": true,
+          "why": "Bio calls 2:20:04 his first marathon; no marathon appears in his PR list, so pr=true rests on it being his only stated marathon"
+        },
+        {
+          "event": "Great Pumpkin 10K, Saco",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:07",
+          "time_s": 1747,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Great Pumpkin 10K record, Saco, ME: 29:07 Bowdoin 10-Miler record: 50:00 Bridgton 4 on the 4th record: 18:47",
+          "verified": true,
+          "why": "Bio says 29:07; page 437 gives 29:08 in 1987. Kept as this bio states it"
+        },
+        {
+          "event": "Bowdoin 10-Miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "50:00",
+          "time_s": 3000,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Great Pumpkin 10K record, Saco, ME: 29:07 Bowdoin 10-Miler record: 50:00 Bridgton 4 on the 4th record: 18:47",
+          "verified": true
+        },
+        {
+          "event": "Bridgton 4 on the 4th",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "18:47",
+          "time_s": 1127,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Great Pumpkin 10K record, Saco, ME: 29:07 Bowdoin 10-Miler record: 50:00 Bridgton 4 on the 4th record: 18:47",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "13:47",
+          "time_s": 827,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Personal Records: 5K 13:47",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "22:47",
+          "time_s": 1367,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5 Miles 22:47",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "28:18",
+          "time_s": 1698,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "10K 28:18",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "47:44",
+          "time_s": 2864,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 Miles 47:44 Half Marathon 1:03.11 After hanging up his racing shoes Colin stayed involved in running, and in 1992 purchased a challenged running store in Cambridge, Massachusetts called Marathon Sports.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:03:11",
+          "time_s": 3791,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 Miles 47:44 Half Marathon 1:03.11 After hanging up his racing shoes Colin stayed involved in running, and in 1992 purchased a challenged running store in Cambridge, Massachusetts called Marathon Sports.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started running with purpose as a high school sophomore in 1978 after a bet, coached only by Runner's World",
+        "Tied the 17-year age group national road 10K record with 30:55 at the Maranacook 10K",
+        "Moved to Portland for his senior year at Cheverus and helped win 1980-81 Class A state titles in cross country, indoor and outdoor track",
+        "Division I All-America in cross country at the University of Virginia, 1985",
+        "First marathon 2:20:04 in Minneapolis in 1996 qualified him for the Olympic Trials",
+        "Bought Marathon Sports in Cambridge in 1992 and grew it, with Sound Runner and Runner's Alley, to 18 stores"
+      ],
+      "field_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "Owner of Marathon Sports, Sound Runner and Runner's Alley running stores (18 locations)",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 507,
+      "name": "Ed Rice",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Saint Andrews",
+        "state": "NB",
+        "country": "Canada",
+        "kind": "residence",
+        "sentence": "Now in retirement at age 71, living in Saint Andrews, New Brunswick, with his wife, Susan, Ed remains productive.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Bangor",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1982-",
+          "sentence": "The Bangor-based 5K honored the man who lost a leg to cancer and then, in 1980, attempted to run across Canada on his \"Marathon of Hope,\" and covered 3,339 miles.",
+          "verified": false,
+          "why": "Bio says the Terry Fox Run he founded was Bangor-based; it does not say Ed lived or worked in Bangor"
+        },
+        {
+          "town": "Winchester",
+          "state": "MA",
+          "kind": "worked",
+          "years": "mid-1990s",
+          "sentence": "Second, while serving as the editor of the weekly newspaper, the Winchester Town Crier in Massachusetts in the mid-1990s, Ed co-founded The Ginny DelVecchio Fund, which later became The Angel Fund, raising money in support of ALS (Lou Gehrig's disease) research at Massachusetts General Hospital.",
+          "verified": true
+        },
+        {
+          "town": "Lewiston",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1972",
+          "sentence": "A Lewiston Daily Sun reporter at the time, he was afterwards derided in the newsroom for having been outraced by a woman.",
+          "verified": true
+        },
+        {
+          "town": "Saint Andrews",
+          "state": "NB",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Now in retirement at age 71, living in Saint Andrews, New Brunswick, with his wife, Susan, Ed remains productive.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Journalist, newspaper editor and author",
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Maine Terry Fox Run, Bangor 5K",
+          "years": "1982-",
+          "sentence": "Rice launched the Maine tribute race in 1982 and, over its two decades, the event raised more than $125,000 for worthy cancer research efforts in Maine.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Terry Fox Run, Bangor",
+          "years": null,
+          "sentence": "Ed coordinated the race every year.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Winchester Town Crier, Massachusetts (editor)",
+          "years": "mid-1990s",
+          "sentence": "Second, while serving as the editor of the weekly newspaper, the Winchester Town Crier in Massachusetts in the mid-1990s, Ed co-founded The Ginny DelVecchio Fund, which later became The Angel Fund, raising money in support of ALS (Lou Gehrig's disease) research at Massachusetts General Hospital.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "The Ginny DelVecchio Fund, later The Angel Fund (ALS research)",
+          "years": "mid-1990s",
+          "sentence": "Second, while serving as the editor of the weekly newspaper, the Winchester Town Crier in Massachusetts in the mid-1990s, Ed co-founded The Ginny DelVecchio Fund, which later became The Angel Fund, raising money in support of ALS (Lou Gehrig's disease) research at Massachusetts General Hospital.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Lewiston Daily Sun (reporter)",
+          "years": "1972",
+          "sentence": "A Lewiston Daily Sun reporter at the time, he was afterwards derided in the newsroom for having been outraced by a woman.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Author of Native Trailblazer (2008), Baseball's First Indian (2003) and a Robin Emery biography",
+          "years": null,
+          "sentence": "\"Native Trailblazer\" (2008) celebrated the life of Penobscot, 1912 Olympic marathoner Andrew Sockalexis; \"Baseball's First Indian\" (2003 and being re-published in the summer of 2019) told the story of Andrew's second cousin Louis Sockalexis, the first-known Native American professional baseball player, who inspired the Cleveland Indians nickname.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Sub 5 Track Club",
+          "sentence": "A long-time Sub 5 Track Club member who counted Bucksport's Fred Merriam (also a Hall of Famer) among his closest racing cronies, Ed calls his finish times \"modest, middle-of-the-pack\"; but his personal bests of 36:46 for 10K (Kingfield, 1980); 2:57:55 for the marathon (Maine Coast, 1984); and 7:27:53 for 50 miles (Rowdy Ultra, 1984) demonstrate that he's been the real deal on the roads.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran the 100th Boston Marathon for ALS awareness",
+          "year": 1996,
+          "count": null,
+          "sentence": "He ran the 100th annual Boston Marathon in 1996 to raise awareness about ALS, and at the finish presented Ginny, in her wheelchair, with his medal.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Boston Marathon in 1997 and 1998 for The Angel Fund",
+          "year": null,
+          "count": 2,
+          "sentence": "He did Boston again in 1997 and 1998 in support of The Angel Fund, today a multi-million-dollar research fund.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran the 2001 Boston Marathon with Bobbi Gibb",
+          "year": 2001,
+          "count": null,
+          "sentence": "For this information, much thanks to Gibb, who in 2001 ran the Boston Marathon together with Ed, in celebration of the 35th anniversary of her historic Boston '66 pioneering effort and to join those running in support of The Angel Fund.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "27 marathons including eight Bostons",
+          "year": null,
+          "count": 8,
+          "sentence": "His 27 marathons include eight Boston's.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Kingfield",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "36:46",
+          "time_s": 2206,
+          "year": 1980,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A long-time Sub 5 Track Club member who counted Bucksport's Fred Merriam (also a Hall of Famer) among his closest racing cronies, Ed calls his finish times \"modest, middle-of-the-pack\"; but his personal bests of 36:46 for 10K (Kingfield, 1980); 2:57:55 for the marathon (Maine Coast, 1984); and 7:27:53 for 50 miles (Rowdy Ultra, 1984) demonstrate that he's been the real deal on the roads.",
+          "verified": true
+        },
+        {
+          "event": "Maine Coast Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:57:55",
+          "time_s": 10675,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A long-time Sub 5 Track Club member who counted Bucksport's Fred Merriam (also a Hall of Famer) among his closest racing cronies, Ed calls his finish times \"modest, middle-of-the-pack\"; but his personal bests of 36:46 for 10K (Kingfield, 1980); 2:57:55 for the marathon (Maine Coast, 1984); and 7:27:53 for 50 miles (Rowdy Ultra, 1984) demonstrate that he's been the real deal on the roads.",
+          "verified": true
+        },
+        {
+          "event": "Rowdy Ultra",
+          "distance_text": "50 mile",
+          "distance_km": 80.467,
+          "time_text": "7:27:53",
+          "time_s": 26873,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A long-time Sub 5 Track Club member who counted Bucksport's Fred Merriam (also a Hall of Famer) among his closest racing cronies, Ed calls his finish times \"modest, middle-of-the-pack\"; but his personal bests of 36:46 for 10K (Kingfield, 1980); 2:57:55 for the marathon (Maine Coast, 1984); and 7:27:53 for 50 miles (Rowdy Ultra, 1984) demonstrate that he's been the real deal on the roads.",
+          "verified": true
+        },
+        {
+          "event": "Lewiston Recreation Department 3-miler",
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": null,
+          "time_s": null,
+          "year": 1972,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Ed got his start at a Lewiston Recreation Department 3-miler in 1972, a race first held in 1964.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Created Maine's Terry Fox Run, a Bangor 5K, in 1982; over two decades it raised more than $125,000 for cancer research and helped inspire Maine's charity road races",
+        "Co-founded The Ginny DelVecchio Fund, later The Angel Fund, for ALS research at Massachusetts General Hospital",
+        "Ran 162 miles across Massachusetts in seven days in 1997 to raise ALS awareness",
+        "Got his start at a Lewiston Recreation Department 3-miler in 1972, where Diane Fournier outran him",
+        "Author of Native Trailblazer (2008) on Andrew Sockalexis and Baseball's First Indian (2003) on Louis Sockalexis; a Robin Emery biography due from Down East Books",
+        "Activist against inappropriate Native American nicknames and mascots; bio submitted by John Rolfe"
+      ],
+      "field_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true,
+          "why": "Bio gives only 'age 71' at the 2018 page date; no birth year stated"
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "Journalist, newspaper editor and author",
+          "verified": true
+        }
+      }
+    }
+  ],
+  "verification": {
+    "checked": 171,
+    "refuted": 1,
+    "corrected": 2,
+    "added": 9
+  }
+}

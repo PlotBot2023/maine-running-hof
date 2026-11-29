@@ -1,0 +1,629 @@
+{
+ "batch": 19,
+ "inductees": [
+  {
+   "page_id": 900001,
+   "name": "Joe Belyea",
+   "kind": "person",
+   "class_year": 2026,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [],
+   "high_schools": [
+    {
+     "name": "South Portland High School",
+     "town": "South Portland",
+     "years": null,
+     "sentence": "Joe Belyea is one of Maine’s most accomplished distance runners, earning national recognition at South Portland High School and the University of Maryland.",
+     "verified": true,
+     "why": "Town taken from the school's name; the bio never names South Portland as a town"
+    }
+   ],
+   "colleges": [
+    {
+     "name": "University of Maryland",
+     "years": null,
+     "degree": null,
+     "sentence": "Joe Belyea is one of Maine’s most accomplished distance runners, earning national recognition at South Portland High School and the University of Maryland.",
+     "verified": true
+    }
+   ],
+   "occupation": null,
+   "roles": [],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "state_champion",
+     "text": "Two-time Maine cross country champion",
+     "year": null,
+     "count": 2,
+     "sentence": "A two-time Maine and New England cross country champion, AAU High School Runner of the Year, and multiple state record holder, he went on to become a four-year letter winner at Maryland, helping lead the Terrapins to championship success.",
+     "verified": true,
+     "why": "Bio reads 'two-time Maine and New England cross country champion'; the count is read as applying to each title"
+    },
+    {
+     "award_type": "new_england_champion",
+     "text": "Two-time New England cross country champion",
+     "year": null,
+     "count": 2,
+     "sentence": "A two-time Maine and New England cross country champion, AAU High School Runner of the Year, and multiple state record holder, he went on to become a four-year letter winner at Maryland, helping lead the Terrapins to championship success.",
+     "verified": true,
+     "why": "Bio reads 'two-time Maine and New England cross country champion'; the count is read as applying to each title"
+    },
+    {
+     "award_type": "runner_of_the_year",
+     "text": "AAU High School Runner of the Year",
+     "year": null,
+     "count": null,
+     "sentence": "A two-time Maine and New England cross country champion, AAU High School Runner of the Year, and multiple state record holder, he went on to become a four-year letter winner at Maryland, helping lead the Terrapins to championship success.",
+     "verified": true
+    },
+    {
+     "award_type": "state_record",
+     "text": "Multiple state record holder",
+     "year": null,
+     "count": null,
+     "sentence": "A two-time Maine and New England cross country champion, AAU High School Runner of the Year, and multiple state record holder, he went on to become a four-year letter winner at Maryland, helping lead the Terrapins to championship success.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Four-year letter winner at Maryland",
+     "year": null,
+     "count": 4,
+     "sentence": "A two-time Maine and New England cross country champion, AAU High School Runner of the Year, and multiple state record holder, he went on to become a four-year letter winner at Maryland, helping lead the Terrapins to championship success.",
+     "verified": true
+    },
+    {
+     "award_type": "team_championship",
+     "text": "Helped lead the Maryland Terrapins to championship success",
+     "year": null,
+     "count": null,
+     "sentence": "A two-time Maine and New England cross country champion, AAU High School Runner of the Year, and multiple state record holder, he went on to become a four-year letter winner at Maryland, helping lead the Terrapins to championship success.",
+     "verified": true
+    }
+   ],
+   "results": [],
+   "notable": [
+    "Two-time Maine and New England cross country champion",
+    "AAU High School Runner of the Year and multiple state record holder",
+    "National recognition at South Portland High School and the University of Maryland",
+    "Four-year letter winner at Maryland; helped lead the Terrapins to championship success"
+   ],
+   "field_checks": {
+    "born_year": {
+     "value": null,
+     "verified": true
+    },
+    "died_year": {
+     "value": null,
+     "verified": true
+    },
+    "formal_name": {
+     "value": null,
+     "verified": true
+    },
+    "occupation": {
+     "value": null,
+     "verified": true
+    }
+   }
+  },
+  {
+   "page_id": 900002,
+   "name": "Kelley Cullenberg",
+   "kind": "person",
+   "class_year": 2026,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [],
+   "high_schools": [],
+   "colleges": [],
+   "occupation": "Coach (Mt. Blue High School); more than 35 years of coaching and mentoring",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "Mt. Blue High School",
+     "years": null,
+     "sentence": "As a longtime Mt. Blue High School coach, she has led state championship teams and guided athletes to success at every level.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "Maine's running community",
+     "years": "more than 35 years",
+     "sentence": "Kelley Cullenberg has dedicated more than 35 years to coaching, mentoring, and growing Maine’s running community.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Acadian Running Camp",
+     "years": null,
+     "sentence": "Through Sandy River Track Club, Acadian Running Camp, and Spandits!, Cullenberg has created opportunities and inspired generations of Maine runners.",
+     "verified": true,
+     "why": "Bio names Acadian Running Camp only as a channel through which she created opportunities; no title given"
+    },
+    {
+     "role": "other",
+     "where": "Spandits!",
+     "years": null,
+     "sentence": "Through Sandy River Track Club, Acadian Running Camp, and Spandits!, Cullenberg has created opportunities and inspired generations of Maine runners.",
+     "verified": true,
+     "why": "Bio names Spandits! only as a channel through which she created opportunities; no title given"
+    }
+   ],
+   "clubs": [
+    {
+     "name": "Sandy River Track Club",
+     "sentence": "Through Sandy River Track Club, Acadian Running Camp, and Spandits!, Cullenberg has created opportunities and inspired generations of Maine runners.",
+     "verified": true
+    }
+   ],
+   "awards": [
+    {
+     "award_type": "team_championship",
+     "text": "Led Mt. Blue High School to state championships as coach",
+     "year": null,
+     "count": null,
+     "sentence": "As a longtime Mt. Blue High School coach, she has led state championship teams and guided athletes to success at every level.",
+     "verified": true
+    }
+   ],
+   "results": [],
+   "notable": [
+    "More than 35 years coaching, mentoring and growing Maine's running community",
+    "Longtime Mt. Blue High School coach; led state championship teams",
+    "Built opportunities through Sandy River Track Club, Acadian Running Camp and Spandits!"
+   ],
+   "field_checks": {
+    "born_year": {
+     "value": null,
+     "verified": true
+    },
+    "died_year": {
+     "value": null,
+     "verified": true
+    },
+    "formal_name": {
+     "value": null,
+     "verified": true
+    },
+    "occupation": {
+     "value": "Coach (Mt. Blue High School); more than 35 years of coaching and mentoring",
+     "verified": true
+    }
+   }
+  },
+  {
+   "page_id": 900003,
+   "name": "Dan Dearing",
+   "kind": "person",
+   "class_year": 2026,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [],
+   "high_schools": [],
+   "colleges": [
+    {
+     "name": "University of Maine",
+     "years": null,
+     "degree": null,
+     "sentence": "A University of Maine standout and accomplished multi-sport athlete, he spent more than 30 years coaching at Brunswick High School, where his teams won state championships.",
+     "verified": true
+    }
+   ],
+   "occupation": "Coach (Brunswick High School), more than 30 years",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "Brunswick High School",
+     "years": "more than 30 years",
+     "sentence": "A University of Maine standout and accomplished multi-sport athlete, he spent more than 30 years coaching at Brunswick High School, where his teams won state championships.",
+     "verified": true
+    }
+   ],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "team_championship",
+     "text": "Brunswick High School teams won state championships under his coaching",
+     "year": null,
+     "count": null,
+     "sentence": "A University of Maine standout and accomplished multi-sport athlete, he spent more than 30 years coaching at Brunswick High School, where his teams won state championships.",
+     "verified": true
+    }
+   ],
+   "results": [],
+   "notable": [
+    "University of Maine standout and multi-sport athlete",
+    "More than 30 years coaching at Brunswick High School; teams won state championships",
+    "Remembered for enthusiasm, character and belief in every athlete"
+   ],
+   "field_checks": {
+    "born_year": {
+     "value": null,
+     "verified": true
+    },
+    "died_year": {
+     "value": null,
+     "verified": true,
+     "why": "Bio's past tense and 'legacy lives on' imply he has died, but no year is stated; left null"
+    },
+    "formal_name": {
+     "value": null,
+     "verified": true
+    },
+    "occupation": {
+     "value": "Coach (Brunswick High School), more than 30 years",
+     "verified": true
+    }
+   }
+  },
+  {
+   "page_id": 900004,
+   "name": "Steve Dexter",
+   "kind": "person",
+   "class_year": 2026,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [],
+   "high_schools": [
+    {
+     "name": "Orono High School",
+     "town": "Orono",
+     "years": null,
+     "sentence": "A high school All-American and multiple state record holder at Orono High School, Dexter later dedicated decades to coaching and creating opportunities for young athletes.",
+     "verified": true,
+     "why": "Town taken from the school's name; the bio names only the school"
+    }
+   ],
+   "colleges": [],
+   "occupation": "Coach; director of the Penobscot Middle School Cross Country League",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "youth running (place not stated)",
+     "years": "decades",
+     "sentence": "A high school All-American and multiple state record holder at Orono High School, Dexter later dedicated decades to coaching and creating opportunities for young athletes.",
+     "verified": true
+    },
+    {
+     "role": "other",
+     "where": "Penobscot Middle School Cross Country League (director)",
+     "years": null,
+     "sentence": "As director of the Penobscot Middle School Cross Country League, he has helped thousands discover the joy of running.",
+     "verified": true
+    }
+   ],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "all_american",
+     "text": "High school All-American",
+     "year": null,
+     "count": null,
+     "sentence": "A high school All-American and multiple state record holder at Orono High School, Dexter later dedicated decades to coaching and creating opportunities for young athletes.",
+     "verified": true
+    },
+    {
+     "award_type": "state_record",
+     "text": "Multiple state record holder at Orono High School",
+     "year": null,
+     "count": null,
+     "sentence": "A high school All-American and multiple state record holder at Orono High School, Dexter later dedicated decades to coaching and creating opportunities for young athletes.",
+     "verified": true
+    }
+   ],
+   "results": [],
+   "notable": [
+    "High school All-American and multiple state record holder at Orono High School",
+    "Decades of coaching and creating opportunities for young athletes",
+    "Director of the Penobscot Middle School Cross Country League; helped thousands discover running"
+   ],
+   "field_checks": {
+    "born_year": {
+     "value": null,
+     "verified": true
+    },
+    "died_year": {
+     "value": null,
+     "verified": true
+    },
+    "formal_name": {
+     "value": null,
+     "verified": true
+    },
+    "occupation": {
+     "value": "Coach; director of the Penobscot Middle School Cross Country League",
+     "verified": true
+    }
+   }
+  },
+  {
+   "page_id": 900005,
+   "name": "Patrick O’Malley",
+   "kind": "person",
+   "class_year": 2026,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [],
+   "high_schools": [],
+   "colleges": [
+    {
+     "name": "University of Maine",
+     "years": null,
+     "degree": null,
+     "sentence": "Patrick O’Malley is a University of Maine standout, record-setting distance runner, and longtime leader in the running community.",
+     "verified": true
+    }
+   ],
+   "occupation": "Career with Nike, Reebok and Saucony",
+   "roles": [],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "other",
+     "text": "Nine-time varsity letter winner",
+     "year": null,
+     "count": 9,
+     "sentence": "A nine-time varsity letter winner and 1989 UMaine Student-Athlete of the Year, he earned conference and regional honors while setting America East and Maine 10,000-meter records.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "UMaine Student-Athlete of the Year",
+     "year": 1989,
+     "count": null,
+     "sentence": "A nine-time varsity letter winner and 1989 UMaine Student-Athlete of the Year, he earned conference and regional honors while setting America East and Maine 10,000-meter records.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "Conference and regional honors",
+     "year": null,
+     "count": null,
+     "sentence": "A nine-time varsity letter winner and 1989 UMaine Student-Athlete of the Year, he earned conference and regional honors while setting America East and Maine 10,000-meter records.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "America East 10,000-meter record",
+     "year": null,
+     "count": null,
+     "sentence": "A nine-time varsity letter winner and 1989 UMaine Student-Athlete of the Year, he earned conference and regional honors while setting America East and Maine 10,000-meter records.",
+     "verified": true
+    },
+    {
+     "award_type": "state_record",
+     "text": "Maine 10,000-meter record",
+     "year": null,
+     "count": null,
+     "sentence": "A nine-time varsity letter winner and 1989 UMaine Student-Athlete of the Year, he earned conference and regional honors while setting America East and Maine 10,000-meter records.",
+     "verified": true
+    }
+   ],
+   "results": [],
+   "notable": [
+    "University of Maine standout; nine-time varsity letter winner",
+    "1989 UMaine Student-Athlete of the Year",
+    "Set America East and Maine 10,000-meter records",
+    "Career with Nike, Reebok and Saucony while supporting Maine running programs"
+   ],
+   "field_checks": {
+    "born_year": {
+     "value": null,
+     "verified": true
+    },
+    "died_year": {
+     "value": null,
+     "verified": true
+    },
+    "formal_name": {
+     "value": null,
+     "verified": true
+    },
+    "occupation": {
+     "value": "Career with Nike, Reebok and Saucony",
+     "verified": true
+    }
+   }
+  },
+  {
+   "page_id": 900006,
+   "name": "Jo-Ann Nealey",
+   "kind": "person",
+   "class_year": 2026,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [],
+   "high_schools": [],
+   "colleges": [
+    {
+     "name": "University of Maine",
+     "years": null,
+     "degree": null,
+     "sentence": "A two-time Rhode Island state cross country champion, she became the University of Maine’s first female Cross Country All-American and the first UMaine woman to break the five-minute mile barrier.",
+     "verified": true
+    }
+   ],
+   "occupation": "Coach; decades coaching athletes across Maine",
+   "roles": [
+    {
+     "role": "coach",
+     "where": "across Maine",
+     "years": "decades",
+     "sentence": "A UMaine Hall of Fame inductee, she has spent decades coaching athletes and building opportunities for runners across Maine.",
+     "verified": true
+    }
+   ],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "state_champion",
+     "text": "Two-time Rhode Island state cross country champion",
+     "year": null,
+     "count": 2,
+     "sentence": "A two-time Rhode Island state cross country champion, she became the University of Maine’s first female Cross Country All-American and the first UMaine woman to break the five-minute mile barrier.",
+     "verified": true,
+     "why": "Rhode Island titles, not Maine; award_type state_champion kept as the type covers any state"
+    },
+    {
+     "award_type": "all_american",
+     "text": "University of Maine's first female Cross Country All-American",
+     "year": null,
+     "count": null,
+     "sentence": "A two-time Rhode Island state cross country champion, she became the University of Maine’s first female Cross Country All-American and the first UMaine woman to break the five-minute mile barrier.",
+     "verified": true
+    },
+    {
+     "award_type": "other",
+     "text": "First UMaine woman to break the five-minute mile barrier",
+     "year": null,
+     "count": null,
+     "sentence": "A two-time Rhode Island state cross country champion, she became the University of Maine’s first female Cross Country All-American and the first UMaine woman to break the five-minute mile barrier.",
+     "verified": true
+    },
+    {
+     "award_type": "other_hall_of_fame",
+     "text": "UMaine Hall of Fame inductee",
+     "year": null,
+     "count": null,
+     "sentence": "A UMaine Hall of Fame inductee, she has spent decades coaching athletes and building opportunities for runners across Maine.",
+     "verified": true
+    }
+   ],
+   "results": [],
+   "notable": [
+    "Two-time Rhode Island state cross country champion",
+    "University of Maine's first female Cross Country All-American",
+    "First UMaine woman to break the five-minute mile",
+    "UMaine Hall of Fame inductee; decades coaching across Maine"
+   ],
+   "field_checks": {
+    "born_year": {
+     "value": null,
+     "verified": true
+    },
+    "died_year": {
+     "value": null,
+     "verified": true
+    },
+    "formal_name": {
+     "value": null,
+     "verified": true
+    },
+    "occupation": {
+     "value": "Coach; decades coaching athletes across Maine",
+     "verified": true
+    }
+   }
+  },
+  {
+   "page_id": 900007,
+   "name": "John Rogers",
+   "kind": "person",
+   "class_year": 2026,
+   "formal_name": null,
+   "nicknames": [],
+   "born_year": null,
+   "died_year": null,
+   "hometown": null,
+   "places": [],
+   "high_schools": [],
+   "colleges": [
+    {
+     "name": "University of Florida",
+     "years": null,
+     "degree": null,
+     "sentence": "A five-time All-SEC performer at the University of Florida and two-time Olympic Marathon Trials qualifier, Rogers has strengthened Maine’s running community through coaching, training programs, races, and athlete support while creating a lasting home for runners of all abilities.",
+     "verified": true
+    }
+   ],
+   "occupation": "Founder of Maine Running Company, Maine's first specialty running store; coach",
+   "roles": [
+    {
+     "role": "founder",
+     "where": "Maine Running Company",
+     "years": null,
+     "sentence": "John Rogers is a nationally respected runner, coach, and founder of Maine Running Company, Maine’s first specialty running store.",
+     "verified": true
+    },
+    {
+     "role": "coach",
+     "where": "Maine's running community",
+     "years": null,
+     "sentence": "A five-time All-SEC performer at the University of Florida and two-time Olympic Marathon Trials qualifier, Rogers has strengthened Maine’s running community through coaching, training programs, races, and athlete support while creating a lasting home for runners of all abilities.",
+     "verified": true
+    }
+   ],
+   "clubs": [],
+   "awards": [
+    {
+     "award_type": "other",
+     "text": "Five-time All-SEC performer at the University of Florida",
+     "year": null,
+     "count": 5,
+     "sentence": "A five-time All-SEC performer at the University of Florida and two-time Olympic Marathon Trials qualifier, Rogers has strengthened Maine’s running community through coaching, training programs, races, and athlete support while creating a lasting home for runners of all abilities.",
+     "verified": true
+    },
+    {
+     "award_type": "olympic_trials",
+     "text": "Two-time Olympic Marathon Trials qualifier",
+     "year": null,
+     "count": 2,
+     "sentence": "A five-time All-SEC performer at the University of Florida and two-time Olympic Marathon Trials qualifier, Rogers has strengthened Maine’s running community through coaching, training programs, races, and athlete support while creating a lasting home for runners of all abilities.",
+     "verified": true
+    }
+   ],
+   "results": [],
+   "notable": [
+    "Founder of Maine Running Company, Maine's first specialty running store",
+    "Five-time All-SEC performer at the University of Florida",
+    "Two-time Olympic Marathon Trials qualifier",
+    "Strengthened Maine running through coaching, training programs, races and athlete support"
+   ],
+   "field_checks": {
+    "born_year": {
+     "value": null,
+     "verified": true
+    },
+    "died_year": {
+     "value": null,
+     "verified": true
+    },
+    "formal_name": {
+     "value": null,
+     "verified": true
+    },
+    "occupation": {
+     "value": "Founder of Maine Running Company, Maine's first specialty running store; coach",
+     "verified": true
+    }
+   }
+  }
+ ],
+ "verification": {
+  "checked": 67,
+  "refuted": 0,
+  "corrected": 0,
+  "added": 0
+ }
+}

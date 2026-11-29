@@ -1,0 +1,1956 @@
+{
+  "batch": 2,
+  "inductees": [
+    {
+      "page_id": 68,
+      "name": "Carlton Mendell",
+      "kind": "person",
+      "class_year": 1992,
+      "formal_name": null,
+      "nicknames": [
+        "Iron Man Plus"
+      ],
+      "born_year": 1921,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "This was Carlton Mendell of Portland.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "New Bedford",
+          "state": "MA",
+          "kind": "birthplace",
+          "years": "1921",
+          "sentence": "A native of New Bedford, Massachusetts, born on Oct. 19, 1921, he credits his involvement in athletics to an aunt who gave him a membership at the New Bedford YMCA.",
+          "verified": true
+        },
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "This was Carlton Mendell of Portland.",
+          "verified": true
+        },
+        {
+          "town": "Monroe",
+          "state": "LA",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Mendell did some racing after college as an aviation cadet at Monroe, Louisiana, where he ran the half-mile.",
+          "verified": true,
+          "why": "Supported; he was an aviation cadet there (a military posting rather than a civilian job)."
+        },
+        {
+          "town": "Lonsdale",
+          "state": "RI",
+          "kind": "worked",
+          "years": "1947",
+          "sentence": "In 1940, Mendell played semi-pro football for the Murphy Club of New Bedford, Maryland, and in 1947 played in the New England Pro Football League with Lonsdale in Rhode Island.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Western Maryland College",
+          "years": null,
+          "degree": null,
+          "sentence": "Mendell went to Western Maryland College on a football scholarship.",
+          "verified": true
+        }
+      ],
+      "occupation": "Insurance professional; one-time semi-pro football player",
+      "roles": [
+        {
+          "role": "board",
+          "where": "Maine Running Hall of Fame Selection Committee",
+          "years": "mid 1990s",
+          "sentence": "He began serving on the Maine Running Hall of Fame Selection Committee in the mid 1990s.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Masters",
+          "sentence": "Over the years, Mendell has belonged to the Maine Masters, Maine Rowdies, and the Maine Track Club.",
+          "verified": true
+        },
+        {
+          "name": "Maine Rowdies",
+          "sentence": "Over the years, Mendell has belonged to the Maine Masters, Maine Rowdies, and the Maine Track Club.",
+          "verified": true
+        },
+        {
+          "name": "Maine Track Club",
+          "sentence": "Over the years, Mendell has belonged to the Maine Masters, Maine Rowdies, and the Maine Track Club.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club Runner of the Year",
+          "year": 1989,
+          "count": null,
+          "sentence": "He was named Maine Track Club's \"Runner of the Year\" in 1989, and was chosen Maine Runner of the Year in 1992.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Runner of the Year",
+          "year": 1992,
+          "count": null,
+          "sentence": "He was named Maine Track Club's \"Runner of the Year\" in 1989, and was chosen Maine Runner of the Year in 1992.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Mainely Running athlete of the month, twice",
+          "year": null,
+          "count": 2,
+          "sentence": "He was Mainely Running's \"athlete of the month\" two times.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bruce Ellis Award, Central Maine Striders",
+          "year": 1987,
+          "count": null,
+          "sentence": "He was also presented with the Bruce Ellis Award by the Central Maine Striders in 1987.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "15 national age-group records by age 62",
+          "year": null,
+          "count": 15,
+          "sentence": "By age 62, Mendell, who was 6 feet and 151 pounds, had set 15 national age-group records.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "North American age-group records at 100-K and 50 miles, age 71",
+          "year": 1993,
+          "count": 2,
+          "sentence": "In February, 1993, at age 71, he set North American age-group records for 100-K (11:27:10), and 50 miles (9:21:53).",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Second fastest marathon in his age group in the country, age 70",
+          "year": 1992,
+          "count": null,
+          "sentence": "In 1992, at age 70, he ran the second fastest marathon in his age group in the country, 3:30 and, when he was 71, he set North American records at 100-K and 50 miles.",
+          "verified": true,
+          "why": "Supported as text; it is a national age-group ranking (second fastest), not a win."
+        },
+        {
+          "award_type": "course_record",
+          "text": "Mt. Washington hill climb age-group course record; won age group by over 12 minutes",
+          "year": 1997,
+          "count": null,
+          "sentence": "For instance, in the annual Mt. Washington hill climb in 1997, he won his age group by over 12 minutes and he holds the course record for his age.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Lake Winnipesaukee Relay age-group win with The Maineiac 60s",
+          "year": 1993,
+          "count": null,
+          "sentence": "\"Our team, 'The Maineiac 60s' won our age group that day with a time of 8:09:01,\" said Bradley, \"All is well that ends well!\"",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:30:00",
+          "time_s": 12600,
+          "year": 1992,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1992, at age 70, he ran the second fastest marathon in his age group in the country, 3:30 and, when he was 71, he set North American records at 100-K and 50 miles.",
+          "verified": true,
+          "why": "Bio says \"3:30\"; read as 3 h 30 min for a marathon."
+        },
+        {
+          "event": null,
+          "distance_text": "100K",
+          "distance_km": 100,
+          "time_text": "11:27:10",
+          "time_s": 41230,
+          "year": 1993,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "In February, 1993, at age 71, he set North American age-group records for 100-K (11:27:10), and 50 miles (9:21:53).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "50 miles",
+          "distance_km": 80.467,
+          "time_text": "9:21:53",
+          "time_s": 33713,
+          "year": 1993,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "In February, 1993, at age 71, he set North American age-group records for 100-K (11:27:10), and 50 miles (9:21:53).",
+          "verified": true
+        },
+        {
+          "event": "24-hour race, Brunswick, Maine",
+          "distance_text": "125.5 miles in 24 hours",
+          "distance_km": 201.973,
+          "time_text": "24:00:00",
+          "time_s": 86400,
+          "year": 1984,
+          "place": 1,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "On September 2, 1984, at age 62, he finished first overall in a 24-hour race at Brunswick, Maine, covering 125.5 miles.",
+          "verified": true
+        },
+        {
+          "event": "24-hour race, Westport, New York",
+          "distance_text": "100.5 miles in 24 hours",
+          "distance_km": 161.739,
+          "time_text": "24:00:00",
+          "time_s": 86400,
+          "year": 1986,
+          "place": 1,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "When he was 64, he won another 24-hour race at Westport, New York on July 20, 1986, covering a distance of 100.5 miles.",
+          "verified": true
+        },
+        {
+          "event": "Lake Winnipesaukee Relay Race (team, The Maineiac 60s)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "8:09:01",
+          "time_s": 29341,
+          "year": 1993,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "\"Our team, 'The Maineiac 60s' won our age group that day with a time of 8:09:01,\" said Bradley, \"All is well that ends well!\"",
+          "verified": true
+        },
+        {
+          "event": "Western Maryland College track meet against Johns Hopkins",
+          "distance_text": "880 yards",
+          "distance_km": 0.805,
+          "time_text": null,
+          "time_s": null,
+          "year": 1941,
+          "place": 2,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He also ran the 880 in track and took second in a meet against Johns Hopkins in 1941.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Portland Boys Club 5-Miler (first road race, age 50)",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1972,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Mendell ran his first road race at age 50 in the 1972 Portland Boys Club 5-Miler.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Ran his first road race at age 50, the 1972 Portland Boys Club 5-Miler, after reading an article about Dick Goodie in 1971",
+        "Had run 100 marathons by age 73 and 135 marathons by age 79; ran 84 races in 1992",
+        "Ran 60 to 70 races a year, typically including six marathons, three in the spring and three in the fall",
+        "Set North American age-group records at 100-K (11:27:10) and 50 miles (9:21:53) in February 1993 at age 71",
+        "Won 24-hour races outright at Brunswick, Maine (125.5 miles, 1984) and Westport, New York (100.5 miles, 1986)",
+        "Played semi-pro football for the Murphy Club of New Bedford in 1940 and with Lonsdale in the New England Pro Football League in 1947; ran the 880 at Western Maryland College, second against Johns Hopkins in 1941"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 70,
+      "name": "Dick Goodie",
+      "kind": "person",
+      "class_year": 1992,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1923,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Dick Goodie of Portland was one of the pioneers of modern-day road racing in Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Dick Goodie of Portland was one of the pioneers of modern-day road racing in Maine.",
+          "verified": true
+        },
+        {
+          "town": "Bangor",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Goodie, born March 27, 1923, grew up in Bangor and Bucksport and started running during WWII as part of the U.S. Army's training regimen.",
+          "verified": true
+        },
+        {
+          "town": "Bucksport",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Goodie, born March 27, 1923, grew up in Bangor and Bucksport and started running during WWII as part of the U.S. Army's training regimen.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Runner, race director, author",
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Maine Masters annual road races (Riverside 5-K and 10-K, Father's Day 4-Miler, Elks Club Midi-Marathon, Falmouth 6-Miler, Cape Elizabeth Turkey Trot)",
+          "years": "1969-1978",
+          "sentence": "A runner since 1943, Goodie directed or co-directed five annual Maine Masters-sponsored road races from 1969 through 1978.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine Masters, first director",
+          "years": "1969",
+          "sentence": "Over the years Goodie competed in about 200 road races and was very involved with the Maine Masters, founded in 1969. He was its first director and helped carry out the club's annual five-race program.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "The Maine Quality of Running, the first book about Maine distance runners",
+          "years": "1984",
+          "sentence": "In 1984, Goodie completed a book, The Maine Quality of Running, which was the first book written about Maine distance runners.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Masters",
+          "sentence": "Over the years Goodie competed in about 200 road races and was very involved with the Maine Masters, founded in 1969.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Outstanding Contributor award, 1970 and 1972",
+          "year": 1970,
+          "count": 2,
+          "sentence": "For his years of contribution to the sport, Goodie was honored in 1970 and 1972 with the \"Outstanding Contributor\" award.",
+          "verified": true
+        },
+        {
+          "award_type": "military",
+          "text": "U.S. Army, WWII, discharged December 1945",
+          "year": 1945,
+          "count": null,
+          "sentence": "\"I continued running and racing after my discharge from the army in December 1945 to stay in shape,\" said Goodie in 1994.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Rumford five-miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "31:25",
+          "time_s": 1885,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At age 50 he ran a five-miler at Rumford in 31:25.",
+          "verified": true
+        },
+        {
+          "event": "Waterville four-miler",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "24:09",
+          "time_s": 1449,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At age 52 he ran a four-miler in Waterville in 24:09, and he ran the Portland Boys Club Five-Miler in 31:49.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club Five-Miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "31:49",
+          "time_s": 1909,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At age 52 he ran a four-miler in Waterville in 24:09, and he ran the Portland Boys Club Five-Miler in 31:49.",
+          "verified": true
+        },
+        {
+          "event": "Bucksport 10-miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "66:44",
+          "time_s": 4004,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Another notable performance was a 10-miler at Bucksport, which he ran in 66:44 when he was 53.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "A runner since 1943 who competed in about 200 road races; started running during WWII in the U.S. Army",
+        "First director of the Maine Masters (founded 1969) and directed or co-directed its five annual road races from 1969 through 1978",
+        "Wrote The Maine Quality of Running (1984), the first book about Maine distance runners",
+        "The Maine Masters began the Maine Runner of the Year and Outstanding Contribution to Distance Running awards at the Turkey Trot in the early 1970s",
+        "Diane Fournier and Robin Emery, two of Maine's first women road runners, name him as one of their greatest early influences",
+        "His push to get Ralph Thomas into the Maine Sports Hall of Fame became the movement to create a Maine Running Hall of Fame, put into action by Bob Payne in the late 1980s"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 72,
+      "name": "Donal Matheson",
+      "kind": "person",
+      "class_year": 1992,
+      "formal_name": "Donald Matheson",
+      "nicknames": [
+        "Don"
+      ],
+      "born_year": 1907,
+      "died_year": 1984,
+      "hometown": {
+        "town": "Winslow",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "He finally returned to his native Winslow to teach around 1960.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Winslow",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "He finally returned to his native Winslow to teach around 1960.",
+          "verified": true
+        },
+        {
+          "town": "Fort Fairfield",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He continued his education at Springfield College, and his first teaching assignment was in Fort Fairfield.",
+          "verified": true
+        },
+        {
+          "town": "Charleston",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He later taught and coached football at Higgins Classical Institute in Charleston and later at Rockland High.",
+          "verified": true
+        },
+        {
+          "town": "Rockland",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He later taught and coached football at Higgins Classical Institute in Charleston and later at Rockland High.",
+          "verified": true
+        },
+        {
+          "town": "Winslow",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "around 1960-1972",
+          "sentence": "He finally returned to his native Winslow to teach around 1960. He was director of guidance there until his retirement in 1972.",
+          "verified": true
+        },
+        {
+          "town": "China Lake",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "On the wall of his home at the edge of China Lake was a plaque given to him in 1982 by the Maine Secondary Schools Principals Association.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Winslow High",
+          "town": "Winslow",
+          "years": null,
+          "sentence": "Born Sept. 16, 1907, Matheson was a fine football player while at Winslow High, and it is believed that he also ran track.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Springfield College",
+          "years": null,
+          "degree": null,
+          "sentence": "He continued his education at Springfield College, and his first teaching assignment was in Fort Fairfield.",
+          "verified": true
+        }
+      ],
+      "occupation": "Teacher, football coach and director of guidance; track and cross country official and meet director",
+      "roles": [
+        {
+          "role": "official",
+          "where": "High school and college track and cross country meets",
+          "years": "1935-1984",
+          "sentence": "He was truly the granddaddy of track officials, working at high school and college meets from 1935 until shortly before his death in September, 1984.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Meet director and official, annual state collegiate track and cross country championships",
+          "years": "50 consecutive years",
+          "sentence": "He served as an official and meet director in the annual state collegiate track and cross country championships for 50 consecutive years, an unmatched accomplishment of which Matheson rightfully took pride.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Football, Higgins Classical Institute and Rockland High",
+          "years": null,
+          "sentence": "He later taught and coached football at Higgins Classical Institute in Charleston and later at Rockland High.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Director of guidance, Winslow",
+          "years": "around 1960-1972",
+          "sentence": "He was director of guidance there until his retirement in 1972.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Meet director and coordinator of track officials for indoor meets at Colby",
+          "years": "through 1983-84",
+          "sentence": "Matheson continued officiating year after year through the 1983-84 indoor track season at Colby where he had served as meet director for many years.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Plaque from the Maine Secondary Schools Principals Association for service as track official and state meet director",
+          "year": 1982,
+          "count": null,
+          "sentence": "On the wall of his home at the edge of China Lake was a plaque given to him in 1982 by the Maine Secondary Schools Principals Association.",
+          "verified": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Served Maine runners for 50 years as a track and cross country official and meet director, from 1935 until shortly before his death in September 1984",
+        "Official and meet director at the state collegiate track and cross country championships for 50 consecutive years",
+        "Coordinated track and field officials for all indoor meets at Colby; meets always ran on time",
+        "Football player at Winslow High; Springfield College graduate; taught at Fort Fairfield, Higgins Classical Institute, Rockland High and Winslow",
+        "Died in September 1984 at age 77 after a long bout with cancer; stopped officiating only because of declining health",
+        "Honored in 1982 with a plaque from the Maine Secondary Schools Principals Association"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 74,
+      "name": "Fred Judkins",
+      "kind": "person",
+      "class_year": 1992,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1944,
+      "died_year": null,
+      "hometown": {
+        "town": "Upton",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Fred Judkins was born in May 1944 and attended a one-room school in Upton, Maine, before beginning high school in 1958 at Gould Academy in Bethel, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Upton",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Fred Judkins was born in May 1944 and attended a one-room school in Upton, Maine, before beginning high school in 1958 at Gould Academy in Bethel, Maine.",
+          "verified": true
+        },
+        {
+          "town": "Bangor",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Ironically, he was a four-time second-place finisher at the Bangor Labor Day 5-miler, which passes by his former home.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Gould Academy",
+          "town": "Bethel",
+          "years": "1958-1962",
+          "sentence": "Fred Judkins was born in May 1944 and attended a one-room school in Upton, Maine, before beginning high school in 1958 at Gould Academy in Bethel, Maine.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": "1962-",
+          "degree": null,
+          "sentence": "Enrolling at the University of Maine that fall, he set freshman mile (4:27) and 2-mile (9:39) records in indoor and outdoor track and won the Freshman College Division at the IC4A Cross Country Championships in New York.",
+          "verified": true
+        },
+        {
+          "name": "University of Maine (graduate school)",
+          "years": "after 1973",
+          "degree": null,
+          "sentence": "After serving in the U.S. Army in Vietnam from 1969 to 1973, Fred returned to the University and began graduate school.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "State Class M Cross Country Championship",
+          "year": 1962,
+          "count": null,
+          "sentence": "He won the State Class M Cross Country Championship in 1962.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "Maine 2-mile record; Gould track records in the 880, mile and 2-mile",
+          "year": null,
+          "count": null,
+          "sentence": "He set track records at Gould in the 880, mile and 2-mile and set the Maine 2-mile record.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Freshman College Division at the IC4A Cross Country Championships in New York",
+          "year": null,
+          "count": null,
+          "sentence": "Enrolling at the University of Maine that fall, he set freshman mile (4:27) and 2-mile (9:39) records in indoor and outdoor track and won the Freshman College Division at the IC4A Cross Country Championships in New York.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Elected University of Maine cross-country captain",
+          "year": 1964,
+          "count": null,
+          "sentence": "That November, he was elected cross-country captain.",
+          "verified": true
+        },
+        {
+          "award_type": "military",
+          "text": "U.S. Army in Vietnam",
+          "year": 1969,
+          "count": null,
+          "sentence": "After serving in the U.S. Army in Vietnam from 1969 to 1973, Fred returned to the University and began graduate school.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "First State of Maine finisher at the Boston Marathon, 2:28:33",
+          "year": 1978,
+          "count": null,
+          "sentence": "In April 1978, he was the first State of Maine finisher at the Boston Marathon in 2:28:33, his personal record (PR).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Four-time second-place finisher at the Bangor Labor Day 5-miler",
+          "year": null,
+          "count": 4,
+          "sentence": "Ironically, he was a four-time second-place finisher at the Bangor Labor Day 5-miler, which passes by his former home.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "University of Maine freshman record",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:27",
+          "time_s": 267,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Enrolling at the University of Maine that fall, he set freshman mile (4:27) and 2-mile (9:39) records in indoor and outdoor track and won the Freshman College Division at the IC4A Cross Country Championships in New York.",
+          "verified": true
+        },
+        {
+          "event": "University of Maine freshman record",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:39",
+          "time_s": 579,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Enrolling at the University of Maine that fall, he set freshman mile (4:27) and 2-mile (9:39) records in indoor and outdoor track and won the Freshman College Division at the IC4A Cross Country Championships in New York.",
+          "verified": true
+        },
+        {
+          "event": "University of Maine record, outdoor",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:24",
+          "time_s": 564,
+          "year": 1964,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 1964, Fred set record marks of 9:24 and 9:25 in the outdoor and indoor two-mile, respectively, and 4:17 in the mile.",
+          "verified": true
+        },
+        {
+          "event": "University of Maine record, indoor",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:25",
+          "time_s": 565,
+          "year": 1964,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "In 1964, Fred set record marks of 9:24 and 9:25 in the outdoor and indoor two-mile, respectively, and 4:17 in the mile.",
+          "verified": true
+        },
+        {
+          "event": "University of Maine record",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:17",
+          "time_s": 257,
+          "year": 1964,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 1964, Fred set record marks of 9:24 and 9:25 in the outdoor and indoor two-mile, respectively, and 4:17 in the mile.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:28:33",
+          "time_s": 8913,
+          "year": 1978,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "In April 1978, he was the first State of Maine finisher at the Boston Marathon in 2:28:33, his personal record (PR).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "51:25",
+          "time_s": 3085,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His other PRs include 10 miles in 51:25, 10 kilometers 31:12, and 5 miles 24:52.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:12",
+          "time_s": 1872,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His other PRs include 10 miles in 51:25, 10 kilometers 31:12, and 5 miles 24:52.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:52",
+          "time_s": 1492,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His other PRs include 10 miles in 51:25, 10 kilometers 31:12, and 5 miles 24:52.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1977,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "After a second-place finish at the 1977 Portland Boys Club 5-miler, Fred scrawled these words across the bottom of a newspaper clipping of that event: \"Time to Be First!\"",
+          "verified": true
+        },
+        {
+          "event": "Phillips road race",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1963,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "During his junior and senior years he first entered road races in Maine, winning one in 1963 at Phillips and two in 1964 at Lewiston and Sugarloaf Mountain.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Lewiston road race",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1964,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "During his junior and senior years he first entered road races in Maine, winning one in 1963 at Phillips and two in 1964 at Lewiston and Sugarloaf Mountain.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Sugarloaf Mountain road race",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1964,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "During his junior and senior years he first entered road races in Maine, winning one in 1963 at Phillips and two in 1964 at Lewiston and Sugarloaf Mountain.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Won the 1962 State Class M Cross Country Championship for Gould Academy and set the Maine 2-mile record",
+        "Set University of Maine freshman and sophomore records in the mile and 2-mile; won the IC4A Freshman College Division cross country title in New York",
+        "Won his first road races in Maine: Phillips in 1963, Lewiston and Sugarloaf Mountain in 1964",
+        "Served in the U.S. Army in Vietnam from 1969 to 1973, then returned to the University of Maine for graduate school",
+        "After second place at the 1977 Portland Boys Club 5-miler he wrote \"Time to Be First!\" on the clipping; trained double sessions through the winter",
+        "First State of Maine finisher at the 1978 Boston Marathon in 2:28:33, his PR; other PRs 51:25 for 10 miles, 31:12 for 10K, 24:52 for 5 miles"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 77,
+      "name": "Leona Clapper",
+      "kind": "person",
+      "class_year": 1992,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1930,
+      "died_year": null,
+      "hometown": {
+        "town": "Bucksport",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "A native of North Haven, Leona Clapper, born March 11,1930, is one of the legendary Clapper family of Bucksport, perhaps the best-known running family in road racing from the late 1970s through the '90s.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "North Haven",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1930",
+          "sentence": "A native of North Haven, Leona Clapper, born March 11,1930, is one of the legendary Clapper family of Bucksport, perhaps the best-known running family in road racing from the late 1970s through the '90s.",
+          "verified": true
+        },
+        {
+          "town": "Bucksport",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "It was never her running times that made Bucksport's Leona Clapper someone you'd notice at the top of state race results.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Housewife and mother",
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Central Maine Striders",
+          "sentence": "A member of the Central Maine Striders, she was honored as Strider of the Year in 1986.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Central Maine Striders female Strider of the Year",
+          "year": 1986,
+          "count": null,
+          "sentence": "A member of the Central Maine Striders, she was honored as Strider of the Year in 1986.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bruce Ellis Award, shared with husband Charlie",
+          "year": 1991,
+          "count": null,
+          "sentence": "Voted by Maine's second-largest running club, the Central Maine Striders, as their female Strider of the Year in 1986, Leona also shared the special Bruce Ellis Award with her husband Charlie in 1991 for their contributions to running over the years.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Many course records in the 50-plus age bracket",
+          "year": null,
+          "count": null,
+          "sentence": "Leona was one of only a few women who competed in the 50-plus age bracket during the early 1980s, and she set many course records.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "22:09",
+          "time_s": 1329,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her best career efforts include a 22:09 5k at age 54 in 1984; and a 1:18:52 10-miler at age 52 in 1982, when she also ran her fastest marathon, 3:50:33, in Orono.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:18:52",
+          "time_s": 4732,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her best career efforts include a 22:09 5k at age 54 in 1984; and a 1:18:52 10-miler at age 52 in 1982, when she also ran her fastest marathon, 3:50:33, in Orono.",
+          "verified": true
+        },
+        {
+          "event": "Marathon, Orono",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:50:33",
+          "time_s": 13833,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her best career efforts include a 22:09 5k at age 54 in 1984; and a 1:18:52 10-miler at age 52 in 1982, when she also ran her fastest marathon, 3:50:33, in Orono.",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin 10-K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "45:33",
+          "time_s": 2733,
+          "year": 1981,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among her best races were a 45:33 in the Great Pumpkin 10-K in 1981 at age 51; 22:39 in the Cranberry Island 5-K, 1982; 22:29 in the Terry Fox 5-K, 1984, age 54; and 72:14 15-K at Schoodic Point in 1984.",
+          "verified": true
+        },
+        {
+          "event": "Cranberry Island 5-K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "22:39",
+          "time_s": 1359,
+          "year": 1982,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among her best races were a 45:33 in the Great Pumpkin 10-K in 1981 at age 51; 22:39 in the Cranberry Island 5-K, 1982; 22:29 in the Terry Fox 5-K, 1984, age 54; and 72:14 15-K at Schoodic Point in 1984.",
+          "verified": true
+        },
+        {
+          "event": "Terry Fox 5-K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "22:29",
+          "time_s": 1349,
+          "year": 1984,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among her best races were a 45:33 in the Great Pumpkin 10-K in 1981 at age 51; 22:39 in the Cranberry Island 5-K, 1982; 22:29 in the Terry Fox 5-K, 1984, age 54; and 72:14 15-K at Schoodic Point in 1984.",
+          "verified": true
+        },
+        {
+          "event": "Schoodic Point 15-K",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "72:14",
+          "time_s": 4334,
+          "year": 1984,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among her best races were a 45:33 in the Great Pumpkin 10-K in 1981 at age 51; 22:39 in the Cranberry Island 5-K, 1982; 22:29 in the Terry Fox 5-K, 1984, age 54; and 72:14 15-K at Schoodic Point in 1984.",
+          "verified": true
+        },
+        {
+          "event": "Grand Willey 10-K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "58:13",
+          "time_s": 3493,
+          "year": 1980,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At 49, she was finishing the Grand Willey 10-K in August of '80 in 58:13.",
+          "verified": true
+        },
+        {
+          "event": "Benjamin's 10-K, Bangor",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "45:48",
+          "time_s": 2748,
+          "year": 1981,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Not much to shout about you might think, until you find her at age 50 crossing the finish line in the well-known Benjamin's 10-K in Bangor in November of 1981, in 45:48,\" continued Saint Amand.",
+          "verified": true
+        },
+        {
+          "event": "Paul Bunyan Marathon, Orono",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1980,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Through 1994 she had completed six marathons, her first at the Paul Bunyan Marathon in Orono in 1980, two years after she started running.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started running at 48 in 1978 after watching her children run; one of only a few women in the 50-plus bracket in the early 1980s",
+        "With husband Charles raised twelve children, six of whom took up competitive running; son Gerry became one of the best college distance runners ever at the University of Maine",
+        "Completed six marathons through 1994, the first at the 1980 Paul Bunyan Marathon in Orono; fastest 3:50:33 in Orono in 1982",
+        "Leona and Charlie host runners from all over the state at their home after each summer's Tour du Lac 10-Miler in Bucksport",
+        "Central Maine Striders female Strider of the Year in 1986; shared the Bruce Ellis Award with Charlie in 1991",
+        "Inducted into the Maine Running Hall of Fame at its ceremony in Waterville; known as the unofficial 'mother' of all women runners in Maine"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 92,
+      "name": "Bruno Mazzeo & Emilio Mazzeo",
+      "kind": "pair",
+      "class_year": 1994,
+      "formal_name": null,
+      "nicknames": [
+        "Dave"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Rockland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Bruno and Emilio \"Dave\" Mazzeo of Rockland were among the best long distance runners in the nation during the late 1930s and 1940s.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Rockland",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Bruno and Emilio \"Dave\" Mazzeo of Rockland were among the best long distance runners in the nation during the late 1930s and 1940s.",
+          "verified": true
+        },
+        {
+          "town": "South Portland",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Bruno, who spent his working days as a pipefitter at a South Portland shipyard, fell off a scaffold late in his running career.",
+          "verified": true
+        },
+        {
+          "town": "Jensen Beach",
+          "state": "FL",
+          "kind": "moved_to",
+          "years": "1972-",
+          "sentence": "Since 1972, Bruno Mazzeo has lived in Jensen Beach, Florida.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "VA",
+          "kind": "moved_to",
+          "years": "winter 1945",
+          "sentence": "But in the winter of 1945, Dave headed south to stay with his sister in Virginia and train where it was warmer.",
+          "verified": true,
+          "why": "Supported; a winter stay with his sister to train, not a permanent move."
+        },
+        {
+          "town": null,
+          "state": "HI",
+          "kind": "worked",
+          "years": "1945",
+          "sentence": "Just before getting out of the service in 1945, he won a pair of 10-milers, one in Hawaii where he was stationed, and another in Old Orchard Beach.",
+          "verified": true,
+          "why": "Supported; he was stationed there in the service."
+        },
+        {
+          "town": "Rockland",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He spent most of his working years running a spaghetti house at the end of Old County Road in Rockland.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Rockland High",
+          "town": "Rockland",
+          "years": "graduated 1935",
+          "sentence": "Following high school graduation in 1935, Bruno set his sights on Boston, making frequent hitch-hiking trips south to Massachusetts to enter all the races he could find.",
+          "verified": true,
+          "why": "Bruno at Rockland High is implied by \"Dave ... was also a standout in track at Rockland High\" and his 1935 graduation."
+        },
+        {
+          "name": "Rockland High",
+          "town": "Rockland",
+          "years": "graduated 1940",
+          "sentence": "Dave Mazzeo, born on March 15, 1920, was also a standout in track at Rockland High, winning the state championship Class B mile in 4:49 in 1940.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": "Bruno: pipefitter at a South Portland shipyard; Dave: ran a spaghetti house in Rockland",
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "olympic_trials",
+          "text": "Dave: first alternate on the 1948 U.S. Olympic marathon team as fourth American at Boston",
+          "year": 1948,
+          "count": null,
+          "sentence": "In 1948, Dave ran to a 9th place finish in 2:43:15 at Boston. He was the fourth American to finish, and since this was the official trials for the Olympic marathon he earned a spot as first alternate.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Dave: state championship Class B mile, 4:49",
+          "year": 1940,
+          "count": null,
+          "sentence": "Dave Mazzeo, born on March 15, 1920, was also a standout in track at Rockland High, winning the state championship Class B mile in 4:49 in 1940.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bruno: Knox-Lincoln track meet mile record of 4:42 that stood for 20 years",
+          "year": null,
+          "count": null,
+          "sentence": "Bruno made his name in track, however, and at the annual Knox-Lincoln track meet set a record of 4:42 in the mile that stood for 20 years.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Bruno: 7th at the Boston Marathon",
+          "year": 1944,
+          "count": null,
+          "sentence": "In 1944, he took 7th place in 2:49:06.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Dave: 7th at the Boston Marathon, second American",
+          "year": 1947,
+          "count": null,
+          "sentence": "This was the year that he passed his brother at 20 miles, ending up 7th in 2:38:03.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Dave: won the Portland Boys Club 5-Miler",
+          "year": 1941,
+          "count": null,
+          "sentence": "Dave graduated from high school in 1940, and enlisted in the Air Force in 1941, but not before winning the Portland Boys Club 5-Miler that year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bruno: won the Portland Boys Club 5-Miler in 26:51 the day after Boston",
+          "year": 1942,
+          "count": null,
+          "sentence": "Incredibly, he won the Portland race in an excellent time of 26:51.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bruno: won the Revere 12-Miler three straight years from 1936",
+          "year": 1936,
+          "count": 3,
+          "sentence": "He met with great success, and in one annual race, the Revere 12-Miler, he won three straight years starting in 1936, even beating two-time Boston champ John A. Kelley in the 1937 race.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Dave: won two 10-milers in 1945, in Hawaii and Old Orchard Beach",
+          "year": 1945,
+          "count": 2,
+          "sentence": "Just before getting out of the service in 1945, he won a pair of 10-milers, one in Hawaii where he was stationed, and another in Old Orchard Beach.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Dave: 4th in an AAU exhibition marathon in Los Angeles before the 1948 Olympics",
+          "year": 1948,
+          "count": null,
+          "sentence": "Although the smog just about did him in he managed fourth place among some of the best marathoners in the world.",
+          "verified": true
+        },
+        {
+          "award_type": "military",
+          "text": "Dave: Air Force, 1941 to 1945, Army Ranger training",
+          "year": 1941,
+          "count": null,
+          "sentence": "Dave graduated from high school in 1940, and enlisted in the Air Force in 1941, but not before winning the Portland Boys Club 5-Miler that year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Dave: won five running events in one year at the Knox-Lincoln meet",
+          "year": null,
+          "count": 5,
+          "sentence": "One year at the Knox-Lincoln meet, he won five running events.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bruno: designated \"scratch man\" in a handicap race, which he called his greatest honor",
+          "year": null,
+          "count": null,
+          "sentence": "His greatest honor ever, he said, was one year when he was designated as \"scratch man\" in one of these races.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Knox-Lincoln track meet (Bruno)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:42",
+          "time_s": 282,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Bruno made his name in track, however, and at the annual Knox-Lincoln track meet set a record of 4:42 in the mile that stood for 20 years.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (Bruno)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:47:19",
+          "time_s": 10039,
+          "year": 1942,
+          "place": 12,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1942, he placed 12th among 145 runners in 2:47:19, with Joe Smith of the North Medford Club the winner in 2:25:51.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-Miler (Bruno)",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:51",
+          "time_s": 1611,
+          "year": 1942,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Incredibly, he won the Portland race in an excellent time of 26:51.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (Bruno)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:46:59",
+          "time_s": 10019,
+          "year": 1943,
+          "place": 11,
+          "pr": true,
+          "surface": "road",
+          "sentence": "In 1943, Bruno, who was 5-foot-8 and 129 pounds, placed 11th at Boston in 2:46:59 in a field of 113. It would be his fastest career marathon, but his best-ever finish was yet to come.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (Bruno)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:49:06",
+          "time_s": 10146,
+          "year": 1944,
+          "place": 7,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1944, he took 7th place in 2:49:06.",
+          "verified": true
+        },
+        {
+          "event": "State championship Class B mile (Dave)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:49",
+          "time_s": 289,
+          "year": 1940,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Dave Mazzeo, born on March 15, 1920, was also a standout in track at Rockland High, winning the state championship Class B mile in 4:49 in 1940.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (Dave)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:57:07",
+          "time_s": 10627,
+          "year": 1946,
+          "place": 19,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Dave managed 19th place in 2:57:07 for his first stab at Boston and finished six places ahead of Bruno.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (Dave)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:38:03",
+          "time_s": 9483,
+          "year": 1947,
+          "place": 7,
+          "pr": true,
+          "surface": "road",
+          "sentence": "This was the year that he passed his brother at 20 miles, ending up 7th in 2:38:03.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon, Olympic trials (Dave)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:43:15",
+          "time_s": 9795,
+          "year": 1948,
+          "place": 9,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1948, Dave ran to a 9th place finish in 2:43:15 at Boston.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (Bruno)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1937,
+          "place": 49,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1937, he finished 49th after leading the race for eight miles.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Boston Marathon (Bruno)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1946,
+          "place": 25,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Bruno finished 25th place in 1946, and he ran his last Boston Marathon in 1947, hobbling to the finish with blisters.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Revere 12-Miler (Bruno)",
+          "distance_text": "12 mile",
+          "distance_km": 19.312,
+          "time_text": null,
+          "time_s": null,
+          "year": 1936,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He met with great success, and in one annual race, the Revere 12-Miler, he won three straight years starting in 1936, even beating two-time Boston champ John A. Kelley in the 1937 race.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Revere 12-Miler (Bruno)",
+          "distance_text": "12 mile",
+          "distance_km": 19.312,
+          "time_text": null,
+          "time_s": null,
+          "year": 1937,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He met with great success, and in one annual race, the Revere 12-Miler, he won three straight years starting in 1936, even beating two-time Boston champ John A. Kelley in the 1937 race.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Revere 12-Miler (Bruno)",
+          "distance_text": "12 mile",
+          "distance_km": 19.312,
+          "time_text": null,
+          "time_s": null,
+          "year": 1938,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He met with great success, and in one annual race, the Revere 12-Miler, he won three straight years starting in 1936, even beating two-time Boston champ John A. Kelley in the 1937 race.",
+          "why": "Three straight wins starting in 1936 are 1936, 1937 and 1938.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Portland Boys Club 5-Miler (Dave)",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1941,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Dave graduated from high school in 1940, and enlisted in the Air Force in 1941, but not before winning the Portland Boys Club 5-Miler that year.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "10-miler, Hawaii (Dave)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": null,
+          "time_s": null,
+          "year": 1945,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Just before getting out of the service in 1945, he won a pair of 10-milers, one in Hawaii where he was stationed, and another in Old Orchard Beach.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "10-miler, Old Orchard Beach (Dave)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": null,
+          "time_s": null,
+          "year": 1945,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Just before getting out of the service in 1945, he won a pair of 10-milers, one in Hawaii where he was stationed, and another in Old Orchard Beach.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "AAU exhibition marathon, Los Angeles (Dave)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1948,
+          "place": 4,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Although the smog just about did him in he managed fourth place among some of the best marathoners in the world.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Bruno born Feb. 19, 1916; Emilio \"Dave\" born March 15, 1920; Dave died April 8, 1997 at 77 after losing both legs to circulation problems",
+        "Each brother won the Portland Boys Club 5-Miler (Dave 1941, Bruno 1942) and each placed 7th at the Boston Marathon (Bruno 1944, Dave 1947)",
+        "Dave was fourth American at Boston in 1948, the Olympic trials, and first alternate on the 1948 Olympic marathon team; he could not afford the trip to London",
+        "Dave placed 4th in the AAU exhibition marathon that finished in the Los Angeles Coliseum before 100,000 spectators in 1948",
+        "Bruno won the Revere 12-Miler three straight years from 1936, beating two-time Boston champ John A. Kelley in 1937, hitch-hiking to races and sleeping in a firehouse or on a Boston Common bench",
+        "Parents Carmella Emobalano and Domonic Mazzeo came from Sicily around 1900 and raised ten children; their father died in a quarry fall when Bruno was 10 and Dave 6"
+      ],
+      "checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 86,
+      "name": "John Cassavola",
+      "kind": "person",
+      "class_year": 1994,
+      "formal_name": "John Casavola",
+      "nicknames": [],
+      "born_year": 1916,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Born on Sept. 10, 1916, Portland native John Casavola was a gifted hurdler, sprinter, and an All-State football player who set state records which stood for decades.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1916",
+          "sentence": "Born on Sept. 10, 1916, Portland native John Casavola was a gifted hurdler, sprinter, and an All-State football player who set state records which stood for decades.",
+          "verified": true
+        },
+        {
+          "town": "Windham",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1994",
+          "sentence": "Even at the age of 77 in 1994, when he was a resident of Windham, he was still involved as a volunteer in youth recreational track and field in both Windham and Scarborough.",
+          "verified": true
+        },
+        {
+          "town": "Portsmouth",
+          "state": "NH",
+          "kind": "worked",
+          "years": "1948-1958",
+          "sentence": "From 1948 through 1958 he coached indoor and outdoor track and cross country in New Hampshire, and for three of those years he was also assistant football coach.",
+          "verified": true
+        },
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1958-1974",
+          "sentence": "He returned to Portland to coach at Deering High in 1958, and coached cross country through 1964, and indoor and outdoor track until 1974.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Deering High School",
+          "town": "Portland",
+          "years": null,
+          "sentence": "By his sophomore year at Deering High School, he had developed into a good runner and clearly had great natural speed.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Michigan State",
+          "years": null,
+          "degree": "majored in education",
+          "sentence": "Casavola went on to college at Michigan State where he majored in education and ran track.",
+          "verified": true
+        }
+      ],
+      "occupation": "Teacher and coach (retired from teaching in 1976); track and cross country official and meet director",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Indoor and outdoor track and cross country, New Hampshire (Portsmouth); assistant football coach for three years",
+          "years": "1948-1958",
+          "sentence": "From 1948 through 1958 he coached indoor and outdoor track and cross country in New Hampshire, and for three of those years he was also assistant football coach.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "New Hampshire Clipper Relays, founded and directed",
+          "years": "1949-1958",
+          "sentence": "While in New Hampshire he also founded and directed the New Hampshire Clipper Relays, from 1949 through 1958, and built attendance up to 3,000 spectators.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Convinced New Hampshire to hold a state indoor track championship",
+          "years": "1950",
+          "sentence": "In 1950, Casavola convinced New Hampshire to have a state indoor track championship.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Local 10-mile road race sponsored by the Chamber of Commerce, New Hampshire",
+          "years": null,
+          "sentence": "He also helped with a local 10-mile road race sponsored by the Chamber of Commerce.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Deering High, cross country through 1964, indoor and outdoor track until 1974",
+          "years": "1958-1974",
+          "sentence": "He returned to Portland to coach at Deering High in 1958, and coached cross country through 1964, and indoor and outdoor track until 1974.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "New England Indoor Track Championships, with Frank Grillo",
+          "years": "1950-1952",
+          "sentence": "It was Casavola and Frank Grillo who founded and directed the New England. Indoor Track Championships for three years starting in 1950 until the New England. Principals Association made them stop.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Northern New England Indoor Interscholastic Championships",
+          "years": "1963-1976",
+          "sentence": "In 1963, he started the Northern New England Indoor Interscholastic Championships where the six best teams from the three northern states competed.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Annual relay carnival in Westbrook, sponsored by the Kiwanis",
+          "years": "1965-",
+          "sentence": "Casavola started an annual relay carnival in Westbrook, sponsored by the Kiwanis in 1965, and this meet continues to this day.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Coaches' representative, State Principals Track Committee",
+          "years": "15 years",
+          "sentence": "He served as the coaches' representative for the State Principals Track Committee for 15 years and he served as secretary of the Southwestern Maine Track League for 12 years.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Secretary, Southwestern Maine Track League",
+          "years": "12 years",
+          "sentence": "He served as the coaches' representative for the State Principals Track Committee for 15 years and he served as secretary of the Southwestern Maine Track League for 12 years.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Directed the Southern Maine Regionals cross country meet",
+          "years": "12 years",
+          "sentence": "He helped set up regional cross country meets and directed the Southern Maine Regionals for 12 years.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Track meets, including the Michigan State Championships, New England AAU Championships, Division III National Collegiate Championships and the Maine Junior Olympics (20 years); directed four conference meets at the Portland Expo",
+          "years": "1935-",
+          "sentence": "He has officiated at track meets since 1935 and directed four conference meets at the Portland Expo.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Directed the track program for the Maine National Guard",
+          "years": "15 years",
+          "sentence": "He officiated at the Maine Junior Olympics track meet for 20 years, and he also directed the track program for the Maine National Guard for 15 years.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Youth recreational track and field, Windham and Scarborough",
+          "years": "1994",
+          "sentence": "Even at the age of 77 in 1994, when he was a resident of Windham, he was still involved as a volunteer in youth recreational track and field in both Windham and Scarborough.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Volunteer track coach at Scarborough while Steve Ross recovered; team second in the state meet",
+          "years": null,
+          "sentence": "One year he served as a volunteer track coach at Scarborough while the regular coach, Steve Ross, was recovering from an auto accident.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Football, basketball and baseball",
+          "years": null,
+          "sentence": "In addition to coaching and officiating track and cross country, he coached football, basketball, and baseball.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "state_record",
+          "text": "State indoor 40-yard hurdles record, 5.8 seconds, stood 29 years",
+          "year": null,
+          "count": null,
+          "sentence": "They included the 40-yard hurdles in 5.8 seconds, which stood for 29 years, 300 yards in 36 seconds, which stood for 31 years, and a 40-yard dash record of 4.60 seconds, which has never been broken.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "State indoor 300 yards record, 36 seconds, stood 31 years",
+          "year": null,
+          "count": null,
+          "sentence": "They included the 40-yard hurdles in 5.8 seconds, which stood for 29 years, 300 yards in 36 seconds, which stood for 31 years, and a 40-yard dash record of 4.60 seconds, which has never been broken.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "State indoor 40-yard dash record, 4.60 seconds, never broken",
+          "year": null,
+          "count": null,
+          "sentence": "They included the 40-yard hurdles in 5.8 seconds, which stood for 29 years, 300 yards in 36 seconds, which stood for 31 years, and a 40-yard dash record of 4.60 seconds, which has never been broken.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "State outdoor 220 record, 23 seconds",
+          "year": null,
+          "count": null,
+          "sentence": "He also set a state outdoor record of 23 seconds for the 220.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "All-State football player",
+          "year": null,
+          "count": null,
+          "sentence": "Born on Sept. 10, 1916, Portland native John Casavola was a gifted hurdler, sprinter, and an All-State football player who set state records which stood for decades.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Coach of the Year, Maine Coaches Association, four times",
+          "year": null,
+          "count": 4,
+          "sentence": "He was named Coach of the Year four times by the Maine Coaches Association.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Awards from the Maine Athletic Directors Association and the Maine Officials Association",
+          "year": null,
+          "count": 2,
+          "sentence": "Casavola was honored with awards from the Maine Athletic Directors Association and from the Maine Officials Association for his contribution to athletics.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Trophy given each year in his name at the Southwest Conference Track Meet",
+          "year": null,
+          "count": null,
+          "sentence": "Today, a trophy is given out each year in his name at the Southwest Conference Track Meet.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "First gold medal at age 10 at Camp Gregory in Gray",
+          "year": 1927,
+          "count": null,
+          "sentence": "Casavola won his first gold medal at age 10 at Camp Gregory in Gray. The year was 1927.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "State indoor meet, Portland Expo",
+          "distance_text": "300 yards",
+          "distance_km": 0.274,
+          "time_text": "36",
+          "time_s": 36,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "They included the 40-yard hurdles in 5.8 seconds, which stood for 29 years, 300 yards in 36 seconds, which stood for 31 years, and a 40-yard dash record of 4.60 seconds, which has never been broken.",
+          "verified": true
+        },
+        {
+          "event": "State outdoor record",
+          "distance_text": "220 yards",
+          "distance_km": 0.201,
+          "time_text": "23",
+          "time_s": 23,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He also set a state outdoor record of 23 seconds for the 220.",
+          "verified": true
+        },
+        {
+          "event": "State indoor meet, Portland Expo",
+          "distance_text": "40-yard hurdles",
+          "distance_km": 0.037,
+          "time_text": "5.8",
+          "time_s": 5.8,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "They included the 40-yard hurdles in 5.8 seconds, which stood for 29 years, 300 yards in 36 seconds, which stood for 31 years, and a 40-yard dash record of 4.60 seconds, which has never been broken.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "State indoor meet, Portland Expo",
+          "distance_text": "40-yard dash",
+          "distance_km": 0.037,
+          "time_text": "4.60",
+          "time_s": 4.6,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "They included the 40-yard hurdles in 5.8 seconds, which stood for 29 years, 300 yards in 36 seconds, which stood for 31 years, and a 40-yard dash record of 4.60 seconds, which has never been broken.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Set four state indoor records at the Portland Expo as a Deering High sophomore: 40-yard hurdles 5.8 (stood 29 years), 300 yards 36 seconds (stood 31 years), 40-yard dash 4.60 (never broken); also a state outdoor 220 record of 23 seconds",
+        "Ran track at Michigan State, where he raced against Olympian John Woodroff",
+        "Founded and directed the New Hampshire Clipper Relays (1949-1958), the New England Indoor Track Championships with Frank Grillo (from 1950), the Northern New England Indoor Interscholastic Championships (1963-1976) and the Westbrook Kiwanis relay carnival (1965, still held)",
+        "Coached at Portsmouth and Deering High (1958-1974); his teams consistently won league, regional and state titles; Coach of the Year four times",
+        "Officiated since 1935; in 1994 alone worked 53 indoor and 21 outdoor meets at age 77",
+        "Designed a new, safer high jump pit used until foam pits were developed; recommended separate state indoor meets for schools of different sizes"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    }
+  ],
+  "verification": {
+    "checked": 170,
+    "refuted": 0,
+    "corrected": 0,
+    "added": 20,
+    "notes": "Every time_s recomputed from time_text and matched; every year, place, town and distance read against its sentence. Mendell bio says he was inducted in 1996 while class_year is 1992 (left as is; not a listed fact)."
+  }
+}

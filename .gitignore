@@ -19,3 +19,11 @@ photos/
 build/
 shots/
 *.log
+
+# finisher rows live in Postgres and re-parse from the cached PDFs; the race lists are committed
+data/results/rows_*.jsonl
+
+# the full page scan is regenerated from the cached PDF; the crops the page shows are committed
+data/media/*_page.png
+
+# design variant pages are rebuilt by their scripts; the scripts and pictures are committed

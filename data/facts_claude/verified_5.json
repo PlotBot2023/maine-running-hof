@@ -1,0 +1,2336 @@
+{
+  "batch": 5,
+  "inductees": [
+    {
+      "page_id": 146,
+      "name": "Clyde Stinson",
+      "kind": "person",
+      "class_year": 1997,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "South Deer Isle",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Stinson grew up on the coast of Maine in South Deer Isle.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "South Deer Isle",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Stinson grew up on the coast of Maine in South Deer Isle.",
+          "verified": true
+        },
+        {
+          "town": "Houlton",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "When Stinson graduated from UMaine he found a job in Houlton teaching chemistry and physics.",
+          "verified": true
+        },
+        {
+          "town": "Old Town",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1945",
+          "sentence": "In 1945, he got a job in Old Town “but absolutely hated it,” said his wife, Then, the teacher who was hired to take Stinson’s place in Houlton found another job, and Stinson was asked if he wanted to return.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "NJ",
+          "kind": "worked",
+          "years": "1955-1962",
+          "sentence": "In 1955, he took a teaching job in New Jersey where he taught seven years.",
+          "verified": true
+        },
+        {
+          "town": "Houlton",
+          "state": "ME",
+          "kind": "worked",
+          "years": "retired 1962",
+          "sentence": "But once again, Houlton needed a chemistry teacher, called Stinson, and he returned, retiring there in 1962.",
+          "verified": true
+        },
+        {
+          "town": "Orono",
+          "state": "ME",
+          "kind": "college",
+          "years": null,
+          "sentence": "At the University of Maine at Orono, Stinson found a niche for himself in the university fieldhouse and on the cross country course.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "University of Maine at Orono",
+          "years": null,
+          "degree": null,
+          "sentence": "At the University of Maine at Orono, Stinson found a niche for himself in the university fieldhouse and on the cross country course.",
+          "verified": true
+        }
+      ],
+      "occupation": "High school chemistry and physics teacher; track and cross country coach",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Houlton High School (track and cross country)",
+          "years": null,
+          "sentence": "Clyde Stinson ran on one of the strongest cross country teams the University of Maine ever had and, in addition, he was a highly successful high school track and cross country coach.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Chemistry and physics teacher, Houlton High School (also Old Town 1945, New Jersey 1955-1962)",
+          "years": "retired 1962",
+          "sentence": "When Stinson graduated from UMaine he found a job in Houlton teaching chemistry and physics.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "national_champion",
+          "text": "Coached Houlton High School to the National Interscholastic Cross Country Championship",
+          "year": 1932,
+          "count": 1,
+          "sentence": "His boys from Houlton won the National Interscholastic Cross Country Championship in 1932.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Member of UMaine teams that won three straight New England Cross Country Championships, two New England track championships and placed second in the nationals",
+          "year": null,
+          "count": null,
+          "sentence": "But if it had not been for Stinson and a few other good runners, UMaine would never have won three straight New England Cross Country Championships, two New England track championships, and placed second in the nationals.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Houlton state team cross country titles under Stinson in 1931-1933, 1935, 1937, 1939 and 1953",
+          "year": null,
+          "count": 7,
+          "sentence": "Houlton took state team honors in cross country from 1931 through 1933, as well as in 1935, 1937, 1939, and 1953.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Coached individual state cross country champions Frank Sherwood (1931), Ralph Carpenter (1935), Sterling Hall (1939), Paul Miller (1946) and Joe Grant (1964, 1965)",
+          "year": null,
+          "count": 6,
+          "sentence": "Among them were: Frank Sherwood, 1931; Ralph Carpenter, 1935; Sterling Hall, 1939; Paul Miller, 1946; and Joe Grant, 1964 and 1965.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Coached Houlton to the 1931 state cross country meet win by a very wide margin, five runners in the first 12, Frank Sherwood first with a record",
+          "year": 1931,
+          "count": 1,
+          "sentence": "The next fall, Houlton surprised everyone downstate by winning the state meet by a very wide margin. We placed five runners among the first 12 finishers and Frank Sherwood came in first, breaking the record.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Houlton team labelled by Ted Curtis 'the best high school cross country team ever developed in the state of Maine' (1932)",
+          "year": 1932,
+          "count": null,
+          "sentence": "Ted Curtis. the faculty manager of athletics, labeled the Houlton High School team 'the best high school cross country team ever developed in the state of Maine.'",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Coached the Houlton High School boys to the National Interscholastic Cross Country Championship at Newark, N.J. on Thanksgiving morning, November 24, 1932.",
+        "Ran on one of the strongest cross country teams the University of Maine ever had, alongside Harry Richardson and Bud Lindsay.",
+        "Trained right along with his team as a coach and borrowed $25 to pay for the trip to the 1932 nationals.",
+        "Houlton took state team honors in cross country in 1931 through 1933, 1935, 1937, 1939 and 1953.",
+        "Fred Murphy ran the whole 2.5-mile national race on one shoe with a bloody heel: “Ordinary runners would have quit, but they were a bunch of champions.”",
+        "Taught chemistry and physics in Houlton, with spells in Old Town (1945) and New Jersey (1955), and retired in Houlton in 1962."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "High school chemistry and physics teacher; track and cross country coach",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 150,
+      "name": "Don Smith",
+      "kind": "person",
+      "class_year": 1997,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1918,
+      "died_year": null,
+      "hometown": {
+        "town": "Easton",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Smith grew up in the small Aroostook County town of Easton.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Easton",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Smith grew up in the small Aroostook County town of Easton.",
+          "verified": true
+        },
+        {
+          "town": "Mars Hill",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He taught in the towns of Mars Hill, Easton and Presque Isle.",
+          "verified": true
+        },
+        {
+          "town": "Easton",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He taught in the towns of Mars Hill, Easton and Presque Isle.",
+          "verified": true
+        },
+        {
+          "town": "Presque Isle",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He coached girls and boys basketball and baseball at Easton and, at Presque Isle, he coached basketball, skiing, track, and was athletic director for 12 years.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Easton High",
+          "town": "Easton",
+          "years": null,
+          "sentence": "In high school at Easton, where about 100 students were enrolled, he had played every sport offered.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": null,
+          "degree": "Teacher training, minor in vocational agriculture",
+          "sentence": "Smith went on to the University of Maine where he trained as a teacher, minoring in vocational agriculture.",
+          "verified": true
+        }
+      ],
+      "occupation": "Farmer, high school teacher, coach and athletic director",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Easton (girls and boys basketball, baseball) and Presque Isle (basketball, skiing, track)",
+          "years": "28 years",
+          "sentence": "Throughout his professional life, Smith farmed, taught high school and coached for 28 years.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Athletic director, Presque Isle",
+          "years": "12 years",
+          "sentence": "He coached girls and boys basketball and baseball at Easton and, at Presque Isle, he coached basketball, skiing, track, and was athletic director for 12 years.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "High school teacher, Mars Hill, Easton and Presque Isle",
+          "years": "retired 1978",
+          "sentence": "He taught in the towns of Mars Hill, Easton and Presque Isle.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "new_england_champion",
+          "text": "Three straight New England Cross Country Championships",
+          "year": null,
+          "count": 3,
+          "sentence": "He would go on to win three straight varsity races from 1937 through 1939.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "Five New England track titles in the mile and 880",
+          "year": null,
+          "count": 5,
+          "sentence": "The University of Maine runner won three straight New England Cross Country Championships and won five other New England titles in the mile and 880.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "Won the freshman race at the New England Cross Country Championship",
+          "year": null,
+          "count": 1,
+          "sentence": "Just a few months after setting foot on campus, he won the freshman race at the New England Cross Country Championship.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "New England cross country course record in his senior year",
+          "year": null,
+          "count": 1,
+          "sentence": "In his senior year he set a new course record.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Three straight state meet wins in the 880 and mile",
+          "year": null,
+          "count": 3,
+          "sentence": "Smith went on to win three straight state meets in the 880 and mile, and added five individual New England track championships in these events.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "State record in the 100 yard dash on snowshoes",
+          "year": null,
+          "count": 1,
+          "sentence": "In winter sports he raced on snowshoes and set a state record in the 100 yard dash.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "County cross country title at Houlton in his senior year of high school",
+          "year": null,
+          "count": 1,
+          "sentence": "In his senior year he won the county cross country title at Houlton.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second in the mile at the IC4A track and field championships as a senior",
+          "year": null,
+          "count": null,
+          "sentence": "In the IC4A track and field championships, Smith placed second in his senior year in the mile.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second in the mile at the National Junior AAU meet in Lincoln, Nebraska",
+          "year": 1939,
+          "count": null,
+          "sentence": "On that same trip he stopped off in Lincoln, Nebraska and took second in the mile in the National Junior AAU meet on July 3.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Broke the UMaine mile record by more than six seconds as a sophomore",
+          "year": 1938,
+          "count": null,
+          "sentence": "In only his sophomore year he broke the UMaine mile record by more than six seconds with a 4: 19.4 clocking, erasing a nine-year-old mark set by Victor MacNaughton in 1929.",
+          "verified": true,
+          "why": "Fixed year None -> 1938. Sentence: sophomore year, erasing a nine-year-old mark set in 1929 = 1938."
+        },
+        {
+          "award_type": "other",
+          "text": "Undefeated on snowshoes in the 100, 440 and mile in both his junior and senior years of high school",
+          "year": null,
+          "count": null,
+          "sentence": "He was also undefeated on snowshoes in the 100, 440, and mile in both his junior and senior years.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Varsity letters four straight years in four different sports at Easton High",
+          "year": null,
+          "count": 4,
+          "sentence": "He earned varsity letters four straight years in four different sports.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Placed 6th, 4th, 3rd and 5th in IC4A cross country in his four years",
+          "year": null,
+          "count": null,
+          "sentence": "He placed 6th as a freshman, 4th as a sophomore, 3rd as a junior, and 5th as a senior.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "6th in the mile at the 1939 NCAA Championships in Los Angeles among a field of 21, five seconds off the world record",
+          "year": 1939,
+          "count": null,
+          "sentence": "In other national level competition, in 1939 he was invited to compete in the NCAA Championships in Los Angeles and, among a field of 21, in the mile he took 6th, running his fastest mile ever, 4:13.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "5th in the senior AAU mile behind world record holder Glenn Cunningham (4th)",
+          "year": 1939,
+          "count": null,
+          "sentence": "The following day the senior AAU mile was held and entered in that was the world mile record holder, Glenn Cunningham. Smith also entered. 'That was a great thrill for me. When he passed me I rubbed his elbow. I think he got fourth and I got fifth that day,' Smith said.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second in the 220 at the state meet, in the fastest heat of the day",
+          "year": null,
+          "count": null,
+          "sentence": "Then, in the state meet, he put me in the 220. We had the fastest heat of the day, and I was second in the race.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "UMaine mile record",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:19.4",
+          "time_s": 259,
+          "year": 1938,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In only his sophomore year he broke the UMaine mile record by more than six seconds with a 4: 19.4 clocking, erasing a nine-year-old mark set by Victor MacNaughton in 1929.",
+          "verified": true,
+          "why": "Fixed year None -> 1938. Sentence: nine-year-old mark set in 1929, so the 4:19.4 came in 1938."
+        },
+        {
+          "event": "New England championship meet (New Hampshire)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:18.6",
+          "time_s": 258,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In one New England championship meet at New Hampshire during his junior year he won both the mile and 880, tying meet records in both events (4:18.6. and 1:54.4, respectively).",
+          "verified": true
+        },
+        {
+          "event": "New England championship meet (New Hampshire)",
+          "distance_text": "880",
+          "distance_km": 0.8,
+          "time_text": "1:54.4",
+          "time_s": 114,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In one New England championship meet at New Hampshire during his junior year he won both the mile and 880, tying meet records in both events (4:18.6. and 1:54.4, respectively).",
+          "verified": true
+        },
+        {
+          "event": "NCAA Championships, Los Angeles",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:13",
+          "time_s": 253,
+          "year": 1939,
+          "place": 6,
+          "pr": true,
+          "surface": "track",
+          "sentence": "In other national level competition, in 1939 he was invited to compete in the NCAA Championships in Los Angeles and, among a field of 21, in the mile he took 6th, running his fastest mile ever, 4:13.",
+          "verified": true
+        },
+        {
+          "event": "National Junior AAU meet, Lincoln, Nebraska",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": null,
+          "time_s": null,
+          "year": 1939,
+          "place": 2,
+          "pr": false,
+          "surface": "track",
+          "sentence": "On that same trip he stopped off in Lincoln, Nebraska and took second in the mile in the National Junior AAU meet on July 3.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Senior AAU mile (Glenn Cunningham 4th)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": null,
+          "time_s": null,
+          "year": 1939,
+          "place": 5,
+          "pr": false,
+          "surface": "track",
+          "sentence": "I think he got fourth and I got fifth that day,' Smith said.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "IC4A cross country (freshman)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 6,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He placed 6th as a freshman, 4th as a sophomore, 3rd as a junior, and 5th as a senior.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "IC4A cross country (sophomore)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 4,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He placed 6th as a freshman, 4th as a sophomore, 3rd as a junior, and 5th as a senior.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "IC4A cross country (junior)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 3,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He placed 6th as a freshman, 4th as a sophomore, 3rd as a junior, and 5th as a senior.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "IC4A cross country (senior)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 5,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He placed 6th as a freshman, 4th as a sophomore, 3rd as a junior, and 5th as a senior.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "IC4A track and field championships (senior year)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 2,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In the IC4A track and field championships, Smith placed second in his senior year in the mile.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Won three straight New England Cross Country Championships for the University of Maine, 1937 through 1939, and five New England track titles in the mile and 880.",
+        "Ran 4:13 for the mile at the 1939 NCAA Championships in Los Angeles, five seconds off the world record, finishing 6th.",
+        "Raced the world mile record holder Glenn Cunningham in the senior AAU mile: “When he passed me I rubbed his elbow.”",
+        "Placed 6th, 4th, 3rd and 5th in IC4A cross country in his four years.",
+        "Would likely have competed in the Olympics but for World War II; a 1946 town-baseball knee injury ended his running for good.",
+        "Farmed, taught and coached for 28 years in Mars Hill, Easton and Presque Isle; retired in 1978."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "value": 1918,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "Farmer, high school teacher, coach and athletic director",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 148,
+      "name": "Maurice Toothaker",
+      "kind": "person",
+      "class_year": 1997,
+      "formal_name": null,
+      "nicknames": [
+        "Monty",
+        "The Toothaker Twins"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Phillips",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "The Toothaker Twins, as they were often known in high school running, were born in East Madrid and grew up on a farm 10 miles from the village of Phillips.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "East Madrid",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "The Toothaker Twins, as they were often known in high school running, were born in East Madrid and grew up on a farm 10 miles from the village of Phillips.",
+          "verified": true
+        },
+        {
+          "town": "Phillips",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "The Toothaker Twins, as they were often known in high school running, were born in East Madrid and grew up on a farm 10 miles from the village of Phillips.",
+          "verified": true
+        },
+        {
+          "town": "Nurnberg",
+          "state": null,
+          "kind": "worked",
+          "years": "after WWII",
+          "sentence": "After WWII ended, when he was still finishing up his three years in the army, he ran in seven track meets in Nurnberg, Germany where he’d been stationed.",
+          "verified": true
+        },
+        {
+          "town": "Phillips",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Toothaker spent his life harvesting timber and today lives about a mile from the village and right next door to his brother.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Phillips High School",
+          "town": "Phillips",
+          "years": null,
+          "sentence": "Catching up with them after the race for congratulations, I learned they were the Toothaker twins from Phillips High.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": "Timber harvester",
+      "roles": [
+        {
+          "role": "other",
+          "where": "Honorary starter, Paul Whittemore 5-K in Phillips",
+          "years": null,
+          "sentence": "It was not surprising that when a local annual road race was started several years ago, Toothaker was asked to be the honorary starter.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "U.S. Army, three years, stationed in Nurnberg, Germany",
+          "years": null,
+          "sentence": "After WWII ended, when he was still finishing up his three years in the army, he ran in seven track meets in Nurnberg, Germany where he’d been stationed.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "national_champion",
+          "text": "Won the high school division of the National Interscholastic Cross Country Championship at Branch Brook Park, Newark, N.J.",
+          "year": 1938,
+          "count": 1,
+          "sentence": "He still won the high school division easily.",
+          "verified": true,
+          "why": "Fixed year None -> 1938. Bio: the nationals came two weeks after his senior-year New England's, with people cleaning up after the '38 hurricane; the Portland race the next spring is dated 1939."
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "Won the New England interscholastic cross country championship in his senior year, breaking the course record by 16 seconds",
+          "year": 1938,
+          "count": 1,
+          "sentence": "He ran in the New England’s only in his senior year, breaking the course record by 16 seconds at South Park in Providence, R.I. Monty was clocked in 12:49, winning by six seconds.",
+          "verified": true,
+          "why": "Fixed year None -> 1938. Senior-year New England's; the nationals two weeks later were after the '38 hurricane, and the Portland five-miler 'in 1939' came the following spring."
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Won the state meet mile all four years of high school",
+          "year": null,
+          "count": 4,
+          "sentence": "He won the state meet mile all four years and broke the state record three straight years.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "Broke the state mile record three straight years",
+          "year": null,
+          "count": 3,
+          "sentence": "He won the state meet mile all four years and broke the state record three straight years.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State cross country champion as a sophomore, junior and senior",
+          "year": null,
+          "count": 3,
+          "sentence": "He went on to win in his junior and senior years while Malcolm took second each time.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "State cross country course record as a sophomore and again in his final year",
+          "year": null,
+          "count": 2,
+          "sentence": "Monty broke the course record again in his final year.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Shattered the Portland Boys Club Five Miler course record by 29 seconds",
+          "year": 1939,
+          "count": 1,
+          "sentence": "Toothaker won easily on this rainy day to shatter the course record by 29 seconds in 26:48.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Phillips High School placed 7th in the country at the National Interscholastic Cross Country Championship",
+          "year": 1938,
+          "count": null,
+          "sentence": "Yes, Phillips, the tiny high school with less than 100 students, had placed 7th in the country.",
+          "verified": true,
+          "why": "Fixed award_type 'team_championship' -> 'other', year None -> 1938. A 7th-place team finish is not a championship; type changed to other. Year 1938 as for the nationals."
+        },
+        {
+          "award_type": "military",
+          "text": "Served three years in the army, running seven track meets in Nurnberg, Germany after WWII",
+          "year": null,
+          "count": null,
+          "sentence": "After WWII ended, when he was still finishing up his three years in the army, he ran in seven track meets in Nurnberg, Germany where he’d been stationed.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Phillips placed 9th at the New England interscholastic cross country championship (his senior year)",
+          "year": 1938,
+          "count": null,
+          "sentence": "His brother took 5th in 13:16. Phillips placed 9th in the event.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Scored 18 points, winning the mile and taking second in the 1,000, as Phillips and Cape Elizabeth beat the UMaine freshmen for only the second time in 11 years",
+          "year": null,
+          "count": null,
+          "sentence": "One January Phillips and Cape Elizabeth teamed up in a meet against the UMaine freshman and for only the second time in 11 years, the freshmen, under Coach Chester Jenkins, were beaten. Monty scored 18 points, including a win in the mile followed by his brother; he was second in the 1,000.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "In army track meets in Nurnberg ran the mile and two mile and advanced as far as the meet preceding the Mediterranean Championship",
+          "year": null,
+          "count": null,
+          "sentence": "He ran the mile and two mile and advanced as far the meet preceding the Mediterranean Championship.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:46",
+          "time_s": 286,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His best mile was 4:46, and best half was 2:09.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "880",
+          "distance_km": 0.8,
+          "time_text": "2:09",
+          "time_s": 129,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His best mile was 4:46, and best half was 2:09.",
+          "verified": true
+        },
+        {
+          "event": "New England interscholastic cross country championship, South Park, Providence, R.I.",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "12:49",
+          "time_s": 769,
+          "year": 1938,
+          "place": 1,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He ran in the New England’s only in his senior year, breaking the course record by 16 seconds at South Park in Providence, R.I. Monty was clocked in 12:49, winning by six seconds.",
+          "verified": true,
+          "why": "Fixed year None -> 1938. Senior-year New England's, two weeks before the 1938 nationals."
+        },
+        {
+          "event": "University of Maine race, 2.6 miles",
+          "distance_text": "2.6 miles",
+          "distance_km": 4.184,
+          "time_text": "12:22",
+          "time_s": 742,
+          "year": 1938,
+          "place": null,
+          "pr": true,
+          "surface": "xc",
+          "sentence": "“The fastest race I ever ran was at the University of Maine in 1938,” said Toothaker. “I went two miles and six-tenths in 12 minutes and 22 seconds.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club Five Miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:48",
+          "time_s": 1608,
+          "year": 1939,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Toothaker won easily on this rainy day to shatter the course record by 29 seconds in 26:48.",
+          "verified": true
+        },
+        {
+          "event": "Army track meets, Nurnberg, Germany",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:50",
+          "time_s": 590,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Toothaker’s best two-mile was 9:50.",
+          "verified": true
+        },
+        {
+          "event": "National Interscholastic Cross Country Championship, Branch Brook Park, Newark, N.J. (high school division)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1938,
+          "place": 1,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Toothaker led up until 150 yards from the finish when two 20-year-olds from Seton Hall passed him. But that didn't matter. He still won the high school division easily.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Last race for Phillips High School (half mile)",
+          "distance_text": "880",
+          "distance_km": 0.8,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 2,
+          "pr": false,
+          "surface": "track",
+          "sentence": "The last race I ran for Phillips High School I got beat.' It was a half mile race where he placed second.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Farm boy from Phillips who ran 20 miles round trip to town before he was in high school and milked six cows by hand each morning at 3:30.",
+        "Won the New England interscholastic cross country title in his senior year in 12:49, breaking the course record by 16 seconds.",
+        "Won the high school division of the National Interscholastic Cross Country Championship at Newark, N.J.; tiny Phillips placed 7th in the country.",
+        "Won the state meet mile all four years and broke the state record three straight years; state cross country champion three times.",
+        "Won the 1939 Portland Boys Club Five Miler in 26:48, shattering the course record by 29 seconds.",
+        "Twin brother Malcolm took second behind him at the state cross country meet each year; the pair were known as the Toothaker Twins."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "Timber harvester",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 152,
+      "name": "Sammy Pelletier",
+      "kind": "person",
+      "class_year": 1997,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Fort Kent",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Sammy Pelletier, a native of Fort Kent, started running at an early age, the youngest of 10 children.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Fort Kent",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Sammy Pelletier, a native of Fort Kent, started running at an early age, the youngest of 10 children.",
+          "verified": true
+        },
+        {
+          "town": "Philadelphia",
+          "state": "PA",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "But his real rise in the world of marathoning came during the years he was in optometry school in Philadelphia.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "CA",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "They offered him a rare opportunity to go live in California, just to train for the 1984 Olympics.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Fort Kent Community High",
+          "town": "Fort Kent",
+          "years": "1971-1975",
+          "sentence": "At Fort Kent Community High, from 1971 through 1975, he, like his older brother Bruce, became county champ in cross country.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": "late 1970s",
+          "degree": null,
+          "sentence": "A standout track and cross country runner at the University of Maine during the late 1970s, Pelletier peaked in 1983 when he recorded the fastest marathon ever run by a Mainer in winning the Philadelphia Marathon in 2:15:26.",
+          "verified": true
+        },
+        {
+          "name": "Optometry school in Philadelphia",
+          "years": null,
+          "degree": "Optometry",
+          "sentence": "But his real rise in the world of marathoning came during the years he was in optometry school in Philadelphia.",
+          "verified": true
+        }
+      ],
+      "occupation": "Optometrist (trained in optometry school in Philadelphia; served in the Army 1983 to 1987)",
+      "roles": [
+        {
+          "role": "other",
+          "where": "U.S. Army",
+          "years": "1983-1987",
+          "sentence": "Also while in the Army from 1983 to 1987 he ran in some international cross country races “in places that didn’t mean anything.”",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "olympic_trials",
+          "text": "Ran the 1984 Olympic Trials marathon but did not finish",
+          "year": 1984,
+          "count": 1,
+          "sentence": "He ran in the Olympic Trials in 1984.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Course record at the Portland Boys Club 5-Miler, 23:33, still standing",
+          "year": null,
+          "count": 1,
+          "sentence": "Pelletier also set a course record that exists to this day at the Portland Boys Club 5-Miler, a sizzling 23:33.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Fastest marathon ever run by a Mainer, 2:15:26, winning the Philadelphia Marathon",
+          "year": 1983,
+          "count": null,
+          "sentence": "A standout track and cross country runner at the University of Maine during the late 1970s, Pelletier peaked in 1983 when he recorded the fastest marathon ever run by a Mainer in winning the Philadelphia Marathon in 2:15:26.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Won the college state meet steeplechase in the first year the event was held",
+          "year": null,
+          "count": 1,
+          "sentence": "In track, Pelletier won the college state meet in the steeplechase in the first year they held that event.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "County cross country champion and Eastern Maine champion in high school",
+          "year": null,
+          "count": null,
+          "sentence": "He went on to win the Eastern Maine Championship and took 6th in the state meet.",
+          "verified": true
+        },
+        {
+          "award_type": "military",
+          "text": "Served in the Army 1983 to 1987; ran international military cross country races",
+          "year": null,
+          "count": null,
+          "sentence": "Also while in the Army from 1983 to 1987 he ran in some international cross country races “in places that didn’t mean anything.”",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Member of the strongest UMaine cross country squad in 13 years, with Peter Bridgham, Phil Garland, Bill Pike and Mike Rodin",
+          "year": null,
+          "count": null,
+          "sentence": "At the University of Maine he was a member of the strongest cross country squad the school had seen in 13 years.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Philadelphia Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:15:26",
+          "time_s": 8126,
+          "year": 1983,
+          "place": 1,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A standout track and cross country runner at the University of Maine during the late 1970s, Pelletier peaked in 1983 when he recorded the fastest marathon ever run by a Mainer in winning the Philadelphia Marathon in 2:15:26.",
+          "verified": true
+        },
+        {
+          "event": "Philadelphia Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:16:34",
+          "time_s": 8194,
+          "year": 1982,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Pelletier was clocked in 2:16:34.",
+          "verified": true,
+          "why": "Fixed place 2 -> None. Bio says Scholl won with a 40-second lead and Pelletier was clocked 2:16:34; it never states Pelletier's place."
+        },
+        {
+          "event": "Philadelphia Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:22",
+          "time_s": 8520,
+          "year": 1981,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1981, he put his serious training to the first test, running 2:22 at Philadelphia.",
+          "verified": true
+        },
+        {
+          "event": "Paul Bunyan Marathon, Orono",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:33",
+          "time_s": 9180,
+          "year": 1979,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "It was on a 90-degree day in July, 1979, that he won the Paul Bunyan Marathon in 2:33.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-Miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "23:33",
+          "time_s": 1413,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Pelletier also set a course record that exists to this day at the Portland Boys Club 5-Miler, a sizzling 23:33.",
+          "verified": true
+        },
+        {
+          "event": "Philadelphia Distance Run",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:04:30",
+          "time_s": 3870,
+          "year": null,
+          "place": 10,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He ran in the Philadelphia Distance Run, a half marathon, while in the Army, clocking 1:04:30, taking 10th place among over 7,000 starters.",
+          "verified": true
+        },
+        {
+          "event": "Philadelphia Distance Run",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:04:40",
+          "time_s": 3880,
+          "year": null,
+          "place": 12,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The following year he nearly duplicated that with a 1:04:40 for 12th place on the same course.",
+          "verified": true
+        },
+        {
+          "event": "High school track",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:50",
+          "time_s": 590,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In track he ran a 9:50 two-mile and placed 6th in the state meet.",
+          "verified": true
+        },
+        {
+          "event": "Indoor state meet",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:12",
+          "time_s": 552,
+          "year": null,
+          "place": 2,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "In indoor track he took second in the state in the two-mile, running 9:12.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:20",
+          "time_s": 260,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His best racing distance was the marathon, and his PRs for other distances include: 4:20 for the mile; 14:00 for 5-K (the first half of a 10K race); 23:33 for 5 miles; 29:16 for 10-K; 48:48 for 10 miles; and 1:04:30 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:00",
+          "time_s": 840,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His best racing distance was the marathon, and his PRs for other distances include: 4:20 for the mile; 14:00 for 5-K (the first half of a 10K race); 23:33 for 5 miles; 29:16 for 10-K; 48:48 for 10 miles; and 1:04:30 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:16",
+          "time_s": 1756,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His best racing distance was the marathon, and his PRs for other distances include: 4:20 for the mile; 14:00 for 5-K (the first half of a 10K race); 23:33 for 5 miles; 29:16 for 10-K; 48:48 for 10 miles; and 1:04:30 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "48:48",
+          "time_s": 2928,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His best racing distance was the marathon, and his PRs for other distances include: 4:20 for the mile; 14:00 for 5-K (the first half of a 10K race); 23:33 for 5 miles; 29:16 for 10-K; 48:48 for 10 miles; and 1:04:30 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": "State cross country meet (high school)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 6,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He went on to win the Eastern Maine Championship and took 6th in the state meet.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "State track meet (high school)",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 6,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In track he ran a 9:50 two-mile and placed 6th in the state meet.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "International military cross country championship (Army)",
+          "distance_text": "12K",
+          "distance_km": 12,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 20,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "In one of these races Pelletier remembers averaging 4:51 per mile for 12-K and still finishing only in 20th place, 'running the race of my life.'",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Won the 1983 Philadelphia Marathon in 2:15:26, the fastest marathon ever run by a Mainer, with negative splits of 1:04:50 and 1:04:30.",
+        "Course record holder at the Portland Boys Club 5-Miler, 23:33, a mark that exists to this day.",
+        "Youngest of 10 children of a Fort Kent woodsman; started running at age 11 in 1968 in family races around a 1.5-mile field.",
+        "Trained 130 to 140 miles a week over three years while in optometry school in Philadelphia.",
+        "Ran the 1984 Olympic Trials marathon after the Army sent him to California to train, but did not finish.",
+        "Ran 1:04:30 for 10th place among over 7,000 starters in the Philadelphia Distance Run half marathon."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "Optometrist (trained in optometry school in Philadelphia; served in the Army 1983 to 1987)",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 163,
+      "name": "Harry Richardson and Francis Lindsay",
+      "kind": "pair",
+      "class_year": 1998,
+      "formal_name": null,
+      "nicknames": [
+        "The Heavenly Twins",
+        "Bud"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [
+        {
+          "town": "Lee",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Richardson, a year older then Lindsay, was a native of Lee and ran at Lee Academy, while Lindsay was from Veazie.",
+          "verified": true
+        },
+        {
+          "town": "Veazie",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Richardson, a year older then Lindsay, was a native of Lee and ran at Lee Academy, while Lindsay was from Veazie.",
+          "verified": true
+        },
+        {
+          "town": "Caribou",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "After graduating from UMaine Richardson returned to his home turf, teaching vocational agriculture and coaching track, cross country, and skiing at Caribou.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "MA",
+          "kind": "moved_to",
+          "years": "depression years",
+          "sentence": "He and his wife moved to Massachusetts during the depression years in search of a better job, and he finally landed one at Pratt and Whitney Aircraft in East Hartford, Connecticut.",
+          "verified": true
+        },
+        {
+          "town": "East Hartford",
+          "state": "CT",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He and his wife moved to Massachusetts during the depression years in search of a better job, and he finally landed one at Pratt and Whitney Aircraft in East Hartford, Connecticut.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Lee Academy",
+          "town": "Lee",
+          "years": null,
+          "sentence": "While in high school at Lee Academy, Richardson had run a 4:36 mile under the coaching of Ted Curtis.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": "graduated 1930",
+          "degree": null,
+          "sentence": "He went on to set a UMaine outdoor two-mile record of 9:35.8 in his senior year at his final state meet, while he and Lindsay tied in running a UMaine indoor record in the two-mile, clocking 9:27.4 in 1930, the year they graduated.",
+          "verified": true
+        },
+        {
+          "name": "Springfield College",
+          "years": null,
+          "degree": "Master's degree in personnel and guidance (Lindsay)",
+          "sentence": "During those years he earned a master’s degree in personnel and guidance from Springfield College.",
+          "verified": true
+        }
+      ],
+      "occupation": "Richardson: vocational agriculture teacher, coach and potato farmer in Caribou; Lindsay: headmaster, then Pratt and Whitney Aircraft employee",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Caribou (track, cross country and skiing) - Harry Richardson",
+          "years": "18 years teaching",
+          "sentence": "After graduating from UMaine Richardson returned to his home turf, teaching vocational agriculture and coaching track, cross country, and skiing at Caribou.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Headmaster at a private school - Francis Lindsay",
+          "years": "a couple of years after college",
+          "sentence": "Lindsay served as headmaster at a private school for a couple of years after college but it is uncertain whether he coached any sports.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "national_champion",
+          "text": "Won the National Intercollegiate Cross Country Championships hand-in-hand at Van Cortland Park, New York",
+          "year": 1929,
+          "count": 1,
+          "sentence": "The Maine pair tied in virtually every duel meet they ever raced. They co-won the 1927, 1928, 1929 State Cross Country Championships as well as three straight New England Cross Country Championships, three straight State and New England Two-Mile Championships, and finally capped their careers by winning, hand-in-hand, the National Intercollegiate Cross Country Championships in 1929.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "Six New England championships together: three straight cross country and three straight two-mile",
+          "year": null,
+          "count": 6,
+          "sentence": "Together they won six New England championships and one national title, tying at the finish as they had all through their college careers.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Co-won the 1927, 1928 and 1929 State Cross Country Championships",
+          "year": null,
+          "count": 3,
+          "sentence": "They co-won the 1927, 1928, 1929 State Cross Country Championships as well as three straight New England Cross Country Championships, three straight State and New England Two-Mile Championships, and finally capped their careers by winning, hand-in-hand, the National Intercollegiate Cross Country Championships in 1929.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Three straight State Two-Mile Championships",
+          "year": null,
+          "count": 3,
+          "sentence": "They co-won the 1927, 1928, 1929 State Cross Country Championships as well as three straight New England Cross Country Championships, three straight State and New England Two-Mile Championships, and finally capped their careers by winning, hand-in-hand, the National Intercollegiate Cross Country Championships in 1929.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "Richardson won the freshman race at the New England cross country championships",
+          "year": null,
+          "count": 1,
+          "sentence": "Then, in his freshman year at UMaine, he won the freshman race in the New England’s in cross country.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Richardson second and Lindsay fourth at the National Cross Country Championships in 1927; positions reversed in 1928",
+          "year": 1927,
+          "count": null,
+          "sentence": "Later in the season Richardson would finish second in the National Cross Country Championships while Lindsay took fourth. The following year they reversed positions.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Richardson set the UMaine outdoor two-mile record of 9:35.8; the pair tied for the UMaine indoor two-mile record of 9:27.4 in 1930",
+          "year": 1930,
+          "count": null,
+          "sentence": "He went on to set a UMaine outdoor two-mile record of 9:35.8 in his senior year at his final state meet, while he and Lindsay tied in running a UMaine indoor record in the two-mile, clocking 9:27.4 in 1930, the year they graduated.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Both inducted into the University of Maine Sports Hall of Fame",
+          "year": 1987,
+          "count": null,
+          "sentence": "Both he and Richardson, known in their college days as “The Heavenly Twins,” were inducted into the University of Maine Sports Hall of Fame in 1987.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Led the UMaine team that won the 1927 New England Cross Country Championship meet (score 29) as it had the New England outdoor track title the previous spring",
+          "year": 1927,
+          "count": null,
+          "sentence": "The two led a very strong UMaine team which won the championship meet as they had in outdoor track the previous spring.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Richardson declared the New England cross country winner in a tie with Lindsay in 1927 and again adjudged winner in 1928; in 1929 the official decision went to Lindsay with Richardson second",
+          "year": null,
+          "count": null,
+          "sentence": "In the 1927 N.E. Cross Country Championship in Richardson's sophomore year, he was declared the winner in a tie with Lindsay. ... Again last year (1928) they were the best of the New England pack and came in together, but Richardson for a second time was adjudged the winner. ... But the official decision went to Lindsay, with Richardson second, although they finished stride for stride.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "UMaine 5th as a team at the 1929 National Intercollegiate Cross Country Championships behind Penn, Michigan State, Bates and Syracuse",
+          "year": 1929,
+          "count": null,
+          "sentence": "UMaine's Everett Gunning finished 19th, and other UMaine runners finished in 54th, and 65th place to put the Bears in 5th place in the field behind Penn, Michigan State, Bates, and Syracuse.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Lee Academy high school mile (Richardson)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:36",
+          "time_s": 276,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "While in high school at Lee Academy, Richardson had run a 4:36 mile under the coaching of Ted Curtis.",
+          "verified": true
+        },
+        {
+          "event": "State meet, UMaine outdoor two-mile record (Richardson)",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:35.8",
+          "time_s": 575,
+          "year": 1930,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He went on to set a UMaine outdoor two-mile record of 9:35.8 in his senior year at his final state meet, while he and Lindsay tied in running a UMaine indoor record in the two-mile, clocking 9:27.4 in 1930, the year they graduated.",
+          "verified": true,
+          "why": "Fixed year None -> 1930. Sentence: senior year, final state meet, '1930, the year they graduated'."
+        },
+        {
+          "event": "UMaine indoor two-mile record (Richardson and Lindsay, tied)",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:27.4",
+          "time_s": 567,
+          "year": 1930,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "He went on to set a UMaine outdoor two-mile record of 9:35.8 in his senior year at his final state meet, while he and Lindsay tied in running a UMaine indoor record in the two-mile, clocking 9:27.4 in 1930, the year they graduated.",
+          "verified": true
+        },
+        {
+          "event": "New England Cross Country Championship, Franklin Park, Boston (Richardson and Lindsay)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "29:02.6",
+          "time_s": 1742,
+          "year": 1927,
+          "place": 1,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Richardson and Lindsay were timed in 29:02.6 for the course at Franklin Park in Boston.",
+          "verified": true
+        },
+        {
+          "event": "National Intercollegiate Cross Country Championships, Van Cortland Park, New York (Richardson and Lindsay, dead heat)",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "30:06",
+          "time_s": 1806,
+          "year": 1929,
+          "place": 1,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Even so, their time of 30: 06 came within two seconds of breaking the national record.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "The Heavenly Twins won the 1929 National Intercollegiate Cross Country Championships hand-in-hand at Van Cortland Park, the first double victory in the history of the title chase.",
+        "Together they won six New England championships and one national title, tying at the finish as they had all through their college careers.",
+        "Co-won the 1927, 1928 and 1929 State Cross Country Championships and three straight State and New England Two-Mile Championships.",
+        "Their 30:06 at the 1929 nationals came within two seconds of the national record despite slowing to a trot over the last 100 yards.",
+        "Richardson taught vocational agriculture and coached at Caribou (Emery Plourde: “Harry did more for me than any other coach”), then farmed potatoes until he died in 1958.",
+        "Lindsay worked at Pratt and Whitney Aircraft in East Hartford, earned a master's from Springfield College and died in 1992; both entered the UMaine Sports Hall of Fame in 1987."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true,
+          "why": "Pair entry: bio states Richardson died in 1958 and Lindsay in 1992; one field cannot hold both, left null."
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "Richardson: vocational agriculture teacher, coach and potato farmer in Caribou; Lindsay: headmaster, then Pratt and Whitney Aircraft employee",
+          "verified": true
+        }
+      },
+      "hometown_check": {
+        "verified": true,
+        "why": "Pair entry; no single hometown."
+      }
+    },
+    {
+      "page_id": 155,
+      "name": "Ann Turbyne Andrews",
+      "kind": "person",
+      "class_year": 1998,
+      "formal_name": "Ann Turbyne Andrews",
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Winslow",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "In 1982, she returned to Winslow to teach elementary physical education in Albion and Clinton, and coach track at Lawrence High School.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Winslow",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "When she was a freshman at Winslow High School in the spring of 1972, her physical education teacher, Ernie Gilbert, realized she had the physical and mental attributes to achieve success in the shot put.",
+          "verified": true
+        },
+        {
+          "town": "Dallas",
+          "state": "TX",
+          "kind": "worked",
+          "years": "1980",
+          "sentence": "She worked in Dallas, Texas for an orthopedic surgeon, as a strength trainer in his rehab clinic.",
+          "verified": true
+        },
+        {
+          "town": "Winslow",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1982",
+          "sentence": "In 1982, she returned to Winslow to teach elementary physical education in Albion and Clinton, and coach track at Lawrence High School.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Winslow High School",
+          "town": "Winslow",
+          "years": "1972-1975",
+          "sentence": "When she was a freshman at Winslow High School in the spring of 1972, her physical education teacher, Ernie Gilbert, realized she had the physical and mental attributes to achieve success in the shot put.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine at Orono",
+          "years": null,
+          "degree": null,
+          "sentence": "Since there were only nine inches separating her from second place and two feet from first, Ann decided to postpone attending the University of Maine at Orono where she had been accepted (early decision) the previous fall.",
+          "verified": false,
+          "why": "Bio says only that she was accepted (early decision) and decided to postpone attending UMaine at Orono; it never says she enrolled or studied there."
+        }
+      ],
+      "occupation": "Elementary physical education teacher and track coach; formerly a strength trainer in a rehab clinic",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Lawrence High School track",
+          "years": "1982",
+          "sentence": "In 1982, she returned to Winslow to teach elementary physical education in Albion and Clinton, and coach track at Lawrence High School.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Numerous high school teams and private athletes",
+          "years": null,
+          "sentence": "Since retiring from competition, Ann has coached numerous high school teams and also coached a few people privately.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Strength trainer, orthopedic surgeon's rehab clinic, Dallas, Texas",
+          "years": "1980",
+          "sentence": "She worked in Dallas, Texas for an orthopedic surgeon, as a strength trainer in his rehab clinic.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Elementary physical education teacher, Albion and Clinton",
+          "years": "1982",
+          "sentence": "In 1982, she returned to Winslow to teach elementary physical education in Albion and Clinton, and coach track at Lawrence High School.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "role": "other",
+          "where": "Student teacher, Winslow Junior High",
+          "years": "1979",
+          "sentence": "In the spring of 1979, she did her student teaching at Winslow Junior High.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "olympian",
+          "text": "Made the United States Olympic Team in the shot put with second place at the Olympic trials; the United States boycotted the Moscow Games",
+          "year": 1980,
+          "count": 1,
+          "sentence": "This throw enabled her to fulfill her dream of making the United States Olympic Team.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Second in the Olympic trials shot put, 56 feet 8 1/2 inches",
+          "year": 1980,
+          "count": 1,
+          "sentence": "In June of 1980, Ann threw 56 feet 8 1/2 inches for second place in the Olympic trials.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State champion in the shot put four years",
+          "year": null,
+          "count": 4,
+          "sentence": "During her high school career, Ann was state champion in the shot put for four years and state champion in the discus for three years (she learned how to throw the discus her sophomore year).",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State champion in the discus three years",
+          "year": null,
+          "count": 3,
+          "sentence": "During her high school career, Ann was state champion in the shot put for four years and state champion in the discus for three years (she learned how to throw the discus her sophomore year).",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "Broke the indoor state shot put record, 35 feet 6 1/2 inches, at her first meet after three weeks of training",
+          "year": 1972,
+          "count": 1,
+          "sentence": "At her first track meet in April of 1972, after only three weeks of training, Ann threw 35 feet 6 1-1/2 inches, breaking the indoor state record.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "National high school record in the 8-pound shot, 52 feet 6 inches",
+          "year": 1975,
+          "count": 1,
+          "sentence": "Her senior year (1975), she broke the national high school record in the 8-pound shot with a throw of 52 feet 6 inches.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Won the Junior Nationals shot put and broke the national record, 48 feet 4 3/4 inches",
+          "year": 1975,
+          "count": 1,
+          "sentence": "In June, after graduating in the top 10 percent of her class, Ann not only won the Junior Nationals, but also broke the national record with a throw of 48 feet 4 3⁄4 inches.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Third in the shot put at the Junior Nationals in Gainesville, Florida as a junior, with a confiscated shot and an unfamiliar 4 kilo implement",
+          "year": null,
+          "count": null,
+          "sentence": "She still managed to place 3rd without having practiced with the heavier weight shot put.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "Women's world deadlift record, 410 pounds, at a men's powerlifting meet in Nashua, New Hampshire",
+          "year": 1975,
+          "count": 1,
+          "sentence": "Ann broke the women’s world deadlift record with a lift of 410 pounds, while earning 4th place in the meet.",
+          "verified": true,
+          "why": "Fixed year None -> 1975. Sentence: 'Also during her senior year'; the bio dates her senior year as 1975."
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Won the indoor senior nationals shot put at Madison Square Garden, 51 feet 2 inches, and was chosen for the national team to Leningrad",
+          "year": 1976,
+          "count": 1,
+          "sentence": "In February of 1976, Ann won the indoor senior nationals at Madison Square Garden in New York City with a throw of 51 feet 2 inches.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second at the senior nationals and selected for a national team against the Soviets in San Francisco",
+          "year": 1978,
+          "count": null,
+          "sentence": "She placed second in the Nationals and was selected to be on a national team competing in San Francisco against a Soviet team She also won the Women’s Senior National Powerlifting Championships in her weight division.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Women's Senior National Powerlifting Championships in her weight division, three years in a row (1978, 1979, 1980)",
+          "year": null,
+          "count": 3,
+          "sentence": "In January, for the third year in a row, she won the Women’s National Powerlifting Championships held in Los Angeles, and televised on NBC-TV.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Won the first National Sports Festival in Colorado Springs",
+          "year": 1978,
+          "count": 1,
+          "sentence": "That summer, she won the first National Sports Festival which was held in Colorado Springs, Colorado.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second at the Senior National Track and Field Championships, 55 feet 9 1/2 inches; selected for a national team touring the Soviet Union and Europe",
+          "year": 1979,
+          "count": null,
+          "sentence": "In June, she placed second in the Senior National Track and Field Championships with a throw of 55 feet 9 1/2 inches.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Fourth at the Pan American Games in San Juan, Puerto Rico, missing bronze by one and one-half centimeters",
+          "year": 1979,
+          "count": null,
+          "sentence": "She placed 4th, missing the bronze medal by one and one-half centimeters.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Competed at the World University Games in Mexico City",
+          "year": 1979,
+          "count": null,
+          "sentence": "Later that fall, she was chosen to compete in Mexico City at the World University Games.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "World records in the bench press (264 pounds), deadlift (468 pounds) and total at the Women's National Powerlifting Championships in Los Angeles",
+          "year": 1980,
+          "count": 3,
+          "sentence": "Her bench, deadlift, and total were all world records.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Women's World Powerlifting Championships",
+          "year": 1980,
+          "count": 1,
+          "sentence": "She went on in May to win the Women’s World Powerlifting Championships.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "6th in the discus at the Junior Nationals and 6th in the Senior National competition",
+          "year": 1975,
+          "count": null,
+          "sentence": "She also placed 6th in the discus and 6th in the Senior National competition.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Squatted 454 pounds at the 1980 Women's National Powerlifting Championships; the lifts are still ranked in the top five all-time in the country",
+          "year": 1980,
+          "count": null,
+          "sentence": "In this meet, she squatted 454 pounds, bench pressed 264 pounds, and deadlifted 468 pounds. ... Those lifts are still ranked in the top five all-time best lifts in the country.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Chosen for the senior national team to compete in Leningrad, Russia after the 1976 indoor nationals",
+          "year": 1976,
+          "count": null,
+          "sentence": "From this meet, she was chosen for the senior national team to go to Leningrad, Russia and compete.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Made the 1980 United States Olympic Team in the shot put with 56 feet 8 1/2 inches for second at the trials; the boycott of the Moscow Games kept her from competing.",
+        "Broke the indoor state shot put record at her first meet in April 1972 after only three weeks of training, and the national high school record (52 feet 6 inches) in 1975.",
+        "Won the indoor senior nationals at Madison Square Garden in 1976 and the first National Sports Festival in 1978.",
+        "Three straight Women's National Powerlifting Championships and the 1980 Women's World Powerlifting Championships; her 1980 bench, deadlift and total were world records.",
+        "A fractured right wrist a month before the 1976 Olympic trials sidelined her until the 1977-78 indoor season.",
+        "Returned to Winslow in 1982 to teach physical education and coach track at Lawrence High School, where she met her husband Chuck Andrews."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": "Ann Turbyne Andrews",
+          "verified": true,
+          "why": "Bio heading gives Ann Turbyne Andrews; she competed as Ann Turbyne and married Chuck Andrews in July 1984."
+        },
+        "occupation": {
+          "value": "Elementary physical education teacher and track coach; formerly a strength trainer in a rehab clinic",
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 157,
+      "name": "Bob Payne",
+      "kind": "person",
+      "class_year": 1998,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Raymond",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Bob Payne, of Raymond, Maine, has had an extensive and impressive running history: During the past 20 years, Bob has been a highly successful competitor, race director and volunteer.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Raymond",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Bob Payne, of Raymond, Maine, has had an extensive and impressive running history: During the past 20 years, Bob has been a highly successful competitor, race director and volunteer.",
+          "verified": true
+        },
+        {
+          "town": "Fryeburg",
+          "state": "ME",
+          "kind": "high_school",
+          "years": "1953-",
+          "sentence": "His running history began at Fryeburg Academy where he achieved a half-mile record of 2:09 and a mile-best of 4:49.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Fryeburg Academy",
+          "town": "Fryeburg",
+          "years": "1953-",
+          "sentence": "He was a member of two state cross country championship teams at Fryeburg, running 5th for the team and 12th overall at the state meet in 1953, his freshman year, and running 2nd for the team behind his brother Rayfield and 3rd overall in the 1954 state meet.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": "Businessman",
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Maine Running Hall of Fame",
+          "years": null,
+          "sentence": "In addition, Bob was instrumental in creating the Maine Running Hall of Fame in an effort to enhance the recognition of Maine’s outstanding runners.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Midwinter Classic 10-miler (moved to Cape Elizabeth with Maria Keefe)",
+          "years": "13 years",
+          "sentence": "For 13 years, Bob was the race director for the Midwinter Classic 10-miler.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "YMCA Back Bay 5-K, Portland (co-organized and co-directed with Marla)",
+          "years": "first five years",
+          "sentence": "Bob and Marla co-organized and co-directed the YMCA Back Bay 5-K for the first five years of the race and it continues to be a great fund-raiser for the Portland YMCA.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "New England Telephone Company track team (organized and coached)",
+          "years": "8 years",
+          "sentence": "Bob organized and coached the New England Telephone Company track team for eight years, competing in local and regional track meets.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine Corporate Track Association (MECTA)",
+          "years": "many years",
+          "sentence": "He also served on the board for MECTA for many years and served on the board for the United States Corporate Athletic Association for two years.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "United States Corporate Athletic Association",
+          "years": "2 years",
+          "sentence": "He also served on the board for MECTA for many years and served on the board for the United States Corporate Athletic Association for two years.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine Senior Games",
+          "years": null,
+          "sentence": "Currently, he is serving on the board for the Maine Senior Games.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Special Olympics Maine",
+          "years": "7th year",
+          "sentence": "He is currently serving his seventh year on the board for Special Olympics.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Raymond Recreation Association",
+          "years": null,
+          "sentence": "He has also worked with several sports through the Raymond Recreation Association.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Corporate Track Association (MECTA)",
+          "sentence": "He also served on the board for MECTA for many years and served on the board for the United States Corporate Athletic Association for two years.",
+          "verified": true
+        },
+        {
+          "name": "New England Telephone Company track team",
+          "sentence": "Bob organized and coached the New England Telephone Company track team for eight years, competing in local and regional track meets.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Completed 31 marathons, 15 of them at Boston",
+          "year": null,
+          "count": 15,
+          "sentence": "As of this writing, he has completed 31 marathons, 15 of them at Boston!",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Five Maine Corporate Track Association (MECTA) age group records for the 60 and over division",
+          "year": 1997,
+          "count": 5,
+          "sentence": "The spring and summer of 1997, Bob set five Maine Corporate Track Association (MECTA)) age group records for the 60 and over age group division.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Small company 10-K USCAA National Seniors record of 37:15 in Boulder, Colorado, still standing",
+          "year": 1990,
+          "count": 1,
+          "sentence": "In 1990, Bob set a small company 10-K USCAA National Seniors record of 37: 15 in Boulder, Colorado.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Member of two state cross country championship teams at Fryeburg Academy (1953 and 1954)",
+          "year": null,
+          "count": 2,
+          "sentence": "He was a member of two state cross country championship teams at Fryeburg, running 5th for the team and 12th overall at the state meet in 1953, his freshman year, and running 2nd for the team behind his brother Rayfield and 3rd overall in the 1954 state meet.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Half-mile record of 2:09 at Fryeburg Academy",
+          "year": null,
+          "count": 1,
+          "sentence": "His running history began at Fryeburg Academy where he achieved a half-mile record of 2:09 and a mile-best of 4:49.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Competed successfully at distances from 400 meters to the marathon over 20 years",
+          "year": null,
+          "count": null,
+          "sentence": "He has a breadth of experience that includes successfully competing at running distances from 400 meters to the marathon.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Fryeburg Academy half-mile record",
+          "distance_text": "880",
+          "distance_km": 0.8,
+          "time_text": "2:09",
+          "time_s": 129,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "His running history began at Fryeburg Academy where he achieved a half-mile record of 2:09 and a mile-best of 4:49.",
+          "verified": true
+        },
+        {
+          "event": "Fryeburg Academy mile best",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:49",
+          "time_s": 289,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "His running history began at Fryeburg Academy where he achieved a half-mile record of 2:09 and a mile-best of 4:49.",
+          "verified": true
+        },
+        {
+          "event": "State cross country meet",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1953,
+          "place": 12,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He was a member of two state cross country championship teams at Fryeburg, running 5th for the team and 12th overall at the state meet in 1953, his freshman year, and running 2nd for the team behind his brother Rayfield and 3rd overall in the 1954 state meet.",
+          "verified": true
+        },
+        {
+          "event": "State cross country meet",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 1954,
+          "place": 3,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He was a member of two state cross country championship teams at Fryeburg, running 5th for the team and 12th overall at the state meet in 1953, his freshman year, and running 2nd for the team behind his brother Rayfield and 3rd overall in the 1954 state meet.",
+          "verified": true
+        },
+        {
+          "event": "Maine Coast Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:55:11",
+          "time_s": 10511,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:57:20",
+          "time_s": 10640,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "2:22",
+          "time_s": 142,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "1500m",
+          "distance_km": 1.5,
+          "time_text": "5:02",
+          "time_s": 302,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "indoor",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "5:10",
+          "time_s": 310,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3200m",
+          "distance_km": 3.2,
+          "time_text": "11:01.4",
+          "time_s": 661,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "16:40",
+          "time_s": 1000,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "22:10",
+          "time_s": 1330,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "29:04",
+          "time_s": 1744,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "35:58",
+          "time_s": 2158,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "55:35",
+          "time_s": 3335,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "62:08",
+          "time_s": 3728,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:22:32",
+          "time_s": 4952,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob’s personal records include: 2:55:11, Maine Coast Marathon; 2:57:20, Boston Marathon; 2:22, 800 meters; 5:02, 1500 meters indoors; 5:10, 1 mile; 11:01:4, 3200 meters; 16:40, 5-K; 22:10, 4 miles; 29:04, 5 miles; 35:58, 10-K; 55:35, 15-K; 62:08, 10 miles; and 1:22:32, half marathon.",
+          "verified": true
+        },
+        {
+          "event": "USCAA National Seniors 10-K, Boulder, Colorado (small company record)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "37:15",
+          "time_s": 2235,
+          "year": 1990,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1990, Bob set a small company 10-K USCAA National Seniors record of 37: 15 in Boulder, Colorado.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Instrumental in creating the Maine Running Hall of Fame to enhance the recognition of Maine's outstanding runners.",
+        "Completed 31 marathons, 15 of them at Boston, with a best of 2:55:11 at the Maine Coast Marathon.",
+        "Took up running again at age 38 after a hospital scare left him “a physical wreck”; soon running 30-mile weeks.",
+        "Race director of the Midwinter Classic 10-miler for 13 years, moving it to Cape Elizabeth with Maria Keefe; co-founded the YMCA Back Bay 5-K.",
+        "Set five MECTA 60-and-over age group records in 1997 and a still-standing USCAA National Seniors small-company 10-K record of 37:15 in 1990.",
+        "Ran on two state cross country championship teams at Fryeburg Academy (1953, 1954), finishing 3rd overall in 1954 behind his brother Rayfield."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "value": null,
+          "verified": true
+        },
+        "died_year": {
+          "value": null,
+          "verified": true
+        },
+        "formal_name": {
+          "value": null,
+          "verified": true
+        },
+        "occupation": {
+          "value": "Businessman",
+          "verified": true
+        }
+      }
+    }
+  ],
+  "verification": {
+    "checked": 201,
+    "refuted": 1,
+    "corrected": 9,
+    "added": 37
+  }
+}

@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__, Maine Running Hall of Fame, race plates</title>
+<style>
+:root {
+  --ink:#F5F1EA; --ink2:#DDC4A5; --sand:#E9DDC8; --wood:#C9B08A; --k:#0A1222;
+  --ever:#1F3D2E; --ever2:#2F5A43; --ever3:#3E8E6E; --slate:#2C4A5E; --ocean:#4A7891; --link:#2384BD;
+  --g1:#3A3F44; --g2:#5B636B; --g3:#8B949C;
+  --brass:#D8B25E; --copper:#C8874A;
+  --disp: Georgia, "Times New Roman", serif;
+  --num: "Bahnschrift", "DIN Alternate", system-ui, sans-serif;
+  --body: "Segoe UI", system-ui, sans-serif;
+  --gap: 16px; --pad: 16px; --r: 16px;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html, body { width:100%; height:100%; overflow:hidden; }
+body {
+  font:600 24px/1.25 var(--body); color:var(--ink);
+  background-color:#141d1a;
+  background-image:
+    url("__GRAIN__"),
+    url("__TOPO__"),
+    radial-gradient(1100px 700px at 8% 0%, rgba(62,142,110,.22), transparent 60%),
+    radial-gradient(900px 700px at 100% 100%, rgba(74,120,145,.22), transparent 60%),
+    radial-gradient(700px 500px at 55% 45%, rgba(201,176,138,.07), transparent 70%),
+    linear-gradient(160deg, #121A17 0%, #16201d 45%, #1A2329 100%);
+  background-size: 240px 240px, cover, auto, auto, auto, auto;
+}
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+.page { height:100vh; display:grid; grid-template-columns: clamp(360px, 27vw, 540px) minmax(0,1fr);
+  gap:var(--gap); padding:var(--pad); }
+
+/* ---------- material ---------- */
+.panel { position:relative; border-radius:var(--r);
+  background:
+    linear-gradient(180deg, rgba(233,221,200,.07), rgba(233,221,200,0) 28%),
+    linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%);
+  border:1px solid rgba(233,221,200,.14); border-top-color:rgba(233,221,200,.32);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px rgba(74,120,145,.22),
+    0 18px 36px rgba(0,0,0,.48), 0 2px 0 rgba(0,0,0,.4); }
+.brk { position:absolute; inset:6px; pointer-events:none; z-index:3;
+  --c1:var(--ink2); --c2:var(--ocean); --L:22px; --T:3px;
+  background:
+    linear-gradient(var(--c1),var(--c1)) left top / var(--L) var(--T) no-repeat,
+    linear-gradient(var(--c1),var(--c1)) left top / var(--T) var(--L) no-repeat,
+    linear-gradient(var(--c1),var(--c1)) right top / var(--L) var(--T) no-repeat,
+    linear-gradient(var(--c1),var(--c1)) right top / var(--T) var(--L) no-repeat,
+    linear-gradient(var(--c2),var(--c2)) left bottom / var(--L) var(--T) no-repeat,
+    linear-gradient(var(--c2),var(--c2)) left bottom / var(--T) var(--L) no-repeat,
+    linear-gradient(var(--c2),var(--c2)) right bottom / var(--L) var(--T) no-repeat,
+    linear-gradient(var(--c2),var(--c2)) right bottom / var(--T) var(--L) no-repeat; }
+.well { background:linear-gradient(180deg,#0b1012,#111819); border-radius:12px;
+  box-shadow: inset 0 3px 8px rgba(0,0,0,.7), inset 0 -1px 0 rgba(233,221,200,.08), 0 1px 0 rgba(233,221,200,.06); }
+
+button { font:inherit; color:inherit; cursor:pointer; }
+.btn { min-height:56px; padding:0 22px; border-radius:30px; border:0; position:relative;
+  font:700 24px/1 var(--body); color:var(--ink); display:inline-flex; align-items:center; gap:10px; white-space:nowrap;
+  background:linear-gradient(180deg,#3d5a6d,#2C4A5E 55%,#24404f);
+  box-shadow: 0 0 0 2px #0a0f10, 0 0 0 3px rgba(74,120,145,.7), inset 0 1px 0 rgba(255,255,255,.28),
+    inset 0 -2px 4px rgba(0,0,0,.3), 0 6px 12px rgba(0,0,0,.45); }
+.btn::after { content:""; position:absolute; left:10px; right:10px; top:3px; height:42%; border-radius:30px 30px 14px 14px;
+  background:linear-gradient(180deg, rgba(255,255,255,.22), rgba(255,255,255,0)); pointer-events:none; }
+.btn:hover { box-shadow: 0 0 0 2px #0a0f10, 0 0 0 4px var(--link), inset 0 1px 0 rgba(255,255,255,.3), 0 6px 14px rgba(0,0,0,.5); }
+.btn:focus-visible { outline:4px solid var(--sand); outline-offset:4px; }
+.btn[disabled] { cursor:default; filter:saturate(.3); color:var(--ink2); }
+.btn.go { background:linear-gradient(180deg,#3f7a5d,#2F5A43 55%,#25503b);
+  box-shadow: 0 0 0 2px #0a0f10, 0 0 0 3px rgba(62,142,110,.8), inset 0 1px 0 rgba(255,255,255,.28), 0 6px 12px rgba(0,0,0,.45); }
+.btn svg { width:26px; height:26px; flex:none; }
+.mb { display:flex; flex-direction:column; align-items:center; gap:3px; line-height:1; }
+.mb small { font:700 22px/1 var(--num); color:var(--ink2); font-variant-numeric:tabular-nums; }
+#morebests { min-height:64px; }
+.seg { display:inline-flex; padding:5px; gap:4px; border-radius:34px; }
+.seg .btn { box-shadow:none; background:transparent; padding:0 18px; }
+.seg .btn::after { display:none; }
+.seg .btn[aria-pressed="true"] { background:linear-gradient(180deg,#f3e9d6,#DDC4A5 60%,#cdb38f); color:var(--k);
+  box-shadow: 0 0 0 2px #0a0f10, inset 0 1px 0 rgba(255,255,255,.6), 0 4px 10px rgba(0,0,0,.5); }
+
+/* ---------- left: who they are ---------- */
+.who { display:grid; grid-template-rows: minmax(0,1fr) auto auto; grid-template-columns:minmax(0,1fr); gap:var(--gap); min-height:0; min-width:0; }
+.who > * { min-width:0; }
+.portrait { overflow:hidden; padding:0; min-height:0; display:grid; grid-template-rows:minmax(0,1fr) auto; }
+/* the photo has its own frame above the name band, so the class bib never sits on the photo */
+.portrait .ph { position:relative; min-height:0; overflow:hidden; border-radius:var(--r) var(--r) 0 0; }
+.portrait img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 22%;
+  filter:contrast(1.04) saturate(1.05); }
+.portrait .ph::after { content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg, rgba(10,18,34,0) 72%, rgba(12,18,16,.55)); }
+.nameband { position:relative; z-index:2; display:flex; align-items:center; gap:22px; padding:14px 26px 18px 22px;
+  border-top:1px solid rgba(233,221,200,.22); background:linear-gradient(180deg, rgba(12,18,16,.75), rgba(12,18,16,.2)); }
+.nameband .nm { min-width:0; }
+.nameband h1 { font:700 58px/1 var(--disp); white-space:nowrap; letter-spacing:-.01em; color:var(--ink);
+  text-shadow:0 2px 0 rgba(0,0,0,.6), 0 0 24px rgba(0,0,0,.6); }
+.nameband h1 .split { display:block; height:3px; width:180px; margin:10px 0 10px;
+  background:linear-gradient(90deg, var(--sand) 0 50%, var(--ocean) 50% 100%); border-radius:2px; }
+.nameband .home { font:700 26px/1.2 var(--body); color:var(--ink2); }
+.bib { position:relative; flex:none; z-index:2; width:124px; padding:12px 10px 10px; text-align:center;
+  color:var(--k); border-radius:10px; background:linear-gradient(180deg,#fbf7ee,#efe6d4);
+  box-shadow: 0 0 0 2px rgba(10,18,34,.85), 0 10px 18px rgba(0,0,0,.55), inset 0 -3px 0 rgba(0,0,0,.08);
+  transform:rotate(-3deg); }
+.bib::before { content:""; position:absolute; inset:0; border-radius:10px; pointer-events:none;
+  background:
+    radial-gradient(circle at 12px 12px, #2a2f33 0 3.5px, #a7afb6 3.5px 5.5px, transparent 6px),
+    radial-gradient(circle at calc(100% - 12px) 12px, #2a2f33 0 3.5px, #a7afb6 3.5px 5.5px, transparent 6px),
+    radial-gradient(circle at 12px calc(100% - 12px), #2a2f33 0 3.5px, #a7afb6 3.5px 5.5px, transparent 6px),
+    radial-gradient(circle at calc(100% - 12px) calc(100% - 12px), #2a2f33 0 3.5px, #a7afb6 3.5px 5.5px, transparent 6px); }
+.bib .stripe { display:block; height:8px; margin:-12px -10px 8px; border-radius:10px 10px 0 0;
+  background:linear-gradient(90deg, var(--ever) 0 70%, var(--ocean) 70%); }
+.bib .lbl { font:700 22px/1 var(--body); }
+.bib .yr { font:800 46px/1 var(--num); font-stretch:condensed; letter-spacing:.01em; font-variant-numeric:tabular-nums; }
+
+.crests { background-image:url("__PINES__"), linear-gradient(180deg, rgba(233,221,200,.07), rgba(233,221,200,0) 28%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%);
+  background-repeat:repeat-x, no-repeat, no-repeat; background-position:left bottom, 0 0, 0 0; background-size:auto 70%, auto, auto; }
+.crests { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr); align-items:end; justify-items:center; gap:8px; padding:14px 12px 16px; }
+.crest { display:flex; flex-direction:column; align-items:center; gap:0; position:relative; }
+.crest .cw { position:relative; width:var(--cw,104px); }
+.crest.hero .cw { --cw:132px; }
+.crest svg { display:block; width:100%; height:auto; overflow:visible; }
+.crest .glow { filter:blur(5px); }
+.crest .holo { position:absolute; inset:0; mix-blend-mode:screen; opacity:.7; pointer-events:none;
+  clip-path:polygon(30% 1.8%, 70% 1.8%, 97% 25.5%, 97% 65.5%, 70% 98.2%, 30% 98.2%, 3% 65.5%, 3% 25.5%);
+  background:linear-gradient(110deg, transparent 32%, rgba(103,232,249,.55) 42%, rgba(233,221,200,.7) 50%,
+    rgba(216,178,94,.65) 57%, transparent 68%) no-repeat;
+  background-size:300% 100%; background-position:100% 0; animation:sweep 7s ease-in-out infinite; }
+@keyframes sweep { 0% { background-position:100% 0; } 45%, 100% { background-position:0% 0; } }
+.ribbon { margin-top:-14px; position:relative; z-index:2; padding:6px 18px 7px; text-align:center; max-width:100%;
+  font:700 25px/1.05 var(--num); font-stretch:semi-condensed; color:var(--k); background:var(--rh);
+  background-image:linear-gradient(180deg, rgba(255,255,255,.45), rgba(255,255,255,0) 52%, rgba(0,0,0,.12));
+  clip-path:polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%, 12px 50%);
+  filter:drop-shadow(0 3px 2px rgba(0,0,0,.6)); }
+
+.story { display:grid; grid-template-rows:auto minmax(0,1fr); grid-template-columns:minmax(0,1fr); gap:12px; padding:14px 16px 16px; }
+.tabs { display:flex; gap:4px; padding:5px; border-radius:34px; }
+.tabs .btn { flex:1 1 auto; min-width:0; justify-content:center; padding:0 12px; background:transparent; box-shadow:none; }
+.tabs .btn::after { display:none; }
+.tabs .btn[aria-selected="true"] { background:linear-gradient(180deg,#f3e9d6,#DDC4A5 60%,#cdb38f); color:var(--k);
+  box-shadow: 0 0 0 2px #0a0f10, inset 0 1px 0 rgba(255,255,255,.6), 0 4px 10px rgba(0,0,0,.5); }
+.tbody { height:214px; position:relative; }
+.tpane { position:absolute; inset:0; display:none; }
+.tpane.on { display:flex; flex-direction:column; justify-content:center; gap:10px; }
+.quote { font:700 italic 26px/1.3 var(--disp); color:var(--ink); padding-left:22px; position:relative; }
+.quote::before { content:""; position:absolute; left:0; top:4px; bottom:4px; width:6px; border-radius:3px;
+  background:linear-gradient(180deg, var(--brass), var(--copper)); }
+.cite { font:600 22px/1.2 var(--body); color:var(--ink2); padding-left:22px; }
+.facts { display:flex; flex-direction:column; gap:10px; }
+.fact { display:grid; grid-template-columns:92px 1fr; align-items:center; gap:14px; }
+.fact .fn { font:800 30px/1 var(--num); font-stretch:condensed; color:var(--k); text-align:center; padding:9px 0;
+  border-radius:22px; background:linear-gradient(180deg,#f3e9d6,#DDC4A5 60%,#cdb38f);
+  box-shadow:0 0 0 2px #0a0f10, inset 0 1px 0 rgba(255,255,255,.6), 0 4px 8px rgba(0,0,0,.45); }
+.fact .ft { font:700 24px/1.2 var(--body); }
+.stats { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.stat { padding:8px 12px 10px; display:flex; flex-direction:column; justify-content:center; }
+.stat b { font:800 48px/1 var(--num); font-stretch:condensed; font-variant-numeric:tabular-nums; color:var(--ink); }
+.stat span { font:700 23px/1.15 var(--num); font-stretch:semi-condensed; color:var(--ink2); }
+.stat .narrow { display:none; }
+.pills { display:flex; flex-wrap:wrap; gap:10px; }
+.pill { display:inline-flex; align-items:center; min-height:46px; padding:0 18px; border-radius:26px; position:relative;
+  font:700 24px/1 var(--body); color:var(--ink); white-space:nowrap;
+  background:linear-gradient(180deg,#3a5f50,#2F5A43 60%,#264b38);
+  box-shadow:0 0 0 2px #0a0f10, 0 0 0 3px rgba(62,142,110,.55), inset 0 1px 0 rgba(255,255,255,.25), 0 4px 8px rgba(0,0,0,.45); }
+
+/* ---------- right: what they ran ---------- */
+.ran { display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:var(--gap); min-height:0; min-width:0; }
+
+.bests { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:18px; padding:12px 16px 12px 0; overflow:hidden; }
+.bests .rail { align-self:stretch; display:flex; align-items:center; gap:14px; padding-left:0; }
+.finish { width:18px; align-self:stretch; border-radius:16px 0 0 16px;
+  background:conic-gradient(#F5F1EA 25%, #0d1213 0 50%, #F5F1EA 0 75%, #0d1213 0) 0 0 / 18px 18px;
+  box-shadow: inset -2px 0 0 rgba(0,0,0,.5); }
+.bests h2 { font:700 34px/1.05 var(--disp); display:flex; align-items:center; gap:12px; }
+.bests h2 svg { width:44px; height:44px; flex:none; }
+.bestrow { display:flex; gap:14px; align-items:stretch; min-width:0; overflow:hidden; }
+.best { display:flex; flex-direction:column; align-items:center; gap:8px; flex:none; }
+.sign { font:700 24px/1 var(--body); color:var(--ink); background:var(--ever); padding:7px 14px 8px; border-radius:8px; white-space:nowrap;
+  box-shadow: inset 0 0 0 2px var(--ever), inset 0 0 0 4px var(--ink), 0 0 0 1px #0a0f10, 0 4px 8px rgba(0,0,0,.45); }
+.clockcap { display:inline-flex; align-items:center; padding:7px 14px; border-radius:16px; position:relative;
+  background:linear-gradient(180deg,#151a1c,#050708 55%,#0b0e0f);
+  box-shadow: 0 0 0 2px #000, 0 0 0 3px rgba(233,221,200,.22), inset 0 2px 6px rgba(0,0,0,.9), 0 6px 12px rgba(0,0,0,.5); }
+.clockcap::after { content:""; position:absolute; left:8px; right:8px; top:3px; height:38%; border-radius:12px 12px 6px 6px;
+  background:linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,0)); pointer-events:none; }
+.seg7 { display:block; height:var(--dh, 48px); width:auto; overflow:visible; }
+.seg7 .on { fill:#F7F2E6; }
+.seg7 .off { fill:rgba(247,242,230,.07); }
+.seg7 g.lit { filter:drop-shadow(0 0 4px rgba(247,242,230,.55)); }
+
+.plates { position:relative; min-height:0; }
+.grid { position:absolute; inset:0; display:grid; grid-template-columns:repeat(var(--cols,2), minmax(0,1fr));
+  grid-template-rows:repeat(var(--rows,4), minmax(0,1fr)); gap:var(--gap); }
+.plate { position:relative; display:grid; grid-template-columns:minmax(0,1fr);
+  grid-template-rows:auto auto auto; align-content:space-between; padding:22px 20px 14px; border-radius:18px; min-width:0;
+  background:
+    radial-gradient(circle at 16px 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at 16px calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    repeating-linear-gradient(90deg, #DDC4A5 0 30px, transparent 30px 52px) 0 0 / 100% 5px no-repeat,
+    linear-gradient(180deg, #2a3237 0 9px, transparent 9px),
+    linear-gradient(180deg, rgba(233,221,200,.07), transparent 30%),
+    linear-gradient(160deg, #233330 0%, #1b2624 50%, #1a2329 100%);
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 2px, 0 0, 0 0, 0 0;
+  border:1px solid rgba(233,221,200,.16); border-top-color:rgba(233,221,200,.34);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px rgba(74,120,145,.25), 0 14px 28px rgba(0,0,0,.5);
+  clip-path:inset(0 0 0 0 round 18px); }
+.plate.draw { animation:draw .55s cubic-bezier(.2,.7,.2,1) both; animation-delay:calc(var(--i) * 50ms); }
+@keyframes draw { from { clip-path:inset(0 100% 0 0 round 18px); } to { clip-path:inset(0 0 0 0 round 18px); } }
+.prow1 { display:flex; align-items:baseline; gap:12px; min-width:0; padding:0 18px; }
+.pname { font:700 34px/1.12 var(--disp); white-space:nowrap; overflow:hidden; min-width:0; flex:1 1 auto; }
+.prow2 { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:14px; }
+.disc { width:var(--disc,80px); height:var(--disc,80px); border-radius:50%; display:grid; place-items:center; color:var(--k);
+  font:800 var(--disc-f, 28px)/1 var(--num); font-stretch:condensed; font-variant-numeric:tabular-nums; text-align:center;
+  background:radial-gradient(circle at 34% 28%, #fbf3e3 0, #E9DDC8 30%, #C9B08A 72%, #a88d66 100%);
+  box-shadow: 0 0 0 3px #0a0f10, 0 0 0 5px rgba(221,196,165,.45), inset 0 -4px 8px rgba(0,0,0,.25), inset 0 2px 2px rgba(255,255,255,.6), 0 8px 14px rgba(0,0,0,.55); }
+.disc.nd { font-size:22px; line-height:1.05; }
+.where { display:flex; flex-direction:column; gap:6px; min-width:0; align-items:flex-start; }
+.where .sign { font-size:24px; padding:5px 12px 6px; }
+.town { font:700 24px/1.15 var(--body); color:var(--ink2); }
+.mat { display:flex; flex-wrap:nowrap; gap:10px; padding:6px; border-radius:30px; min-width:0;
+  background:
+    repeating-linear-gradient(90deg, rgba(233,221,200,.05) 0 2px, transparent 2px 10px),
+    linear-gradient(180deg,#0a0e0f,#121819);
+  box-shadow: inset 0 3px 7px rgba(0,0,0,.8), inset 0 -1px 0 rgba(233,221,200,.08); }
+.hp, .ap { display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 16px; border-radius:24px; position:relative;
+  font:700 24px/1 var(--num); white-space:nowrap; font-variant-numeric:tabular-nums; }
+.hp { color:var(--k); background:var(--h);
+  background-image:linear-gradient(180deg, rgba(255,255,255,.5), rgba(255,255,255,0) 50%, rgba(0,0,0,.08));
+  box-shadow:0 0 0 2px #050708, inset 0 1px 0 rgba(255,255,255,.7), 0 3px 6px rgba(0,0,0,.6);
+  clip-path:inset(0 0 0 0 round 24px); }
+.draw .hp { animation:fill .45s ease-out both; animation-delay:calc(var(--i) * 50ms + .25s); }
+@keyframes fill { from { clip-path:inset(0 100% 0 0 round 24px); } to { clip-path:inset(0 0 0 0 round 24px); } }
+.ap { color:var(--ink); background:linear-gradient(180deg,#3d6078,#2C4A5E 60%,#243f50);
+  box-shadow:0 0 0 2px #050708, 0 0 0 3px rgba(74,120,145,.55), inset 0 1px 0 rgba(255,255,255,.25), 0 3px 6px rgba(0,0,0,.6); }
+.ap svg { width:24px; height:24px; flex:none; }
+
+/* compact plates (short windows) */
+.compact .pname { font-size:30px; }
+.compact { --disc:58px; --disc-f:22px; --dh:48px; }
+.compact .clockcap { padding:5px 12px; }
+.compact .where { gap:3px; }
+.compact .where .sign { padding:3px 10px 4px; }
+.compact .plate { padding:16px 14px 8px; }
+.compact .where .sign { padding:4px 10px 5px; }
+.compact .prow2 { gap:10px; }
+.compact .hp, .compact .ap { padding:0 12px; min-height:40px; font-stretch:semi-condensed; gap:5px; }
+.compact .ap svg { width:22px; height:22px; }
+.compact .mat { gap:8px; padding:4px; }
+
+/* the table twin */
+.twin { position:absolute; inset:0; display:none; padding:12px 16px; }
+.twin.on { display:block; }
+.twin table { width:100%; height:100%; border-collapse:separate; border-spacing:0 6px; table-layout:fixed; }
+.twin th { font:700 22px/1.1 var(--body); color:var(--ink2); text-align:left; padding:0 12px; }
+.twin td { font:600 24px/1.15 var(--body); padding:4px 12px; background:rgba(233,221,200,.05);
+  border-top:1px solid rgba(233,221,200,.08); }
+.twin td:first-child { border-radius:12px 0 0 12px; } .twin td:last-child { border-radius:0 12px 12px 0; }
+.twin td.n { font:700 26px/1 var(--num); font-variant-numeric:tabular-nums; }
+.twin .hp { min-height:40px; }
+
+/* the colour key */
+.key { position:absolute; right:0; bottom:0; z-index:6; width:min(660px, 100%); padding:14px 20px; display:none; }
+.key.on { display:block; }
+.key h3 { font:700 30px/1.1 var(--disp); margin-bottom:8px; }
+.key ol { list-style:none; display:grid; gap:6px; }
+.key li { display:grid; grid-template-columns:60px 1fr auto; align-items:center; gap:14px; font:700 24px/1.1 var(--body); }
+.key li em { font:600 22px/1 var(--num); font-style:normal; color:var(--ink2); }
+.key ol { gap:4px !important; }
+.key li i { height:30px; border-radius:17px; box-shadow:0 0 0 2px #050708, inset 0 1px 0 rgba(255,255,255,.6); }
+.key p { font:600 22px/1.25 var(--body); color:var(--ink2); margin-top:10px; }
+
+.bar { display:flex; align-items:center; gap:12px; padding:10px 14px; overflow:hidden;
+  background:
+    linear-gradient(180deg, transparent 0 14%, rgba(245,241,234,.20) 14% 15.5%, transparent 15.5% 84.5%, rgba(245,241,234,.20) 84.5% 86%, transparent 86%),
+    linear-gradient(180deg, #353b40, #2c3236); }
+.bar .sp { flex:1 1 0; min-width:0; }
+.lane { min-height:56px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border-radius:12px;
+  font:800 26px/1 var(--num); font-variant-numeric:tabular-nums; white-space:nowrap; color:var(--ink);
+  background:linear-gradient(180deg,#25503b,#1F3D2E); box-shadow: inset 0 0 0 2px rgba(245,241,234,.85), 0 0 0 2px #0a0f10, 0 4px 8px rgba(0,0,0,.4); }
+
+@media (max-height:820px) {
+  :root { --gap:12px; --pad:12px; }
+  .nameband h1 { font-size:46px; }
+  .nameband .home { font-size:24px; }
+  .nameband { padding:8px 18px 10px 14px; gap:16px; }
+  .nameband h1 .split { margin:6px 0 6px; }
+  .bib { width:92px; padding:9px 6px 6px; }
+  .bib .stripe { height:6px; margin:-9px -6px 5px; }
+  .bib .yr { font-size:34px; }
+  .nameband h1 { font-size:40px; white-space:nowrap; }
+  .nameband { padding:8px 12px 10px 12px !important; gap:12px !important; }
+  .crests { padding:10px 8px 12px; }
+  .ribbon { padding:5px 14px 6px; }
+  .story { padding:10px 12px 12px; gap:8px; }
+  .quote { font-size:24px; }
+  .bests h2 { font-size:30px; }
+  .bests h2 .bt { display:none; }
+  .bests { padding:6px 12px 6px 0; gap:12px; }
+  .best { gap:5px; }
+  .best .sign { padding:3px 12px 4px; }
+  .best .clockcap { padding:5px 12px; }
+  .tabs .btn { padding:0 6px; }
+  .tabs { gap:2px; padding:4px; }
+  .ribbon { font-size:22px; padding:5px 11px 6px; }
+  .crests { gap:4px; padding:8px 8px 10px; }
+  .crest .cw { --cw:68px; } .crest.hero .cw { --cw:86px; }
+  .ribbon { margin-top:-10px; }
+  .facts { gap:6px; }
+  .cite { display:none; }
+  .stat .wide { display:none; } .stat .narrow { display:inline; }
+  .stat { padding:6px 10px 8px; }
+  .stats { gap:8px; }
+  .fact .fn { padding:7px 0; }
+  .compact .prow1 { padding:0 12px; }
+  .fact { grid-template-columns:84px 1fr; gap:10px; }
+  .bar { padding:8px 10px; gap:8px; }
+  .btn { padding:0 16px; }
+  .seg .btn { padding:0 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+  .plate.draw, .draw .hp { clip-path:none; }
+}
+/* ---------- any inductee: the columns stack their sections; a section with nothing to show is left out ---------- */
+.who, .ran { display:flex; flex-direction:column; }
+.who > .portrait { flex:1 1 0; }
+.who > .crests, .who > .story { flex:none; }
+.ran > .bests, .ran > .bar { flex:none; }
+.ran > .plates { flex:1 1 0; }
+.hide { display:none !important; }
+.page.few { grid-template-columns: clamp(400px, 34vw, 660px) minmax(0,1fr); }
+.few .ran > .plates { flex:0 0 var(--rowh, 214px); }
+.ran > .board { flex:1 1 0; min-height:0; display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:var(--gap); }
+.board.one { grid-template-columns:minmax(0,1fr); }
+.nameband .nm { flex:1 1 auto; }
+.portrait { grid-template-columns:minmax(0,1fr); }
+.tabs .btn[aria-selected="true"] .mb small { color:#24404f; }
+.mat.tight { gap:6px; }
+.where.tight .town, .where.tight .sign { font-size:22px; }
+.where.tight .sign { white-space:normal; line-height:1.05; }
+.where.tight .town { overflow-wrap:anywhere; }
+.mat.tight .hp, .mat.tight .ap { font-size:22px; padding:0 10px; font-stretch:condensed; gap:4px; }
+.mat.tight .ap svg { width:20px; height:20px; }
+a.ph { display:block; color:inherit; text-decoration:none; }
+a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
+.ph .open { position:absolute; right:14px; bottom:14px; z-index:2; display:inline-flex; align-items:center; gap:8px;
+  min-height:44px; padding:0 16px; border-radius:24px; font:700 22px/1 var(--body); color:var(--ink);
+  background:rgba(10,18,20,.78); box-shadow:0 0 0 2px #050708, 0 0 0 3px rgba(233,221,200,.35); }
+.ph .open svg { width:22px; height:22px; }
+
+/* the bib-style name plate, when there is no photo */
+.ph.np { display:grid; place-items:center; padding:26px 30px; border-radius:var(--r);
+  background:radial-gradient(80% 70% at 50% 40%, rgba(74,120,145,.18), transparent 70%); }
+.bigbib { position:relative; width:100%; max-width:560px; height:100%; display:flex; flex-direction:column;
+  justify-content:safe center; align-items:center; text-align:center; gap:8px; padding:34px 28px 22px; overflow:hidden;
+  color:var(--k); border-radius:16px; background:linear-gradient(180deg,#fbf7ee,#efe6d4);
+  box-shadow: 0 0 0 3px rgba(10,18,34,.85), 0 18px 30px rgba(0,0,0,.6), inset 0 -4px 0 rgba(0,0,0,.08);
+  transform:rotate(-1.2deg); }
+.bigbib::before { content:""; position:absolute; inset:0; border-radius:16px; pointer-events:none;
+  background:
+    radial-gradient(circle at 18px 30px, #2a2f33 0 5px, #a7afb6 5px 8px, transparent 8.5px),
+    radial-gradient(circle at calc(100% - 18px) 30px, #2a2f33 0 5px, #a7afb6 5px 8px, transparent 8.5px),
+    radial-gradient(circle at 18px calc(100% - 18px), #2a2f33 0 5px, #a7afb6 5px 8px, transparent 8.5px),
+    radial-gradient(circle at calc(100% - 18px) calc(100% - 18px), #2a2f33 0 5px, #a7afb6 5px 8px, transparent 8.5px); }
+.bigbib .stripe { position:absolute; left:0; right:0; top:0; height:16px; border-radius:16px 16px 0 0;
+  background:linear-gradient(90deg, var(--ever) 0 70%, var(--ocean) 70%); }
+.bigbib .org { font:800 24px/1.15 var(--body); letter-spacing:.06em; text-transform:uppercase; color:#1F3D2E; }
+.bigbib .cls { font:700 26px/1 var(--body); color:#2C4A5E; margin-top:4px; }
+.bigbib .yr { font:800 140px/.92 var(--num); font-stretch:condensed; letter-spacing:.01em; font-variant-numeric:tabular-nums; }
+.bigbib h1 { font:700 60px/1.12 var(--disp); padding-bottom:2px; color:var(--k); max-width:100%; overflow-wrap:break-word; }
+.bigbib .bhome { font:700 26px/1.2 var(--body); color:#2C4A5E; }
+.bigbib .tear { align-self:stretch; margin-top:8px; padding-top:10px; border-top:3px dashed rgba(10,18,34,.38);
+  font:700 24px/1.2 var(--body); color:#3A3F44; }
+
+/* crests: three at a time, the rest paged */
+.crests .cmore { align-self:center; padding:0 14px; }
+.ribbon.two { line-height:1.02; }
+
+/* the left tabs */
+.tabs .btn .mb small { font-size:22px; }
+.tpane .para { font:600 24px/1.3 var(--body); color:var(--ink); }
+.fact.wd { grid-template-columns:118px 1fr; }
+.fact.sf, .hl .fact.sf { grid-template-columns:60px 1fr; }
+.fact .fn.w { font:800 24px/1 var(--body); padding:12px 0; }
+.fact .fn .fstar { width:30px; height:30px; display:block; margin:0 auto; }
+.meas { inset:0 0 auto 0 !important; height:auto !important; visibility:hidden; pointer-events:none; justify-content:flex-start !important; }
+
+/* the board: highlights and the races the story tells, when the volumes hold few finishes */
+.bpanel { display:grid; grid-template-rows:auto minmax(0,1fr); gap:12px; padding:14px 18px 16px; min-height:0; min-width:0; }
+.bhead { display:flex; align-items:center; gap:14px; min-width:0; }
+.bhead h2 { font:700 34px/1.05 var(--disp); flex:1 1 auto; display:flex; align-items:center; gap:12px; min-width:0; }
+.bhead h2 svg { width:40px; height:40px; flex:none; }
+.bbody { position:relative; min-height:0; }
+.bbody > .bpage { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-evenly; gap:12px; }
+.bbody > .meas { position:absolute; display:flex; flex-direction:column; gap:12px; }
+.hl .fact { grid-template-columns:104px 1fr; }
+.hl .fact .ft { font:700 28px/1.25 var(--body); }
+.srow { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:14px; }
+.srow .disc { --disc:68px; --disc-f:24px; }
+.srow .sev { display:flex; flex-direction:column; gap:6px; min-width:0; }
+.srow .sev b { font:700 26px/1.15 var(--body); }
+.srow .sev .ln { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.srow .sev .sign { font-size:22px; padding:4px 10px 5px; }
+.srow .pl { font:700 24px/1 var(--num); color:var(--ink2); }
+.srow .clockcap { --dh:40px; }
+
+/* plates that have room to spare grow */
+.tall .pname { font-size:40px; }
+.tall { --disc:96px; --disc-f:32px; --dh:66px; }
+.tall .hp, .tall .ap { min-height:52px; font-size:26px; }
+.plate.span2 { grid-column:span 2; }
+.few .twin { top:auto; bottom:0; min-height:100%; height:auto; z-index:5; }
+
+@media (max-height:820px) {
+  .few .ran > .plates { flex-basis:var(--rowh, 176px); }
+  .bigbib .yr { font-size:104px; }
+  .bigbib { padding:28px 20px 16px; gap:4px; }
+  .bhead h2 { font-size:30px; }
+  .bpanel { padding:10px 14px 12px; gap:8px; }
+  .hl .fact { grid-template-columns:92px 1fr; }
+  .hl .fact .ft { font-size:24px; }
+  .fact.wd { grid-template-columns:104px 1fr; }
+  .fact .fn.w { font-size:22px; }
+  .srow .disc { --disc:58px; --disc-f:22px; }
+  .srow .sev b { font-size:24px; }
+  .srow .clockcap { --dh:34px; }
+  .tpane .para { font-size:23px; }
+}
+/* ---------- organised plates (the owner, 2026-11-29: "unorganized, uncentered, messy 5.5/10") ----------
+   Every plate has the same three rows, so discs, clocks and pills line up across the grid: a name band always two lines
+   tall with the name centred in it, the disc, distance and clock centred in the middle, and the pill tray centred at
+   the foot. Nothing is cut: draw() shows only as many plates as fit whole. */
+.plate { --pn:32px; grid-template-rows: calc(1.2 * var(--pn) + 4px) minmax(0,1fr) auto; align-content:stretch; row-gap:6px; }
+.compact .plate { --pn:28px; }
+.prow1 { align-items:center; padding:0 22px; min-height:0; }
+.pname { font-size:var(--pn); line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
+.prow2 { align-self:center; padding:0 4px; }
+.mat { justify-content:center; justify-self:center; max-width:100%; }
+</style>
+</head>
+<body>
+<div class="page" id="page">
+  <aside class="who" id="who">
+    <section class="portrait panel" id="portrait"></section>
+    <section class="crests panel" id="crests" aria-label="Badges"></section>
+    <section class="story panel" id="story">
+      <div class="tabs well" role="tablist" id="tabs"></div>
+      <div class="tbody" id="tbody"></div>
+    </section>
+  </aside>
+
+  <main class="ran" id="ran">
+    <section class="bests panel" id="bests" aria-label="Best times">
+      <div class="rail"><div class="finish" aria-hidden="true"></div>
+        <h2><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="16" fill="none" stroke="#F5F1EA" stroke-width="4"/>
+          <path d="M24 27V17M19 5h10M24 5v6M37 13l3-3" fill="none" stroke="#DDC4A5" stroke-width="4" stroke-linecap="round"/></svg>
+          <span class="bt">Best times</span></h2></div>
+      <div class="bestrow" id="bestrow"></div>
+      <button class="btn" id="morebests" type="button">More bests</button>
+    </section>
+
+    <section class="board hide" id="board">
+      <div class="bpanel panel hl" id="hl" aria-label="Highlights">
+        <div class="bhead"><h2><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l5.6 12.2 13.4 1.5-10 9.1 2.8 13.2L24 34.3 12.2 41l2.8-13.2-10-9.1 13.4-1.5z" fill="none" stroke="#DDC4A5" stroke-width="4" stroke-linejoin="round"/></svg>Highlights</h2>
+          <button class="btn" id="hlmore" type="button">More</button></div>
+        <div class="bbody" id="hlbody"></div><span class="brk"></span></div>
+      <div class="bpanel panel st" id="st" aria-label="Races the story tells">
+        <div class="bhead"><h2><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42V6M10 8h26l-6 8 6 8H10" fill="none" stroke="#DDC4A5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></svg>Races in the story</h2>
+          <button class="btn" id="stmore" type="button">More</button></div>
+        <div class="bbody" id="stbody"></div></div>
+    </section>
+
+    <section class="plates" id="plates" aria-label="Race plates">
+      <div class="grid" id="grid"></div>
+      <div class="twin panel" id="twin"></div>
+      <div class="key panel" id="key" role="dialog" aria-label="What the colours mean"></div>
+    </section>
+
+    <nav class="bar panel" id="bar" aria-label="Pages of races">
+      <div class="seg well" role="group" aria-label="Order" id="seg">
+        <button class="btn" type="button" id="o-best" aria-pressed="true">Best first</button>
+        <button class="btn" type="button" id="o-year" aria-pressed="false">By year</button>
+      </div>
+      <button class="btn" type="button" id="tbl" aria-pressed="false">Table</button>
+      <button class="btn" type="button" id="keyb" aria-pressed="false">Key</button>
+      <span class="sp"></span>
+      <button class="btn go" type="button" id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Previous</button>
+      <span class="lane" id="pageof" aria-live="polite"></span>
+      <button class="btn go" type="button" id="next">Next<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </nav>
+  </main>
+</div>
+
+<script>
+const D = __DATA__;
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const FEW = D.mode === "few";
+const NF = D.finishes.length;
+const plural = (n, one, many) => `${n.toLocaleString("en-US")} ${n === 1 ? one : many}`;
+$("page").classList.toggle("few", FEW);
+$("who").setAttribute("aria-label", `About ${D.name}`);
+$("ran").setAttribute("aria-label", `What ${D.name} ran`);
+
+/* ---------- the race clock: seven-segment digits ---------- */
+const SEGS = {"0":"abcdef","1":"bc","2":"abged","3":"abgcd","4":"fgbc","5":"afgcd","6":"afgedc","7":"abc","8":"abcdefg","9":"abcdfg"};
+function hseg(cx, cy, L, t) { return [[cx-L/2,cy],[cx-L/2+t/2,cy-t/2],[cx+L/2-t/2,cy-t/2],[cx+L/2,cy],[cx+L/2-t/2,cy+t/2],[cx-L/2+t/2,cy+t/2]]; }
+function vseg(cx, cy, L, t) { return [[cx,cy-L/2],[cx+t/2,cy-L/2+t/2],[cx+t/2,cy+L/2-t/2],[cx,cy+L/2],[cx-t/2,cy+L/2-t/2],[cx-t/2,cy-L/2+t/2]]; }
+const T = 10, GEO = { a:hseg(25,5,37,T), g:hseg(25,45,37,T), d:hseg(25,85,37,T),
+  f:vseg(5,25,37,T), b:vseg(45,25,37,T), e:vseg(5,65,37,T), c:vseg(45,65,37,T) };
+const pts = (p) => p.map(q => q.map(v => v.toFixed(1)).join(",")).join(" ");
+function seg7(time, label) {
+  let x = 6, on = "", off = "";
+  for (const ch of time) {
+    if (ch === ":") { on += `<rect x="${x+1}" y="24" width="9" height="9" rx="1.5"/><rect x="${x+1}" y="58" width="9" height="9" rx="1.5"/>`; x += 14; continue; }
+    const lit = SEGS[ch] || "";
+    for (const s of "abcdefg") {
+      const poly = `<polygon transform="translate(${x} 0)" points="${pts(GEO[s])}"/>`;
+      if (lit.includes(s)) on += poly; else off += poly;
+    }
+    x += 55;
+  }
+  const w = x - 2;
+  return `<svg class="seg7" viewBox="-2 -2 ${w + 6} 94" role="img" aria-label="${esc(label)}"><g transform="skewX(-6) translate(8 0)">` +
+    `<g class="off">${off}</g><g class="on lit">${on}</g></g></svg>`;
+}
+function spoken(time) {
+  const p = time.split(":").map(Number);
+  const [h, m, s] = p.length === 3 ? p : [0, p[0], p[1]];
+  return [h ? `${h} hour${h > 1 ? "s" : ""}` : "", m ? `${m} minute${m === 1 ? "" : "s"}` : "", s ? `${s} second${s === 1 ? "" : "s"}` : ""].filter(Boolean).join(" ");
+}
+
+/* ---------- the crests: every badge in the data gets its own drawn crest ---------- */
+const SHAPE = { shield:[[8,8],[50,1],[92,8],[92,54],[80,82],[50,108],[20,82],[8,54]],
+  hex:[[50,1],[96,28],[96,82],[50,109],[4,82],[4,28]], gem:[[30,2],[70,2],[97,28],[97,72],[70,108],[30,108],[3,72],[3,28]] };
+const CEN = { shield:[50,48], hex:[50,55], gem:[50,55] };
+const RW = 'fill="none" stroke="#F5F1EA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"';
+const RC = (h) => `fill="none" stroke="${h}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"`;
+const GLYPH = {
+  building: (h) => `<path ${RW} d="M12 42V7h24v35"/><path ${RC(h)} d="M18 14h4M26 14h4M18 22h4M26 22h4M18 30h4M26 30h4"/><path ${RW} d="M8 42h32"/>`,
+  flame: (h) => `<path ${RW} d="M24 42c-9 0-14-6-14-13 0-9 8-12 8-21 6 4 9 9 9 14 2-2 3-5 3-8 5 4 8 9 8 15 0 7-5 13-14 13z"/><path ${RC(h)} d="M24 42c-3 0-5-2-5-5 0-4 5-6 5-10 3 3 5 6 5 10 0 3-2 5-5 5z"/>`,
+  star: (h) => `<path ${RW} d="M24 6l5.3 11.6 12.7 1.4-9.5 8.6 2.7 12.4L24 33.6 12.8 40l2.7-12.4L6 19l12.7-1.4z"/><circle cx="24" cy="24" r="4" fill="${h}"/>`,
+  rings: (h) => `<circle ${RW} cx="11" cy="20" r="7"/><circle ${RW} cx="24" cy="20" r="7"/><circle ${RW} cx="37" cy="20" r="7"/><circle ${RC(h)} cx="17.5" cy="28" r="7"/><circle ${RC(h)} cx="30.5" cy="28" r="7"/>`,
+  hall: (h) => `<path ${RW} d="M7 17L24 7l17 10z"/><path ${RC(h)} d="M12 21v14M20 21v14M28 21v14M36 21v14"/><path ${RW} d="M8 40h32"/>`,
+  trophy: (h) => `<path ${RW} d="M15 7h18v9a9 9 0 0 1-18 0z"/><path ${RC(h)} d="M15 10H9a6 6 0 0 0 6 8M33 10h6a6 6 0 0 1-6 8"/><path ${RW} d="M24 25v8M16 41h16M19 33h10"/>`,
+  watch: (h) => `<circle ${RW} cx="24" cy="27" r="14"/><path ${RC(h)} d="M24 27v-8M24 27l6 4"/><path ${RW} d="M20 6h8M24 6v7"/>`,
+  arrow: (h) => `<path ${RW} d="M24 40V9M13 20l11-11 11 11"/><path ${RC(h)} d="M12 41h24"/>`,
+  people: (h) => `<circle ${RW} cx="17" cy="15" r="6"/><circle ${RC(h)} cx="32" cy="15" r="6"/><path ${RW} d="M6 41c0-8 4-14 11-14s11 6 11 14"/><path ${RC(h)} d="M28 28c1-1 3-1 4-1 7 0 11 6 11 14"/>`
+};
+const BADGE_LOOK = { "Founder":["shield","building"], "Olympic Torchbearer":["gem","flame"], "Chair":["hex","star"],
+  "Olympian":["gem","rings"], "Hall of Famer":["shield","hall"], "National Champion":["shield","trophy"],
+  "New England Champion":["hex","trophy"], "State Champion":["gem","trophy"], "All-American":["shield","star"],
+  "Record Setter":["gem","arrow"], "Course Record":["hex","watch"], "Board":["hex","people"] };
+const HUE = { gold:"#D8B25E", amber:"#C8874A", green:"#6CC08F", orange:"#E8A05A", pink:"#E99BBE", violet:"#B4A3DC",
+  cyan:"#6FCFE3", lime:"#B2D877", teal:"#5DBFB0", sky:"#8DBDEB", magenta:"#E5A0D8" };
+function inner(poly, c, k) { return poly.map(([x, y]) => [c[0] + (x - c[0]) * k, c[1] + (y - c[1]) * k]); }
+function crestSVG(shape, glyph, hue, id) {
+  const P = SHAPE[shape], c = CEN[shape];
+  return `<svg viewBox="-6 -6 112 122" aria-hidden="true"><defs>
+    <linearGradient id="f${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3a35"/><stop offset=".55" stop-color="#16201d"/><stop offset="1" stop-color="#0d1312"/></linearGradient>
+    <radialGradient id="b${id}" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="${hue}" stop-opacity=".55"/><stop offset="1" stop-color="${hue}" stop-opacity="0"/></radialGradient></defs>
+    <polygon class="glow" points="${pts(P)}" fill="none" stroke="${hue}" stroke-width="7" opacity=".7"/>
+    <polygon points="${pts(P)}" fill="url(#f${id})" stroke="#050708" stroke-width="7"/>
+    <polygon points="${pts(P)}" fill="none" stroke="${hue}" stroke-width="4"/>
+    <polygon points="${pts(inner(P, c, .84))}" fill="url(#b${id})" stroke="${hue}" stroke-opacity=".55" stroke-width="1.6"/>
+    <polygon points="${pts(inner(P, c, .93))}" fill="none" stroke="#050708" stroke-width="1.4" stroke-opacity=".8"/>
+    <g transform="translate(${c[0]-26} ${c[1]-27}) scale(1.08)">${GLYPH[glyph](hue)}</g>
+  </svg>`;
+}
+function ribbonLabel(name) {
+  const w = name.split(" ");
+  if (name.length <= 11 || w.length < 2) return [esc(name), false];
+  let best = 1, diff = 1e9;
+  for (let i = 1; i < w.length; i++) { const d = Math.abs(w.slice(0, i).join(" ").length - w.slice(i).join(" ").length); if (d < diff) { diff = d; best = i; } }
+  return [`${esc(w.slice(0, best).join(" "))}<br>${esc(w.slice(best).join(" "))}`, true];
+}
+let crestPage = 0;
+function renderCrests() {
+  const B = D.badges, box = $("crests");
+  if (!B.length) { box.classList.add("hide"); return; }
+  const per = 3, pages = Math.ceil(B.length / per);
+  crestPage = crestPage % pages;
+  const items = B.slice(crestPage * per, crestPage * per + per);   // the data's rarest badge leads each page
+  const arr = items.length === 3 ? [items[1], items[0], items[2]] : items;
+  const heroK = innerHeight <= 820 ? 1.5 : 1.25;
+  const cols = arr.map(b => b === items[0] && items.length > 1 ? `minmax(0,${heroK}fr)` : "minmax(0,1fr)");
+  if (pages > 1) cols.push("auto");
+  box.style.gridTemplateColumns = cols.join(" ");
+  box.innerHTML = arr.map((b, i) => {
+    const [shape, glyph] = BADGE_LOOK[b.name] || ["hex", "star"];
+    const hue = HUE[b.hue] || HUE.gold;
+    const hero = b === items[0];
+    const [label, two] = ribbonLabel(b.name);
+    return `<div class="crest${hero ? " hero" : ""}" title="${esc(b.name)}: ${esc(b.why)}">
+      <div class="cw">${crestSVG(shape, glyph, hue, `${crestPage}_${i}`)}${hero ? '<div class="holo"></div>' : ""}</div>
+      <div class="ribbon${two ? " two" : ""}" style="--rh:${hue}">${label}</div></div>`;
+  }).join("") + (pages > 1 ? `<button class="btn cmore" type="button" id="cmore" title="Show the next badges"><span class="mb">More<small>${crestPage + 1} of ${pages}</small></span></button>` : "")
+    + '<span class="brk"></span>';
+  if (pages > 1) $("cmore").addEventListener("click", () => { crestPage++; renderCrests(); });
+}
+
+/* ---------- the portrait: the photo leads; without one, a race bib carries the name ---------- */
+const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M9 8h7v7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function renderPortrait() {
+  const P = $("portrait");
+  const home = D.town || D.school || D.occupation || "";
+  if (D.photo) {
+    const img = `<img id="photo" src="${esc(D.photo)}" alt="${esc(D.photo_alt)}">`;
+    const media = D.photo_link
+      ? `<a class="ph" id="ph" href="${esc(D.photo_link)}" target="_blank" rel="noopener" title="Open the original photo on the Hall's site">${img}<span class="open">Original photo${ARROW}</span></a>`
+      : `<div class="ph" id="ph">${img}</div>`;
+    const bib = D.class_year ? `<div class="bib"><span class="stripe"></span><div class="lbl">Class of</div><div class="yr">${esc(D.class_year)}</div></div>` : "";
+    P.innerHTML = `${media}<div class="nameband">${bib}<div class="nm"><h1 id="name">${esc(D.name)}<span class="split"></span></h1><div class="home">${esc(home)}</div></div></div><span class="brk"></span>`;
+  } else {
+    const tear = [D.school, D.occupation].filter(Boolean)[0] || "";
+    P.innerHTML = `<div class="ph np" id="ph"><div class="bigbib" id="bigbib"><span class="stripe"></span>
+      <div class="org">Maine Running Hall of Fame</div>
+      ${D.class_year ? `<div class="cls">Class of</div><div class="yr" id="bigyr">${esc(D.class_year)}</div>` : ""}
+      <h1 id="name">${esc(D.name)}</h1>${D.town ? `<div class="bhome">${esc(D.town)}</div>` : ""}
+      ${tear ? `<div class="tear" id="tear">${esc(tear)}</div>` : ""}</div></div><span class="brk"></span>`;
+  }
+}
+function fitWidth(el, min) {
+  if (!el) return;
+  el.style.fontSize = ""; el.style.whiteSpace = "";
+  let s = parseFloat(getComputedStyle(el).fontSize);
+  while (el.scrollWidth > el.clientWidth + 1 && s > min) { s -= 2; el.style.fontSize = s + "px"; }
+  if (el.scrollWidth > el.clientWidth + 1) { el.style.whiteSpace = "normal"; el.style.lineHeight = "1.05"; }
+}
+function fitBib() {
+  const bib = $("bigbib"); if (!bib) return;
+  const h1 = $("name"), yr = $("bigyr"), tear = $("tear");
+  [h1, yr].forEach(el => el && (el.style.fontSize = ""));
+  let s = parseFloat(getComputedStyle(h1).fontSize);
+  const lines = () => h1.scrollHeight / (s * 1.12);
+  while ((lines() > 2.2 || h1.scrollWidth > h1.clientWidth + 1) && s > 36) { s -= 2; h1.style.fontSize = s + "px"; }
+  const over = () => bib.scrollHeight > bib.clientHeight + 1;
+  const org = bib.querySelector(".org");
+  [org, tear].forEach(el => el && (el.style.display = ""));
+  let y = yr ? parseFloat(getComputedStyle(yr).fontSize) : 0;
+  while (over() && yr && y > 72) { y -= 4; yr.style.fontSize = y + "px"; }
+  if (over() && tear) tear.style.display = "none";
+  if (over() && org) org.style.display = "none";
+  while (over() && s > 32) { s -= 2; h1.style.fontSize = s + "px"; }
+  while (over() && yr && y > 56) { y -= 4; yr.style.fontSize = y + "px"; }
+}
+
+/* ---------- a pager: blocks fill pages of a fixed height; a block too long alone is split between words ---------- */
+function paginate(meas, blocks, H) {
+  const fits = (htmls) => { meas.innerHTML = htmls.join(""); return meas.scrollHeight <= H + 0.5; };
+  const pages = [], queue = blocks.slice();
+  let cur = [];
+  while (queue.length) {
+    const b = queue.shift();
+    const html = b.html ?? b.make(b.text);
+    if (fits(cur.concat(html))) { cur.push(html); continue; }
+    if (cur.length) { pages.push(cur); cur = []; queue.unshift(b); continue; }
+    if (b.text) {
+      const words = b.text.split(" ");
+      let lo = 1, hi = words.length - 1, k = 0;
+      while (lo <= hi) { const mid = (lo + hi) >> 1; if (fits([b.make(words.slice(0, mid).join(" ") + " ...")])) { k = mid; lo = mid + 1; } else hi = mid - 1; }
+      if (k > 0) { pages.push([b.make(words.slice(0, k).join(" ") + " ...")]); queue.unshift({ text: "... " + words.slice(k).join(" "), make: b.make }); continue; }
+    }
+    pages.push([html]);
+  }
+  if (cur.length) pages.push(cur);
+  meas.innerHTML = "";
+  return pages.length ? pages : [[]];
+}
+const STAR = '<svg class="fstar" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.6 6 20.9l1.3-6.7-5-4.7 6.8-.8z" fill="#0A1222"/></svg>';
+const yearOf = (t) => { const m = String(t).match(/\b(18[6-9]\d|19\d\d|20[0-2]\d)\b/); return m ? m[1] : ""; };
+const factHTML = (chip, text, word) => `<div class="fact${word ? " wd" : ""}${chip === STAR ? " sf" : ""}"><span class="fn${word ? " w" : ""}">${chip}</span><span class="ft">${text}</span></div>`;
+function highlightBlocks() {
+  return D.notable.map(t => { const y = yearOf(t); return { text: t, make: (s) => factHTML(y || STAR, esc(s)) }; });
+}
+
+/* ---------- the story panel: tabs built from what the data holds ---------- */
+let PANES = [];
+function buildPanes() {
+  const S = D.story, all = [];
+  if (!FEW && D.notable.length) all.push({ label: "Highlights", title: "From the Hall of Fame story", blocks: highlightBlocks() });
+  if (S) {
+    const b = [];
+    if (S.title) b.push({ html: factHTML(S.year ? esc(S.year) : STAR, esc(S.title)) });
+    if (S.summary) b.push({ text: S.summary, make: (s) => `<p class="para">${esc(s)}</p>` });
+    if (S.quote) b.push({ text: S.quote, make: (s) => `<p class="quote" title="${esc(S.source)}">${esc(s)}</p>` });
+    if (S.quote && S.source) b.push({ html: `<p class="cite">${esc(S.source)}</p>` });
+    all.push({ label: "Story", title: S.title, blocks: b });
+  }
+  const statHTML = (s) => `<div class="stat well"><b>${esc(s.v)}</b><span><span class="wide">${esc(s.wide)}</span><span class="narrow">${esc(s.narrow)}</span></span></div>`;
+  const pairs = [];
+  for (let i = 0; i < D.stats.length; i += 2) pairs.push({ html: `<div class="stats">${D.stats.slice(i, i + 2).map(statHTML).join("")}</div>` });
+  const numbers = D.stats.length >= 2 ? { label: "Numbers", title: numbersTitle(), blocks: pairs } : null;
+  const about = D.about.length ? { label: "About", title: `About ${D.name}`, blocks: D.about.map(([c, t]) =>
+      ({ text: t, make: (s) => factHTML(esc(c), esc(s), !/^\d+$/.test(c)) })) } : null;
+  if (FEW) { if (about) all.push(about); if (numbers) all.push(numbers); }
+  else { if (numbers) all.push(numbers); if (about) all.push(about); }
+  PANES = all.slice(0, 3).map(p => ({ ...p, pages: [[]], page: 0 }));
+  if (!PANES.length) { $("story").classList.add("hide"); return; }
+  $("story").setAttribute("aria-label", `${D.name}: ${PANES.map(p => p.label).join(", ")}`);
+  $("tbody").innerHTML = PANES.map((p, i) => `<div class="tpane${i === 0 ? " on" : ""}" role="tabpanel" id="pane${i}" aria-labelledby="tab${i}"></div>`).join("")
+    + '<div class="tpane on meas" id="tmeas" aria-hidden="true"></div>';
+  $("tabs").innerHTML = PANES.map((p, i) => `<button class="btn" role="tab" type="button" id="tab${i}" aria-selected="${i === 0}" aria-controls="pane${i}" title="${esc(p.title)}"></button>`).join("");
+  PANES.forEach((p, i) => $("tab" + i).addEventListener("click", () => {
+    if ($("tab" + i).getAttribute("aria-selected") === "true") p.page = (p.page + 1) % p.pages.length;
+    PANES.forEach((q, j) => { $("tab" + j).setAttribute("aria-selected", i === j); $("pane" + j).classList.toggle("on", i === j); });
+    drawPanes();
+  }));
+}
+function numbersTitle() {
+  const y = D.years;
+  return y ? `Counts from the race results, ${y[0]} to ${y[1]}, and the Hall of Fame story` : "Counts from the Hall of Fame story";
+}
+function drawPanes() {
+  PANES.forEach((p, i) => {
+    $("pane" + i).innerHTML = p.pages[p.page].join("");
+    $("tab" + i).innerHTML = p.pages.length > 1 ? `<span class="mb">${p.label}<small>${p.page + 1} of ${p.pages.length}</small></span>` : p.label;
+  });
+}
+let CAPK = 0.22;
+function sizeStory() {
+  if (!PANES.length) return;
+  const tb = $("tbody"), meas = $("tmeas");
+  let nat = 0, hard = 0;
+  PANES.forEach(p => {
+    meas.innerHTML = p.blocks.map(b => b.html ?? b.make(b.text)).join(""); nat = Math.max(nat, meas.scrollHeight);
+    p.blocks.forEach(b => { if (!b.text) { meas.innerHTML = b.html; hard = Math.max(hard, meas.scrollHeight); } });
+  });
+  const cap = innerHeight * CAPK;
+  const H = Math.ceil(Math.max(hard, Math.min(nat, cap)) + 2);
+  let used = 0;
+  PANES.forEach(p => { p.pages = paginate(meas, p.blocks, H); p.page = Math.min(p.page, p.pages.length - 1);
+    p.pages.forEach(pg => { meas.innerHTML = pg.join(""); used = Math.max(used, meas.scrollHeight); }); });
+  meas.innerHTML = "";
+  tb.style.height = Math.ceil(Math.min(H, used + 2)) + "px";   // no slack under the tallest page: the photo takes it
+  drawPanes();
+}
+
+/* ---------- the board (few finishes): highlights and the races the story tells ---------- */
+const BOARD = {};
+function storyRow(r) {
+  const disc = r.year ? `<span class="disc">${r.year}</span>` : `<span class="disc nd">Year<br>open</span>`;
+  return `<div class="srow" title="${esc(r.sentence)}">${disc}<div class="sev"><b>${esc(r.event || "A race in the story")}</b>
+    <span class="ln">${r.dist ? `<span class="sign">${esc(r.dist)}</span>` : ""}${r.place ? `<span class="pl">${esc(r.place)} place</span>` : ""}</span></div>
+    <span class="clockcap">${seg7(r.time, `${r.dist || "Race"}, ${spoken(r.time)}`)}</span></div>`;
+}
+function setupBoard() {
+  if (!FEW) return;
+  const parts = [];
+  if (D.notable.length) parts.push(["hl", highlightBlocks()]); else $("hl").classList.add("hide");
+  if (D.story_times.length) parts.push(["st", D.story_times.map(r => ({ html: storyRow(r) }))]); else $("st").classList.add("hide");
+  if (!parts.length) return;
+  $("board").classList.remove("hide");
+  $("board").classList.toggle("one", parts.length === 1);
+  parts.forEach(([k, blocks]) => {
+    BOARD[k] = { blocks, pages: [[]], page: 0 };
+    $(k + "body").innerHTML = `<div class="bpage" id="${k}page"></div><div class="meas" id="${k}meas" aria-hidden="true"></div>`;
+    $(k + "more").addEventListener("click", () => { const b = BOARD[k]; b.page = (b.page + 1) % b.pages.length; drawBoard(k); });
+  });
+}
+function drawBoard(k) {
+  const b = BOARD[k];
+  $(k + "page").innerHTML = b.pages[b.page].join("");
+  const m = $(k + "more");
+  m.classList.toggle("hide", b.pages.length < 2);
+  m.innerHTML = `<span class="mb">More<small>${b.page + 1} of ${b.pages.length}</small></span>`;
+}
+function layoutBoard() {
+  Object.keys(BOARD).forEach(k => {
+    const b = BOARD[k], body = $(k + "body");
+    $(k + "more").classList.remove("hide");
+    b.pages = paginate($(k + "meas"), b.blocks, body.clientHeight - 2);
+    b.page = Math.min(b.page, b.pages.length - 1);
+    drawBoard(k);
+  });
+}
+
+/* ---------- best times strip, paged to fit ---------- */
+let bestPage = 0, bestPages = [];
+function bestHTML(b) {
+  return `<div class="best" title="${esc(b.dist)}: ${esc(b.time)}, ${esc(b.where)}"><span class="sign">${esc(b.dist)}</span>
+    <span class="clockcap">${seg7(b.time, `${b.dist}, ${spoken(b.time)}`)}</span></div>`;
+}
+function layoutBests(pass) {
+  if (!D.bests.length) { $("bests").classList.add("hide"); return; }
+  const row = $("bestrow");
+  if (!pass) { $("morebests").classList.remove("hide"); $("morebests").innerHTML = `<span class="mb">More bests<small>1 of 9</small></span>`; }
+  row.innerHTML = D.bests.map(bestHTML).join("");
+  const avail = row.clientWidth - 4, gap = 14;
+  const ws = [...row.children].map(el => el.getBoundingClientRect().width);
+  bestPages = []; let cur = [], w = 0;
+  ws.forEach((wi, i) => {
+    const add = (cur.length ? gap : 0) + wi;
+    if (cur.length && w + add > avail) { bestPages.push(cur); cur = []; w = 0; }
+    cur.push(i); w += (cur.length > 1 ? gap : 0) + wi;
+  });
+  if (cur.length) bestPages.push(cur);
+  if (bestPages.length < 2 && !pass) { $("morebests").classList.add("hide"); return layoutBests(true); }
+  bestPage = Math.min(bestPage, bestPages.length - 1);
+  drawBests();
+}
+function drawBests() {
+  const row = $("bestrow"), idx = bestPages[bestPage] || [];
+  row.innerHTML = idx.map(i => bestHTML(D.bests[i])).join("");
+  row.style.justifyContent = "space-evenly";
+  $("morebests").innerHTML = `<span class="mb">More bests<small>${bestPage + 1} of ${bestPages.length}</small></span>`;
+}
+$("morebests").addEventListener("click", () => { bestPage = (bestPage + 1) % bestPages.length; drawBests(); });
+
+/* ---------- the race plates ---------- */
+const st = { order:"best", page:0, per:8, rows:4, table:false };
+function ordered() {
+  const f = D.finishes.slice();
+  if (st.order === "best") f.sort((a, b) => (b.z ?? -99) - (a.z ?? -99) || (a.year || 9999) - (b.year || 9999));
+  else f.sort((a, b) => (a.year || 9999) - (b.year || 9999) || a.date.localeCompare(b.date));
+  return f;
+}
+const LAUREL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-5-2-8-6-8-12M12 21c5-2 8-6 8-12M6 13l-3-1M7 17l-3 0M18 13l3-1M17 17l3 0M12 3l2 4-2 2-2-2z" fill="none" stroke="#DDC4A5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function plateHTML(f, i, span) {
+  const disc = f.year ? `<span class="disc">${f.year}</span>` : `<span class="disc nd">Year<br>open</span>`;
+  const note = `${f.raw}${f.date ? ", " + f.date : ""}. ${f.heat_words}.${f.z !== null ? " Field z " + f.z + "." : ""}${f.edition ? " The " + f.edition + "." : ""}`;
+  const sign = f.dist ? `<span class="sign">${esc(f.dist)}</span>` : "";
+  const town = f.town ? `<span class="town">${esc(f.town)}</span>` : "";
+  const ap = f.age_words ? `<span class="ap">${f.ag_first ? LAUREL : ""}${esc(f.age_words)}</span>` : "";
+  return `<article class="plate draw${span ? " span2" : ""}" style="--i:${i}" title="${esc(note)}">
+    <div class="prow1"><h3 class="pname">${esc(f.name)}</h3></div>
+    <div class="prow2">${disc}<div class="where">${sign}${town}</div>
+      <span class="clockcap">${seg7(f.time, "Time " + spoken(f.time))}</span></div>
+    <div class="mat"><span class="hp" style="--h:${f.heat}" title="${esc(f.heat_words)}">${esc(f.beat_words)}</span>${ap}</div>
+  </article>`;
+}
+function fitNames() {
+  document.querySelectorAll(".pname").forEach(el => {
+    /* one line: the font steps down to 24 px before a long name ends with an ellipsis (full name in the hover) */
+    let s = parseFloat(getComputedStyle(el).fontSize);
+    while ((el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1) && s > 24) { s -= 1; el.style.fontSize = s + "px"; }
+  });
+}
+function fitWheres() {
+  document.querySelectorAll(".where").forEach(el => { el.classList.remove("tight"); if (el.scrollWidth > el.clientWidth + 1) el.classList.add("tight"); });
+}
+function fitMats() {
+  document.querySelectorAll(".mat").forEach(el => { el.classList.remove("tight"); if (el.scrollWidth > el.clientWidth + 1) el.classList.add("tight"); });
+}
+function gapPx() { return parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--gap")) || 16; }
+function layoutPlates() {
+  if (!NF) { $("plates").classList.add("hide"); $("bar").classList.add("hide"); return; }
+  if (FEW) {
+    /* one row; a plate needs about 440 px across, so a narrow window pages the few plates */
+    const gap = gapPx(), fit = Math.max(1, Math.floor(($("plates").clientWidth + gap) / (440 + gap)));
+    st.rows = 1; st.per = Math.min(NF, fit);
+    $("seg").classList.add("hide");
+    ["prev", "next"].forEach(id => $(id).classList.toggle("hide", NF <= st.per));
+  } else {
+    const h = $("plates").clientHeight, gap = gapPx();
+    const rows = h >= 4 * 184 + 3 * gap ? 4 : h >= 3 * 158 + 2 * gap ? 3 : 2;
+    const first = st.page * st.per;
+    st.rows = rows; st.per = rows * 2; st.page = Math.floor(first / st.per);
+  }
+  draw();
+}
+function draw() {
+  const all = ordered(), pages = Math.max(1, Math.ceil(all.length / st.per));
+  const base = Math.ceil(all.length / pages);   // pages are balanced, so the last page is never a lone plate
+  st.page = Math.max(0, Math.min(st.page, pages - 1));
+  const items = all.slice(st.page * base, st.page * base + base);
+  const cols = FEW ? items.length : 2;
+  const rows = FEW ? 1 : Math.ceil(items.length / 2);
+  const box = $("plates"), gap = gapPx();
+  const each = (box.clientHeight - (rows - 1) * gap) / rows;
+  box.classList.toggle("compact", each < 196);
+  box.classList.toggle("tall", each >= 280);
+  $("grid").style.setProperty("--rows", rows);
+  $("grid").style.setProperty("--cols", cols);
+  $("grid").innerHTML = items.map((f, i) => plateHTML(f, i, !FEW && items.length % 2 === 1 && i === items.length - 1)).join("");
+  $("grid").style.display = st.table ? "none" : "grid";
+  fitNames(); fitMats(); fitWheres();
+  /* the draw-in never decides what is seen: after it, or if animations cannot run, the plates show whole */
+  clearTimeout(window.__drawDone);
+  window.__drawDone = setTimeout(() => document.querySelectorAll(".plate.draw").forEach(p => p.classList.remove("draw")), 1400);
+  /* every plate whole: with a plate cut off, show one row fewer per page (never under two rows) */
+  const squeezed = p => {                         // the three rows' own heights, against the plate's room
+    const cs = getComputedStyle(p), need = p.querySelector(".prow1").offsetHeight + p.querySelector(".prow2").scrollHeight
+      + p.querySelector(".mat").offsetHeight + 2 * (parseFloat(cs.rowGap) || 0) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+    return need > p.clientHeight + 1 || p.scrollHeight > p.clientHeight + 1;
+  };
+  if (!FEW && !st.table && st.rows > 2 && [...$("grid").children].some(squeezed)) {
+    const first = st.page * st.per;
+    st.rows -= 1; st.per = st.rows * 2; st.page = Math.floor(first / st.per);
+    return draw();
+  }
+  $("pageof").textContent = FEW && pages === 1 ? plural(all.length, "counted race finish", "counted race finishes") : `Page ${st.page + 1} of ${pages}`;
+  $("prev").disabled = st.page === 0; $("next").disabled = st.page >= pages - 1;
+  const twin = $("twin");
+  twin.classList.toggle("on", st.table);
+  if (st.table) {
+    twin.innerHTML = `<table><caption class="sr">Race finishes, page ${st.page + 1} of ${pages}</caption>
+      <colgroup><col style="width:9%"><col style="width:33%"><col style="width:16%"><col style="width:12%"><col style="width:16%"><col style="width:14%"></colgroup>
+      <thead><tr><th scope="col">Year</th><th scope="col">Race</th><th scope="col">Town</th><th scope="col">Time</th><th scope="col">Field</th><th scope="col">Age group</th></tr></thead>
+      <tbody>${items.map(f => `<tr><td class="n">${f.year || "Open"}</td><td>${esc(f.name)}${f.dist ? ", " + esc(f.dist) : ""}</td><td>${esc(f.town)}</td>
+        <td class="n">${f.time}</td><td>${esc(f.beat_words)}</td><td>${esc(f.age_words)}</td></tr>`).join("")}
+      ${FEW ? "" : "<tr><td colspan='6' style='background:none;border:0'></td></tr>".repeat(Math.max(0, st.per - items.length))}</tbody></table>`;
+  }
+}
+function setOrder(o) { st.order = o; st.page = 0; $("o-best").setAttribute("aria-pressed", o === "best"); $("o-year").setAttribute("aria-pressed", o === "year"); draw(); }
+$("o-best").addEventListener("click", () => setOrder("best"));
+$("o-year").addEventListener("click", () => setOrder("year"));
+$("prev").addEventListener("click", () => { st.page--; draw(); });
+$("next").addEventListener("click", () => { st.page++; draw(); });
+$("tbl").addEventListener("click", () => { st.table = !st.table; $("tbl").setAttribute("aria-pressed", st.table); $("tbl").textContent = st.table ? "Plates" : "Table"; draw(); });
+$("keyb").addEventListener("click", () => { const on = !$("key").classList.contains("on"); $("key").classList.toggle("on", on); $("keyb").setAttribute("aria-pressed", on); });
+document.addEventListener("keydown", (e) => {
+  if (!NF || $("next").classList.contains("hide")) return;
+  if (e.key === "ArrowRight" && !$("next").disabled) { st.page++; draw(); }
+  if (e.key === "ArrowLeft" && !$("prev").disabled) { st.page--; draw(); }
+  if (e.key === "Escape") { $("key").classList.remove("on"); $("keyb").setAttribute("aria-pressed", "false"); }
+});
+function renderKey() {
+  const steps = [[8, "Front of the field", "2 or more"], [7, "Far ahead", "1.25 to 2"], [6, "Well ahead", "0.75 to 1.25"], [5, "Ahead of the middle", "0.25 to 0.75"], [4, "Middle of the field", "within 0.25"], [3, "Near the middle", "0.25 to 0.75 back"], [2, "In the pack", "0.75 to 1.25 back"], [1, "Deeper in the pack", "1.25 to 2 back"], [0, "Back of the pack", "2 or more back"]];
+  const used = new Set(D.finishes.map(f => f.step).filter(s => s !== null));
+  const hasNeutral = D.finishes.some(f => f.step === null);
+  const show = FEW ? steps.filter(([s]) => used.has(s)) : steps;
+  const A = D.aside, notes = [];
+  if (A.volume) notes.push(`${plural(A.volume, "finish is", "finishes are")} set aside for checking`);
+  if (A.dupes) notes.push(`${plural(A.dupes, "repeated line is", "repeated lines are")} merged`);
+  $("key").innerHTML = `<h3>The colour of each finish</h3><ol>${show.map(([s, w, zr]) =>
+    `<li><i style="background:${D.heat[s]}"></i><span>${w}</span><em>z ${zr}</em></li>`).join("")}
+    ${hasNeutral ? `<li><i style="background:${D.neutral}"></i><span>Finish on record</span><em>field not printed</em></li>` : ""}</ol>
+    <p>Greener means more of the field finished behind; z is the time against the field.${hasNeutral ? " Blue marks a Boston Marathon finish or a race whose field is not printed." : ""}${notes.length ? " " + notes.join("; ") + "." : ""}</p>
+    <span class="brk"></span>`;
+}
+
+renderPortrait(); renderCrests(); buildPanes(); setupBoard(); renderKey();
+function photoShare() {
+  const ph = $("photo"), pt = $("portrait");
+  if (!ph) return 100;
+  const a = ph.getBoundingClientRect(), b = pt.getBoundingClientRect();
+  return 100 * a.width * a.height / (b.width * b.height);
+}
+function layoutAll() {
+  renderCrests();
+  /* the photo keeps at least 60% of its tile (and the bib keeps its whole plate): the story panel gives way, then pages */
+  const home = document.querySelector(".nameband .home");   /* the home line is also in the About tab, so it may give way */
+  const tries = [[false, 0.14], [true, 0.14], [true, 0.08]];
+  for (const [hideHome, floor] of tries) {
+    if (hideHome && !(home && D.about.length)) continue;
+    if (home) home.style.display = hideHome ? "none" : "";
+    CAPK = FEW ? 0.24 : 0.22;
+    let ok = false;
+    for (let k = 0; k < 10; k++) {
+      sizeStory(); fitWidth(document.querySelector(".nameband h1"), 34); fitBib();
+      const bib = $("bigbib"), short = bib && bib.scrollHeight > bib.clientHeight + 1;
+      if (photoShare() >= 61 && !short) { ok = true; break; }
+      if (CAPK <= floor) break;
+      CAPK -= 0.02;
+    }
+    if (ok) break;
+  }
+  layoutBests(); layoutPlates(); layoutBoard();   /* the plates row settles first, so the board pages into its real height */
+}
+window.addEventListener("resize", () => { clearTimeout(window.__rt); window.__rt = setTimeout(layoutAll, 120); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(layoutAll);
+</script>
+</body>
+</html>
