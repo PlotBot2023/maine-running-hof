@@ -51,7 +51,7 @@ SEX_AGE = re.compile(r"^([MFmf])-?(\d{1,2})$|^(\d{1,2})-?([MFmf])$")
 MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 DATE_RX = re.compile(r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|"
                      r"Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b\.?\s*(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s*((?:19)\d{2}))?", re.IGNORECASE)
-RACEISH = re.compile(r"(?i)\b(race|run|runs|5k|10k|\d+(?:\.\d)?\s*k|mile|miler|marathon|half|classic|trot|relay|relays|festival|"
+RACEISH = re.compile(r"(?i)\b(race|run|runs|5k|10k|\d+(?:\.\d)?\s*km?|mile|miler|marathon|half|classic|trot|relay|relays|festival|"
                      r"invitational|championships?|challenge|dash|jog|shuffle|scramble|rover|road|trail|cross[- ]country|x-?c|"
                      r"triathlon|biathlon|duathlon|ski|snowshoe|meet|games)\b")
 CREDIT = re.compile(r"(?i)\b(director|directors|courtesy|results by|timing by|timed by|timer|sponsored|compiled|submitted|thanks|"
@@ -69,7 +69,11 @@ SECTION_WORDS = re.compile(r"(?i)^(men|women|male|female|boys|girls|masters?|sen
 # ---------------------------------------------------------------- words and lines
 
 def norm_word(t: str) -> str:
-    """Scanning slips inside a time: O for 0, l or I for 1 ("1:2O:16" reads 1:20:16)."""
+    """Scanning slips inside a time: O for 0, l or I for 1 ("1:2O:16" reads 1:20:16), a dash for the stop
+    ("1:13:03-5") or around the time ("-1:13:15-")."""
+    m = re.fullmatch(r"-?(\d{1,2}:\d\d(?::\d\d)?)(?:[-,](\d))?-?(\*{0,2})", t)
+    if m:
+        t = m.group(1) + (f".{m.group(2)}" if m.group(2) else "") + m.group(3)
     if re.fullmatch(r"[\dOolI]{1,2}[:;][\dOolI]{2}(?:[:;][\dOolI]{2})?(?:\.[\dOolI]{1,2})?\*{0,2}", t) and re.search(r"\d", t):
         t = t.translate(str.maketrans({"O": "0", "o": "0", "l": "1", "I": "1", ";": ":"}))
     return t
@@ -113,10 +117,11 @@ def prepare(words: list[tuple]) -> list[dict]:
         if m and len(m.group(1)) >= 2:
             share = len(m.group(1)) / len(t)
             xs = x0 + (x1 - x0) * share
-            out.append({"x0": x0, "y0": y0, "x1": xs, "y1": y1, "t": m.group(1)})
-            out.append({"x0": xs + 0.5, "y0": y0, "x1": x1, "y1": y1, "t": norm_word(m.group(2))})
+            k = len(m.group(1))
+            out.append({"x0": x0, "y0": y0, "x1": xs, "y1": y1, "t": m.group(1), "o": str(w[4])[:k]})
+            out.append({"x0": xs + 0.5, "y0": y0, "x1": x1, "y1": y1, "t": norm_word(m.group(2)), "o": str(w[4])[k:]})
             continue
-        out.append({"x0": x0, "y0": y0, "x1": x1, "y1": y1, "t": t})
+        out.append({"x0": x0, "y0": y0, "x1": x1, "y1": y1, "t": t, "o": str(w[4])})
     return out
 
 
@@ -139,10 +144,18 @@ def group_lines(words: list[dict]) -> list[list[dict]]:
     for ln in lines:
         ws = sorted(ln["w"], key=lambda w: w["x0"])
         merged: list[dict] = []
-        for w in ws:                         # "SOLI" "MINE" a point apart is one word as printed
-            if merged and 0 <= w["x0"] - merged[-1]["x1"] < 1.2 and not is_time(w["t"]) and not is_time(merged[-1]["t"]) \
-                    and re.fullmatch(r"[A-Z'\-]+", merged[-1]["t"]) and re.fullmatch(r"[A-Z'\-]+", w["t"]):
-                merged[-1] = {**merged[-1], "x1": w["x1"], "t": merged[-1]["t"] + w["t"]}
+        for w in ws:
+            prev = merged[-1] if merged else None
+            gap = w["x0"] - prev["x1"] if prev else 99.0
+            glue = prev is not None and (
+                # "SOLI" "MINE" a point apart is one word as printed
+                (0 <= gap < 1.2 and re.fullmatch(r"[A-Z'\-]+", prev["t"]) and re.fullmatch(r"[A-Z'\-]+", w["t"]))
+                # "141" ")" is the place "141)"; "1" ":09:34" is the time "1:09:34"
+                or (gap < 8 and re.fullmatch(r"\d{1,4}", prev["t"]) and w["t"] in (")", ".", ","))
+                or (gap < 8 and re.fullmatch(r"\d{1,2}", prev["t"]) and re.fullmatch(r":\d\d(?::\d\d)?(?:\.\d)?\*{0,2}", w["t"])))
+            if glue:
+                o = prev.get("o", prev["t"]) + (" " if gap > 2 else "") + w.get("o", w["t"])
+                merged[-1] = {**prev, "x1": w["x1"], "t": norm_word(prev["t"] + w["t"]), "o": o}
             else:
                 merged.append(dict(w))
         out.append(merged)
@@ -151,6 +164,11 @@ def group_lines(words: list[dict]) -> list[list[dict]]:
 
 def line_text(ln: list[dict]) -> str:
     return " ".join(w["t"] for w in ln)
+
+
+def printed_text(ln: list[dict]) -> str:
+    """The line as the page's text layer holds it, before any scanning slip is mended."""
+    return " ".join(w.get("o", w["t"]) for w in ln)
 
 
 def cells(ln: list[dict], gap: float | None = None) -> list[list[dict]]:
@@ -204,7 +222,7 @@ def parse_row(ln: list[dict]) -> dict | None:
     after it (a town is printed in its own column)."""
     if not ln:
         return None
-    printed = line_text(ln)
+    printed = printed_text(ln)
     ln = repair_line(ln)
     m = PLACE_TOK.match(ln[0]["t"])
     if not m:
@@ -286,6 +304,11 @@ def distance_of(text: str) -> tuple[str, float | None]:
     t = re.sub(r"(?i)\b(" + "|".join(NUMBER_WORDS) + r")(?=[\s-]+(?:mile|k\b|kilometer))",
                lambda m: NUMBER_WORDS[m.group(1).lower()], text)
     t = re.sub(r"(?i)\bhalf[\s-]+mile\b", "0.5 mile", t)
+    t = re.sub(r"(?i)\b(\d{1,2}(?:\.\d)?)\s*(?:km|kilometers?|kilometres?)\b", r"\1K", t)
+    t = re.sub(r"(?i)\b(\d{1,2})\s*O\s*K\b|\b(\d)OK\b", lambda m: (m.group(1) or m.group(2)) + "0K", t)    # "1OK" is 10K
+    m = re.search(r"(?i)\b(\d{1,2}\.\d{2})\s*[- ]?\s*mile", t)          # "6.75 miles": two decimals
+    if m:
+        return f"{m.group(1)} mile", round(float(m.group(1)) * 1.609344, 3)
     return parse_distance(t)
 
 
@@ -597,7 +620,7 @@ class IssueParser:
         name = " ".join(words).rstrip("*").strip()
         f = {"place": last_team["place"] if last_team else None, "name": name, "town": "", "state": "", "age": None,
              "sex": "F" if any(w["t"].endswith("*") for w in ln) else "", "time_s": None,
-             "time_text": next((w["t"] for w in ln if is_time(w["t"])), ""), "div": "", "raw_line": line_text(ln),
+             "time_text": next((w["t"] for w in ln if is_time(w["t"])), ""), "div": "", "raw_line": printed_text(ln),
              "name_cells": [name], "team": last_team["name"] if last_team else ""}
         self.rows.append({"race_order": self.cur["race_order"], "page": page, "column": col, "y": round(y, 1),
                           "section": "team member", **{k: f[k] for k in ("place", "name", "town", "state", "age", "sex", "time_s",
