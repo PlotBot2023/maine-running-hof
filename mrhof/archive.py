@@ -69,6 +69,8 @@ def list_collection(col: str) -> list[dict]:
         found = 0
         for link, x in re.findall(rf'href="(https?://digitalmaine\.com/{col}/\d+)"[^>]*>(.*?)</a>', s, flags=re.S):
             title = _text(x)
+            if title.lower() in ("view slideshow", "download", "") or title.isdigit():
+                continue
             if title and link not in items:
                 items[link] = {"collection": col, "item_url": link, "title": title}
                 found += 1
@@ -116,7 +118,12 @@ def download(items: list[dict], manifest: dict) -> int:
         rec = manifest.get(it["pdf_url"])
         if dest.exists() and rec and rec.get("sha256") and rec.get("size") == dest.stat().st_size:
             continue
-        r = _get(it["pdf_url"], stream=True)
+        try:
+            r = _get(it["pdf_url"], stream=True)
+        except RuntimeError as e:
+            print(f"skipped {it['title'][:60]}: {e}")
+            manifest[it["pdf_url"]] = {"file": "", "size": 0, "title": it["title"], "sha256": "", "error": str(e)}
+            continue
         with open(dest, "wb") as fh:
             for chunk in r.iter_content(1 << 20):
                 fh.write(chunk)

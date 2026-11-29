@@ -253,6 +253,9 @@ def tokens_row(line: str, base: dict) -> Row | None:
         if re.fullmatch(r"\d{1,2}", t) and 5 <= int(t) <= 99 and i + 1 < len(toks) and toks[i + 1].upper() in ("M", "F", "W"):
             age, sex = int(t), toks[i + 1].upper()[0]
             break
+        if t.upper() in ("M", "F", "W") and i + 1 < len(toks) and re.fullmatch(r"\d{1,2}", toks[i + 1]) and 5 <= int(toks[i + 1]) <= 99:
+            age, sex = int(toks[i + 1]), t.upper()[0]
+            break
     words = []
     for t in toks[1:]:
         if TIME_RE.match(t) or re.fullmatch(r"\d+/\d+", t) or re.fullmatch(r"\d{1,5}", t) or re.fullmatch(r"[MF]\d{2,4}|[MF]-\d+", t):
@@ -271,22 +274,78 @@ def tokens_row(line: str, base: dict) -> Row | None:
                pace_s=pace, divtot="", div="", bib="", team="", raw_line=base["raw_line"], method="tokens")
 
 
+NOT_PLACE = {"classic", "race", "run", "road", "miler", "marathon", "annual", "results", "overall", "half", "relay",
+             "festival", "trot", "k", "m", "mile", "miles", "the", "of", "and", "at", "in", "for", "to", "by"}
+
+
+def clean_title_block(lines: list[str]) -> list[str]:
+    """The lines that can name a race: no page numbers, footnotes, stray result rows or long prose."""
+    out = []
+    for ln in lines:
+        s = ln.strip()
+        if not s or PAGE_RE.match(s) or s.startswith("*") or s.startswith("="):
+            continue
+        if re.match(r"^\d{1,5}\.?\s", s) and TIME_IN.search(s):
+            continue
+        if len(s) > 75 or (s.count(" ") > 9 and s.endswith(".")):
+            continue
+        out.append(s)
+    return out[-8:]
+
+
+def find_location(text: str) -> str:
+    """'Cape Elizabeth, ME' out of a title block: up to three capitalised words before a state code."""
+    best = ""
+    for m in re.finditer(r",\s*(ME|Maine|NH|MA|VT|NB)\b", text):
+        before = text[: m.start()].split()
+        words: list[str] = []
+        for w in reversed(before):
+            if re.fullmatch(r"[A-Z][A-Za-z.'\-]*", w) and w.lower().strip(".") not in NOT_PLACE and not re.search(r"\d", w):
+                words.insert(0, w)
+                if len(words) == 3:
+                    break
+            else:
+                break
+        if words:
+            st = m.group(1)
+            cand = " ".join(words) + ", " + ("ME" if st == "Maine" else st)
+            if not best or len(words) < len(best.split(",")[0].split()):
+                best = cand
+    return best
+
+
+def _same_race(a: "Race", b: "Race") -> bool:
+    """Two title blocks name one race: the same words, or no new name, or a near match on the same date."""
+    na = re.sub(r"[^a-z0-9]+", " ", a.name.lower()).strip()
+    nb = re.sub(r"[^a-z0-9]+", " ", b.name.lower()).strip()
+    if not nb or na == nb:
+        return True
+    if a.date and b.date and a.date != b.date:
+        return False
+    from rapidfuzz import fuzz
+    return fuzz.token_set_ratio(na, nb) >= 85
+
+
 def race_from_title(lines: list[str], volume_year: int, page: int) -> Race:
+    lines = clean_title_block(lines) or [ln.strip() for ln in lines if ln.strip()][-3:]
     text = " ".join(lines)
-    date, date_text = parse_date(text, volume_year)
-    dist, km = parse_distance(text)
     name = ""
     for ln in lines:
         s = ln.strip()
-        if not s or PAGE_RE.match(s) or re.match(r"(?i)^(timing|results? by|sponsored|to benefit|weather|place|overall results)", s):
+        if re.match(r"(?i)^(timing|results? by|sponsored|to benefit|weather|place\b|overall results|contact|www\.|http)", s):
             continue
-        if len(s) > 4 and re.search(r"[A-Za-z]{3}", s):
+        if len(s) > 4 and re.search(r"[A-Za-z]{3}", s) and not re.fullmatch(r"[A-Za-z.' ]+,\s*(ME|NH|MA|VT)\b.*", s):
             name = s
             break
-    loc = ""
-    m = re.search(r"([A-Z][A-Za-z.' ]+),\s*(ME|Maine|NH|MA|VT)\b", text)
-    if m:
-        loc = f"{m.group(1).strip()}, {m.group(2)[:2].upper() if m.group(2) != 'Maine' else 'ME'}"
+    if not name and lines:
+        name = lines[0]
+    date, date_text = parse_date(name, volume_year)
+    if not date:
+        date, date_text = parse_date(text, volume_year)
+    dist, km = parse_distance(name)
+    if not km:
+        dist, km = parse_distance(text)
+    loc = find_location(text)
     timer = ""
     m = re.search(r"(?i)(?:timing|results?)\s+(?:by|provided by)[:\s]+([A-Za-z&.' ]{4,60}?)(?=\s{2,}|\(|\d|$)", text)
     if m:
@@ -328,14 +387,17 @@ def parse_volume(pdf_path: Path, volume_year: int, text_dir: Path | None = None)
                 spans = spans_of(s)
                 hdr = header_line if header_line else ""
                 keys = header_keys(hdr, spans) if hdr else ["?"] * len(spans)
-                title = [ln for ln in pending if ln.strip() and ln.strip() != hdr.strip()]
-                if cur is None or title:
-                    cur = race_from_title(title or pending or [hdr], volume_year, page)
+                title = clean_title_block([ln for ln in pending if ln.strip() != hdr.strip()])
+                cand = race_from_title(title, volume_year, page) if title else None
+                if cur is not None and (cand is None or _same_race(cur, cand)):
+                    cur.header, cur.columns = hdr.strip(), keys
+                    if cand is not None and not cur.date and cand.date:
+                        cur.date, cur.date_text = cand.date, cand.date_text
+                else:
+                    cur = cand or race_from_title([hdr], volume_year, page)
                     cur.header, cur.columns, cur.method = hdr.strip(), keys, "ruler"
                     races.append(cur)
                     section = "overall"
-                else:
-                    cur.header, cur.columns = hdr.strip(), keys
                 method = "ruler"
                 pending = []
                 blank_run = 0
@@ -364,9 +426,10 @@ def parse_volume(pdf_path: Path, volume_year: int, text_dir: Path | None = None)
             if is_row:
                 if cur is None or (pending and len([p for p in pending if p.strip()]) >= 1 and blank_run >= 1 and method != "ruler") \
                         or (pending and not spans):
-                    title = [ln for ln in pending if ln.strip() and ln.strip() != header_line.strip()]
-                    if title or cur is None:
-                        cur = race_from_title(title or [header_line], volume_year, page)
+                    title = clean_title_block([ln for ln in pending if ln.strip() != header_line.strip()])
+                    cand = race_from_title(title, volume_year, page) if title else None
+                    if cur is None or (cand is not None and not _same_race(cur, cand)):
+                        cur = cand or race_from_title([header_line] if header_line else ["(untitled results)"], volume_year, page)
                         cur.header = header_line.strip()
                         cur.method = "header" if header_line else "tokens"
                         races.append(cur)
