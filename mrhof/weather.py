@@ -43,7 +43,7 @@ DDL = """CREATE TABLE IF NOT EXISTS mrhof.race_weather (
     race_id INTEGER PRIMARY KEY REFERENCES mrhof.race(race_id), race_date DATE NOT NULL, town TEXT NOT NULL,
     lat NUMERIC(8,5), lon NUMERIC(8,5), temp_f NUMERIC(5,1), feels_max_f NUMERIC(5,1), feels_min_f NUMERIC(5,1),
     humidity NUMERIC(5,1), rain_in NUMERIC(6,3), snow_in NUMERIC(6,3), wind_mph NUMERIC(5,1), gust_mph NUMERIC(5,1),
-    weather_code INTEGER, sky TEXT, day_high_f NUMERIC(5,1), day_low_f NUMERIC(5,1), window TEXT NOT NULL, source TEXT NOT NULL,
+    weather_code INTEGER, sky TEXT, day_high_f NUMERIC(5,1), day_low_f NUMERIC(5,1), time_window TEXT NOT NULL, source TEXT NOT NULL,
     loaded_at TIMESTAMPTZ NOT NULL DEFAULT now())"""
 
 
@@ -116,7 +116,7 @@ def main(argv=None) -> int:
     todo = cur.fetchall()
     cols = ["temp_f", "feels_max_f", "feels_min_f", "humidity", "rain_in", "snow_in", "wind_mph", "gust_mph", "weather_code",
             "sky", "day_high_f", "day_low_f"]
-    sql = (f"INSERT INTO mrhof.race_weather (race_id, race_date, town, lat, lon, {', '.join(cols)}, window, source) "
+    sql = (f"INSERT INTO mrhof.race_weather (race_id, race_date, town, lat, lon, {', '.join(cols)}, time_window, source) "
            f"VALUES (%s, %s, %s, %s, %s, {', '.join(['%s'] * len(cols))}, %s, %s) ON CONFLICT (race_id) DO UPDATE SET "
            + ", ".join(f"{c} = EXCLUDED.{c}" for c in cols) + ", loaded_at = now()")
     done = skipped = failed = 0
