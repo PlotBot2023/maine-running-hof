@@ -97,6 +97,19 @@ def page_image(sess, iss: dict, pid: str, h: int = 2000) -> Path | None:
     return f
 
 
+def tile_order(cols: int, rows: int) -> list[tuple[int, int]]:
+    """(row, col) of each tile id. The viewer numbers its tiles in 3 by 3 blocks: each band of three rows is read block
+    by block from left to right, row by row inside a block (read off the narrow right-edge tiles of a 252-tile page:
+    47, 50, 53, 101 ... 248, 251)."""
+    out = []
+    for b in range(0, rows, 3):
+        for k in range(0, cols, 3):
+            for r in range(b, min(b + 3, rows)):
+                for c in range(k, min(k + 3, cols)):
+                    out.append((r, c))
+    return out
+
+
 def page_full(sess, iss: dict, pid: str) -> Path | None:
     """The page at the viewer's highest zoom, stitched from its 256 px tiles."""
     f = CACHE / "pages" / f"{iss['id']}_{pid.replace(',', '_')}_full.png"
@@ -110,18 +123,18 @@ def page_full(sess, iss: dict, pid: str) -> Path | None:
     z, W, H = top["z"], top["w"], top["h"]
     cols, rows = -(-W // 256), -(-H // 256)
     canvas = Image.new("L", (cols * 256, rows * 256), 255)
-    for t in range(cols * rows):
+    for t, (r, c) in enumerate(tile_order(cols, rows)):
         rr = get(sess, page_url(iss, pid) + f"&img=1&hl=en&zoom={z}&tid={t}")
         if rr is None or not rr.headers.get("content-type", "").startswith("image"):
             continue
         tile = Image.open(io.BytesIO(rr.content)).convert("L")
-        canvas.paste(tile, ((t % cols) * 256, (t // cols) * 256))
+        canvas.paste(tile, (c * 256, r * 256))
         time.sleep(0.05)
     canvas.crop((0, 0, W, H)).save(f)
     return f
 
 
-def ocr(img: Path, cache_key: str) -> list[tuple[int, int, str]]:
+def ocr(img: Path, cache_key: str, upscale: bool = True) -> list[tuple[int, int, str]]:
     """Windows' own OCR (tools/winocr.ps1), run on vertical strips so long columns are read whole; cached."""
     f = CACHE / "ocr" / f"{cache_key}.json"
     if f.exists():
@@ -133,7 +146,7 @@ def ocr(img: Path, cache_key: str) -> list[tuple[int, int, str]]:
     strip = 1400
     for y0 in range(0, H, strip - 100):
         part = im.crop((0, y0, W, min(H, y0 + strip)))
-        scale = 2 if W < 2600 else 1
+        scale = 2 if (W < 2600 and upscale) else 1
         if scale > 1:
             part = part.resize((W * scale, part.height * scale), Image.LANCZOS)
         tmp = CACHE / "ocr" / "_strip.png"
@@ -154,7 +167,11 @@ def ocr(img: Path, cache_key: str) -> list[tuple[int, int, str]]:
 
 
 def looks_like_boston_list(lines: list[tuple[int, int, str]]) -> bool:
+    """A page worth reading at full detail: it names the Boston Marathon (a headline reads at 2000 px even where the
+    results type does not: the 1984 Lewiston Daily Sun test), or it names Boston and already shows marathon times."""
     text = " ".join(t for _, _, t in lines)
+    if re.search(r"(?i)boston\W{0,3}marathon|\bmarathon\b.{0,40}\bboston", text):
+        return True
     return bool(re.search(r"(?i)boston", text)) and len(TIME.findall(text)) >= 12
 
 
@@ -195,7 +212,9 @@ def main(argv=None) -> int:
             name, nid = PAPERS[key]
             if key == "lds" and year > 1989 or key == "lsj" and year < 1989:
                 continue
-            for k in range(0, a.days + 1):
+            # the days after the race first (Tuesday, Wednesday, Thursday), then race day, then the rest of the window
+            order = [d for d in (1, 2, 3, 0) if d <= a.days] + list(range(4, a.days + 1))
+            for k in order:
                 day = race + dt.timedelta(days=k)
                 iss = issue(sess, nid, day)
                 if not iss:
@@ -205,18 +224,20 @@ def main(argv=None) -> int:
                     img = page_image(sess, iss, p["pid"])
                     if img is None:
                         continue
-                    lines = ocr(img, f"{iss['id']}_{p['pid'].replace(',', '_')}_h2000")
+                    lines = ocr(img, f"{iss['id']}_{p['pid'].replace(',', '_')}_h2000", upscale=False)   # headlines read at 1x: the quick pass
                     if not looks_like_boston_list(lines):
                         continue
                     log(f"  page {p['n']} looks like Boston results: reading it at full detail")
                     full = page_full(sess, iss, p["pid"])
                     flines = ocr(full, f"{iss['id']}_{p['pid'].replace(',', '_')}_full") if full else lines
-                    for x, y, text in flines:
+                    for li, (x, y, text) in enumerate(flines):
+                        # a time may wrap onto the next line of the column: read the line with the two after it
+                        window = " ".join(t2 for _, _, t2 in flines[li:li + 3])
                         for pid, rx in pats.items():
                             m = rx.search(text)
                             if not m:
                                 continue
-                            t = TIME.search(text[m.end():m.end() + 70]) or TIME.search(text)
+                            t = TIME.search(text[m.end():m.end() + 70]) or TIME.search(window[len(text):len(text) + 90])
                             if not t:
                                 continue
                             rec = {"inductee_id": pid, "inductee": names[pid], "paper": name, "date": day.isoformat(), "race_year": year,
