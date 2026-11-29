@@ -29,8 +29,16 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "63 hard-weather races",
+    "64 hard-weather races",
     "faced heat, cold, rain, snow, wind"
+   ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "MT. WASHINGTON ROAD RACE 1985"
    ]
   }
  ],
@@ -48,6 +56,14 @@
    "evidence": [
     "5 hard-weather races",
     "faced heat, cold, rain, wind"
+   ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "MT. WASHINGTON ROAD RACE 1985"
    ]
   }
  ],
@@ -190,7 +206,17 @@
    ]
   }
  ],
- "222": [],
+ "222": [
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "MT. WASHINGTON ROAD RACE 1985",
+    "Mt. WASHINGTON 7.6 MILE (UP!!) 1983"
+   ]
+  }
+ ],
  "224": [
   {
    "name": "All-Weather",
@@ -294,6 +320,14 @@
     "30 hard-weather races",
     "faced heat, cold, rain, snow, wind"
    ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "MT. WASHINGTON ROAD RACE 1985"
+   ]
   }
  ],
  "344": [
@@ -328,6 +362,15 @@
    "evidence": [
     "41 hard-weather races",
     "faced heat, cold, rain, wind"
+   ]
+  },
+  {
+   "name": "Hill Climber",
+   "hue": "green",
+   "rule": "finished a race that climbs to a summit (Sea to Summit, Mount Agamenticus, Great Pond Mountain, Mount Washington)",
+   "evidence": [
+    "MT. WASHINGTON ROAD RACE 1985",
+    "Mt. WASHINGTON 7.6 MILE (UP!!) 1983"
    ]
   }
  ],

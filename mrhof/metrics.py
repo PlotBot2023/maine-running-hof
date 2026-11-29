@@ -40,6 +40,7 @@ TYPES = [("Mile", 1.609344), ("2 mile", 3.218688), ("5K", 5.0), ("4 mile", 6.437
          ("10K", 10.0), ("12K", 12.0), ("15K", 15.0), ("10 mile", 16.09344), ("20K", 20.0), ("Half marathon", 21.0975),
          ("25K", 25.0), ("30K", 30.0), ("20 mile", 32.18688), ("Marathon", 42.195)]
 BOSTON_KM = 42.195
+COUNTED = ("results volume", "magazine")      # printed results lists: the volumes (1999 to 2015), the magazines (1978 to 1997)
 
 
 def race_type(km: float | None) -> str:
@@ -56,7 +57,7 @@ def ten_k_equiv(t: float, km: float) -> float:
 def finishes_of(card: dict) -> list[dict]:
     out, seen = [], set()
     for r in card.get("results", []):
-        if r.get("source") != "results volume" or not r.get("time_s"):
+        if r.get("source") not in COUNTED or not r.get("time_s"):
             continue
         key = (r.get("event"), r.get("year"), r["time_s"])
         if key in seen:
@@ -65,7 +66,8 @@ def finishes_of(card: dict) -> list[dict]:
         out.append({"km": float(r["distance_km"]) if r.get("distance_km") else None, "time_s": r["time_s"], "year": r.get("year"),
                     "ok": r.get("plausible", True), "share": r.get("share_beaten"), "z": r.get("z_vs_field"), "beat": r.get("beat"),
                     "field": r.get("field"), "ag_place": r.get("age_group_place"), "age": r.get("age"), "event": r.get("event"),
-                    "source": "results volume", "result_id": r.get("result_id")})
+                    "source": r["source"], "result_id": r.get("result_id"),
+                    **({"issue": r.get("issue"), "page": r.get("page")} if r.get("issue") else {})})
     for b in card.get("boston") or []:
         t = b.get("official_s") or b.get("net_s")
         if not t:
@@ -87,13 +89,13 @@ def self_check(rows: list[dict], card: dict) -> None:
             bio[t] = min(bio.get(t, 10 ** 9), b["time_s"])
     seen: dict[tuple, set] = {}
     for r in rows:
-        if r["source"] == "results volume":
+        if r["source"] in COUNTED:
             seen.setdefault((r["event"], r["year"]), set()).add(r["time_s"])
     births = collections.Counter(r["year"] - r["age"] for r in rows if r.get("year") and r.get("age"))
     born = births.most_common(1)[0][0] if births else None
     groups: dict[tuple, list] = {}
     for r in rows:
-        if r["source"] == "results volume" and len(seen[(r["event"], r["year"])]) > 1:
+        if r["source"] in COUNTED and len(seen[(r["event"], r["year"])]) > 1:
             groups.setdefault((r["event"], r["year"]), []).append(r)
     for g in groups.values():                     # one name, one race, several times: a namesake, or misread columns
         fits = [r for r in g if born and r.get("age") and r.get("year") and abs(r["year"] - r["age"] - born) <= 1]
@@ -225,9 +227,9 @@ def main(argv=None) -> int:
     out = {"types": [n for n, _ in TYPES] + ["Other", "Unknown distance"],
            "inductees": len(people), "with_finishes": sum(1 for p in people if p["total"]["finishes"]),
            "total_race_miles_all": round(sum(miles), 1), "people": people}
-    out["coverage"] = ("Counted races: the Results Project volumes, 1999 to 2015, and Boston finishes from the B.A.A. archive "
-                       "(2001 to 2019), Maine Running magazine (1981 to 1989) and Maine newspapers. Miles raced before 1999 "
-                       "or outside these lists are not in the totals.")
+    out["coverage"] = ("Counted races: the results printed in the Maine running magazines, 1978 to 1997 (issue #4), the Results "
+                       "Project volumes, 1999 to 2015, and Boston finishes from the B.A.A. archive (2001 to 2019), Maine Running "
+                       "magazine (1981 to 1989) and Maine newspapers. Miles raced outside these lists are not in the totals.")
     (DATA / "career.json").write_text(json.dumps(career_all, ensure_ascii=False), encoding="utf-8")
     (DATA / "race_conditions.json").write_text(json.dumps(cond_all, ensure_ascii=False), encoding="utf-8")
     (DATA / "archetypes_earned.json").write_text(json.dumps(earned_all, ensure_ascii=False, indent=1), encoding="utf-8")

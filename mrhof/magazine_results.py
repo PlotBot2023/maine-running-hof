@@ -847,7 +847,11 @@ def main(argv=None) -> int:
         return 0
     ds = run(a.issue, a.force, a.show or bool(a.issue))
     s = summary(ds)
-    print(json.dumps({k: v for k, v in s.items()}, indent=1))
+    print(json.dumps(s, indent=1))
+    if not a.issue:
+        from mrhof.paths import DATA
+        (DATA / "magazine_results_summary.json").write_text(json.dumps({"parser_version": PARSER_VERSION, **s}, indent=1),
+                                                            encoding="utf-8")
     return 0
 
 

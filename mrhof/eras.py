@@ -126,7 +126,8 @@ def league_eras(series: dict) -> list[dict]:
 
 def career_eras(cur) -> list[dict]:
     """Rising, peak and enduring for every inductee with six or more dated finishes, on time standardised within distance."""
-    cur.execute("""SELECT inductee_id, value, detail FROM mrhof.bio_fact WHERE fact_type = 'result' AND detail ? 'year'""")
+    cur.execute("""SELECT inductee_id, value, detail FROM mrhof.bio_fact WHERE fact_type = 'result' AND detail ? 'year'
+                   AND verified IS DISTINCT FROM false""")
     per: dict[int, list] = defaultdict(list)
     for iid, _v, detail in cur:
         d = detail if isinstance(detail, dict) else json.loads(detail)

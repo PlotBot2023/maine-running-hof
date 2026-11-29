@@ -70,7 +70,7 @@ def attach(rows: list[dict], card: dict, vol: dict[int, tuple], starts: dict[int
     """Race conditions on every counted finish that has a race with weather (or is a Boston finish)."""
     bos = {b["race_year"]: b for b in card.get("boston") or []}
     for r in rows:
-        if r["source"] == "results volume" and r.get("result_id") in vol:
+        if r["source"] in ("results volume", "magazine") and r.get("result_id") in vol:
             race_id, gun, net = vol[r["result_id"]]
             st = starts.get(race_id)
             if not st or not r.get("time_s"):

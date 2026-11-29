@@ -115,10 +115,14 @@ def merge_person(p: dict, rules: dict, cl: dict | None, finishes: list[dict], ar
     fields = FIELDS
     for m in finishes:
         ff = fields.get(str(m.get("result_id")), {})
+        mag = bool(m.get("issue"))          # a finish printed in a magazine (issue #4): the issue and page are its source
         results.append({**{k: ff.get(k) for k in ("field", "beat", "share_beaten", "z_vs_field", "age_group", "age_group_field", "age_group_place")},
                         "result_id": m.get("result_id"),"event": m["race"], "distance_text": m["distance_text"], "distance_km": m["distance_km"], "time_s": m["time_s"],
                         "year": int(m["race_date"][:4]) if m.get("race_date") else m["volume_year"], "place": m.get("place"), "pr": False,
-                        "surface": "road", "source": "results volume", "age": m.get("age"), "sentence": f"{m['name_as_printed']}, age {m['age']}, {m['city']} {m['state']}",
+                        "surface": "road", "source": "magazine" if mag else "results volume", "age": m.get("age"),
+                        "sentence": (f"{m['line']} ({m['issue']}, page {m['page']})" if mag else
+                                     f"{m['name_as_printed']}, age {m['age']}, {m['city']} {m['state']}"),
+                        **({"issue": m["issue"], "page": m["page"], "url": m.get("url")} if mag else {}),
                         "grounds": m.get("grounds")})
     # a time is plausible when its pace sits between 3:40 and 20:00 a mile (a 60-second "5K" is a parse slip, kept in the
     # record and marked, never a best); a year is plausible between 1890 and 2026 and after the inductee's eighth birthday
@@ -154,14 +158,16 @@ def merge_person(p: dict, rules: dict, cl: dict | None, finishes: list[dict], ar
         "awards": sorted(awards), "award_items": (cl or {}).get("awards") or [],
         "notable": (cl or {}).get("notable") or [],
         "results": results, "best": best, "n_results": len(results),
-        "n_volume_finishes": len(finishes),
+        "n_volume_finishes": sum(1 for m in finishes if not m.get("issue")),
+        "n_magazine_finishes": sum(1 for m in finishes if m.get("issue")),
         "years_active": sorted({r["year"] for r in results if r.get("year") and r.get("plausible", True)}),
         "n_suspect": sum(1 for r in results if not r.get("plausible", True)),
         "badges": badges_for(p, p.get("roles", []), awards),
         "archetypes": arche,
         "photos": p.get("photos", []),
         "bio": p.get("bio", ""),
-        "readers": {"rules": bool(facts), "claude": bool(cl), "volumes": bool(finishes)},
+        "readers": {"rules": bool(facts), "claude": bool(cl), "volumes": any(not m.get("issue") for m in finishes),
+                    "magazines": any(m.get("issue") for m in finishes)},
     }
 
 
@@ -197,23 +203,26 @@ def leaderboards(cards: list[dict]) -> dict:
         if rows:
             out[key] = {"title": title, "kind": "count", "unit": unit, "rule": rule, "rows": rows[:25]}
 
-    count_board("most_finishes", "Most finishes in the volumes", "finishes matched to the inductee in the 1999 to 2015 volumes",
-                lambda c: (c["n_volume_finishes"], f"{min(c['years_active'])} to {max(c['years_active'])}" if c["years_active"] else ""))
+    count_board("most_finishes", "Most finishes on record", "finishes matched to the inductee in the magazines' printed results "
+                "(1978 to 1997) and the results volumes (1999 to 2015)",
+                lambda c: (c["n_volume_finishes"] + c.get("n_magazine_finishes", 0),
+                           f"{min(c['years_active'])} to {max(c['years_active'])}" if c["years_active"] else ""))
     count_board("longest_span", "Longest span on record", "years from the first dated time to the last, bio and volumes",
                 lambda c: ((max(c["years_active"]) - min(c["years_active"]) + 1) if len(c["years_active"]) >= 2 else 0,
                            f"{min(c['years_active'])} to {max(c['years_active'])}" if c["years_active"] else ""), unit="years")
-    count_board("most_wins", "Most race wins in the volumes", "first place overall in a results volume",
-                lambda c: (sum(1 for r in c["results"] if r.get("source") == "results volume" and r.get("place") == 1), ""), unit="wins")
+    count_board("most_wins", "Most race wins on record", "first place in a results volume or in a magazine's printed results",
+                lambda c: (sum(1 for r in c["results"] if r.get("source") in COUNTED and r.get("place") == 1), ""), unit="wins")
     count_board("most_honours", "Most honours in the bio", "awards and accolades the reviewed reader found in the bio",
                 lambda c: (len(c.get("award_items") or []), ", ".join(sorted({a.get("award_type", "") for a in c.get("award_items") or []})[:4])), unit="honours")
     count_board("most_distances", "Widest range of distances", "distinct distances with a time on record",
                 lambda c: (len(c.get("best") or {}), ", ".join(sorted(c.get("best") or {}, key=lambda d: (c["best"][d].get("distance_km") or 0)))), unit="distances")
     count_board("oldest_finish", "Still racing, the oldest finish", "the oldest age printed beside the inductee's name in a volume",
-                lambda c: (max([r.get("age") or 0 for r in c["results"] if r.get("source") == "results volume"] or [0]), ""), unit="years old")
+                lambda c: (max([r.get("age") or 0 for r in c["results"] if r.get("source") in COUNTED] or [0]), ""), unit="years old")
     return out
 
 
 FIELDS: dict = {}
+COUNTED = ("results volume", "magazine")      # finishes in printed results lists: the volumes and the magazines
 
 
 def main(argv=None) -> int:
@@ -226,6 +235,8 @@ def main(argv=None) -> int:
     rules = load_json(DATA / "facts_rules.json", {"facts": {}})["facts"]
     cl = claude_facts(Path(a.claude_dir) if a.claude_dir else None)
     matches = load_json(DATA / "inductee_results.json", {"matches": {}})["matches"]
+    for iid, ms in load_json(DATA / "inductee_results_magazines.json", {"matches": {}})["matches"].items():
+        matches.setdefault(iid, []).extend(ms)      # the magazines' finishes (issue #4), each with its issue and page
     arche = load_json(DATA / "archetypes.json", {"racers": {}, "races": {}})
     earned = load_json(DATA / "archetypes_earned.json", {})
     eras = load_json(DATA / "eras.json", {"eras": [], "series": {}})
