@@ -1,0 +1,37 @@
+{
+ "157": [
+  {
+   "title": "Carried the Olympic torch, 1984",
+   "kind": "olympic_torch",
+   "year": 1984,
+   "summary": "Bob carried the Olympic flame for one kilometre of the 1984 Los Angeles Olympic Torch Relay, then helped light the opening of the Special Olympics at Colby College in June with the torch he had carried.",
+   "quote": "As excited as I was running my kilometer in Boston, being able to help these people have their special day meant the most to me.",
+   "where_source": "Boston (the magazine, quoting Bob)",
+   "where_family": "Seattle (the family, 2026-11-29)",
+   "photo": "media/torch_1984_photo_toned.jpg",
+   "page_image": "media/torch_1984_article.jpg",
+   "sources": [
+    {
+     "text": "Maine Running, Vol. 5 No. 10, October 1984, page 16, Herb Strom's piece on Bob Payne, photo from Herb Strom",
+     "url": "https://digitalmaine.com/maine_running_and_outing_magazine/61"
+    },
+    {
+     "text": "Same issue, Maine Track Club News: Bob to speak at the October 13 dinner on his participation in the Olympic Torch Relay",
+     "url": "https://digitalmaine.com/maine_running_and_outing_magazine/61"
+    }
+   ],
+   "photos": [
+    {
+     "label": "Touched up",
+     "src": "media/torch_1984_photo_toned.jpg",
+     "note": "descreened, denoised, sharpened and warm-toned from a 400 dpi render of the scan; the colours are a print tone, not the scene's"
+    },
+    {
+     "label": "Original scan",
+     "src": "media/torch_1984_photo_original.jpg",
+     "note": "the page as Digital Maine holds it, cropped"
+    }
+   ]
+  }
+ ]
+}

@@ -27,6 +27,33 @@ if str(SA_ROOT) not in sys.path and SA_ROOT.exists():
 
 VARIANTS = {"A": "Gallery and card", "B": "Era ribbon", "C": "Card book"}
 
+# The Hall's own colours, read off its site and programmes on 2026-11-29 (the owner: "Make these colors closer to the
+# Maine Running Hall of Fame colors you can detect"): the site's link and button blue (#2384BD, its darker #1768A7), its
+# charcoal nav bar (#333 to #32373C), white pages, a serif title face; the printed programmes' parchment (#DDC4A5) and
+# brown ink. On the dark page: charcoal ground, the Hall blue for edges and the selected control, parchment for labels.
+HALL = {"blue": "#2384BD", "blue_dk": "#1768A7", "blue_lt": "#5AAEE0", "charcoal": "#2B2E33", "charcoal_dk": "#1C1E22",
+        "parchment": "#DDC4A5", "parchment_dk": "#B89B78", "ink": "#F5F1EA", "ink2": "#DCD3C6", "brick": "#C4704F", "pine": "#3E8E6E"}
+HALL_CSS = """
+/* ── the Hall's palette laid over the Studies skin (identity only; the heat scales are untouched) ── */
+body.gx{--st-cy:@blue_lt@;--st-cy-rgb:90,174,224;--st-pk:@parchment@;--st-vi:@blue@;--st-or:@parchment_dk@;--st-accent:@parchment@;
+  --st-ink:@ink@;--st-ink2:@ink2@;--gx-gold:@parchment@;
+  background:radial-gradient(1200px 700px at 10% -10%,rgba(35,132,189,.22),transparent 60%),radial-gradient(900px 600px at 100% 0%,rgba(221,196,165,.10),transparent 60%),
+  linear-gradient(rgba(221,196,165,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(221,196,165,.035) 1px,transparent 1px),@charcoal_dk@ !important;
+  background-size:auto,auto,44px 44px,44px 44px,auto !important}
+body.gx .gx-top h1,.mr-title b,.mr-name b,.mr-era b,.mr-lb h3{font-family:Georgia,"Times New Roman",serif !important;letter-spacing:0 !important}
+body.gx .gx-top h1{color:@ink@ !important}
+.mr-plate,.mr-pane,.mr-tool{border-color:rgba(90,174,224,.30) !important}
+.mr-plate::before{background:linear-gradient(@blue_lt@,@blue_lt@) top 8px left 8px/18px 2px no-repeat,linear-gradient(@blue_lt@,@blue_lt@) top 8px left 8px/2px 18px no-repeat,
+  linear-gradient(@parchment@,@parchment@) bottom 8px right 8px/18px 2px no-repeat,linear-gradient(@parchment@,@parchment@) bottom 8px right 8px/2px 18px no-repeat !important}
+.mr-pill[aria-pressed="true"],.mr-pill.on{background:linear-gradient(180deg,#BFE3F7,@blue_lt@) !important;border-color:#D8EFFB !important;color:#0B1620 !important}
+.mr-badge.founder{background:linear-gradient(135deg,#F3E6D2,@parchment@ 50%,@parchment_dk@) !important;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 0 14px rgba(221,196,165,.7) !important}
+.mr-wm{-webkit-text-stroke:2px rgba(221,196,165,.22) !important}
+.mr-pin circle{fill:@blue_lt@ !important}
+.mr-pin:hover circle,.mr-pin.on circle{fill:@parchment@ !important}
+"""
+for _k, _v in HALL.items():
+    HALL_CSS = HALL_CSS.replace(f"@{_k}@", _v)
+
 CSS = r"""
 /* ── Maine Running Hall of Fame (mrhof/build_page.py) ── */
 html,body{height:100%;overflow:hidden}
@@ -165,6 +192,36 @@ html,body{height:100%;overflow:hidden}
 .mr-mini img{width:100%;height:100%;object-fit:cover}
 .mr-mini span{font:900 16px/1 var(--gx-display);color:#F4F6FA}
 .mr-mini.on{border-color:var(--st-cy,#6EE7F5);box-shadow:0 0 12px var(--st-cy,#6EE7F5)}
+/* a story on the card (the torch) */
+.mr-storyph{display:flex;flex-direction:column;gap:6px;align-items:center}
+.mr-storyph .mr-row{flex-direction:column;gap:6px}
+.mr-storyph .mr-pill{min-height:44px;padding:0 10px;font-size:16px}
+.mr-story{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:start;padding:10px;border-radius:14px;
+  background:linear-gradient(135deg,rgba(221,196,165,.22),rgba(221,196,165,.04) 60%),rgba(12,14,20,.7);border:1px solid rgba(221,196,165,.45);box-shadow:0 0 18px -6px rgba(221,196,165,.6)}
+.mr-story img{width:150px;height:166px;object-fit:cover;object-position:center 30%;border-radius:10px;filter:sepia(.25) contrast(1.05);box-shadow:0 0 0 2px #07080C,0 0 0 3px rgba(221,196,165,.7)}
+.mr-story q{display:block;font:italic 600 18px/1.3 Georgia,serif;color:var(--st-ink,#F5F1EA);margin:4px 0}
+.mr-story small{display:block;font:600 16px/1.3 var(--gx-body,system-ui);color:var(--st-ink2,#DCD3C6);margin-top:2px}
+.mr-story a{color:#9FD2F0}
+/* leaderboards */
+.mr-lbs{flex:1 1 auto;min-height:0;display:grid;gap:12px;overflow:hidden}
+.mr-lb{gap:8px}
+.mr-lbh{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.mr-lb h3{margin:0;font:900 24px/1.1 var(--gx-display);color:var(--st-ink,#F4F6FA)}
+.mr-lbl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;min-height:0;overflow:hidden}
+.mr-lbr{width:100%;display:grid;grid-template-columns:40px 52px minmax(0,1.4fr) minmax(60px,1fr) auto;align-items:center;gap:10px;min-height:56px;padding:4px 10px;
+  border-radius:14px;border:1px solid rgba(255,255,255,.12);cursor:pointer;text-align:left;color:var(--st-ink,#F4F6FA);
+  background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,0,0,.25)),rgba(12,14,20,.72);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 20px -14px rgba(0,0,0,.8)}
+.mr-lbr:hover{border-color:var(--st-cy,#5AAEE0)}
+.mr-lbr .mr-disc{width:48px;height:48px;box-shadow:0 0 0 2px #07080C,0 0 0 3px rgba(221,196,165,.6)}
+.mr-lbr .mr-disc span{font-size:18px}
+.mr-rank{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;font:900 18px/1 var(--gx-display);color:var(--st-ink,#F4F6FA);background:#07080C;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+.mr-lbn{min-width:0}
+.mr-lbn b{display:block;font:800 18px/1.1 var(--gx-display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr-lbn small{display:block;font:600 16px/1.2 var(--gx-body,system-ui);color:var(--st-ink2,#D3D9E4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mr-lbbar{height:12px;border-radius:999px;background:rgba(0,0,0,.55);box-shadow:inset 0 1px 3px rgba(0,0,0,.8);overflow:hidden}
+.mr-lbbar i{display:block;height:100%;border-radius:999px;box-shadow:0 0 10px rgba(255,255,255,.25);transform-origin:left;animation:mr-grow .6s ease-out both}
+@keyframes mr-grow{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.mr-lbv{font:900 24px/1 var(--st-num,var(--gx-display));font-variant-numeric:tabular-nums;padding:6px 10px;border-radius:10px;background:#07080C;box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important}}
 @keyframes mr-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .mr-anim{animation:mr-in .28s ease-out both}
@@ -177,9 +234,11 @@ def fmt_js() -> str:
 const D = window.MRHOF;
 const V = document.body.getAttribute('data-variant') || 'A';
 const HEAT_POS = D.tokens.HEAT_POS, HEAT_NEG = D.tokens.HEAT_NEG, HEAT_EVEN = D.tokens.HEAT_EVEN, CUTS = D.tokens.Z_CUTS;
-const HUES = {gold:'#F2C14E',amber:'#F7A15A',teal:'#2DD4BF',cyan:'#6EE7F5',pink:'#F46BB4',lime:'#A3E635',coral:'#FB7185',blue:'#60A5FA',
-  orange:'#FB923C',green:'#4ADE80',violet:'#9D7BFF',sky:'#38BDF8',magenta:'#E879F9'};
-const CLASS_HUES = ['#6EE7F5','#F7A15A','#2DD4BF','#F46BB4','#A3E635','#60A5FA','#FB7185','#9D7BFF','#F2C14E','#38BDF8'];
+// the Hall's family: its blue, parchment and charcoal, widened with Maine's own pine, coast, granite and brick so
+// eleven archetypes stay apart (identity only; times wear the heat scale)
+const HUES = {gold:'#DDC4A5',amber:'#D9A76A',teal:'#4FB3A9',cyan:'#5AAEE0',pink:'#E0A9A0',lime:'#9CC27A',coral:'#C4704F',blue:'#2384BD',
+  orange:'#CF8A55',green:'#3E8E6E',violet:'#8FA3C7',sky:'#7FC4EA',magenta:'#B88AA8'};
+const CLASS_HUES = ['#5AAEE0','#DDC4A5','#4FB3A9','#C4704F','#9CC27A','#2384BD','#D9A76A','#8FA3C7','#3E8E6E','#7FC4EA'];
 const words = {4:['▲▲','ELITE'],3:['▲','STRONG'],2:['▲','GOOD'],1:['▲','ABOVE AVG'],0:['≈','AVERAGE'],'-1':['▼','BELOW AVG'],'-2':['▼','WEAK'],'-3':['▼','POOR'],'-4':['▼▼','BAD']};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function hhmmss(s){if(s==null)return '';s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return h?`${h}:${String(m).padStart(2,'0')}:${String(x).padStart(2,'0')}`:`${m}:${String(x).padStart(2,'0')}`;}
@@ -187,7 +246,7 @@ function step(z){if(z==null||!isFinite(z))return null;let k=0;for(const c of CUT
 function heatColour(st){if(st==null)return null;if(st===0)return HEAT_EVEN;return st>0?HEAT_POS[st-1]:HEAT_NEG[-st-1];}
 function classHue(y){return CLASS_HUES[Math.floor((y-1989)/4)%CLASS_HUES.length];}
 function initials(n){return n.split(/\s+/).filter(w=>/^[A-Z]/.test(w)).map(w=>w[0]).slice(0,2).join('');}
-function photo(c,w){const p=c.photos&&c.photos[0];if(!p)return '';return esc(p.url)+'?w='+(w||400);}
+function photo(c,w){const p=c.photos&&c.photos[0];if(!p)return '';return p.local?'assets/'+esc(p.url):esc(p.url)+'?w='+(w||400);}
 function disc(c,size){const u=photo(c,size||400);return `<span class="mr-disc" aria-hidden="true">${u?`<img src="${u}" alt="">`:`<span>${esc(initials(c.name))}</span>`}</span>`;}
 function hueOf(c){return c.archetypes&&c.archetypes.length?HUES[c.archetypes[0].hue]||classHue(c.class_year):classHue(c.class_year);}
 function badges(c){return c.badges.map(b=>`<span class="mr-badge ${b.name==='Founder'?'founder':''}" style="--bg:${HUES[b.hue]||'#F2C14E'}" title="${esc(b.why)}">${esc(b.name)}</span>`).join('');}
@@ -257,6 +316,10 @@ function cardView(id){const c=cards.find(x=>x.page_id===id)||races.find(x=>x.pag
       <div class="mr-fact"><i>College</i><b>${c.colleges.length?esc(c.colleges[0].name):'not in the bio'}</b>${c.colleges.length>1?`<small>and ${c.colleges.length-1} more</small>`:''}</div>
     </div>
     ${c.award_items&&c.award_items.length?`<div class="mr-sec">Honours</div><div class="mr-badges">${c.award_items.slice(0,8).map(a=>`<span class="mr-crest" style="--hue:${HUES.gold}" title="${esc(a.sentence||'')}"><i aria-hidden="true"></i>${esc(a.text||a.award_type)}${a.year?' '+a.year:''}</span>`).join('')}</div>`:''}
+    ${(c.stories||[]).map((st,si)=>`<div class="mr-story"><div class="mr-storyph"><img id="mr-st${si}" src="assets/${esc(st.photo)}" alt="${esc(c.name)} carrying the Olympic torch, ${st.year}">
+      ${(st.photos||[]).length>1?`<div class="mr-row" role="group" aria-label="Which picture">${st.photos.map((ph,pi)=>`<button class="mr-pill mr-phs" data-img="mr-st${si}" data-src="assets/${esc(ph.src)}" title="${esc(ph.note)}" aria-pressed="${pi===0}">${esc(ph.label)}</button>`).join('')}</div>`:''}</div><div><div class="mr-sec">${esc(st.title)}</div>
+      <q>${esc(st.quote)}</q><small>${esc(st.summary)}</small><small>Where: ${esc(st.where_source)}; ${esc(st.where_family)}.</small>
+      <small>${st.sources.map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener" aria-label="${esc(x.text)}, opens in a new tab">${esc(x.text)}</a>`).join('<br>')}</small></div></div>`).join('')}
     <div class="mr-sec">Story</div><div class="mr-text">${c.bio.split('\n\n').slice(0,6).map(p=>`<p>${esc(p)}</p>`).join('')}</div>
     <span class="mr-wm" aria-hidden="true">${c.class_year}</span>
    </section>
@@ -269,6 +332,8 @@ function cardView(id){const c=cards.find(x=>x.page_id===id)||races.find(x=>x.pag
     ${rows.slice(0,14).map(r=>`<tr><td class="num">${r.year||''}</td><td title="${esc(r.sentence||'')}">${esc(r.event||'')}</td><td>${esc(r.distance_text||'')}</td><td class="num">${hhmmss(r.time_s)}</td><td>${chip(zOf(r))}</td><td>${esc(r.source)}</td></tr>`).join('')}
     ${rows.length>14?`<tr><td colspan="6" class="mr-note">and ${rows.length-14} more in the database</td></tr>`:''}</tbody></table></div>
    </section></div>`;}
+document.addEventListener('click',e=>{const b=e.target.closest('.mr-phs');if(!b)return;const img=document.getElementById(b.getAttribute('data-img'));if(img)img.src=b.getAttribute('data-src');
+  b.parentElement.querySelectorAll('.mr-phs').forEach(x=>x.setAttribute('aria-pressed',x===b));});
 function bookNav(c){const i=cards.indexOf(c);const around=cards.slice(Math.max(0,i-6),Math.min(cards.length,i+7));
   return `<button class="mr-pill" data-book="-1">Previous</button>${around.map(x=>`<button class="mr-mini ${x===c?'on':''}" data-id="${x.page_id}" title="${esc(x.name)}">${photo(x,120)?`<img src="${photo(x,120)}" alt="">`:`<span>${esc(initials(x.name))}</span>`}</button>`).join('')}<button class="mr-pill" data-book="1">Next</button>`;}
 function bookView(){const c=cards[state.book];return cardView(c.page_id);}
@@ -314,6 +379,29 @@ function renderMap(){const root=document.getElementById('mr-map');if(!root)retur
     g.addEventListener('mousemove',show);g.addEventListener('mouseleave',()=>tip.style.display='none');g.addEventListener('click',()=>{root.querySelectorAll('.mr-pin').forEach(x=>x.classList.remove('on'));g.classList.add('on');info.innerHTML=`<b>${esc(p.town)}</b>: ${p.races} races, ${p.finishers.toLocaleString()} finishers, ${p.years[0]} to ${p.years[p.years.length-1]}.<br>${p.names.map(esc).join(', ')}`;});});
   root.querySelectorAll('[data-race]').forEach(b=>b.addEventListener('click',()=>{const id=+b.getAttribute('data-race');document.querySelector('[data-tab="hall"],.gx-tab[data-id="hall"]')?.click();state.open=id;renderHall();}));}
 
+/* ─ leaderboards: every board a best, single view, paged by group ─ */
+const LB_GROUPS={'Fastest times':k=>k.startsWith('fastest_'),'Miles and years':k=>['most_finishes','longest_span','oldest_finish','most_distances'].includes(k),'Wins and honours':k=>['most_wins','most_honours'].includes(k)};
+const lbState={group:'Fastest times',page:0};
+function lbFmt(b,v){return b.kind==='time'?hhmmss(v):v.toLocaleString()+(b.unit&&b.unit!=='count'?' '+b.unit:'');}
+function board(key,b,n){const rows=b.rows.slice(0,n);const vals=rows.map(r=>r.value);const best=b.kind==='time'?Math.min(...vals):Math.max(...vals);const worst=b.kind==='time'?Math.max(...vals):0;
+  const w=v=>b.kind==='time'?(worst===best?100:30+70*(worst-v)/(worst-best)):(best?100*v/best:0);
+  return `<section class="mr-lb mr-pane mr-anim" aria-label="${esc(b.title)}"><div class="mr-lbh"><h3>${esc(b.title)}</h3><span class="mr-note" title="${esc(b.rule)}">${b.rows.length} on the board</span></div>
+   <ol class="mr-lbl">${rows.map((r,i)=>{const c=cards.find(x=>x.page_id===r.page_id)||{};const medal=i<3?['#E8C774','#C9D3DE','#C98F5E'][i]:null;
+    return `<li><button class="mr-lbr" data-id="${r.page_id}" title="${esc(r.event||r.note||'')}${r.year?' '+r.year:''}${r.source?', '+esc(r.source):''}">
+     <span class="mr-rank" style="${medal?`background:${medal};color:#14161B`:''}">${i+1}</span>${disc(c,120)}
+     <span class="mr-lbn"><b>${esc(r.name)}</b><small>Class of ${r.class_year}${r.year?', '+r.year:''}${r.event?', '+esc(r.event):''}</small></span>
+     <span class="mr-lbbar"><i style="width:${w(r.value).toFixed(1)}%;background:${classHue(r.class_year)}"></i></span><span class="mr-lbv">${lbFmt(b,r.value)}</span></button></li>`;}).join('')}</ol></section>`;}
+function renderBoards(){const root=document.getElementById('mr-boards');if(!root)return;const B=D.leaderboards||{};
+  const keys=Object.keys(B).filter(LB_GROUPS[lbState.group]);const per=window.innerWidth<1100?1:window.innerWidth<1500?2:3;const n=window.innerHeight<800?5:window.innerHeight<950?6:8;
+  const pages=Math.max(1,Math.ceil(keys.length/per));lbState.page=Math.min(lbState.page,pages-1);const show=keys.slice(lbState.page*per,(lbState.page+1)*per);
+  root.innerHTML=`<div class="mr-tool"><span class="mr-sec" style="flex:none">Boards</span><div class="mr-row">${Object.keys(LB_GROUPS).map(g=>`<button class="mr-pill" data-lbg="${esc(g)}" aria-pressed="${lbState.group===g}">${esc(g)}</button>`).join('')}</div>
+   <span class="mr-grow"></span><button class="mr-pill" data-lbp="-1" ${lbState.page===0?'disabled':''}>Previous</button><span class="mr-count">${lbState.page+1} of ${pages}</span><button class="mr-pill" data-lbp="1" ${lbState.page>=pages-1?'disabled':''}>Next</button></div>
+   <div class="mr-lbs" style="grid-template-columns:repeat(${per},1fr)">${show.map(k=>board(k,B[k],n)).join('')}</div>
+   <div class="mr-read">Every board is a best. A time counts once it fits its distance; the hover names the race, the year and where the time came from.</div>`;
+  root.querySelectorAll('[data-lbg]').forEach(b=>b.addEventListener('click',()=>{lbState.group=b.getAttribute('data-lbg');lbState.page=0;renderBoards();}));
+  root.querySelectorAll('[data-lbp]').forEach(b=>b.addEventListener('click',()=>{lbState.page+=+b.getAttribute('data-lbp');renderBoards();}));
+  root.querySelectorAll('.mr-lbr').forEach(b=>b.addEventListener('click',()=>{const id=+b.getAttribute('data-id');document.querySelector('[data-gx-tab="hall"]')?.click();state.open=id;renderHall();}));}
+
 /* ─ sources ─ */
 function renderSources(){const root=document.getElementById('mr-sources');if(!root)return;const B=D.built_from||{};const m=D.measures||{};
   root.innerHTML=`<div class="mr-src">
@@ -328,8 +416,8 @@ function renderSources(){const root=document.getElementById('mr-sources');if(!ro
     <li>"Not in the bio" and "not measured" mean exactly that.</li></ul></section>
    <section class="mr-pane"><h3>Version</h3><p>${esc(D.version_label||'')}</p><p>Repository PlotBot2023/maine-running-hof, issue 1. Database running, schema mrhof.</p></section></div>`;}
 
-renderHall();renderEras();renderMap();renderSources();
-window.addEventListener('resize',()=>{if(!state.open)renderHall();});
+renderHall();renderEras();renderMap();renderBoards();renderSources();
+window.addEventListener('resize',()=>{if(!state.open)renderHall();renderBoards();});
 })();
 """
 
@@ -344,6 +432,8 @@ def build(variant: str) -> Path:
     BUILD.mkdir(parents=True, exist_ok=True)
     (BUILD / "assets").mkdir(exist_ok=True)
     shutil.copy(DATA / "maps" / "maine_relief_dark.webp", BUILD / "assets" / "maine_relief_dark.webp")
+    if (DATA / "media").exists():
+        shutil.copytree(DATA / "media", BUILD / "assets" / "media", dirs_exist_ok=True)
     try:
         from shared.brand import render, tokens  # type: ignore
         heat = {"HEAT_POS": tokens.HEAT_POS, "HEAT_NEG": tokens.HEAT_NEG, "HEAT_EVEN": tokens.HEAT_EVEN, "Z_CUTS": list(tokens.Z_CUTS)}
@@ -376,17 +466,18 @@ def build(variant: str) -> Path:
             '<section class="gx-panel" id="panel-map" data-tab="map" hidden><div id="mr-map" class="mr-body" style="flex-direction:column"></div></section>'
             '<section class="gx-panel" id="panel-sources" data-tab="sources" hidden><div id="mr-sources" class="mr-body" style="flex-direction:column"></div></section>')
     js = f"window.MRHOF = {json.dumps(data, ensure_ascii=False)};\n" + fmt_js()
-    tabs = [("hall", "The Hall", len([c for c in cards["cards"] if c["kind"] != "race"])), ("eras", "Eras"), ("map", "Races and the map", len(data["pins"])),
-            ("sources", "Sources")]
+    tabs = [("hall", "The Hall", len([c for c in cards["cards"] if c["kind"] != "race"])), ("boards", "Leaderboards", len(data.get("leaderboards", {}))),
+            ("eras", "Eras"), ("map", "Races and the map", len(data["pins"])), ("sources", "Sources")]
     if kit and render is not None:
         from shared.brand import components as gx  # type: ignore
         panels = "".join(gx.tab_panel(t[0], {"hall": f'<div id="mr-hall" class="mr-body" style="flex-direction:column"></div>',
+                                              "boards": '<div id="mr-boards" class="mr-body" style="flex-direction:column"></div>',
                                               "eras": '<div id="mr-eras" class="mr-body" style="flex-direction:column"></div>',
                                               "map": '<div id="mr-map" class="mr-body" style="flex-direction:column"></div>',
                                               "sources": '<div id="mr-sources" class="mr-body" style="flex-direction:column"></div>'}[t[0]])
                          for t in tabs) if hasattr(gx, "tab_panel") else body
         html = render.page("Maine Running Hall of Fame", panels, sport="", tabs=tabs, subtitle=f"Every inductee, 1989 to 2026, {VARIANTS[variant]}",
-                           extra_css=CSS, extra_js=js, commit=commit, skin="studies", veil=False, description="Every inductee of the Maine Running Hall of Fame")
+                           extra_css=CSS + HALL_CSS, extra_js=js, commit=commit, skin="studies", veil=False, description="Every inductee of the Maine Running Hall of Fame")
         html = html.replace("<body", f'<body data-variant="{variant}"', 1)
     else:
         html = ("<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Maine Running Hall of Fame</title>"
