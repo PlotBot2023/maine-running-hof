@@ -19,3 +19,6 @@ photos/
 build/
 shots/
 *.log
+
+# finisher rows live in Postgres and re-parse from the cached PDFs; the race lists are committed
+data/results/rows_*.jsonl
