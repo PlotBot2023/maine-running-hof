@@ -192,37 +192,45 @@ HEAD_WORDS = re.compile(r"(?i)sport|boston|marathon|runn|road race|results|finis
 
 
 def triage(sess, iss: dict) -> list[dict]:
-    """The pages worth reading: every page fetched (six at a time), the top fifth of each read in one OCR batch, and
-    kept when its headlines name sports, Boston, the marathon, running or results; then those pages read whole."""
+    """The pages worth reading. Pages go in order, twelve at a time (fetched six at once); the top fifth of each is read
+    in one OCR batch and kept when its headlines name sports, Boston, the marathon, running or results. The sports pages
+    sit together, so once they have been passed and a whole batch of twelve shows none, the rest of the issue is skipped
+    (the owner, 2026-11-29: "only look in sports"). Kept pages are then read whole and checked for Boston results."""
     from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(6) as ex:
-        imgs = list(ex.map(lambda p: (p, page_image(sess, iss, p["pid"])), iss["pages"]))
-    heads, keep = [], []
-    for p, img in imgs:
-        if img is None:
-            continue
-        hf = img.with_name(img.stem + "_head.png")
-        if not hf.exists():
-            im = Image.open(img)
-            im.crop((0, 0, im.width, int(im.height * 0.2))).save(hf)
-        heads.append((p, img, hf))
     cache = CACHE / "ocr" / f"{iss['id']}_heads.json"
-    if cache.exists():
-        hres = {k: [tuple(x) for x in v] for k, v in json.loads(cache.read_text(encoding="utf-8")).items()}
-    else:
-        hres = ocr_batch([hf for _, _, hf in heads])
-        cache.write_text(json.dumps(hres), encoding="utf-8")
-    cand = [(p, img) for p, img, hf in heads if HEAD_WORDS.search(" ".join(t for _, _, t in hres.get(str(hf), [])))]
+    hres = {k: [tuple(x) for x in v] for k, v in json.loads(cache.read_text(encoding="utf-8")).items()} if cache.exists() else {}
+    cand, seen_sports, pages = [], False, iss["pages"]
+    for k in range(0, len(pages), 12):
+        chunk = pages[k:k + 12]
+        with ThreadPoolExecutor(6) as ex:
+            imgs = list(ex.map(lambda p: (p, page_image(sess, iss, p["pid"])), chunk))
+        heads = []
+        for p, img in imgs:
+            if img is None:
+                continue
+            hf = img.with_name(img.stem + "_head.png")
+            if not hf.exists():
+                im = Image.open(img)
+                im.crop((0, 0, im.width, int(im.height * 0.2))).save(hf)
+            heads.append((p, img, hf))
+        todo = [hf for _, _, hf in heads if str(hf) not in hres]
+        if todo:
+            hres.update(ocr_batch(todo))
+            cache.write_text(json.dumps(hres), encoding="utf-8")
+        hit = [(p, img) for p, img, hf in heads if HEAD_WORDS.search(" ".join(t for _, _, t in hres.get(str(hf), [])))]
+        cand += hit
+        if hit:
+            seen_sports = True
+        elif seen_sports:
+            log(f"  past the sports pages at page {chunk[0]['n']}: {len(pages) - k} pages skipped")
+            break
     whole_cache = CACHE / "ocr" / f"{iss['id']}_whole.json"
     whole = {k: [tuple(x) for x in v] for k, v in json.loads(whole_cache.read_text(encoding="utf-8")).items()} if whole_cache.exists() else {}
     todo = [img for _, img in cand if str(img) not in whole]
     if todo:
         whole.update(ocr_batch(todo))
         whole_cache.write_text(json.dumps(whole), encoding="utf-8")
-    for p, img in cand:
-        if looks_like_boston_list(whole.get(str(img), [])):
-            keep.append(p)
-    return keep
+    return [p for p, img in cand if looks_like_boston_list(whole.get(str(img), []))]
 
 
 def looks_like_boston_list(lines: list[tuple[int, int, str]]) -> bool:
