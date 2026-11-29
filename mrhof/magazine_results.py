@@ -370,6 +370,11 @@ def race_date(text: str, issue_year: int, issue_month: int | None) -> tuple[str,
     """The heading's date as ISO, the words it was read from, and the race's year (from the issue when not printed)."""
     m = DATE_RX.search(text)
     if not m:
+        n = re.search(r"(?<![\d/])(\d{1,2})/(\d{1,2})/((?:19)?\d{2})(?![\d/])", text)     # "8/22/93"
+        if n:
+            mo, d, y = int(n.group(1)), int(n.group(2)), int(n.group(3)) % 100 + 1900
+            if 1 <= mo <= 12 and 1 <= d <= 31 and issue_year - 2 <= y <= issue_year:
+                return f"{y:04d}-{mo:02d}-{d:02d}", n.group(0), y
         return "", "", issue_year
     mo = MONTHS[m.group(1)[:3].lower()]
     d = int(m.group(2))
@@ -561,6 +566,12 @@ class IssueParser:
 
     def new_race(self, block: list[str], page: int, col: int) -> dict:
         r = race_from_block(block, self.issue)
+        r["date_from"] = "heading" if r["date"] else ""
+        prev = self.races[-1] if self.races else None
+        if not r["date"] and prev is not None and prev.get("date") and page - prev["page_to"] <= 1:
+            # "1 Mile Fun Run" under the 10K it was run with: the date and town of the race printed just above it
+            r.update({"date": prev["date"], "date_text": prev["date_text"], "year": prev["year"],
+                      "town": r["town"] or prev["town"], "date_from": "race above"})
         r.update({"race_order": len(self.races), "page_from": page, "page_to": page, "column_from": col, "n_rows": 0,
                   "last_place": 0})
         self.races.append(r)
