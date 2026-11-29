@@ -62,8 +62,15 @@ def fetch(refetch: bool = False) -> dict:
                 items = json.loads(f.read_text(encoding="utf-8"))
             else:
                 fields = FIELDS if kind != "media" else "id,date,slug,title,source_url,alt_text,caption,media_details,post"
-                r = _get(f"{API}/{kind}", {"per_page": 100, "page": page, "_fields": fields})
-                items = r.json()
+                try:
+                    r = _get(f"{API}/{kind}", {"per_page": 100, "page": page, "_fields": fields})
+                    items = r.json()
+                except RuntimeError as e:
+                    # the media library answers 401 on this site (checked 2026-11-29): the photos are read from the pages instead
+                    if kind != "media":
+                        raise
+                    print(f"media listing not available: {e}")
+                    items = []
                 if not isinstance(items, list):
                     items = []
                 f.write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding="utf-8")
@@ -118,10 +125,11 @@ def clean_title(t: str) -> str:
 def kind_of(title: str) -> str:
     if TEAM_WORDS.search(title):
         return "team"
-    if RACE_WORDS.search(title) and not re.search(r"\b(and|&)\b", title):
-        return "race"
-    if re.search(r"\b(and|&)\b", title):
+    if re.search(r"^[A-Z][\w.'\-]+(?: [A-Z][\w.'\-]+)* (and|&) [A-Z][\w.'\-]+(?: [A-Z][\w.'\-]+)*$", title) \
+            and not RACE_WORDS.search(title):
         return "pair"
+    if RACE_WORDS.search(title):
+        return "race"
     return "person"
 
 
@@ -177,6 +185,14 @@ def download_photos(people: list[dict]) -> int:
 CHAIR_RE = re.compile(r"^(?P<name>[A-Z][^,]+?),\s*(?P<founder>Founder,\s*)?Chair\s*\((?P<years>[^)]*)\)", re.I)
 
 
+def lines_of(rendered: str) -> str:
+    """The lines of a rendered block, one per br, p, li or cell, never joined (the About page's board list)."""
+    h = re.sub(r"(?s)<(script|style).*?</\1>", "", rendered)
+    h = re.sub(r"(?i)<br\s*/?>|</p>|</h\d>|</div>|</li>|</td>|</tr>", "\n", h)
+    t = html.unescape(re.sub(r"<[^>]+>", "", h)).replace("\xa0", " ")
+    return "\n".join(ln.strip() for ln in t.split("\n"))
+
+
 def board_of(about_text: str) -> list[dict]:
     """The roles the About page lists: founder, chairs with years, board members (a star marks the current board)."""
     roles: list[dict] = []
@@ -216,7 +232,7 @@ def parse(raw: dict) -> dict:
              if re.fullmatch(r"\d{4}", clean_title(p["title"]["rendered"]))}
     about = next((p for p in pages if p["slug"] == "about"), None)
     about_text = text_of(about["content"]["rendered"]) if about else ""
-    roles = board_of(about_text)
+    roles = board_of(lines_of(about["content"]["rendered"])) if about else []
 
     people = []
     for p in pages:
@@ -247,7 +263,7 @@ def parse(raw: dict) -> dict:
     if post26:
         t = text_of(post26["content"]["rendered"])
         for para in t.split("\n"):
-            m = re.match(r"^([A-Z][a-z]+(?: [A-Z][A-Za-z'\-]+){1,2}) (is|has|was|devoted|ran|spent|began|led|founded|coached)\b", para)
+            m = re.match(r"^([A-Z][A-Za-z'’\-]+(?: [A-Z][A-Za-z'’\-]+){1,2}) (is|has|was|devoted|ran|spent|began|led|founded|coached)\b", para)
             if m and len(para) > 120:
                 announced.append({"name": m.group(1), "class_year": 2026, "kind": "person", "bio": para,
                                   "url": post26["link"], "source": "announcement post", "photos": [], "roles": []})
@@ -258,7 +274,7 @@ def parse(raw: dict) -> dict:
         "announced_2026": announced,
         "roles": roles,
         "about": about_text,
-        "posts": [{"date": q["date"][:10], "title": clean_title(q["title"]["rendered"]), "url": q["link"],
+        "posts": [{"date": q["date"][:10], "title": re.sub(r"\s+", " ", html.unescape(q["title"]["rendered"])).strip(), "url": q["link"],
                    "text": text_of(q["content"]["rendered"])} for q in raw["posts"]],
     }
 
