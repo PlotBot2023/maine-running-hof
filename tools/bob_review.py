@@ -360,13 +360,22 @@ const timer = setTimeout(() => { $("#note").hidden = false; }, 10000);
 """
 
 
-def main() -> int:
+def main(argv=None) -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--template", default=str(ROOT / "tools" / "bob_review_page.html"), help="the page design to fill")
+    ap.add_argument("--out", default=str(OUT))
+    ap.add_argument("--items-json", default="", help="also write the items as JSON here (for design work)")
+    a = ap.parse_args(argv)
     it = items()
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    page = (ROOT / "tools" / "bob_review_page.html").read_text(encoding="utf-8")
-    OUT.write_text(page.replace("@@ITEMS@@", json.dumps(it, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")
+    out = Path(a.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    if a.items_json:
+        Path(a.items_json).write_text(json.dumps(it, ensure_ascii=False, indent=1), encoding="utf-8")
+    page = Path(a.template).read_text(encoding="utf-8")
+    out.write_text(page.replace("@@ITEMS@@", json.dumps(it, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")
     from collections import Counter
-    print(OUT, len(it), dict(Counter(i["tab"] for i in it)))
+    print(out, len(it), dict(Counter(i["tab"] for i in it)))
     return 0
 
 
