@@ -1,0 +1,54 @@
+{
+ "id": "mrhof-eras-v1",
+ "title": "Maine Running Hall of Fame: The Eras view",
+ "issue": "PlotBot2023/maine-running-hof#1",
+ "question": "Which design should the Eras view use?",
+ "context": "Built 2026-11-29 on real data for readers 65 to 90: no text under 22 px, controls at least 56 px, no scrolling, the Maine palette and a running feel, photos leading, positive words only. Judges not run.",
+ "options": [
+  {
+   "key": "A",
+   "title": "Era plates",
+   "summary": "The two eras and five decades as big plates with their numbers, a sparkline of finishes and the faces of their inductees. Judges not run.",
+   "files": [
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/eras_A_1920.png",
+     "caption": "1920 by 1080"
+    },
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/eras_A_1366.png",
+     "caption": "1366 by 768"
+    }
+   ]
+  },
+  {
+   "key": "B",
+   "title": "River of runners",
+   "summary": "A full-width river of finishes by distance over the years with the two eras marked, the Hall's classes as medals below, and big numbers per era at the right. Judges not run.",
+   "files": [
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/eras_B_1920.png",
+     "caption": "1920 by 1080"
+    },
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/eras_B_1366.png",
+     "caption": "1366 by 768"
+    }
+   ]
+  },
+  {
+   "key": "C",
+   "title": "Decade book",
+   "summary": "One decade per page: its inductees as bib cards, its inducted races and its numbers. Judges not run.",
+   "files": [
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/eras_C_1920.png",
+     "caption": "1920 by 1080"
+    },
+    {
+     "path": "C:/dev/maine-running-hof/build/variants/eras_C_1366.png",
+     "caption": "1366 by 768"
+    }
+   ]
+  }
+ ]
+}
