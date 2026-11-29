@@ -3807,7 +3807,14 @@
 "year 1987 fits",
 "birth year"
 ],
-"confident": true
+"confident": true,
+"also": [
+{
+"source": "Bangor Daily News, 1987-04-21, page 35",
+"source_url": "https://news.google.com/newspapers?id=2a5JAAAAIBAJ&sjid=tw4NAAAAIBAJ&pg=704,3066808",
+"line": "Bruce Bickford, one of the nation's"
+}
+]
 },
 {
 "inductee_id": 399,

@@ -69,6 +69,19 @@ def main(argv=None) -> int:
                      "overall_field": None, "official_s": r["official_s"], "net_s": None, "bib": None,
                      "source": f"{r['source']}, page {r['page']}", "source_url": r["source_url"], "line": r["line"],
                      "grounds": r["grounds"], "confident": r["confident"]})
+    # Maine newspapers' sports pages, Patriots' Day to ten days after (mrhof.gnews): each find with its paper, date and page
+    news = json.loads((DATA / "boston_news.json").read_text(encoding="utf-8")) if (DATA / "boston_news.json").exists() else []
+    seen_news = set()
+    for r in news:
+        if not r.get("time") or (r["inductee_id"], r["race_year"]) in seen_news:
+            continue                                  # the same story on two pages counts once
+        seen_news.add((r["inductee_id"], r["race_year"]))
+        h, m, sec = (int(x) for x in r["time"].split(":"))
+        rows.append({"inductee_id": r["inductee_id"], "race_year": r["race_year"], "name_printed": r["inductee"], "age": None, "sex": None,
+                     "town": None, "state": None, "age_group": None, "age_group_place": None, "overall_place": None, "overall_field": None,
+                     "official_s": h * 3600 + m * 60 + sec, "net_s": None, "bib": None,
+                     "source": f"{r['paper']}, {r['date']}, page {r['page']}", "source_url": r["url"], "line": r["line"],
+                     "grounds": ["name", "the newspaper's Boston story"], "confident": True})
     conn = db.connect()
     cur = conn.cursor()
     cur.execute(DDL)
