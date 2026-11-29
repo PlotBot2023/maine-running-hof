@@ -77,6 +77,7 @@ const HAVE = @@HAVE@@;
 const VIEWS = [
   {k:"times", label:"Times", styles:{A:"Race plates", B:"Track lanes", C:"Trophy room"}, person:true},
   {k:"numbers", label:"Numbers", styles:{}, person:true},
+  {k:"career", label:"Career", styles:{}, person:true},
   {k:"boston", label:"Boston", styles:{}, person:false},
   {k:"eras", label:"Eras", styles:{A:"Across the years", B:"Eras", C:"Decade book"}, person:false},
   {k:"badges", label:"Badges", styles:{A:"Honours", B:"Pins and medals", C:"Patches and bibs"}, person:false}];
@@ -84,11 +85,12 @@ let view = "times", style = "A", pid = 157, pstart = 0, ppp = 16;
 const $ = s => document.querySelector(s);
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
 const byId = id => PEOPLE.find(p => p.id === id);
-function read(){ const m = /^#(times|numbers|boston|eras|badges)(?:-([ABC]))?(?:-(\d+))?$/.exec(location.hash);
+function read(){ const m = /^#(times|numbers|career|boston|eras|badges)(?:-([ABC]))?(?:-(\d+))?$/.exec(location.hash);
   if (m){ view = m[1]; if (m[2]) style = m[2]; if (m[3] && byId(+m[3])) pid = +m[3]; } }
 function src(){
   if (view === "times") return HAVE[style] && HAVE[style].includes(pid) ? `times_${style}/${pid}.html` : `times_A/${pid}.html`;
   if (view === "numbers") return `numbers.html#${pid}`;
+  if (view === "career") return `career.html#${pid}`;
   if (view === "boston") return "boston.html";
   return `../variants/${view}_${style}.html`;
 }
