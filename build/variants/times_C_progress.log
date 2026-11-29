@@ -1,0 +1,5 @@
+2026-11-29T10:40:37-05:00 step 1 read builder, shooter, data shapes for 140 inductees
+2026-11-29T10:52:12-05:00 step 2 builder generalised: tabs (medals, best finishes, best times, highlights), lanes paged, plate, crest overflow, fitted header
+2026-11-29T10:54:41-05:00 step 3 five inductees measured clean at 1920 and 1366 (scroll 0, inner 0, font 22, control 56, no clipped text); --all built 140 of 140
+2026-11-29T11:06:43-05:00 step 4 fixes from the first 140-page sweep: band fact choice, wrapping tile heads and feet, row and column fallback, name fit at 1366
+2026-11-29T11:15:54-05:00 step 5 rebuilt all 140; sweep of 280 pages: scroll 0, inner 0, font 22, control 56 on every page; 18 pages still clip a long race name or band fact at one size

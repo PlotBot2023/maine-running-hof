@@ -1,4 +1,9 @@
-"""Screenshot and measure times_C.html at 1920x1080 and 1366x768 (Playwright Chromium)."""
+"""Screenshot and measure the Times C page at 1920x1080 and 1366x768 (Playwright Chromium).
+
+    python -X utf8 build/variants/times_C_shoot.py                  Bob Payne's build/variants/times_C.html
+    python -X utf8 build/variants/times_C_shoot.py 157 434 383      build/app/times_C/<page_id>.html each
+Pictures of the page ids go to build/variants/shots_C/times_C_<page_id>_<width>.png.
+"""
 import json
 import sys
 from pathlib import Path
@@ -34,10 +39,19 @@ MEASURE = r"""() => {
   }
   // text that overflows its box (clipped words)
   let clipped = [];
-  for (const el of document.querySelectorAll('.of, .race, .lane-hd h3, .pill, .cap span, .hchip, .ribbon')) {
-    if (el.scrollWidth > el.clientWidth + 1) clipped.push(el.textContent.trim().slice(0, 40));
+  for (const el of document.querySelectorAll('.of, .race, .lane h3, .pill, .cap span, .hchip, .ribbon, .tabs button, #name, .line, .who, .plate-name, .tband h2, .ftext, .tile, .lane, .crests, .banner, .tband p')) {
+    const r = el.getBoundingClientRect(); if (!r.width || el.closest('[hidden]')) continue;
+    if (el.scrollWidth > el.clientWidth + 1 || (!el.classList.contains('clamp2') && !el.classList.contains('race') && el.id !== 'name' && el.scrollHeight > el.clientHeight + 2))
+      clipped.push(el.className + ': ' + el.textContent.trim().slice(0, 40));
   }
-  return {scroll, inner, minFont, minFontWhat, minCtl, minCtlWhat, clipped};
+  // anything drawn past the window's edge
+  let off = [];
+  for (const el of document.querySelectorAll('.page *')) {
+    const r = el.getBoundingClientRect(); if (!r.width || el.closest('[hidden]')) continue;
+    if (r.right > innerWidth + 1 || r.bottom > innerHeight + 1) off.push(el.className || el.tagName);
+  }
+  clipped = clipped.slice(0, 12); off = [...new Set(off)].slice(0, 8);
+  return {scroll, inner, minFont, minFontWhat, minCtl, minCtlWhat, clipped, off};
 }"""
 
 
@@ -59,23 +73,34 @@ def empty_band(png: Path) -> float:
 
 
 def main():
+    pids = [a for a in sys.argv[1:] if a.isdigit()]
+    targets = [(f"{pid}", HERE.parent / "app" / "times_C" / f"{pid}.html", HERE / "shots_C" / f"times_C_{pid}_")
+               for pid in pids] or [("bob", PAGE, HERE / "times_C_")]
     out = {}
     with sync_playwright() as p:
         b = p.chromium.launch()
-        for w, h in ((1920, 1080), (1366, 768)):
-            pg = b.new_page(viewport={"width": w, "height": h})
-            pg.goto(PAGE.as_uri())
-            pg.wait_for_timeout(1200)
-            shot = HERE / f"times_C_{w}.png"
-            pg.screenshot(path=str(shot))
-            m = pg.evaluate(MEASURE)
-            m["empty_band_pct"] = empty_band(shot)
-            out[w] = m
-            if "--extra" in sys.argv:
-                pg.click("#next"); pg.wait_for_timeout(1000); pg.screenshot(path=str(HERE.parent.parent / "build" / f"_scratch_{w}_p2.png"))
-            pg.close()
+        for key, page, stem in targets:
+            stem.parent.mkdir(parents=True, exist_ok=True)
+            for w, h in ((1920, 1080), (1366, 768)):
+                pg = b.new_page(viewport={"width": w, "height": h})
+                pg.goto(page.as_uri())
+                pg.wait_for_timeout(1200)
+                shot = Path(f"{stem}{w}.png")
+                pg.screenshot(path=str(shot))
+                m = pg.evaluate(MEASURE)
+                m["empty_band_pct"] = empty_band(shot)
+                out[f"{key} {w}"] = m
+                if "--extra" in sys.argv:
+                    for i, t in enumerate(pg.query_selector_all(".tabs [role=tab]")[1:], start=2):
+                        t.click(); pg.wait_for_timeout(900); pg.screenshot(path=f"{stem}{w}_tab{i}.png")
+                        mm = pg.evaluate(MEASURE); out[f"{key} {w} tab{i}"] = mm
+                    if pg.query_selector("#lnext"):
+                        pg.click("#lnext"); pg.wait_for_timeout(1400); pg.screenshot(path=f"{stem}{w}_lanes2.png")
+                        out[f"{key} {w} lanes2"] = pg.evaluate(MEASURE)
+                pg.close()
         b.close()
-    print(json.dumps(out, indent=1))
+    for k, m in out.items():
+        print(k, json.dumps(m))
 
 
 main()
