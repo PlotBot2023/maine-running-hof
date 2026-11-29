@@ -88,12 +88,19 @@ def page_url(iss: dict, pid: str) -> str:
 def page_image(sess, iss: dict, pid: str, h: int = 2000) -> Path | None:
     f = CACHE / "pages" / f"{iss['id']}_{pid.replace(',', '_')}_h{h}.png"
     if f.exists():
-        return f
+        try:
+            with Image.open(f) as im:
+                im.load()                   # a page cut short by an interrupted run is fetched again
+            return f
+        except OSError:
+            f.unlink(missing_ok=True)
     f.parent.mkdir(parents=True, exist_ok=True)
     r = get(sess, page_url(iss, pid) + f"&img=1&hl=en&h={h}")
     if r is None or not r.headers.get("content-type", "").startswith("image"):
         return None
-    Image.open(io.BytesIO(r.content)).convert("L").save(f)
+    tmp = f.with_suffix(".part.png")
+    Image.open(io.BytesIO(r.content)).convert("L").save(tmp)
+    tmp.replace(f)                          # written whole, then renamed: a stop never leaves half a page
     return f
 
 
@@ -210,8 +217,11 @@ def triage(sess, iss: dict) -> list[dict]:
                 continue
             hf = img.with_name(img.stem + "_head.png")
             if not hf.exists():
-                im = Image.open(img)
-                im.crop((0, 0, im.width, int(im.height * 0.2))).save(hf)
+                try:
+                    with Image.open(img) as im:
+                        im.crop((0, 0, im.width, int(im.height * 0.2))).save(hf)
+                except OSError:
+                    continue                # an unreadable page is skipped, never the whole run
             heads.append((p, img, hf))
         todo = [hf for _, _, hf in heads if str(hf) not in hres]
         if todo:
