@@ -29,7 +29,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "62 hard-weather races",
+    "63 hard-weather races",
     "faced heat, cold, rain, snow, wind"
    ]
   }
@@ -63,7 +63,17 @@
    ]
   }
  ],
- "100": [],
+ "100": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced heat, cold, wind"
+   ]
+  }
+ ],
  "102": [],
  "104": [],
  "106": [],
@@ -104,7 +114,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "24 hard-weather races",
+    "26 hard-weather races",
     "faced heat, cold, rain, wind"
    ]
   }
@@ -123,7 +133,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "6 hard-weather races",
+    "7 hard-weather races",
     "faced heat, cold, rain"
    ]
   }
@@ -169,7 +179,17 @@
   }
  ],
  "218": [],
- "220": [],
+ "220": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced cold, rain, snow"
+   ]
+  }
+ ],
  "222": [],
  "224": [
   {
@@ -196,7 +216,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "20 hard-weather races",
+    "21 hard-weather races",
     "faced heat, cold, rain, snow, wind"
    ]
   }
@@ -221,7 +241,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "6 hard-weather races",
+    "8 hard-weather races",
     "faced heat, rain, wind"
    ]
   }
@@ -244,7 +264,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "39 hard-weather races",
+    "40 hard-weather races",
     "faced heat, cold, rain, snow, wind"
    ]
   }
@@ -271,7 +291,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "28 hard-weather races",
+    "30 hard-weather races",
     "faced heat, cold, rain, snow, wind"
    ]
   }
@@ -328,7 +348,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "35 hard-weather races",
+    "36 hard-weather races",
     "faced heat, cold, rain, snow, wind"
    ]
   }
@@ -380,7 +400,17 @@
    ]
   }
  ],
- "422": [],
+ "422": [
+  {
+   "name": "All-Weather",
+   "hue": "sky",
+   "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
+   "evidence": [
+    "3 hard-weather races",
+    "faced heat, rain, wind"
+   ]
+  }
+ ],
  "425": [],
  "434": [
   {
@@ -388,7 +418,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "67 hard-weather races",
+    "69 hard-weather races",
     "faced heat, cold, rain, snow, wind"
    ]
   }
@@ -454,7 +484,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "19 hard-weather races",
+    "20 hard-weather races",
     "faced heat, rain"
    ]
   }
@@ -465,7 +495,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "12 hard-weather races",
+    "16 hard-weather races",
     "faced heat, rain, wind"
    ]
   }
@@ -488,7 +518,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "25 hard-weather races",
+    "26 hard-weather races",
     "faced heat, cold, rain, wind"
    ]
   }
@@ -536,7 +566,7 @@
    "hue": "sky",
    "rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
    "evidence": [
-    "10 hard-weather races",
+    "11 hard-weather races",
     "faced heat, rain"
    ]
   }

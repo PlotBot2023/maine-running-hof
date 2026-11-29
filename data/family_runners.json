@@ -1,0 +1,12 @@
+{
+ "about": "Runners in the inductees' families who are not inductees themselves, kept apart from the inductees' records.",
+ "157": [
+  {"name": "Robert Payne Jr.", "relation": "Bob Payne's son",
+   "said_by": "the owner, 2026-11-29: \"He is Jr\" (of the Robert Payne Jr. of Rhode Island in the B.A.A. results)",
+   "boston": [
+    {"year": 1997, "time": "3:04:18", "printed": "Robert Payne Jr., Rhode Island", "source": "B.A.A. Boston Marathon historical results, 1897 to 2000"},
+    {"year": 1999, "time": "3:04:17", "printed": "Robert Payne, Rhode Island", "source": "B.A.A. Boston Marathon historical results, 1897 to 2000",
+     "note": "printed without Jr.; the same home state and a time one second apart, so taken as the same runner"}
+   ]}
+ ]
+}

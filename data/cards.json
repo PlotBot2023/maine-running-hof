@@ -345,7 +345,56 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1911,
+"official_s": 9825,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 6",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1911 M 2:43:45 Andrew Sockalexis Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1912,
+"official_s": 8512,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 6",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1912 M 2:21:52 Andrew Sockalexis Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1913,
+"official_s": 8832,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 7",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1913 M 2:27:12 Andrew Sockalexis Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Marathon": {
 "rank": 15,
@@ -1214,7 +1263,24 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1987,
+"official_s": 8337,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1130",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1987 M 2:18:57 Bruce Bickford Massachusetts",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 7,
@@ -2284,7 +2350,88 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1979,
+"official_s": 9315,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 290",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 F 2:35:15 Joan Benoit Maine",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1983,
+"official_s": 8562,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 721",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1983 F 2:22:42 Joan Benoit Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1989,
+"official_s": 9472,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1341",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1989 F 2:37:52 Joan Benoit-Samuelson Maine",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1991,
+"official_s": 8814,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1620",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1991 F 2:26:54 Joan Benoit-Samuelson Maine",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1993,
+"official_s": 9343,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2084",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 W 2:35:43 Joan Benoit Samuelson Maine",
+"bib": null,
+"sex": "W"
+}
+],
 "ranks": {
 "fastest_10 mile": {
 "rank": 24,
@@ -2923,14 +3070,14 @@
 "official_s": 9902,
 "net_s": null,
 "age": null,
-"town": "Portland",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "11. Ken Flanders...................... ....Portland............ .2:45:02",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 869",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:45:02 Kenneth N Flanders Maine",
 "bib": null,
 "sex": "M"
 }
@@ -3788,7 +3935,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1976,
+"official_s": 9586,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 132",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1976 M 2:39:46 Ralph Thomas Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_10K": {
 "rank": 4,
@@ -4585,7 +4749,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1979,
+"official_s": 12678,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 296",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 F 3:31:18 Robin L Emery Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {}
 },
 {
@@ -6049,7 +6230,40 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1985,
+"official_s": 10450,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 972",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1985 M 2:54:10 Bruce R Ellis New Hampshire",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1986,
+"official_s": 9605,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1048",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 2:40:05 Bruce R Ellis New Hampshire",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_10 mile": {
 "rank": 9,
@@ -7326,9 +7540,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"3 hard-weather finishes",
+"3 hard-weather races",
 "faced cold, snow, wind"
 ]
 }
@@ -7341,7 +7555,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1973,
+"official_s": 15208,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 83",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1973 F 4:13:28 Diane Fournier Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {
 "fastest_Half marathon": {
 "rank": 16,
@@ -13876,9 +14107,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"75 hard-weather finishes",
+"62 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -13892,6 +14123,70 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1978,
+"official_s": 12267,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 277",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1978 M 3:24:27 Carlton E Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1979,
+"official_s": 12208,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 402",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 3:23:28 Carlton E Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1981,
+"official_s": 11617,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 590",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 3:13:37 Carlton E Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1982,
+"official_s": 11873,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 699",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1982 M 3:17:53 Carlton E Mendell Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 1983,
 "official_s": 11505,
@@ -13913,14 +14208,14 @@
 "official_s": 11737,
 "net_s": null,
 "age": null,
-"town": "Portland",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 19",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "Carlton Mendell....,....Portland........ ...3:15:37",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 922",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 3:15:37 Carlton E Mendell Maine",
 "bib": null,
 "sex": "M"
 },
@@ -13941,8 +14236,8 @@
 "sex": "M"
 },
 {
-"race_year": 1989,
-"official_s": 13199,
+"race_year": 1986,
+"official_s": 12278,
 "net_s": null,
 "age": null,
 "town": null,
@@ -13950,9 +14245,201 @@
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running & Outing Magazine Vol. 10 No. 6 June 1989, page 40",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/114",
-"line": "31. Carlton Mendell \n3:39:59",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1094",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 3:24:38 Carlton E Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1987,
+"official_s": 12481,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1205",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1987 M 3:28:01 Carlton E Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1988,
+"official_s": 13201,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1329",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1988 M 3:40:01 Carlton E Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1989,
+"official_s": 13200,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1426",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1989 M 3:40:00 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1990,
+"official_s": 13473,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1582",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 3:44:33 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1992,
+"official_s": 14266,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1932",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 3:57:46 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1993,
+"official_s": 13794,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2043",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 M 3:49:54 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1994,
+"official_s": 13810,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2262",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1994 M 3:50:10 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1995,
+"official_s": 14181,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2438",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1995 M 3:56:21 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 15964,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3069",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 4:26:04 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1997,
+"official_s": 15366,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3411",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1997 M 4:16:06 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1998,
+"official_s": 16111,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3666",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 M 4:28:31 Carlton Mendell Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 20409,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4270",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 5:40:09 Carlton Mendell Maine",
 "bib": null,
 "sex": "M"
 },
@@ -14918,7 +15405,40 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1978,
+"official_s": 8910,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 210",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1978 M 2:28:30 Fred S Judkins Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1979,
+"official_s": 10341,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 337",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 2:52:21 Fred S Judkins Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 18,
@@ -15985,7 +16505,72 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1942,
+"official_s": 10039,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 34",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1942 M 2:47:19 Bruno Mazzeo Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1943,
+"official_s": 10019,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 35",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1943 M 2:46:59 Bruno Mazzeo Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1944,
+"official_s": 10146,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 36",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1944 M 2:49:06 Bruno Mazzeo Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1946,
+"official_s": 10939,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 38",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1946 M 3:02:19 Bruno Mazzeo Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {}
 },
 {
@@ -17577,9 +18162,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"5 hard-weather finishes",
+"5 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -20715,9 +21300,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"20 hard-weather finishes",
+"15 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -20730,7 +21315,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1992,
+"official_s": 10094,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1823",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 2:48:14 Danny Paul Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 19,
@@ -21908,7 +22510,40 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1976,
+"official_s": 10532,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 137",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1976 M 2:55:32 David J Farley Rhode Island",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1977,
+"official_s": 10707,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 173",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1977 M 2:58:27 David J Farley Rhode Island",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 1,
@@ -24747,7 +25382,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1980,
+"official_s": 8725,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 418",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1980 M 2:25:25 Bernd Heinrich California",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Marathon": {
 "rank": 16,
@@ -25919,7 +26571,24 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1979,
+"official_s": 10752,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 358",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 2:59:12 Conrad M Walton Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_8K": {
 "rank": 10,
@@ -29317,10 +29986,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"18 hard-weather finishes",
-"faced heat, cold, rain, snow, wind"
+"14 hard-weather races",
+"faced heat, cold, rain, wind"
 ]
 },
 {
@@ -29378,14 +30047,14 @@
 "official_s": 8794,
 "net_s": null,
 "age": null,
-"town": "Cape Neddick",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "3. Robert Winn........................ ....Cape Neddick.. .2:26:34",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 851",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:26:34 Robert N Winn Maine",
 "bib": null,
 "sex": "M"
 }
@@ -35041,9 +35710,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"29 hard-weather finishes",
+"24 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -35109,6 +35778,22 @@
 ],
 "boston": [
 {
+"race_year": 1982,
+"official_s": 12303,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 710",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1982 M 3:25:03 Robert A Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
 "race_year": 1983,
 "official_s": 11763,
 "net_s": null,
@@ -35129,14 +35814,62 @@
 "official_s": 10745,
 "net_s": null,
 "age": null,
-"town": "Raymond",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "29. Robert Payne Sr............... ....Raymond............... .2:59:05",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 894",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:59:05 Robert A Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1986,
+"official_s": 11392,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1080",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 3:09:52 Robert A Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1987,
+"official_s": 10659,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1157",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1987 M 2:57:39 Robert A Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1988,
+"official_s": 11067,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1284",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1988 M 3:04:27 Robert A Payne Maine",
 "bib": null,
 "sex": "M"
 },
@@ -35150,9 +35883,121 @@
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running & Outing Magazine Vol. 10 No. 6 June 1989, page 40",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/114",
-"line": "10. Bob Payne \n3:00:53",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1381",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1989 M 3:00:53 Robert Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1990,
+"official_s": 10793,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1502",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 2:59:53 Robert Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1992,
+"official_s": 11391,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1850",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 3:09:51 Robert Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1993,
+"official_s": 12581,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2012",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 M 3:29:41 Robert Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1994,
+"official_s": 11433,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2195",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1994 M 3:10:33 Robert Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1995,
+"official_s": 11783,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2377",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1995 M 3:16:23 Bob Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 12489,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2810",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:28:09 Robert Payne Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 13213,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4189",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 3:40:13 Bob Payne Maine",
 "bib": null,
 "sex": "M"
 }
@@ -35984,7 +36829,88 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1978,
+"official_s": 8883,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 210",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1978 M 2:28:03 Peter S Millard Vermont",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1979,
+"official_s": 8727,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 299",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 2:25:27 Peter S Millard Vermont",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1980,
+"official_s": 8515,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 418",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1980 M 2:21:55 Peter S Millard Vermont",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1990,
+"official_s": 9095,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1483",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 2:31:35 Peter Millard Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 14006,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2946",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:53:26 Peter Millard Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 24,
@@ -38797,7 +39723,24 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1979,
+"official_s": 8986,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 302",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 2:29:46 Andy C Palmer Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 15,
@@ -39931,9 +40874,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"7 hard-weather finishes",
+"6 hard-weather races",
 "faced heat, cold, rain"
 ]
 }
@@ -39946,7 +40889,40 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1983,
+"official_s": 10812,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 723",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1983 F 3:00:12 Annemarie M Davee Maine",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 2000,
+"official_s": 14058,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3995",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 F 3:54:18 Anne-Marie Davee Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {
 "fastest_10K": {
 "rank": 24,
@@ -41281,9 +42257,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"6 hard-weather finishes",
+"6 hard-weather races",
 "faced heat, rain, wind"
 ]
 }
@@ -41296,7 +42272,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1996,
+"official_s": 16404,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3091",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 4:33:24 Bruce Freme Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 16,
@@ -42893,9 +43886,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"2 hard-weather finishes",
+"2 hard-weather races",
 "faced cold, rain, wind"
 ]
 }
@@ -46037,14 +47030,78 @@
 "official_s": 8727,
 "net_s": null,
 "age": null,
-"town": "Auburn",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "1. Paul Hammond...................... ....Auburn................. .2:25:27",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 850",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:25:27 Paul E Hammond Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1995,
+"official_s": 9842,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2334",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1995 M 2:44:02 Paul Hammond Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1998,
+"official_s": 9118,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3529",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 M 2:31:58 Paul Hammond Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1999,
+"official_s": 9524,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3780",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 M 2:38:44 Paul Hammond Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 8950,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4055",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 2:29:10 Paul Hammond Massachusetts",
 "bib": null,
 "sex": "M"
 }
@@ -49653,9 +50710,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"30 hard-weather finishes",
+"24 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -50564,7 +51621,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1981,
+"official_s": 9917,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 533",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 2:45:17 Deke Talbot Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_2 mile": {
 "rank": 18,
@@ -50987,7 +52061,40 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1990,
+"official_s": 13398,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1580",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 3:43:18 Fred Merriam Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1991,
+"official_s": 14063,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1767",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1991 M 3:54:23 Fred Merriam Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {}
 },
 {
@@ -51662,7 +52769,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1981,
+"official_s": 10333,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 549",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 2:52:13 Gene S Roy Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {}
 },
 {
@@ -55385,9 +56509,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"33 hard-weather finishes",
+"25 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 },
@@ -58203,9 +59327,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"33 hard-weather finishes",
+"20 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -58218,7 +59342,40 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1990,
+"official_s": 8824,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1483",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 2:27:04 Todd Coffin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1993,
+"official_s": 9627,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1959",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 M 2:40:27 Todd Coffin Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 13,
@@ -60687,9 +61844,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"31 hard-weather finishes",
+"22 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -60702,7 +61859,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1998,
+"official_s": 10616,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3453",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 F 2:56:56 Christine Snow-Reaser Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {
 "fastest_8K": {
 "rank": 18,
@@ -61308,7 +62482,104 @@
 "volumes": false
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1977,
+"official_s": 10244,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 167",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1977 M 2:50:44 Harold B Hatch Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1978,
+"official_s": 9862,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 223",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1978 M 2:44:22 Harold B Hatch Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1979,
+"official_s": 9659,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 313",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 2:40:59 Harold B Hatch Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1980,
+"official_s": 10576,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 444",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1980 M 2:56:16 Harold B Hatch Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1981,
+"official_s": 10250,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 546",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 2:50:50 Harold B Hatch Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1984,
+"official_s": 10617,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 891",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:56:57 Harold B Hatch Massachusetts",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {}
 },
 {
@@ -63098,10 +64369,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"7 hard-weather finishes",
-"faced heat, cold, rain, wind"
+"6 hard-weather races",
+"faced heat, rain, wind"
 ]
 }
 ],
@@ -63114,6 +64385,182 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1990,
+"official_s": 15167,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1476",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 F 4:12:47 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1991,
+"official_s": 13221,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1634",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1991 F 3:40:21 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1992,
+"official_s": 14255,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1803",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 F 3:57:35 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1993,
+"official_s": 15097,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2107",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 W 4:11:37 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "W"
+},
+{
+"race_year": 1994,
+"official_s": 14798,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2145",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1994 F 4:06:38 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1995,
+"official_s": 14291,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2312",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1995 F 3:58:11 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1996,
+"official_s": 14822,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2530",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 F 4:07:02 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1997,
+"official_s": 14066,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3254",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1997 F 3:54:26 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1998,
+"official_s": 14386,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3491",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 F 3:59:46 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1999,
+"official_s": 16657,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3765",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 F 4:37:37 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 2000,
+"official_s": 16637,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4038",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 F 4:37:17 Andrea Hatch Massachusetts",
+"bib": null,
+"sex": "F"
+},
 {
 "race_year": 2006,
 "official_s": 17361,
@@ -64783,10 +66230,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"10 hard-weather finishes",
-"faced heat, cold, rain, snow, wind"
+"8 hard-weather races",
+"faced heat, cold, rain"
 ]
 }
 ],
@@ -64798,7 +66245,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1999,
+"official_s": 9585,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3698",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 F 2:39:45 Julia Kirtland Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {
 "fastest_8K": {
 "rank": 19,
@@ -68737,9 +70201,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"47 hard-weather finishes",
+"39 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -68753,6 +70217,54 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1983,
+"official_s": 9212,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 742",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1983 M 2:33:32 Scott E Brown New Hampshire",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1984,
+"official_s": 8933,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 852",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:28:53 Scott E Brown New Hampshire",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 9542,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2652",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 2:39:02 Scott Brown Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 2003,
 "official_s": 10349,
@@ -71739,9 +73251,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"32 hard-weather finishes",
+"31 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -71776,14 +73288,62 @@
 "official_s": 10302,
 "net_s": null,
 "age": null,
-"town": "Biddeford",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "16. Joel Croteau...................... ....Biddeford.......... .2:51:42",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 881",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:51:42 Joel L Croteau Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1986,
+"official_s": 10664,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1065",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 2:57:44 Joel L Croteau Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 12775,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2836",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:32:55 Joel Croteau Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 12484,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4157",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 3:28:04 Joel Croteau Maine",
 "bib": null,
 "sex": "M"
 },
@@ -75193,9 +76753,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"31 hard-weather finishes",
+"28 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -75209,6 +76769,22 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1980,
+"official_s": 11288,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 463",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1980 M 3:08:08 Bob C Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 1983,
 "official_s": 10598,
@@ -75230,14 +76806,14 @@
 "official_s": 10446,
 "net_s": null,
 "age": null,
-"town": "Scarborough",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "21. Bob Coughlin...................... ....Scarborough... .2:54:06",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 885",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:54:06 Bob C Coughlin Maine",
 "bib": null,
 "sex": "M"
 },
@@ -75258,6 +76834,54 @@
 "sex": "M"
 },
 {
+"race_year": 1986,
+"official_s": 10884,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1069",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 3:01:24 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1987,
+"official_s": 11063,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1171",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1987 M 3:04:23 Bob C Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1988,
+"official_s": 10637,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1272",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1988 M 2:57:17 Bob C Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
 "race_year": 1989,
 "official_s": 11457,
 "net_s": null,
@@ -75267,9 +76891,121 @@
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running & Outing Magazine Vol. 10 No. 6 June 1989, page 40",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/114",
-"line": "18. Bob Coughlin \n3:10:57",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1393",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1989 M 3:10:57 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1990,
+"official_s": 11547,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1520",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 3:12:27 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1992,
+"official_s": 11969,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1870",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 3:19:29 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1993,
+"official_s": 12580,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2012",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 M 3:29:40 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1994,
+"official_s": 11454,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2196",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1994 M 3:10:54 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1995,
+"official_s": 12529,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2401",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1995 M 3:28:49 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 12831,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2841",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:33:51 Bob Coughlin Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1999,
+"official_s": 13134,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3862",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 M 3:38:54 Bob Coughlin Maine",
 "bib": null,
 "sex": "M"
 },
@@ -76290,9 +78026,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"7 hard-weather finishes",
+"6 hard-weather races",
 "faced cold, rain, snow, wind"
 ]
 }
@@ -79376,9 +81112,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"40 hard-weather finishes",
+"25 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -79392,6 +81128,38 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1998,
+"official_s": 12121,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3458",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 F 3:22:01 Jeanne Hackett Maine",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1999,
+"official_s": 12460,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3705",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 F 3:27:40 Jeanne Hackett Maine",
+"bib": null,
+"sex": "F"
+},
 {
 "race_year": 2010,
 "official_s": 11754,
@@ -79859,7 +81627,72 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1908,
+"official_s": 8828,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1908 M 2:27:08 Michael J Ryan New York",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1910,
+"official_s": 9504,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 5",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1910 M 2:38:24 Michael J Ryan New York",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1911,
+"official_s": 9375,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 6",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1911 M 2:36:15 Michael J Ryan New York",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1912,
+"official_s": 8478,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 6",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1912 M 2:21:18 Michael J Ryan New York",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Marathon": {
 "rank": 11,
@@ -85136,10 +86969,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"51 hard-weather finishes",
-"faced heat, cold, rain, snow, wind"
+"41 hard-weather races",
+"faced heat, cold, rain, wind"
 ]
 }
 ],
@@ -85152,6 +86985,22 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1992,
+"official_s": 14240,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1932",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 3:57:20 Ronald Paquette Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 2001,
 "official_s": 12762,
@@ -91522,9 +93371,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"65 hard-weather finishes",
+"51 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -91537,7 +93386,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1986,
+"official_s": 12927,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1103",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 3:35:27 Jerry B Levasseur Connecticut",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_5K": {
 "rank": 10,
@@ -94228,9 +96094,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"38 hard-weather finishes",
+"35 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -94265,20 +96131,20 @@
 "official_s": 9517,
 "net_s": null,
 "age": null,
-"town": "West Buxton",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "7. James Toulouse................. ....West Buxton... .2:38:37",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 859",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:38:37 James W Toulouse Maine",
 "bib": null,
 "sex": "M"
 },
 {
-"race_year": 1989,
-"official_s": 9839,
+"race_year": 1987,
+"official_s": 9549,
 "net_s": null,
 "age": null,
 "town": null,
@@ -94286,9 +96152,105 @@
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running & Outing Magazine Vol. 10 No. 6 June 1989, page 40",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/114",
-"line": "4. Jim Toulouse \n2:43:59",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1135",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1987 M 2:39:09 James W Toulouse Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1988,
+"official_s": 9473,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1249",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1988 M 2:37:53 James W Toulouse Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1989,
+"official_s": 9840,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1364",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1989 M 2:44:00 James Toulouse Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1992,
+"official_s": 10052,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1822",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 2:47:32 James Toulouse Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 11125,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2707",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:05:25 Jim Toulouse Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1999,
+"official_s": 11248,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3803",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 M 3:07:28 Jim Toulouse Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 10676,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4075",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 2:57:56 James Toulouse Maine",
 "bib": null,
 "sex": "M"
 },
@@ -95495,15 +97457,6 @@
 "rule": "most of their recorded finishes were in Maine towns",
 "evidence": [
 "12 recorded finishes"
-]
-},
-{
-"name": "All-Weather",
-"hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
-"evidence": [
-"5 hard-weather finishes",
-"faced heat, cold, rain"
 ]
 }
 ],
@@ -101168,9 +103121,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"85 hard-weather finishes",
+"62 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -103634,9 +105587,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"24 hard-weather finishes",
+"16 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -104809,10 +106762,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"8 hard-weather finishes",
-"faced heat, cold, rain, snow, wind"
+"7 hard-weather races",
+"faced heat, rain, snow"
 ]
 }
 ],
@@ -106968,9 +108921,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"25 hard-weather finishes",
+"19 hard-weather races",
 "faced heat, rain, wind"
 ]
 }
@@ -107732,15 +109685,6 @@
 "official",
 "race_director"
 ]
-},
-{
-"name": "All-Weather",
-"hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
-"evidence": [
-"3 hard-weather finishes",
-"faced heat, rain, wind"
-]
 }
 ],
 "photos": [
@@ -107767,7 +109711,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1979,
+"official_s": 11254,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 375",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 3:07:34 Lawrence Allen Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_10K": {
 "rank": 13,
@@ -108520,15 +110481,6 @@
 "evidence": [
 "age_group_wins"
 ]
-},
-{
-"name": "All-Weather",
-"hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
-"evidence": [
-"1 hard-weather finishes",
-"faced cold, rain, wind"
-]
 }
 ],
 "photos": [
@@ -108556,6 +110508,54 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1979,
+"official_s": 9026,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 303",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 2:30:26 Michael D Westphal Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1980,
+"official_s": 9604,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 425",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1980 M 2:40:04 Michael Dean Westphal Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1986,
+"official_s": 9748,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1050",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 2:42:28 Michael D Westphal Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 2016,
 "official_s": 13254,
@@ -113158,9 +115158,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"79 hard-weather finishes",
+"67 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -113191,6 +115191,54 @@
 "stories": [],
 "boston": [
 {
+"race_year": 1986,
+"official_s": 11436,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1080",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 3:10:36 Philip S Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1987,
+"official_s": 10748,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1161",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1987 M 2:59:08 Philip S Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1988,
+"official_s": 11418,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1295",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1988 M 3:10:18 Philip S Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
 "race_year": 1989,
 "official_s": 10941,
 "net_s": null,
@@ -113200,9 +115248,169 @@
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running & Outing Magazine Vol. 10 No. 6 June 1989, page 40",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/114",
-"line": "11. Phil Pierce \n3:02:21",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1382",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1989 M 3:02:21 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1990,
+"official_s": 11764,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1528",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 3:16:04 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1992,
+"official_s": 11937,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1868",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 3:18:57 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1993,
+"official_s": 12216,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2001",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 M 3:23:36 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1994,
+"official_s": 11620,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2201",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1994 M 3:13:40 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1995,
+"official_s": 12352,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2396",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1995 M 3:25:52 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 12592,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2819",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:29:52 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1997,
+"official_s": 12786,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3366",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1997 M 3:33:06 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1998,
+"official_s": 13126,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3622",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 M 3:38:46 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1999,
+"official_s": 13146,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3862",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 M 3:39:06 Philip Pierce Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 11999,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4131",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 3:19:59 Philip Pierce Maine",
 "bib": null,
 "sex": "M"
 },
@@ -116054,9 +118262,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"29 hard-weather finishes",
+"23 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -116086,6 +118294,22 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1990,
+"official_s": 9548,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1485",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 2:39:08 Robert Ashby Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 2012,
 "official_s": 10276,
@@ -116943,10 +119167,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"5 hard-weather finishes",
-"faced heat, cold, rain, snow"
+"4 hard-weather races",
+"faced heat, cold, rain"
 ]
 }
 ],
@@ -116985,9 +119209,9 @@
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 4 No. 2 February 1983, page 15",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/45",
-"line": "7. Steve Podgajny 2:21:10 Boston Marathon 900 pts (also '4. Steve Podgajny ... 2) 2:21: 10 Boston 900')",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 625",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1982 M 2:21:10 Steve J Podgajny Maine",
 "bib": null,
 "sex": "M"
 }
@@ -120760,9 +122984,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"55 hard-weather finishes",
+"42 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 },
@@ -120801,6 +123025,22 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1996,
+"official_s": 13893,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2937",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:51:33 William Reilly Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 2003,
 "official_s": 18867,
@@ -122767,6 +125007,54 @@
 "stories": [],
 "boston": [
 {
+"race_year": 1996,
+"official_s": 15507,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3046",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 4:18:27 Ed Rice Massachusetts",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1997,
+"official_s": 14629,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3403",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1997 M 4:03:49 Ed Rice Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1998,
+"official_s": 13352,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3628",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 M 3:42:32 Ed Rice Maine",
+"bib": null,
+"sex": "M"
+},
+{
 "race_year": 2001,
 "official_s": 21237,
 "net_s": 20909,
@@ -124558,9 +126846,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"24 hard-weather finishes",
+"19 hard-weather races",
 "faced heat, rain"
 ]
 }
@@ -124589,7 +126877,56 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1990,
+"official_s": 13679,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1465",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 F 3:47:59 Faye Gagnon Maine",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1991,
+"official_s": 13360,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1635",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1991 F 3:42:40 Faye Gagnon Maine",
+"bib": null,
+"sex": "F"
+},
+{
+"race_year": 1996,
+"official_s": 14876,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2532",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 F 4:07:56 Faye Gagnon Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {}
 },
 {
@@ -125609,9 +127946,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"11 hard-weather finishes",
+"12 hard-weather races",
 "faced heat, rain, wind"
 ]
 }
@@ -125641,6 +127978,150 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1979,
+"official_s": 11254,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 375",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 3:07:34 Gary L Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1981,
+"official_s": 10418,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 553",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 2:53:38 Gary L Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1986,
+"official_s": 10151,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1056",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1986 M 2:49:11 Gary L Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1987,
+"official_s": 10554,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1154",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1987 M 2:55:54 Gary L Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1988,
+"official_s": 9604,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1251",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1988 M 2:40:04 Gary L Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1991,
+"official_s": 10017,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1659",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1991 M 2:46:57 Gary Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1992,
+"official_s": 10689,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1833",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 2:58:09 Gary Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1993,
+"official_s": 10476,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1966",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 M 2:54:36 Gary Allen Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 10918,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2697",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:01:58 Gary Allen Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 2002,
 "official_s": 10850,
@@ -128979,9 +131460,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"45 hard-weather finishes",
+"38 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -129645,18 +132126,66 @@
 "stories": [],
 "boston": [
 {
-"race_year": 1984,
-"official_s": 8747,
+"race_year": 1979,
+"official_s": 12727,
 "net_s": null,
 "age": null,
-"town": "Brunswick",
+"town": null,
 "overall_place": null,
 "overall_field": null,
 "age_group": null,
 "age_group_place": null,
-"source": "Maine Running Vol. 5 No. 5 May 1984, page 18",
-"source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/48",
-"line": "2. Rock E. Green.................... ....Brunswick.......... .2:25:47",
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 415",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 3:32:07 Rock E Green Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1980,
+"official_s": 9156,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 420",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1980 M 2:32:36 Rock E Green Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1981,
+"official_s": 9310,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 517",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 2:35:10 Rock E Green Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1984,
+"official_s": 8747,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 850",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1984 M 2:25:47 Rock E Green Maine",
 "bib": null,
 "sex": "M"
 }
@@ -132199,9 +134728,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"31 hard-weather finishes",
+"25 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -132231,6 +134760,166 @@
 },
 "stories": [],
 "boston": [
+{
+"race_year": 1990,
+"official_s": 10689,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1500",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 2:58:09 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1991,
+"official_s": 9799,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1656",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1991 M 2:43:19 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1992,
+"official_s": 10517,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1829",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1992 M 2:55:17 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1993,
+"official_s": 12909,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2021",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 M 3:35:09 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1994,
+"official_s": 10464,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2168",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1994 M 2:54:24 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1995,
+"official_s": 10730,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2348",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1995 M 2:58:50 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 10493,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2675",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 2:54:53 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1998,
+"official_s": 10124,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3536",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 M 2:48:44 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1999,
+"official_s": 10474,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3787",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 M 2:54:34 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 10518,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4070",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 2:55:18 Stephen Reed Maine",
+"bib": null,
+"sex": "M"
+},
 {
 "race_year": 2001,
 "official_s": 10711,
@@ -135804,9 +138493,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"35 hard-weather finishes",
+"27 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -137137,10 +139826,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"3 hard-weather finishes",
-"faced heat, cold, rain, wind"
+"3 hard-weather races",
+"faced heat, cold, rain"
 ]
 }
 ],
@@ -137168,7 +139857,40 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1990,
+"official_s": 10531,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1496",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 2:55:31 Glendon Rand Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 13637,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2916",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:47:17 Glendon Rand Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_Mile": {
 "rank": 25,
@@ -139298,9 +142020,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"26 hard-weather finishes",
+"19 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -140597,9 +143319,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"10 hard-weather finishes",
+"10 hard-weather races",
 "faced heat, rain"
 ]
 }
@@ -140628,7 +143350,72 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1979,
+"official_s": 10400,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 339",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1979 M 2:53:20 Kevin D McDonald Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1981,
+"official_s": 10689,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 562",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 2:58:09 Kevin D McDonald Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1982,
+"official_s": 12256,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 708",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1982 M 3:24:16 Kevin D McDonald Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 11467,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2729",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:11:07 Kevin McDonald Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_2 mile": {
 "rank": 17,
@@ -141821,10 +144608,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"9 hard-weather finishes",
-"faced heat, cold, rain, wind"
+"3 hard-weather races",
+"faced heat, rain, wind"
 ]
 }
 ],
@@ -144347,9 +147134,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"27 hard-weather finishes",
+"25 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -146346,10 +149133,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"4 hard-weather finishes",
-"faced heat, cold, rain, wind"
+"3 hard-weather races",
+"faced cold, rain, wind"
 ]
 }
 ],
@@ -147618,9 +150405,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"4 hard-weather finishes",
+"4 hard-weather races",
 "faced heat, cold, wind"
 ]
 }
@@ -149068,9 +151855,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"15 hard-weather finishes",
+"16 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -149113,6 +151900,102 @@
 "source": "Maine Running & Outing Magazine Vol. 6 No. 6 June 1985, page 19",
 "source_url": "https://digitalmaine.com/maine_running_and_outing_magazine/75",
 "line": "14. Jim Newett 3:01:17",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1990,
+"official_s": 11479,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 1518",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1990 M 3:11:19 James Newett Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1996,
+"official_s": 10935,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2698",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:02:15 James Newett Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1997,
+"official_s": 10558,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3303",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1997 M 2:55:58 James Newett Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1998,
+"official_s": 10993,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3554",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1998 M 3:03:13 James Newett Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 1999,
+"official_s": 10945,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 3796",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1999 M 3:02:25 James Newett Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 10768,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4078",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 2:59:28 James Newett Maine",
 "bib": null,
 "sex": "M"
 },
@@ -153059,9 +155942,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"42 hard-weather finishes",
+"32 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -153090,7 +155973,40 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1996,
+"official_s": 10960,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2699",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 M 3:02:40 Michael Payson Maine",
+"bib": null,
+"sex": "M"
+},
+{
+"race_year": 2000,
+"official_s": 10362,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4066",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 2:52:42 Michael Payson Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_5K": {
 "rank": 23,
@@ -154447,9 +157363,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"8 hard-weather finishes",
+"8 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -160035,9 +162951,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"49 hard-weather finishes",
+"31 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 },
@@ -161122,15 +164038,6 @@
 "rule": "served the sport as a board member, race director, official or camp director",
 "evidence": [
 "official"
-]
-},
-{
-"name": "All-Weather",
-"hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
-"evidence": [
-"7 hard-weather finishes",
-"faced heat, cold, rain"
 ]
 }
 ],
@@ -163625,9 +166532,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"26 hard-weather finishes",
+"18 hard-weather races",
 "faced heat, cold, rain, snow, wind"
 ]
 }
@@ -163656,7 +166563,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 2000,
+"official_s": 10619,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 4073",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "2000 M 2:56:59 Stu Hogan Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {
 "fastest_2 mile": {
 "rank": 16,
@@ -164550,15 +167474,6 @@
 "evidence": [
 "7 recorded finishes"
 ]
-},
-{
-"name": "All-Weather",
-"hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
-"evidence": [
-"4 hard-weather finishes",
-"faced cold, rain, snow"
-]
 }
 ],
 "photos": [],
@@ -164569,7 +167484,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1996,
+"official_s": 13421,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2486",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 F 3:43:41 Kelley Cullenberg Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {}
 },
 {
@@ -166952,9 +169884,9 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"28 hard-weather finishes",
+"21 hard-weather races",
 "faced heat, cold, rain, wind"
 ]
 }
@@ -167238,7 +170170,24 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1981,
+"official_s": 9372,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 518",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1981 M 2:36:12 Stephen A Dexter Maine",
+"bib": null,
+"sex": "M"
+}
+],
 "ranks": {}
 },
 {
@@ -167839,7 +170788,40 @@
 "volumes": true
 },
 "stories": [],
-"boston": [],
+"boston": [
+{
+"race_year": 1993,
+"official_s": 13832,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2097",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1993 W 3:50:32 Jo-Ann Nealey Maine",
+"bib": null,
+"sex": "W"
+},
+{
+"race_year": 1996,
+"official_s": 10539,
+"net_s": null,
+"age": null,
+"town": null,
+"overall_place": null,
+"overall_field": null,
+"age_group": null,
+"age_group_place": null,
+"source": "B.A.A. Boston Marathon historical results, 1897 to 2000, page 2467",
+"source_url": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+"line": "1996 F 2:55:39 Jo-Ann Nealey Maine",
+"bib": null,
+"sex": "F"
+}
+],
 "ranks": {}
 },
 {
@@ -168628,10 +171610,10 @@
 {
 "name": "All-Weather",
 "hue": "sky",
-"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such mornings",
+"rule": "finished in heat, cold, rain, snow or wind: three or more kinds, or ten or more such races",
 "evidence": [
-"8 hard-weather finishes",
-"faced cold, rain, snow, wind"
+"7 hard-weather races",
+"faced cold, rain, snow"
 ]
 }
 ],

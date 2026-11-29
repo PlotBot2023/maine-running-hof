@@ -60,6 +60,15 @@ def main(argv=None) -> int:
                      "overall_place": r.get("place"), "overall_field": None, "official_s": r["time_s"], "net_s": None, "bib": None,
                      "source": f"{r.get('issue', 'Maine running magazine')}, page {r.get('page')}", "source_url": r.get("item_url"),
                      "line": r.get("line"), "grounds": r["grounds"], "confident": True})
+    # the B.A.A.'s historical file, 1897 to 2000 (mrhof.baa_historical): every finisher; "likely" rows (another state,
+    # the only runner of that name, a time near the bio's best) are loaded but not confident, for the family to confirm
+    hist = json.loads((DATA / "boston_hist.json").read_text(encoding="utf-8")) if (DATA / "boston_hist.json").exists() else []
+    for r in hist:
+        rows.append({"inductee_id": r["inductee_id"], "race_year": r["race_year"], "name_printed": r["name_printed"], "age": None,
+                     "sex": r["sex"], "town": None, "state": r["state"], "age_group": None, "age_group_place": None, "overall_place": None,
+                     "overall_field": None, "official_s": r["official_s"], "net_s": None, "bib": None,
+                     "source": f"{r['source']}, page {r['page']}", "source_url": r["source_url"], "line": r["line"],
+                     "grounds": r["grounds"], "confident": r["confident"]})
     conn = db.connect()
     cur = conn.cursor()
     cur.execute(DDL)
@@ -72,7 +81,21 @@ def main(argv=None) -> int:
                        [tuple(r[c] for c in cols) for r in uniq.values()])
     conn.commit()
     conf = [r for r in uniq.values() if r["confident"]]
+    # one finish per inductee and year: sources that agree within a minute merge, the fullest row leads, every source kept
+    merged: dict = {}
+    for r in sorted(conf, key=lambda r: (r["overall_place"] is None, r["bib"] is None, r["source"])):
+        k = (r["inductee_id"], r["race_year"])
+        m = merged.get(k)
+        if m and r["official_s"] and m["official_s"] and abs(r["official_s"] - m["official_s"]) <= 60:
+            m.setdefault("also", []).append({"source": r["source"], "source_url": r["source_url"], "line": r["line"]})
+            continue
+        if m:                                       # two different times in one year: keep both, neither merged
+            k = (r["inductee_id"], r["race_year"], r["official_s"])
+        merged[k] = dict(r)
+    conf = list(merged.values())
     (DATA / "boston.json").write_text(json.dumps(conf, ensure_ascii=False, indent=0), encoding="utf-8")
+    likely = [r for r in uniq.values() if not r["confident"] and "the only " in " ".join(r.get("grounds") or [])]
+    (DATA / "boston_likely.json").write_text(json.dumps(likely, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"Boston finishes {len(uniq)}, confident {len(conf)}, inductees {len({r['inductee_id'] for r in conf})}; years {min(r['race_year'] for r in conf)} to {max(r['race_year'] for r in conf)}")
     conn.close()
     return 0
