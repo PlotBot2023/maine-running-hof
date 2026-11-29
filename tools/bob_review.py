@@ -47,6 +47,29 @@ def thumb(path: Path, w=520) -> str:
     return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
 
 
+import re
+
+ORD = re.compile(r"\b(\d{1,2}(st|nd|rd|th)|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|annual|ann\.?)\b", re.I)
+
+
+def race_key(name: str) -> str:
+    """One key per race across the years: no year, no edition number, no 'annual', no punctuation."""
+    n = ORD.sub(" ", re.sub(r"\b(19|20)\d\d\b", " ", name))
+    k = re.sub(r"[^a-z0-9]+", " ", n.lower()).strip()
+    for c in CORES:                                # a race that changed sponsor keeps one key
+        if c in k:
+            return c
+    return k
+
+
+CORES = ["beach to beacon", "midwinter classic", "back bay", "maine marathon", "sea to summit", "turkey trot", "patriots day"]
+
+
+def race_name(name: str) -> str:
+    n = " ".join(ORD.sub(" ", re.sub(r"\b(19|20)\d\d\b", " ", name)).split()).strip(" -,.'")
+    return tidy(n) if n else tidy(name)
+
+
 def tidy(name: str) -> str:
     n = " ".join(name.split())
     return n.title() if n.isupper() else n
@@ -72,7 +95,13 @@ def items() -> list[dict]:
                     "claim": " ".join(bits), "detail": ", ".join(line2),
                     "source": f"Maine Running Hall of Fame Results Project, {f['year']} volume, as printed:",
                     "printed": f.get("raw_line", "").strip(),
-                    "flag": ("We set this one aside: " + (f.get("set_aside_why") or "the pace is faster than any runner has run at this distance, so the time was likely misread") + ".") if not f["plausible"] else ""})
+                    "flag": ("We set this one aside: " + (f.get("set_aside_why") or "the pace is faster than any runner has run at this distance, so the time was likely misread") + ".") if not f["plausible"] else "",
+                    "race_key": race_key(f["race"]), "race_name": race_name(f["race"]), "town": tidy(f.get("town") or ""),
+                    "dist": f.get("distance") or "", "km": f.get("km"), "year": f.get("year"), "date": f.get("date"),
+                    "time": clock(f["time_s"]), "age": f.get("age"), "beat": f.get("beat"), "field": f.get("field"),
+                    "agp": f.get("age_group_place"), "agf": f.get("age_group_field"),
+                    "band": (f.get("age_group") or "").split(" to ")[0], "grade": f.get("age_grade"),
+                    "rid": f["result_id"], "ok": f["plausible"]})
     for b in t["boston"]:
         out.append({"id": f"boston-{b['race_year']}", "tab": "Boston", "title": f"Boston Marathon {b['race_year']}",
                     "when": f"Patriots' Day {b['race_year']}", "claim": clock(b.get("official_s") or b.get("net_s")),
@@ -142,7 +171,47 @@ def items() -> list[dict]:
             out.append({"id": f"photo-{ph['label']}", "tab": "Photos", "title": ph["label"], "when": "", "claim": ph["note"],
                         "detail": "Approve to use this version on his card.", "source": "", "printed": "", "flag": "",
                         "img": thumb(p) if p.exists() else ""})
+    add_weather(out, t)
     return out
+
+
+def patriots_day(y: int) -> str:
+    import datetime as dt
+    d = dt.date(y, 4, 15)
+    while d.weekday() != 0:
+        d += dt.timedelta(days=1)
+    return d.isoformat()                            # the third Monday of April (from 1969); Boston runs that day
+
+
+def add_weather(out: list[dict], t: dict) -> None:
+    sys.path.insert(0, str(ROOT))
+    from mrhof import db, weather
+    rids = [i["rid"] for i in out if i.get("rid")]
+    w = {}
+    try:
+        conn = db.connect()
+        cur = conn.cursor()
+        cur.execute("""SELECT x.result_id, w.temp_f::FLOAT, w.feels_max_f::FLOAT, w.feels_min_f::FLOAT, w.rain_in::FLOAT,
+                              w.snow_in::FLOAT, w.wind_mph::FLOAT, w.gust_mph::FLOAT, w.sky, w.humidity::FLOAT, w.town
+                       FROM mrhof.race_result x JOIN mrhof.race_weather w USING (race_id) WHERE x.result_id = ANY(%s)""", (rids,))
+        for r in cur.fetchall():
+            w[r[0]] = dict(zip(["temp", "feels_max", "feels_min", "rain", "snow", "wind", "gust", "sky", "hum", "wtown"], r[1:]))
+        conn.close()
+    except Exception as e:
+        print("weather not read:", str(e).splitlines()[0])
+    for i in out:
+        if i.get("rid") in w:
+            i["wx"] = w[i["rid"]]
+    for i in out:                                    # Boston: the Back Bay finish, on Patriots' Day morning
+        if i["tab"] == "Boston" and i["id"].startswith("boston-") and i["id"][7:].isdigit():
+            y = int(i["id"][7:])
+            j = weather.fetch(*weather.BOSTON, patriots_day(y)) if y >= 1969 else None
+            if j:
+                m = weather.morning(j)
+                i["wx"] = {"temp": m["temp_f"], "feels_max": m["feels_max_f"], "feels_min": m["feels_min_f"], "rain": m["rain_in"],
+                           "snow": m["snow_in"], "wind": m["wind_mph"], "gust": m["gust_mph"], "sky": m["sky"], "hum": m["humidity"],
+                           "wtown": "Boston"}
+                i["when"] = f"{day(patriots_day(y))}, Patriots' Day"
 
 
 PAGE = r"""<!DOCTYPE html>
@@ -311,7 +380,8 @@ const timer = setTimeout(() => { $("#note").hidden = false; }, 10000);
 def main() -> int:
     it = items()
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(PAGE.replace("@@ITEMS@@", json.dumps(it, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")
+    page = (ROOT / "tools" / "bob_review_page.html").read_text(encoding="utf-8")
+    OUT.write_text(page.replace("@@ITEMS@@", json.dumps(it, ensure_ascii=False).replace("<", "\\u003c")), encoding="utf-8")
     from collections import Counter
     print(OUT, len(it), dict(Counter(i["tab"] for i in it)))
     return 0
