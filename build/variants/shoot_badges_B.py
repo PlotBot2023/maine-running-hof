@@ -41,7 +41,7 @@ MEASURE = r"""
     if (r.height < minCtl) { minCtl = r.height; ctlWhere = el.id || el.className; }
   }
   // tallest empty band: rows of the window that no content box covers
-  const boxes = [...document.querySelectorAll('header h1, header .sub, header .ctrls, header .legend, .tape, .plate, .case')]
+  const boxes = [...document.querySelectorAll('header, .plate, .case')]
      .map(e => e.getBoundingClientRect()).filter(r => r.width > 0);
   const cov = new Uint8Array(H);
   for (const r of boxes) for (let y = Math.max(0, Math.floor(r.top)); y < Math.min(H, Math.ceil(r.bottom)); y++) cov[y] = 1;

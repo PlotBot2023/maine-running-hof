@@ -1,7 +1,7 @@
 """Builder for the Eras view, design variant A, "Era plates".
 
 Reads data/cards.json, data/eras.json and data/variants/bob_times.json and writes build/variants/eras_A.html, one
-self-contained page (inline CSS and JS, photos from the Hall's site at ?w=400 or copied into build/variants/assets).
+self-contained page (inline CSS and JS, photos from the Hall's site at ?w=1200 or copied into build/variants/assets).
 
 Every size is written at the 1366 x 768 design and grows with the window height (v()), so 1920 x 1080 is the same
 picture 1.4 times larger and nothing scrolls. Run: python -X utf8 build/variants/build_eras_A.py
@@ -150,7 +150,7 @@ def photo_src(card: dict) -> str | None:
         return None
     url = ph[0]["url"]
     if url.startswith("http"):
-        return url + ("&" if "?" in url else "?") + "w=400"
+        return url + ("&" if "?" in url else "?") + "w=1200"
     src = ROOT / "data" / url
     if src.exists():
         ASSETS.mkdir(parents=True, exist_ok=True)

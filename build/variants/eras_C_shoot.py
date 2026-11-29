@@ -30,7 +30,7 @@ MEASURE = r"""
     const f = parseFloat(getComputedStyle(el).fontSize); if (f < minF) { minF = f; minEl = el.className + ':' + t.textContent.trim().slice(0,30); }
     const rg = document.createRange(); rg.selectNodeContents(t); for (const r of rg.getClientRects()) boxes.push([r.top, r.bottom]);
   }
-  for (const el of document.querySelectorAll('img,svg.clk,svg.cr,.bib,.cls,.mk,.nav,.pbtn,.tag,.fp,.race,.cap2,.hon,.founder,.fin')) if (vis(el)) { const r = el.getBoundingClientRect(); boxes.push([r.top, r.bottom]); }
+  for (const el of document.querySelectorAll('img,svg.clk,svg.cr,.bib,.cls,.mk,.nav,.pbtn,.tag,.fp,.race,.cap2,.hon,.frun,.fhead,.fin,.tape,.seg')) if (vis(el)) { const r = el.getBoundingClientRect(); boxes.push([r.top, r.bottom]); }
   // svg text sizes (clocks): height counts as the numeral size
   let minClock = 999; for (const s of document.querySelectorAll('svg.clk')) if (vis(s)) minClock = Math.min(minClock, s.getBoundingClientRect().height);
   out.minFont = minF; out.minFontEl = minEl; out.minClockH = minClock;
@@ -46,8 +46,9 @@ MEASURE = r"""
   for (const el of document.querySelectorAll('.cap')) if (el.scrollWidth > el.clientWidth + 1) cut.push('cap-ellipsis:' + el.textContent);
   out.cut = cut;
   // photo share of tile
-  let minPhoto = 1; for (const fp of document.querySelectorAll('.fp')) { const m = fp.querySelector('.media').getBoundingClientRect(), r = fp.getBoundingClientRect(); minPhoto = Math.min(minPhoto, (m.width*m.height)/(r.width*r.height)); }
+  let minPhoto = 1; for (const fp of document.querySelectorAll('.fp')) { if (!fp.querySelector('img')) continue; const m = fp.querySelector('.media').getBoundingClientRect(), r = fp.getBoundingClientRect(); minPhoto = Math.min(minPhoto, (m.width*m.height)/(r.width*r.height)); }
   out.minMediaShare = minPhoto;
+  out.truncList = [...document.querySelectorAll('.nm,.rb .rn,.frun .rn')].filter(e => e.scrollHeight > e.clientHeight + 1).map(e => e.textContent.slice(0,40)); out.trunc = out.truncList.length;
   out.pages = {f: document.getElementById('fpg').textContent, s: document.getElementById('spg').textContent};
   return out;
 }
@@ -59,7 +60,7 @@ def main():
         b = p.chromium.launch()
         for (w, h) in ((1920, 1080), (1366, 768)):
             pg = b.new_page(viewport={"width": w, "height": h})
-            worst = {"scroll": 0, "inner": 0, "minFont": 999, "emptyPct": 0, "minControl": 999, "minMediaShare": 1, "cut": []}
+            worst = {"scroll": 0, "inner": 0, "minFont": 999, "emptyPct": 0, "minControl": 999, "minMediaShare": 1, "cut": [], "trunc": 0, "states": 0}
             for d in (1980, 1990, 2000, 2010, 2020):
                 pg.goto(PAGE.as_uri() + f"?d={d}")
                 pg.wait_for_timeout(1200)
@@ -73,11 +74,12 @@ def main():
                     k = 0
                     while True:
                         m = pg.evaluate(MEASURE)
-                        print(w, d, panel, k, json.dumps({x: m[x] for x in ("scroll","inner","minFont","minFontEl","emptyPct","minControl","minControlEl","cut","minMediaShare","minClockH","pages")}))
+                        if m["cut"] or m["trunc"] or m["minMediaShare"] < .6 or m["scroll"] or m["inner"] or m["minControl"] < 56 or m["minFont"] < 22 or m["emptyPct"] >= 6: print(w, d, panel, k, json.dumps({x: m[x] for x in ("scroll","inner","minFont","emptyPct","minControl","cut","minMediaShare","minClockH","pages","truncList")}))
                         worst["scroll"] = max(worst["scroll"], m["scroll"]); worst["inner"] = max(worst["inner"], m["inner"])
                         worst["minFont"] = min(worst["minFont"], m["minFont"]); worst["emptyPct"] = max(worst["emptyPct"], m["emptyPct"])
                         worst["minControl"] = min(worst["minControl"], m["minControl"]); worst["minMediaShare"] = min(worst["minMediaShare"], m["minMediaShare"])
-                        worst["cut"] += m["cut"]
+                        worst["cut"] += [c for c in m["cut"] if c not in worst["cut"]]
+                        worst["trunc"] += m["trunc"]; worst["states"] += 1
                         more = pg.query_selector(f"#{panel}more")
                         if more.is_disabled() or k > 20: break
                         more.click(); pg.wait_for_timeout(250); k += 1

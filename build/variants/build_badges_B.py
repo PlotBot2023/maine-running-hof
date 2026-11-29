@@ -9,6 +9,7 @@ import json
 import math
 import random
 import shutil
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -232,9 +233,35 @@ def ground_svg() -> str:
     return 'url("data:image/svg+xml,' + enc + '")'
 
 
+def padded(box):
+    """A Haar box holds the eyes to the mouth; pad it to the whole head (hair above, chin below, ears beside)."""
+    x, y, w, h = box
+    x0, y0 = max(0.0, x - .18 * w), max(0.0, y - .32 * h)
+    x1, y1 = min(1.0, x + 1.18 * w), min(1.0, y + 1.15 * h)
+    return [round(x0, 4), round(y0, 4), round(x1 - x0, 4), round(y1 - y0, 4)]
+
+
+def legend_rows():
+    """The four medal tiers: one word each, and what they mean for the hover note."""
+    rows = []
+    for tier, word, sample in (("gold", "Gold", "h:National Champion"), ("silver", "Silver", "h:Hall of Famer"),
+                               ("bronze", "Bronze", "h:State Champion"), ("pewter", "Pewter", "s:Trailblazer")):
+        names = [n for n, (t, _g) in HONOURS.items() if t == tier] if tier != "pewter" else list(STYLES)
+        if tier == "gold":
+            tip = "The highest honours, worn as hanging medals: " + ", ".join(names[:-1]) + " and " + names[-1] + "."
+        elif tier == "pewter":
+            tip = "How they ran, in Maine pewter: " + ", ".join(names[:5]) + " and more."
+        else:
+            tip = f"{tier.title()} honours, worn as pins: " + ", ".join(names[:-1]) + " and " + names[-1] + "."
+        rows.append({"k": sample, "word": word, "title": TIER_WORD[tier] if tier != "pewter" else "Pewter pins",
+                     "tip": tip})
+    return rows
+
+
 def main():
     data = json.loads((DATA / "cards.json").read_text(encoding="utf8"))
     cards = data["cards"]
+    boxes = face_boxes([c["photos"][0]["url"] for c in cards if c.get("photos")])
     assets = OUT / "assets"
     assets.mkdir(exist_ok=True)
     plates = []
@@ -251,11 +278,15 @@ def main():
                     photo = "assets/" + src.name
         marks = mark_list(c)
         name = plain(c["name"])
+        fb = boxes.get(c["photos"][0]["url"]) if photo else None
         plates.append({"id": c["page_id"], "name": name, "cls": c.get("class_year"), "kind": c.get("kind"),
                        "photo": photo,
                        "alt": plain((c["photos"][0].get("alt") or name) if c.get("photos") else ""),
                        "ini": initials(name), "marks": marks,
-                       "medal": any(MARKS[m["k"]]["tier"] == "gold" for m in marks)})
+                       "medal": any(MARKS[m["k"]]["tier"] == "gold" for m in marks),
+                       "iw": fb["w"] if fb else None, "ih": fb["h"] if fb else None,
+                       "faces": [padded(b) for b in fb["faces"]] if fb else None,
+                       "rawFaces": fb["faces"] if fb else None})
     for k in MARKS:
         MARKS[k]["count"] = sum(1 for p in plates for m in p["marks"] if m["k"] == k)
     # Bob Payne, the founder, leads the Hall; then by class year and name
@@ -267,9 +298,10 @@ def main():
     for m in MARKS.values():
         m["z"] = round((m["count"] - mu) / sd, 3)
     total = sum(len(p["marks"]) for p in plates)
-    payload = {"plates": plates, "marks": MARKS, "glyphs": GLYPHS, "total": total}
+    payload = {"plates": plates, "marks": MARKS, "glyphs": GLYPHS, "total": total, "legend": legend_rows()}
     html = (TEMPLATE.read_text(encoding="utf8")
             .replace("/*DATA*/", json.dumps(payload, ensure_ascii=False))
+            .replace("@@GT@@", "8" * len(f"{total:,}")).replace("@@GN@@", "8" * len(str(len(plates))))
             .replace("@@TOTAL@@", f"{total:,}").replace("@@N@@", str(len(plates)))
             .replace("@@GROUND@@", ground_svg()))
     (OUT / "badges_B.html").write_text(html, encoding="utf8")
@@ -278,6 +310,8 @@ def main():
 
 
 TEMPLATE = OUT / "badges_B_template.html"
+sys.path.insert(0, str(OUT))
+from face_boxes import face_boxes  # noqa: E402
 
 if __name__ == "__main__":
     main()

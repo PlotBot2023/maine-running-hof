@@ -208,7 +208,7 @@ def build() -> Path:
             ph = c["photos"][0]
             url = ph["url"]
             if url.startswith("http"):
-                src = url.split("?")[0] + "?w=400"
+                src = url.split("?")[0] + "?w=1200"
             else:
                 srcp = DATA / url
                 shutil.copy2(srcp, OUT / "assets" / srcp.name)

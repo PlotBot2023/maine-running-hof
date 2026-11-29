@@ -390,15 +390,16 @@ TEMPLATE = r"""<!DOCTYPE html>
   --gr1:#3A3F44; --gr2:#5B636B; --gr3:#8B949C; --wood:#C9B08A; --sand:#DDC4A5; --drift:#E9DDC8;
   --ink:#F5F1EA; --ink2:#E6D9C4; --dk:#0A1222; --ground1:#121A17; --ground2:#1A2329;
   --gap:16px; --pad:14px; --lw:clamp(370px, 26vw, 520px);
-  --hw:160px; --cw:250px; --clockh:34px; --rmax:27px;
+  --hw:160px; --cw:250px; --clockh:32px; --pillh:50px; --rdot:18px; --rgap:10px;
   --fs:24px; --fs-s:24px; --name:42px; --title:40px; --hero:72px;
   --num:"Bahnschrift Condensed","Bahnschrift",system-ui,sans-serif;
   --serif:Georgia,"Times New Roman",serif;
   --sans:"Segoe UI",system-ui,sans-serif;
 }
 @media (min-width:1600px) and (min-height:900px){
-  :root{ --gap:20px; --pad:18px; --hw:190px; --cw:300px; --clockh:44px; --rmax:36px; --fs:26px; --fs-s:24px; --name:60px; --title:52px; --hero:84px; }
+  :root{ --gap:20px; --pad:18px; --hw:190px; --cw:300px; --clockh:40px; --pillh:56px; --rdot:20px; --fs:26px; --fs-s:24px; --name:60px; --title:52px; --hero:84px; }
 }
+@media (max-height:899px){ :root{ --gap:10px; --pad:12px; --rgap:6px; --title:36px; --pillh:48px; } }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
 body{
@@ -478,7 +479,7 @@ body{
 .seg .btn[aria-pressed="true"]{background:linear-gradient(180deg,#EADCC6,#CDB28C);border-color:#070C0A;box-shadow:0 0 0 1px rgba(255,255,255,.35),0 6px 12px -6px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.6)}
 
 /* ── the right column: the lanes ── */
-.race{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;gap:10px}
+.race{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto minmax(0,1fr) auto;gap:var(--rgap)}
 .head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-left:22px}
 .ttl{margin:0;flex:1;min-width:0;font:700 var(--title)/1 var(--serif);color:var(--ink);white-space:nowrap}
 .ttl small{display:block;font:600 var(--fs-s)/1.2 var(--sans);color:var(--sand);margin-top:6px}
@@ -493,39 +494,43 @@ body{
 @media (min-width:1600px){ .legend .wide{display:inline} }
 .lanes{position:relative;isolation:isolate;z-index:0;display:flex;flex-direction:column;min-height:0;border-radius:12px;overflow:clip;
   background:linear-gradient(180deg,#0C1411,#0F1815);box-shadow:inset 0 4px 14px rgba(0,0,0,.75), inset 0 -1px 0 rgba(245,241,234,.06)}
-.lane{flex:1 1 0;min-height:0;display:grid;grid-template-columns:var(--hw) minmax(0,1fr) 16px var(--cw);align-items:stretch;position:relative}
+.lane{flex:1 1 0;min-height:0;--px0:30px;--colw:calc((100% - 60px) / 16);display:grid;grid-template-columns:var(--hw) minmax(0,1fr) 16px var(--cw);align-items:stretch;position:relative}
 .lane + .lane{border-top:2px solid rgba(245,241,234,.30)}
 .lane:nth-child(odd) .tr{background:rgba(47,90,67,.16)}
 .lane:nth-child(even) .tr{background:rgba(44,74,94,.13)}
 .lh{display:flex;align-items:center;gap:8px;padding:0 8px 0 10px}
-.ln{font:700 30px/1 var(--num);color:transparent;-webkit-text-stroke:1.5px rgba(245,241,234,.8);min-width:20px;text-align:center}
-.sign{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:2px 8px;border-radius:8px;
-  background:var(--ever);color:#FFFFFF;font:700 var(--fs-s)/1.05 var(--sans);
+.ln{flex:none;width:22px;font:700 30px/1 var(--num);font-variant-numeric:tabular-nums;color:transparent;-webkit-text-stroke:1.5px rgba(245,241,234,.8);text-align:center}
+.sign{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:3px 4px;border-radius:8px;
+  background:var(--ever);color:#FFFFFF;font:700 var(--fs-s)/1 var(--sans);
   box-shadow:inset 0 0 0 2px var(--ever), inset 0 0 0 4px #F5F1EA, 0 4px 8px -3px rgba(0,0,0,.8)}
 .tr{position:relative;min-width:0;
-  background-image:repeating-linear-gradient(90deg, transparent 0 calc(100% / 16 - 1px), rgba(245,241,234,.07) calc(100% / 16 - 1px) calc(100% / 16)) !important;}
+  background-image:linear-gradient(90deg, rgba(245,241,234,.08) 0 1px, transparent 1px) !important;
+  background-size:var(--colw) 100% !important;background-position:var(--px0) 0 !important;background-repeat:repeat-x !important}
 .lane:nth-child(odd) .tr{background-color:rgba(47,90,67,.17)} .lane:nth-child(even) .tr{background-color:rgba(44,74,94,.15)}
-.cl{position:absolute;left:0;right:0;top:50%;height:0;border-top:3px dashed rgba(201,176,138,.30);
+.cl{position:absolute;left:0;right:0;top:var(--spine,50%);height:0;border-top:3px dashed rgba(201,176,138,.30);
   clip-path:inset(0 100% 0 0);animation:lay .9s ease-out forwards;animation-delay:calc(var(--li) * 60ms)}
 @keyframes lay{to{clip-path:inset(0 0 0 0)}}
-.lane-note{position:absolute;left:18px;top:50%;translate:0 -50%;color:var(--drift);font:italic 600 var(--fs)/1 var(--serif)}
+.lane-note{position:absolute;left:var(--px0);top:var(--spine,50%);translate:0 -50%;color:var(--drift);font:italic 600 var(--fs)/1 var(--serif)}
 .fin{background:conic-gradient(#F5F1EA 25%, #121A17 0 50%, #F5F1EA 0 75%, #121A17 0) 0 0/16px 16px;opacity:.85;box-shadow:0 0 10px rgba(245,241,234,.25)}
 .cap{display:flex;align-items:center;padding:0 8px}
-.pill{flex:1;display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:52px;height:calc(100% - 8px);max-height:78px;padding:0 14px 0 14px;border-radius:999px;position:relative;
+.pill{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:6px;height:var(--pillh);padding:0 12px 0 16px;border-radius:999px;position:relative;
   background:linear-gradient(180deg,#4A5157,#2A2F33 55%,#1F2427);border:2px solid #050807;
   box-shadow:0 0 0 1px rgba(221,196,165,.5),0 0 16px -6px rgba(221,196,165,.6),0 8px 14px -8px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.28)}
 .pill::before{content:"";position:absolute;left:12%;right:12%;top:3px;height:38%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.15),transparent);pointer-events:none}
-.pill .lb{display:flex;flex-direction:column;line-height:1.02;font-size:var(--fs-s);color:var(--sand);white-space:nowrap}
+.pill .lb{display:flex;flex-direction:column;justify-content:center;line-height:1;font-size:var(--fs-s);color:var(--sand);white-space:nowrap}
 .pill .lb b{color:var(--ink);font-weight:700}
 .pill.life{background:linear-gradient(180deg,#3E5A4C,#22352C 55%,#1A2922)}
 .clk{display:block;height:var(--clockh);width:auto;overflow:visible}
+.pill .clk{flex:none;margin-left:auto}
 .clk .off{fill:rgba(245,241,234,.07)} .clk .on{fill:#FBF6EC;filter:drop-shadow(0 0 3px rgba(251,246,236,.7))}
-.axis{display:grid;grid-template-columns:var(--hw) minmax(0,1fr) 16px var(--cw);align-items:center;min-height:34px}
-.axis .yrs{position:relative;height:34px}
-.axis .yr{position:absolute;top:0;translate:-50% 0;font:700 var(--fs-s)/1 var(--num);color:var(--drift);padding-top:8px;font-variant-numeric:tabular-nums}
-.axis .yr::before{content:"";position:absolute;left:50%;top:0;width:3px;height:6px;background:var(--wood);translate:-50% 0}
-.axis .aside{font-size:var(--fs-s);color:var(--sand);padding-left:10px}
-.axis .bt{font-size:var(--fs-s);color:var(--sand);text-align:center}
+.axis{display:grid;grid-template-columns:var(--hw) minmax(0,1fr) 16px var(--cw);align-items:start;min-height:36px}
+.axis .yrs{position:relative;height:36px}
+.axis .yr{position:absolute;top:0;translate:-50% 0;font:700 22px/1 var(--num);color:var(--drift);padding-top:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.axis .yr::before{content:"";position:absolute;left:50%;top:0;width:3px;height:8px;background:var(--wood);translate:-50% 0}
+.axis .aside{display:flex;gap:8px;padding:12px 8px 0 10px;font:600 22px/1 var(--sans);color:var(--sand);white-space:nowrap}
+.axis .aside::before{content:"";flex:none;width:22px}
+.axis .aside span{flex:1;text-align:center}
+.axis .bt{display:flex;justify-content:center;padding:12px 8px 0;font:600 22px/1 var(--sans);color:var(--sand);white-space:nowrap}
 
 /* the dots: one finish each, the heat by z, the size by runners beaten, the percent beaten written on it */
 .dot{position:absolute;height:56px;padding:0;margin:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:1;pointer-events:none}
@@ -538,6 +543,12 @@ body{
 .dot.big .d{font-size:24px}
 @keyframes pop{to{clip-path:circle(150% at 50% 50%)}}
 .dot.best .d{box-shadow:0 0 0 3px #0A1222, 0 0 0 6px var(--sand), 0 0 22px 0 rgba(221,196,165,.6), 0 4px 6px rgba(0,0,0,.6)}
+/* a short screen: the best's ring drawn inside a slightly larger dot, so it needs no room around it */
+@media (max-height:899px){
+  .dot.best .d{box-shadow:inset 0 0 0 3px var(--sand), inset 0 0 0 4px #0A1222, 0 0 0 1px rgba(255,255,255,.3), 0 0 22px 0 rgba(221,196,165,.6), 0 4px 6px rgba(0,0,0,.6)}
+  .ttl small{font-size:22px;margin-top:2px}
+  .tray i{width:22px;height:22px} .legend .eg{width:36px;height:36px}
+}
 .dot.sel .d{box-shadow:0 0 0 3px #0A1222, 0 0 0 7px #FFFFFF, 0 0 26px 2px rgba(255,255,255,.7)}
 .dot:hover{z-index:80 !important}
 .tip{position:fixed;z-index:30;pointer-events:none;padding:10px 16px;border-radius:12px;max-width:520px;font-size:var(--fs-s);line-height:1.25;
@@ -656,7 +667,7 @@ body{
     </div>
     <div class="lanes" id="lanes">@@LANES@@</div>
     <div class="axis" aria-hidden="true">
-      <span class="aside" title="Printed times that do not fit the race are left off the lanes and the bests">@@SETASIDE@@ set aside</span>
+      <span class="aside" title="Printed times that do not fit the race are left off the lanes and the bests"><span>@@SETASIDE@@ set aside</span></span>
       <div class="yrs" id="yrs"></div><span></span><span class="bt" id="btLabel">Best since 60</span>
     </div>
     <div class="ov" id="plateOv" role="dialog" aria-modal="true" aria-labelledby="pTitle"></div>
@@ -678,10 +689,12 @@ const VSEG = {f:[6,8,48], b:[50,8,48], e:[6,52,92], c:[50,52,92]};
 const DIG = {"0":"abcdef","1":"bc","2":"abged","3":"abgcd","4":"fgbc","5":"afgcd","6":"afgedc","7":"abc","8":"abcdefg","9":"abcdfg"};
 function hseg(x1, x2, y){const t=5;return `${x1},${y} ${x1+t},${y-t} ${x2-t},${y-t} ${x2},${y} ${x2-t},${y+t} ${x1+t},${y+t}`;}
 function vseg(x, y1, y2){const t=5;return `${x},${y1} ${x+t},${y1+t} ${x+t},${y2-t} ${x},${y2} ${x-t},${y2-t} ${x-t},${y1+t}`;}
-function clockSVG(str, label){
+function clockSVG(str, label, face){
   let x = 0, parts = [];
+  if (face && face.length > str.length) str = face.slice(0, face.length - str.length).replace(/8/g, "~").replace(/:/g, "!") + str;
   for (const ch of str){
-    if (ch === ":"){ parts.push(`<g transform="translate(${x} 0)"><rect class="on" x="3" y="28" width="9" height="9" rx="1.5"/><rect class="on" x="3" y="64" width="9" height="9" rx="1.5"/></g>`); x += 16; continue; }
+    if (ch === ":" || ch === "!"){ const k = ch === ":" ? "on" : "off";
+      parts.push(`<g transform="translate(${x} 0)"><rect class="${k}" x="3" y="28" width="9" height="9" rx="1.5"/><rect class="${k}" x="3" y="64" width="9" height="9" rx="1.5"/></g>`); x += 16; continue; }
     const on = DIG[ch] || "";
     let g = `<g transform="translate(${x} 0) skewX(-6)">`;
     for (const k of "agd") g += `<polygon class="${on.includes(k)?"on":"off"}" points="${hseg(SEG[k][0][0], SEG[k][1][0], SEG[k][0][1])}"/>`;
@@ -702,7 +715,7 @@ function drawCaps(){
     const c = (mode === "since" ? (L.since || L.life) : (L.life || L.since));
     if (!c){ el.innerHTML = ""; continue; }
     const isLife = c === L.life;
-    el.innerHTML = `<div class="pill ${isLife ? "life" : ""}" role="img" aria-label="${esc(L.label + ", " + c.aria)}"><span class="lb"><b>${esc(c.l1)}</b>${esc(c.l2)}</span>${clockSVG(c.time, c.time)}</div>`;
+    el.innerHTML = `<div class="pill ${isLife ? "life" : ""}" role="img" aria-label="${esc(L.label + ", " + c.aria)}"><span class="lb"><b>${esc(c.l1)}</b>${esc(c.l2)}</span>${clockSVG(c.time, c.time, "8:88:88")}</div>`;
   }
   $("#btLabel").textContent = mode === "since" ? "Best since 60" : "Lifetime record";
   document.querySelectorAll(".seg .btn").forEach(b => b.setAttribute("aria-pressed", b.dataset.mode === mode));
@@ -710,45 +723,149 @@ function drawCaps(){
 document.querySelectorAll(".seg .btn").forEach(b => b.addEventListener("click", () => { mode = b.dataset.mode; drawCaps(); }));
 drawCaps();
 
-/* the year axis */
+/* the year axis: the ticks sit on the same x mapping as the dots (G.px0 + fraction of the span times the plotting width) */
 const span = D.y1 - D.y0;
 const xf = (y, doy) => (y - D.y0 + (doy - 0.5) / 366) / span;
+const G = {px0: 30, pw: 600};
 function drawAxis(){
-  const w = $("#yrs").clientWidth, every = w / span < 58 ? 2 : 1;
+  const yrs = $("#yrs"), colw = G.pw / span;
+  yrs.innerHTML = `<span class="yr" style="visibility:hidden">2000</span>`;
+  const lw = yrs.firstChild.getBoundingClientRect().width, every = colw >= lw + 12 ? 1 : 2;
   let h = "";
-  for (let y = D.y0; y < D.y1; y++){ if ((y - D.y0) % every) continue; h += `<span class="yr" style="left:${((y - D.y0 + 0.5) / span * 100).toFixed(3)}%">${y}</span>`; }
-  $("#yrs").innerHTML = h;
+  for (let y = D.y0; y < D.y1; y++){ if ((y - D.y0) % every) continue; h += `<span class="yr" style="left:${(G.px0 + (y - D.y0 + 0.5) * colw).toFixed(1)}px">${y}</span>`; }
+  yrs.innerHTML = h;
 }
 
-/* the dots, placed lane by lane, nudged up or down (then along) so they overlap as little as they can */
-function drawDots(){
-  const rmaxVar = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--rmax"));
-  for (const lane of document.querySelectorAll(".lane")){
-    const tr = lane.querySelector(".tr"); tr.querySelectorAll(".dot").forEach(e => e.remove());
-    const W = tr.clientWidth, H = tr.clientHeight;
-    const yw = W / span, rmax = Math.max(17, Math.min(rmaxVar, H * 0.46, yw * 0.58)), rmin = Math.max(15, rmax * 0.66);
-    const dots = D.dots.filter(d => d.lane === lane.dataset.lane);
-    const placed = [];
-    for (const d of dots){
-      const r = rmin + (rmax - rmin) * Math.sqrt(d.beat / D.maxBeat);
-      const x0 = Math.max(r + 2, Math.min(W - r - 2, xf(d.year, d.doy) * W));
-      const o = Math.max(0, H / 2 - r - 1);
-      const cost = (x, y) => placed.reduce((s, p) => s + Math.max(0, p.r + r - 2 - Math.hypot(p.x - x, p.y - y)), 0);
-      let best = null;
-      for (let iy = 0; iy <= 8; iy++){
-        const dy = o * (iy === 0 ? 0 : (iy % 2 ? 1 : -1) * Math.ceil(iy / 2) / 4);
-        for (let ix = -10; ix <= 10; ix++){
-          const x = Math.max(r + 2, Math.min(W - r - 2, x0 + ix * r * 0.3));
-          const c = cost(x, H / 2 + dy) * 14 + Math.abs(x - x0) * 0.5 + Math.abs(dy) * 0.08;
-          if (!best || c < best.c) best = {x, y: H / 2 + dy, c};
-        }
+/* the dots: a beeswarm in each lane. Every dot keeps its date on x and takes the free spot nearest the lane's spine,
+   up or down, with a clear gap to every other dot (and room for the ring on a lane's best). */
+const GAP = 3;
+const SHORT = () => innerHeight < 900, INSET = () => SHORT() ? 6 : 8;
+let HALO = 7;
+function items(dots, rmin, rmax){
+  const colw = G.pw / span;
+  /* the best of a lane wears a ring: outside the dot on a tall screen (room kept around it), inside a dot 3 px larger on a short one */
+  return dots.map(d => ({d, r: rmin + (rmax - rmin) * Math.sqrt(d.beat / D.maxBeat) + (d.best && SHORT() ? 3 : 0), h: d.best && !SHORT() ? HALO : 0,
+                         x0: G.px0 + xf(d.year, d.doy) * G.pw, lo: G.px0 + (d.year - D.y0 + 0.08) * colw, hi: G.px0 + (d.year - D.y0 + 0.92) * colw}))
+             .sort((a, b) => a.x0 - b.x0);
+}
+function spots(placed, it, x){
+  const near = placed.filter(p => Math.abs(p.x - x) < p.r + it.r + GAP + p.h + it.h);
+  const cands = [0];
+  for (const p of near){ const R = p.r + it.r + GAP + p.h + it.h, dy = Math.sqrt(Math.max(0, R * R - (p.x - x) ** 2)) + 0.01;
+    cands.push(p.y + dy, p.y - dy); }
+  return cands.filter(y => near.every(p => Math.hypot(p.x - x, p.y - y) >= p.r + it.r + GAP + p.h + it.h - 0.001));
+}
+function box(placed){
+  return {placed, top: Math.min(0, ...placed.map(p => p.y - p.r - p.h)), bot: Math.max(0, ...placed.map(p => p.y + p.r + p.h))};
+}
+/* the swarm on a big screen: every dot stays inside its own year column and takes the free spot nearest the spine */
+function swarm(dots, rmin, rmax){
+  const placed = []; let up = 0, dn = 0;
+  for (const it of items(dots, rmin, rmax)){
+    const xs = [it.x0]; for (let k = 1; k <= 4; k++) xs.push(it.x0 - k * (it.x0 - it.lo) / 4, it.x0 + k * (it.hi - it.x0) / 4);
+    let best = null;
+    for (const x of xs) for (const y of spots(placed, it, x)){
+      const ext = y < 0 ? Math.max(up, -y + it.r + it.h) + dn : Math.max(dn, y + it.r + it.h) + up;
+      const c = Math.abs(y) + ext * 0.25 + Math.abs(x - it.x0) * 0.05;
+      if (!best || c < best.c) best = {x, y, c};
+    }
+    it.x = best.x; it.y = best.y;
+    if (it.y < 0) up = Math.max(up, -it.y + it.r + it.h); else dn = Math.max(dn, it.y + it.r + it.h);
+    placed.push(it);
+  }
+  return box(placed);
+}
+/* the swarm in a lane of fixed height (a small screen): a dot keeps its date if it can, and otherwise takes the nearest
+   free spot sideways, inside its year column first, never more than two years away */
+function swarmIn(dots, rmin, rmax, half, cap){
+  const placed = [], colw = G.pw / span;
+  for (const it of items(dots, rmin, rmax)){
+    let best = null;
+    const reach = Math.ceil(cap * colw + (it.hi - it.lo) / 2);
+    for (let k = 0; k <= reach; k += 1){
+      for (const x of (k ? [it.x0 - k, it.x0 + k] : [it.x0])){
+        if (x < G.px0 || x > G.px0 + G.pw) continue;
+        const out = Math.max(0, it.lo - x, x - it.hi);           /* how far outside its own year */
+        if (out > cap * colw) continue;
+        for (const y of spots(placed, it, x)){ if (Math.abs(y) + it.r + it.h > half) continue;
+          const c = out * 2 + k * 0.05 + Math.abs(y) * 0.1; if (!best || c < best.c) best = {x, y, c}; }
       }
-      const x = best.x, y = best.y;
-      placed.push({x, y, r});
+    }
+    if (!best) return null;
+    it.x = best.x; it.y = best.y; placed.push(it);
+  }
+  return box(placed);
+}
+function leastHalf(ds, rmin, rmax, lo, cap){
+  if (!ds.length) return 0;
+  let a = lo, b = 160;
+  if (!swarmIn(ds, rmin, rmax, b, cap)) return 999;
+  while (b - a > 0.5){ const m = (a + b) / 2; if (swarmIn(ds, rmin, rmax, m, cap)) b = m; else a = m; }
+  return Math.ceil(b);
+}
+
+/* the lanes take the height their swarm needs (never under 56 px, never tighter than the sign and the clock),
+   and the spare height is shared out, half evenly and half by load, so the board fills with no dead band */
+function layout(){
+  const root = getComputedStyle(document.documentElement);
+  const rBase = parseFloat(root.getPropertyValue("--rdot")), pillH = parseFloat(root.getPropertyValue("--pillh"));
+  const lanesEl = $("#lanes"), laneEls = [...lanesEl.querySelectorAll(".lane")], ins = INSET();
+  HALO = SHORT() ? 3 : 7;
+  laneEls.forEach(l => l.style.flex = "");
+  const total = lanesEl.clientHeight, W = laneEls[0].querySelector(".tr").clientWidth;
+  const bd = i => (i ? 2 : 0);
+  const floor = laneEls.map((l, i) => Math.max(56, l.querySelector(".sign").offsetHeight + 10 + bd(i), pillH + 6 + bd(i)));
+  const laneDots = laneEls.map(l => D.dots.filter(d => d.lane === l.dataset.lane));
+  let pick = null;
+  for (let rmin = rBase; rmin >= 15; rmin -= 0.5){
+    const rmax = rmin * 1.2;
+    G.px0 = Math.ceil(rmax + HALO + 2); G.pw = W - 2 * G.px0;
+    const sw = laneDots.map(ds => swarm(ds, rmin, rmax));
+    const need = sw.map((s, i) => Math.max(floor[i], s.bot - s.top + 2 * ins + bd(i)));
+    pick = {rmin, rmax, sw, need, px0: G.px0, pw: G.pw, mode: "year"};
+    if (need.reduce((a, b) => a + b, 0) <= total) break;
+  }
+  let hs;
+  const sumNeed = pick.need.reduce((a, b) => a + b, 0);
+  if (sumNeed <= total){
+    const spare = total - sumNeed;
+    hs = pick.need.map(n => n + spare * 0.5 / laneEls.length + spare * 0.5 * n / sumNeed);
+  } else {
+    /* too tight for every dot in its own year (a short screen): each lane gets the least height its swarm can live in
+       with dots sliding sideways only as far as they must, the dots' size range narrows if it has to, and the spare
+       height is shared out as above */
+    /* the smallest sideways slide that fits wins, tried first with the full size range, then narrower */
+    let got = null;
+    search: for (const ratio of [1.2, 1.1, 1.0]) for (const cap of [0, 0.25, 0.5, 0.75, 1, 1.5, 2]){
+      const rmin = 15, rmax = rmin * ratio;
+      G.px0 = Math.ceil(rmax + HALO + 2); G.pw = W - 2 * G.px0;
+      const halfs = laneDots.map(ds => leastHalf(ds, rmin, rmax, rmax + HALO, cap));
+      const need = halfs.map((hf, i) => Math.max(floor[i], hf ? 2 * hf + 2 * ins + bd(i) : 0));
+      got = {rmin, rmax, need, halfs, cap, px0: G.px0, pw: G.pw};
+      if (need.reduce((x, y) => x + y, 0) <= total) break search;
+    }
+    G.px0 = got.px0; G.pw = got.pw;
+    const sumN = got.need.reduce((x, y) => x + y, 0), spare = Math.max(0, total - sumN);
+    hs = got.need.map(n => n + spare * 0.5 / laneEls.length + spare * 0.5 * n / sumN);
+    const sw = laneDots.map((ds, i) => swarmIn(ds, got.rmin, got.rmax, Math.max(got.halfs[i], (Math.floor(hs[i]) - bd(i)) / 2 - ins), got.cap) || box([]));
+    pick = {...pick, rmin: got.rmin, rmax: got.rmax, need: got.need, sw, px0: G.px0, pw: G.pw, mode: "slid " + got.cap};
+  }
+  window.__fit = {rmin: pick.rmin, mode: pick.mode, need: pick.need.map(Math.round), total, hs: hs.map(Math.round)};
+  let acc = 0;
+  laneEls.forEach((l, i) => { const h = Math.round(acc + hs[i]) - Math.round(acc); acc += hs[i]; l.style.flex = `0 0 ${h}px`; });
+  drawAxis();
+  laneEls.forEach((lane, li) => {
+    const tr = lane.querySelector(".tr"); tr.querySelectorAll(".dot").forEach(e => e.remove());
+    tr.style.setProperty("--px0", G.px0 + "px"); tr.style.setProperty("--colw", (G.pw / span) + "px");
+    const H = tr.clientHeight, s = pick.sw[li];
+    const spine = (H - (s.bot - s.top)) / 2 - s.top;     /* the swarm's box centred: the same inset above and below */
+    tr.style.setProperty("--spine", spine.toFixed(1) + "px");
+    for (const it of s.placed){
+      const d = it.d, r = it.r, x = it.x, y = spine + it.y, bw = Math.max(r, 20);
       const b = document.createElement("button");
-      b.type = "button"; b.className = "dot" + (d.best ? " best" : "") + (r > 24 ? " big" : "");
+      b.type = "button"; b.className = "dot" + (d.best ? " best" : "") + (r > 23 ? " big" : "");
       b.dataset.i = d.i;
-      b.style.cssText = `z-index:${d.best ? 70 : Math.round(60 - r)};left:${(x - Math.max(r, 20)).toFixed(1)}px;top:${(y - 28).toFixed(1)}px;width:${(Math.max(r, 20) * 2).toFixed(1)}px;--c:${D.heat[d.heat]};--dl:${(250 + xf(d.year, d.doy) * 900 + (+lane.style.getPropertyValue("--li")) * 40).toFixed(0)}ms`;
+      b.style.cssText = `z-index:${d.best ? 70 : Math.round(60 - r)};left:${(x - bw).toFixed(1)}px;top:${(y - 28).toFixed(1)}px;width:${(2 * bw).toFixed(1)}px;--c:${D.heat[d.heat]};--dl:${(250 + xf(d.year, d.doy) * 900 + (+lane.style.getPropertyValue("--li")) * 40).toFixed(0)}ms`;
       b.setAttribute("aria-label", `${laneLabel[d.lane]}, ${d.year}, ${d.race}, ${d.time}, beat ${fmt(d.beat)} of ${fmt(d.field)}`);
       b.innerHTML = `<span class="d" style="width:${(2 * r).toFixed(1)}px;height:${(2 * r).toFixed(1)}px">${d.pct}</span>`;
       b.addEventListener("click", () => openPlate(d.i));
@@ -756,7 +873,7 @@ function drawDots(){
       b.addEventListener("focus", e => showTip(e, d)); b.addEventListener("blur", hideTip);
       tr.appendChild(b);
     }
-  }
+  });
 }
 const tip = $("#tip");
 function showTip(e, d){ tip.innerHTML = `<b>${esc(d.race)}</b>${d.year}, ${esc(d.time)}. Beat ${fmt(d.beat)} of ${fmt(d.field)}`; tip.style.display = "block"; moveTip(e); }
@@ -845,7 +962,6 @@ document.addEventListener("keydown", e => { if (e.key !== "Escape") return;
   else if ($("#tableOv").classList.contains("open")) $("#tClose").click();
   else if ($("#plateOv").classList.contains("open")) closePlate(); });
 
-function layout(){ drawAxis(); drawDots(); }
 (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(layout);
 let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { layout(); if ($("#tableOv").classList.contains("open")) drawTable(); }, 120); });
 </script>

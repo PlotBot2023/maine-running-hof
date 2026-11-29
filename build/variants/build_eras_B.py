@@ -112,7 +112,7 @@ def photo_src(card) -> str | None:
         return None
     url = ph[0].get("url") or ""
     if url.startswith("http"):
-        return url.split("?")[0] + "?w=400"
+        return url.split("?")[0] + "?w=1200"
     src = DATA / url
     if src.exists():
         ASSETS.mkdir(parents=True, exist_ok=True)

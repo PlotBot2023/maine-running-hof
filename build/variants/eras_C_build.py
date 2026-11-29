@@ -74,6 +74,12 @@ def clock_words(sec: int) -> str:
     return " ".join(parts)
 
 
+def tcase(s: str) -> str:
+    """Title case for shouted race names, keeping 25th and L.L.Bean right."""
+    t = s.title()
+    return re.sub(r"(\d)([A-Z])", lambda m: m.group(1) + m.group(2).lower(), t)
+
+
 def ordinal(n: int) -> str:
     suf = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
     return f"{n}{suf}"
@@ -356,15 +362,15 @@ def build_decade(d, cards, series, bob):
         ag = [r for r in ok if r.get("age_group_place") and r.get("age_group_field")]
         a = min(ag, key=lambda r: (r["age_group_place"], -r["age_group_field"])) if ag else None
         top = sorted(ok, key=lambda r: -r["z_vs_field"])
-        fins = [{"race": plain(r["race"].title()), "year": yr(r), "time": clock(r["time_s"]), "dist": r.get("distance") or "",
+        fins = [{"race": plain(tcase(r["race"])), "year": yr(r), "time": clock(r["time_s"]), "dist": r.get("distance") or "",
                  "beat": r["beat"], "field": r["field"], "z": r["z_vs_field"], "fill": heat(r["z_vs_field"]),
                  "ag": (f'{ordinal(r["age_group_place"])} of {r["age_group_field"]}, ages {r["age_group"]}'
                         if r.get("age_group_place") and r.get("age_group_field") else "")} for r in top]
         founder = {"n": len(ok), "set_aside": len(rows) - len(ok), "beat": b["beat"], "field": b["field"], "fins": fins,
-                   "z": b["z_vs_field"], "fill": heat(b["z_vs_field"]), "race": plain(b["race"].title()),
+                   "z": b["z_vs_field"], "fill": heat(b["z_vs_field"]), "race": plain(tcase(b["race"])),
                    "year": yr(b), "time": clock(b["time_s"]),
                    "ag": ({"place": a["age_group_place"], "of": a["age_group_field"], "grp": a["age_group"],
-                           "race": plain(a["race"].title()), "year": yr(a)} if a else None)}
+                           "race": plain(tcase(a["race"])), "year": yr(a)} if a else None)}
 
     # honours of the decade's inductees (counts: cyan to pink by z among the decade's honours)
     tally = {}
@@ -427,7 +433,7 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .nav{position:relative;z-index:1;flex:none;display:inline-flex;align-items:center;gap:12px;min-height:var(--ctl);padding:0 24px;border-radius:999px;
   font:700 26px/1 var(--num);background:linear-gradient(180deg,#46505A,#2E353B);border:2px solid #0B100E;
   box-shadow:0 0 0 2px rgba(35,132,189,.75), inset 0 2px 0 rgba(245,241,234,.25), inset 0 -3px 0 rgba(0,0,0,.35), 0 0 16px -4px rgba(35,132,189,.8)}
-.nav:disabled,.pbtn:disabled{color:#AEB5BC;background:linear-gradient(180deg,#353B40,#2A2F33);box-shadow:0 0 0 2px var(--g2);cursor:default}
+.nav:disabled,.pbtn:disabled{color:#C9CED3;background:linear-gradient(180deg,#353B40,#2A2F33);box-shadow:0 0 0 2px var(--g2);cursor:default}
 @media (max-width: 1600px){ .wide{display:none} }
 .chev{width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent}
 .chev.l{border-right:15px solid currentColor}.chev.r{border-left:15px solid currentColor}
@@ -449,7 +455,7 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 
 /* hero banner: the decade, its classes and its numbers */
 .hero{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:clamp(18px,2.2vw,40px);
-  padding:clamp(12px,1.6vh,20px) clamp(20px,2vw,32px) clamp(26px,3vh,34px) clamp(30px,2.6vw,46px);overflow:hidden;
+  padding:clamp(10px,1.5vh,20px) clamp(20px,2vw,32px) clamp(22px,2.6vh,32px) clamp(30px,2.6vw,46px);overflow:hidden;
   background:
     repeating-linear-gradient(135deg, rgba(245,241,234,.05) 0 3px, transparent 3px 18px),
     radial-gradient(60% 140% at 0% 50%, rgba(62,142,110,.45), transparent 70%),
@@ -467,7 +473,7 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .sub b{font:700 clamp(56px,6.4vh,72px)/0.9 var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
 .hrows{display:grid;grid-template-rows:auto auto;gap:clamp(10px,1.3vh,14px);min-width:0}
 .hrow{display:grid;grid-template-columns:clamp(120px,9vw,160px) minmax(0,1fr) auto;align-items:center;gap:14px;min-width:0}
-.hrow.two{grid-template-columns:clamp(120px,9vw,160px) minmax(0,1fr)}
+.hrow.two{grid-template-columns:clamp(110px,8.4vw,160px) minmax(0,1fr)}
 .hrow > .lbl{display:flex;flex-direction:column;align-items:flex-start;gap:6px;font:700 26px/1.05 var(--num);color:var(--sand)}
 .hrow > .lbl span{font:600 22px/1.1 var(--num);color:var(--drift)}
 .twin{min-height:56px;padding:0 18px;border-radius:999px;font:700 24px/1 var(--num);white-space:nowrap;
@@ -488,7 +494,7 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
   font-variant-numeric:tabular-nums;box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(255,255,255,.6), inset 0 -3px 0 rgba(0,0,0,.18)}
 @keyframes wipe{to{clip-path:inset(0 0 0 0 round 999px)}}
 /* stat capsules: a label stack left, the big number in a raised capsule right */
-.caps{display:grid;grid-template-columns:repeat(var(--nc,4),minmax(0,1fr));gap:12px;min-width:0}
+.caps{display:grid;grid-template-columns:repeat(var(--nc,4),minmax(0,1fr));gap:10px;min-width:0}
 .cap2{container-type:inline-size;min-width:0;border-radius:16px;background:rgba(9,13,12,.5);
   box-shadow:inset 0 2px 10px rgba(0,0,0,.65), inset 0 0 0 1px rgba(0,0,0,.4);
   clip-path:inset(0 100% 0 0 round 16px);animation:wipe3 .8s .15s cubic-bezier(.2,.7,.2,1) forwards}
@@ -497,10 +503,10 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .cap2 .ls{display:flex;flex-direction:column;gap:2px;min-width:0}
 .cap2 .ls b{font:700 26px/1.05 var(--num);color:var(--sand);white-space:nowrap}
 .cap2 .ls span{font:600 22px/1.1 var(--num);color:var(--drift);white-space:nowrap}
-.cap2 .v{flex:none;padding:6px 14px;border-radius:999px;font:700 clamp(48px,5.2vh,56px)/1 var(--cond);font-variant-numeric:tabular-nums;
+.cap2 .v{flex:none;padding:6px 14px;border-radius:999px;font:700 clamp(48px,5.2vh,56px)/1 var(--cond);letter-spacing:-.015em;font-variant-numeric:tabular-nums;
   background:linear-gradient(180deg,#4A5862,#2E383F);border:2px solid #0B100E;
   box-shadow:0 0 0 2px rgba(35,132,189,.6), inset 0 2px 0 rgba(245,241,234,.3), inset 0 -3px 0 rgba(0,0,0,.3)}
-.cap2 .v.clock{padding:8px 12px;border-radius:12px;background:#141B1F;box-shadow:inset 0 2px 8px rgba(0,0,0,.9), 0 0 0 2px #0B100E, 0 0 0 4px #3A3F44}
+.cap2 .v.clock{padding:7px 8px;border-radius:12px;background:#141B1F;box-shadow:inset 0 2px 8px rgba(0,0,0,.9), 0 0 0 2px #0B100E, 0 0 0 4px #3A3F44}
 .cap2 .v.clock .clk{height:clamp(48px,5.2vh,56px)}
 .cap2 .v.cnt{color:var(--inkd);box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 rgba(255,255,255,.6)}
 .cap2 .cr{width:58px;flex:none}
@@ -510,7 +516,7 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .cap2 .in.hrw b{grid-column:1/-1;font:700 24px/1.05 var(--cond);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cap2 .hn{display:flex;align-items:center;gap:8px;min-width:0}
 .cap2 .hn b{font:700 26px/1.05 var(--disp);color:var(--ink)}
-@container (max-width: 330px){ .cap2 .in{flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding:8px 8px 8px 12px} .cap2 .ls{flex-direction:row;gap:10px;align-items:baseline} .cap2 .hn b{font-size:24px} }
+@container (max-width: 330px){ .cap2 .in{flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding:8px 6px 8px 10px} .cap2 .v{padding:6px 10px} .cap2 .ls{flex-direction:row;gap:10px;align-items:baseline} .cap2 .hn b{font-size:24px} }
 
 /* body */
 .body{display:grid;grid-template-columns:minmax(0,2fr) minmax(440px,1fr);gap:var(--gap);min-height:0}
@@ -539,7 +545,7 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
   box-shadow:0 0 0 2px rgba(35,132,189,.8), 0 0 16px -2px rgba(35,132,189,.8), inset 0 2px 0 #fff}
 
 /* face plates */
-.grid{height:100%;display:grid;gap:18px;padding:16px}
+.grid{height:100%;display:grid;gap:14px;padding:12px}
 .fp{position:relative;display:grid;grid-template-rows:minmax(0,1fr) auto;min-height:0;min-width:0;border-radius:16px;overflow:hidden;isolation:isolate;
   border:1.5px solid transparent;
   background:linear-gradient(170deg,#2B4A3D,#1C2C2A 60%,#17232A) padding-box,
@@ -550,7 +556,8 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .fp .media{position:relative;min-height:0;overflow:hidden;container-type:size}
 .fp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:saturate(.92) contrast(1.04)}
 .fp .media.ph-on::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(10,16,14,.6));pointer-events:none}
-.fp .band{position:relative;padding:8px 14px 10px;background:linear-gradient(180deg,#22352E,#18242A);
+.fp-probe{position:absolute;left:-9999px;top:0;font:700 32px/1.05 var(--cond);letter-spacing:.005em;visibility:hidden}
+.fp .band{position:relative;padding:8px 6px 10px 8px;background:linear-gradient(180deg,#22352E,#18242A);
   border-top:3px solid #C9B08A;box-shadow:inset 0 1px 0 rgba(245,241,234,.18)}
 .fp .nm{font:700 34px/1.05 var(--cond);letter-spacing:.005em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.1em}
 .tag{position:absolute;left:12px;top:12px;z-index:2;padding:12px 14px 7px;border-radius:7px;color:var(--pine);
@@ -574,9 +581,13 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
   box-shadow:0 0 0 2px #0B100E, 0 10px 18px -8px rgba(0,0,0,.9), inset 0 2px 0 #fff, inset 0 -3px 0 rgba(0,0,0,.08)}
 .bib .strip{justify-self:start;margin:18px 0 0 24px;padding:6px 14px;border-radius:6px;background:linear-gradient(180deg,#2C4A5E,#223B4C);color:var(--ink);
   text-align:left;font:700 24px/1 var(--num);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden}
-.bib .ini{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding-bottom:4%;font:700 min(44cqh,38cqw,112px)/0.9 var(--disp);
+.bib .ini{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;padding-bottom:4%;font:700 max(48px,min(44cqh,38cqw,112px))/0.9 var(--disp);
   letter-spacing:-.02em;text-shadow:0 1px 0 rgba(255,255,255,.7)}
-.bib .ini.two{font-size:min(26cqh,24cqw,72px)}
+.bib .ini.two{font-size:max(48px,min(32cqh,28cqw,80px))}
+.fp.solo{grid-template-rows:minmax(0,1fr)}
+.bib.named{grid-template-rows:auto minmax(0,1fr);inset:8px}
+.bib.named .strip{margin:14px 0 0 20px}
+.bib .bname{display:flex;align-items:center;justify-content:center;text-align:center;padding:2px 6px 12px;font:700 32px/1 var(--cond);color:#16301F;text-wrap:balance}
 .bib .ini small{font:700 26px/1 var(--num);letter-spacing:0;margin-top:4px}
 .fin{grid-column:span var(--span,1);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;border-radius:16px;text-align:center;
   padding:16px;background:rgba(16,26,24,.45);border:2px dashed rgba(221,196,165,.55);position:relative;overflow:hidden}
@@ -585,25 +596,25 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .fin span{position:relative;font:700 24px/1.2 var(--num);color:var(--drift)}
 
 /* lists (races, honours, founder) */
-.list{height:100%;display:flex;flex-direction:column;gap:12px;padding:12px;overflow:hidden}
+.list{height:100%;display:flex;flex-direction:column;gap:10px;padding:10px;overflow:hidden}
 .list > *{flex:none}
-.list.fill > .race{flex:1 1 auto;max-height:300px}
+.list.fill > .race{flex:1 1 auto;max-height:230px}
 .race .rb{align-content:center}
 .race{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);border-radius:12px;overflow:hidden;
   background:linear-gradient(180deg,#2E5870,#244659);box-shadow:0 0 0 2px #0B100E, inset 0 1px 0 rgba(245,241,234,.25), 0 10px 16px -10px rgba(0,0,0,.9);
   clip-path:inset(0 100% 0 0 round 12px);animation:wipe2 .8s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes wipe2{to{clip-path:inset(0 0 0 0 round 12px)}}
-.lane{display:flex;align-items:center;justify-content:center;width:56px;background:linear-gradient(180deg,#1E3443,#18303F);
+.lane{display:flex;align-items:center;justify-content:center;width:50px;background:linear-gradient(180deg,#1E3443,#18303F);
   border-right:3px solid rgba(245,241,234,.8);font:700 48px/1 var(--num);color:var(--ink);font-variant-numeric:tabular-nums}
-.rb{position:relative;margin:8px 8px 8px 10px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;
-  padding:10px 14px 8px 22px;border-radius:9px;color:var(--pine);
+.rb{position:relative;margin:6px 6px 6px 8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;
+  padding:8px 12px 6px 20px;border-radius:9px;color:var(--pine);
   background:
     radial-gradient(circle at 10px 10px, #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     radial-gradient(circle at calc(100% - 10px) 10px, #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     radial-gradient(circle at 10px calc(100% - 10px), #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     radial-gradient(circle at calc(100% - 10px) calc(100% - 10px), #1A2329 0 4px, #8B949C 4px 5.5px, transparent 6px),
     linear-gradient(180deg,#F4EBDC,#E4D4B9);box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 #fff}
-.rb .rn{grid-column:1/-1;font:700 32px/1.08 var(--disp);color:#16301F}
+.rb .rn{grid-column:1/-1;font:700 34px/1.04 var(--cond);color:#16301F;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .rb .rw{font:700 24px/1.15 var(--num);color:#24372D}
 .rb .rec{display:flex;align-items:center;gap:10px;justify-self:end;padding:6px 10px;border-radius:10px;background:#141B1F;
   box-shadow:inset 0 2px 8px rgba(0,0,0,.8), 0 0 0 2px #0B100E}
@@ -623,13 +634,19 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .fhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:stretch;min-height:clamp(120px,13vh,150px)}
 .fphoto{position:relative;width:clamp(120px,9vw,170px);border-radius:12px;overflow:hidden;box-shadow:0 0 0 2px #0B100E, 0 0 0 4px #C9B08A}
 .fphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
-.fwho{display:flex;flex-direction:column;justify-content:center;gap:8px}
+.fwho{display:flex;flex-direction:column;justify-content:center;gap:4px}
 .fwho b{font:700 36px/1.05 var(--disp)}
 .fwho span{font:600 24px/1.2 var(--num);color:var(--drift)}
-.frun{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:10px 14px;border-radius:14px;
+.frun{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;align-items:center;padding:8px 12px;border-radius:14px;
   background:rgba(20,30,28,.6);box-shadow:0 0 0 1px rgba(0,0,0,.5), inset 0 1px 0 rgba(245,241,234,.12);
   clip-path:inset(0 100% 0 0 round 14px);animation:wipe3 .7s cubic-bezier(.2,.7,.2,1) forwards}
-.frun .rn{font:700 28px/1.1 var(--disp)}
+.frun .rn{font:700 30px/1.06 var(--cond);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.frun .rn .yr{color:var(--sand)}
+.frun .chips{align-items:center}
+.compact .agchip{display:none}
+.compact .hchip{padding:6px 12px;font:700 26px/1.05 var(--cond)}
+.compact .ftime{padding:4px 6px}
+.compact .fhead{min-height:0}
 .frun .rw{font:600 24px/1.15 var(--num);color:var(--drift)}
 .frun .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
 .hchip{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;color:var(--inkd);font:700 24px/1.05 var(--num);
@@ -637,7 +654,7 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
 .agchip{display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:999px;color:var(--pine);font:700 24px/1.05 var(--num);
   background:linear-gradient(180deg,#F3EADB,#E2D2B6);box-shadow:0 0 0 2px #0B100E, inset 0 2px 0 #fff}
 .frun .clk{height:48px}
-.ftime{padding:5px 10px;border-radius:10px;background:#141B1F;box-shadow:inset 0 2px 8px rgba(0,0,0,.8), 0 0 0 2px #0B100E}
+.ftime{display:inline-flex;padding:4px 8px;border-radius:10px;background:#141B1F;box-shadow:inset 0 2px 8px rgba(0,0,0,.8), 0 0 0 2px #0B100E}
 
 /* the table twin */
 dialog{border:none;padding:0;border-radius:20px;color:var(--ink);background:linear-gradient(165deg,#24403A,#1A2329);
@@ -696,7 +713,7 @@ function hero(){
     caps.style.setProperty('--nc', 4);
   } else {
     $('#caplbl').innerHTML = `Honours<span>volumes start 1999</span>`;
-    const top = d.honours.slice(0, 4);
+    const top = d.honours.slice(0, caps.clientWidth / 4 < 230 ? 3 : 4);
     h = top.map(x => `<div class="cap2" title="${x.n} of the decade's inductees hold this honour"><div class="in hrw">${crest(x.name)}<div class="v cnt" style="background:${x.fill}">${x.n}</div><b>${esc(x.name)}</b></div></div>`).join('');
     caps.style.setProperty('--nc', Math.max(top.length, 1));
   }
@@ -704,9 +721,21 @@ function hero(){
 }
 
 /* face plates: the grid picks its columns and rows from the room it has */
-function layoutGrid(n, W, H){
-  const gap = 18, minW = 190, minH = 250;
-  const maxC = Math.max(1, Math.floor((W + gap) / (minW + gap)));
+/* the widest column count at which every name of the decade fits on two lines at 32px */
+function nameCols(names, W, gap, maxC){
+  const probe = document.createElement('div'); probe.className = 'fp-probe'; document.body.appendChild(probe);
+  let ok = 1;
+  for (let c = maxC; c >= 1; c--) {
+    const tw = (W - gap*(c-1)) / c;
+    probe.style.width = (tw - 14 - 3) + 'px';
+    const fits = names.every(nm => { probe.textContent = nm; return probe.scrollHeight <= Math.ceil(32*1.05*2) + 1; });
+    if (fits) { ok = c; break; }
+  }
+  probe.remove(); return ok;
+}
+function layoutGrid(n, W, H, names){
+  const gap = 14, minW = 186, minH = 250;
+  const maxC = nameCols(names, W, gap, Math.max(1, Math.floor((W + gap) / (minW + gap))));
   const maxR = Math.max(1, Math.floor((H + gap) / (minH + gap)));
   let best = null;
   for (let r = 1; r <= maxR; r++) for (let c = 1; c <= maxC; c++) {
@@ -723,16 +752,20 @@ function tileHTML(t, k){
   if (t.photo) {
     media = `<div class="media ph-on"><img src="${esc(t.photo)}" alt="${esc(t.alt || t.name)}"><span class="tag" aria-hidden="true">${t.cy}</span>${crs}</div>`;
   } else {
-    const two = t.ini.length > 1 || t.ini[0].length > 2;
-    const ini = t.kind === 'team' ? `${esc(t.ini[0])}<small>Team</small>` : t.ini.map(esc).join('<br>');
-    media = `<div class="media"><div class="bib" aria-hidden="true"><div class="strip">${t.cy}</div><div class="ini${two ? ' two' : ''}">${ini}</div></div>${crs}</div>`;
+    if (t.kind === 'team' || t.kind === 'pair' || t.named) {
+      // a team or a pair: the whole name is set on the bib, so nothing is cut short
+      media = `<div class="media"><div class="bib named"><div class="strip">${t.cy}</div><div class="bname">${esc(t.name)}</div></div>${crs}</div>`;
+      return `<article class="fp solo" data-i="${k}" style="animation-delay:${k*55}ms" title="${esc(t.note)}" aria-label="${esc(t.note)}">${media}</article>`;
+    }
+    const two = t.ini[0].length > 2;
+    media = `<div class="media"><div class="bib" aria-hidden="true"><div class="strip">${t.cy}</div><div class="ini${two ? ' two' : ''}">${t.ini.map(esc).join('<br>')}</div></div>${crs}</div>`;
   }
-  return `<article class="fp" style="animation-delay:${k*55}ms" title="${esc(t.note)}" aria-label="${esc(t.note)}">${media}<div class="band"><div class="nm">${esc(t.name)}</div></div></article>`;
+  return `<article class="fp" data-i="${k}" style="animation-delay:${k*55}ms" title="${esc(t.note)}" aria-label="${esc(t.note)}">${media}<div class="band"><div class="nm">${esc(t.name)}</div></div></article>`;
 }
 function faces(){
   const d = byDec[st.d], well = $('#fwell');
-  const W = well.clientWidth - 32, H = well.clientHeight - 32;
-  const L = layoutGrid(d.tiles.length, W, H);
+  const W = well.clientWidth - 24, H = well.clientHeight - 24;
+  const L = layoutGrid(d.tiles.length, W, H, d.tiles.filter(t => t.photo).map(t => t.name));
   st.fpages = L.pages; st.fp = Math.min(st.fp, L.pages - 1);
   const g = $('#fgrid');
   g.style.gridTemplateColumns = `repeat(${L.c}, minmax(0,1fr))`;
@@ -748,7 +781,12 @@ function faces(){
     if (rowsLeft) h += `<div class="fin" style="grid-column:1/-1;grid-row:span ${rowsLeft}">${inRow ? '<span class="ftape"></span>' : fin}</div>`;
   }
   g.innerHTML = h;
-  g.querySelectorAll('.nm').forEach(n => { if (n.scrollHeight > n.clientHeight + 1) { n.style.fontSize = '32px'; if (n.scrollHeight > n.clientHeight + 1) n.style.webkitLineClamp = '3'; } });
+  g.querySelectorAll('.nm').forEach((n) => { if (n.scrollHeight > n.clientHeight + 1) { n.style.fontSize = '32px';
+    if (n.scrollHeight > n.clientHeight + 1) {
+      const fp = n.closest('.fp'), t = items[+fp.dataset.i];
+      // a long name without a photo is set whole on its bib; a photo tile keeps a third line
+      if (!t.photo) fp.outerHTML = tileHTML(Object.assign({}, t, {named: true}), +fp.dataset.i); else n.style.webkitLineClamp = '3';
+    } } });
   $('#fcap').textContent = `${d.n_people} in all, ${d.n_photo} with photos`;
   pagerSet('f', st.fp, L.pages);
 }
@@ -773,6 +811,7 @@ function paginate(box, items){
   return pages;
 }
 
+function tooTall(box, items){ for (const it of items) { box.innerHTML = it; if (box.scrollHeight > box.clientHeight + 1) return true; } return false; }
 function raceHTML(r, k){
   const rec = r.rec ? `<div class="rec"><span>Record<br>${esc(r.rec_year || '')}</span>${clockSVG(r.rec, 'record ' + r.rec + (r.rec_year ? ' in ' + r.rec_year : ''))}</div>` : '';
   const why = r.why.startsWith('Inducted') ? r.why : `${r.why}, inducted ${r.cy}`;
@@ -782,8 +821,8 @@ function segItems(d){
   if (st.seg === 'races') return d.races.map(raceHTML);
   if (st.seg === 'honours') return d.honours.map((h, k) => `<div class="hon" style="animation-delay:${k*50}ms" title="${h.n} of the decade's inductees hold this honour">${crest(h.name)}<b>${esc(h.name)}</b><span class="cnt" style="background:${h.fill}">${h.n}</span></div>`);
   const f = d.founder; if (!f) return [];
-  const items = [`<div class="fhead">${D.founder_photo ? `<div class="fphoto"><img src="${esc(D.founder_photo)}" alt="${esc(D.founder_alt)}"></div>` : ''}<div class="fwho"><b>Bob Payne</b><span>Our founder</span><span>${f.n} finishes this decade${f.n > 6 ? ', his best 6 here' : ''}${f.set_aside ? `, ${f.set_aside} more set aside` : ''}</span></div></div>`];
-  f.fins.slice(0, 6).forEach((r, k) => items.push(`<div class="frun" style="animation-delay:${k*60}ms" title="z ${r.z.toFixed(2)} against the field"><div><div class="rn">${esc(r.race)}</div><div class="rw">${r.year}${r.dist ? ', ' + esc(r.dist) : ''}</div></div><div class="ftime">${clockSVG(r.time, r.time)}</div><div class="chips"><span class="hchip" style="background:${r.fill}">Beat ${fmt(r.beat)} of ${fmt(r.field)}</span>${r.ag ? `<span class="agchip">${esc(r.ag)}</span>` : ''}</div></div>`));
+  const items = [`<div class="fhead">${D.founder_photo ? `<div class="fphoto"><img src="${esc(D.founder_photo)}" alt="${esc(D.founder_alt)}"></div>` : ''}<div class="fwho"><b>Bob Payne</b><span>Our founder</span><span>${f.n} finishes${f.n > 6 ? ', best 6 shown' : ''}</span>${f.set_aside ? `<span title="Listings whose time does not fit the race were set aside">${f.set_aside} set aside</span>` : ''}</div></div>`];
+  f.fins.slice(0, 6).forEach((r, k) => items.push(`<div class="frun" style="animation-delay:${k*60}ms" title="${esc(r.race)}, ${r.year}${r.dist ? ', ' + esc(r.dist) : ''}; ${r.ag ? esc(r.ag) + '; ' : ''}z ${r.z.toFixed(2)} against the field"><div class="rn">${esc(r.race)}<span class="yr">, ${r.year}</span></div><div class="chips"><span class="ftime">${clockSVG(r.time, r.time)}</span><span class="hchip" style="background:${r.fill}">Beat ${fmt(r.beat)} of ${fmt(r.field)}</span>${r.ag ? `<span class="agchip">${esc(r.ag)}</span>` : ''}</div></div>`));
   return items;
 }
 function side(){
@@ -793,7 +832,10 @@ function side(){
   $('#seg').innerHTML = segs.map(([k, l]) => `<button role="tab" aria-selected="${k === st.seg}" data-k="${k}">${l}</button>`).join('');
   $('#seg').querySelectorAll('button').forEach(b => b.onclick = () => { st.seg = b.dataset.k; st.sp = 0; side(); });
   const box = $('#slist'), items = segItems(d); box.classList.remove('fill');
-  st.spages = paginate(box, items); st.sp = Math.min(st.sp, st.spages.length - 1);
+  box.classList.remove('compact');
+  st.spages = paginate(box, items);
+  if (tooTall(box, items)) { box.classList.add('compact'); st.spages = paginate(box, items); }
+  st.sp = Math.min(st.sp, st.spages.length - 1);
   const [a, b] = st.spages[st.sp]; box.innerHTML = items.slice(a, b).join(''); box.classList.add('fill');
   pagerSet('s', st.sp, st.spages.length);
 }

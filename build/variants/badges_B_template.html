@@ -10,14 +10,14 @@
   --g1:#3A3F44; --g2:#5B636B; --g3:#8B949C; --wood:#C9B08A; --sand:#DDC4A5; --parch:#E9DDC8; --ink:#F5F1EA;
   --ink2:#E6DCCB; --deep:#0E1512;
   --cols:3; --rows:2; --pin:64px; --medal:70px; --panel:400px; --gap:18px; --pad:20px; --name:32px;
-  --title:46px; --laneH:78px; --step:54px; --lname:24px; --bibw:96px;
+  --title:52px; --laneH:78px; --step:54px; --lname:24px; --bibw:96px; --tray:64px; --hgap:12px; --lgm:30px;
   --display:Georgia,"Times New Roman",serif;
   --num:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;
   --sans:"Segoe UI",system-ui,sans-serif;
 }
 @media (min-width:1600px){
   :root{ --cols:4; --rows:2; --pin:72px; --medal:88px; --panel:560px; --gap:24px; --pad:28px; --name:34px;
-         --title:62px; --laneH:84px; --step:62px; --lname:26px; }
+         --title:76px; --laneH:84px; --step:62px; --lname:26px; --hgap:16px; --lgm:34px; }
 }
 *{box-sizing:border-box}
 html,body{margin:0;height:100%;overflow:hidden}
@@ -35,26 +35,83 @@ body::before{ /* granite grain */
   content:""; position:fixed; inset:0; pointer-events:none; opacity:.09; mix-blend-mode:overlay;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
 }
-.app{position:relative; height:100vh; display:grid; grid-template-rows:auto auto minmax(0,1fr); padding:0 var(--pad) var(--pad);}
+.app{position:relative; height:100vh; display:grid; grid-template-rows:auto minmax(0,1fr); padding:0 var(--pad) var(--pad);}
 
-/* ---------- header ---------- */
-header{display:grid; grid-template-columns:auto minmax(0,1fr) auto; grid-template-areas:"t . c" "s s s"; align-items:center; column-gap:28px; row-gap:4px; padding:12px 0 12px;}
-.ttl{display:contents}
-h1{grid-area:t; white-space:nowrap}
-.sub{grid-area:s; white-space:nowrap}
-h1{margin:0; font-family:var(--display); font-weight:700; font-size:var(--title); line-height:1.02; letter-spacing:-.5px;
-   color:var(--ink); text-shadow:0 2px 0 rgba(0,0,0,.45)}
-h1 .sp{display:block; height:3px; width:100%; margin-top:6px;
-   background:linear-gradient(90deg,var(--hall) 0 50%, var(--wood) 50% 100%); border-radius:2px; opacity:.9}
-.sub{font-size:24px; color:var(--ink2); line-height:1.2}
-.legend{grid-area:l; display:none; align-items:center; justify-content:flex-end; gap:22px}
-@media (min-width:1600px){ .legend{display:flex} header{grid-template-areas:"t . c" "s l l"} }
-.lg{display:flex; align-items:center; gap:8px; font-size:24px; color:var(--ink2); white-space:nowrap}
-.lg .pin{--pin:56px}
-.ctrls{grid-area:c; display:flex; align-items:center; gap:14px}
-
-.seg{display:flex; padding:6px; gap:6px; border-radius:40px; background:linear-gradient(#0B110F,#121A17);
-     box-shadow:inset 0 3px 8px rgba(0,0,0,.6), inset 0 -1px 0 rgba(255,255,255,.06), 0 0 0 1px rgba(201,176,138,.22)}
+/* ---------- the banner: one raised glass plate, a hue rail on its left, finish-line tape along its foot ---------- */
+header.banner{position:relative; display:grid; margin:14px 0 var(--gap); padding:12px 22px 26px 34px; border-radius:18px;
+  grid-template-columns:minmax(0,1fr) auto auto; grid-template-rows:var(--tray) var(--tray); grid-template-areas:"t st lg" "t fl pg";
+  column-gap:var(--hgap); row-gap:10px; align-items:center;
+  background:
+    radial-gradient(520px 160px at 0% 0%, rgba(35,132,189,.22), transparent 70%),
+    radial-gradient(420px 140px at 100% 0%, rgba(201,176,138,.14), transparent 70%),
+    linear-gradient(180deg,#2B3E37 0%,#22332D 48%,#1A2723 100%);
+  box-shadow:0 0 0 1px rgba(221,196,165,.34), inset 0 1px 0 rgba(255,255,255,.22), inset 0 -1px 0 rgba(0,0,0,.4),
+    0 18px 34px rgba(0,0,0,.55), 0 3px 0 rgba(0,0,0,.45)}
+header.banner::before{ /* the window light on the glass */
+  content:""; position:absolute; left:12px; right:12px; top:3px; height:38%; border-radius:16px 16px 40% 40%; pointer-events:none;
+  background:linear-gradient(rgba(255,255,255,.09),rgba(255,255,255,0))}
+.rail{position:absolute; left:0; top:0; bottom:0; width:12px; border-radius:18px 0 0 18px;
+  background:linear-gradient(180deg,#4FB2EA 0%,var(--hall) 45%,#2F5A43 100%);
+  box-shadow:0 0 14px rgba(35,132,189,.55), inset -1px 0 0 rgba(0,0,0,.4), inset 1px 0 0 rgba(255,255,255,.35)}
+.checker{position:absolute; left:12px; right:0; bottom:0; height:14px; border-radius:0 0 18px 0; overflow:hidden;
+  background:repeating-conic-gradient(#F3EBDC 0 25%, #14201B 0 50%) 0 0/14px 14px;
+  box-shadow:inset 0 2px 0 rgba(0,0,0,.45), inset 0 3px 6px rgba(0,0,0,.35);
+  clip-path:inset(0 100% 0 0); animation:drawx 1s .1s ease-out forwards}
+h1{grid-area:t; margin:0 0 4px; align-self:center; justify-self:start; font-family:var(--display); font-weight:700; font-size:var(--title);
+   line-height:.98; letter-spacing:-.5px; color:var(--ink); white-space:nowrap;
+   text-shadow:0 3px 0 rgba(0,0,0,.5), 0 0 22px rgba(35,132,189,.25)}
+h1 .sp{display:block; height:3px; width:100%; margin-top:10px; border-radius:2px;
+   background:linear-gradient(90deg,var(--hall) 0 50%, var(--wood) 50% 100%)}
+/* recessed trays: everything in the banner sits in one, so nothing is loose */
+.tray,.stat{display:flex; align-items:center; gap:6px; height:var(--tray); padding:4px; border-radius:16px;
+  background:linear-gradient(#0B110F,#131C19);
+  box-shadow:inset 0 3px 8px rgba(0,0,0,.65), inset 0 -1px 0 rgba(255,255,255,.07), 0 0 0 1px rgba(201,176,138,.24)}
+.stats{grid-area:st; display:flex; gap:var(--hgap); height:var(--tray)}
+.stat{flex:1 1 0; justify-content:space-between; gap:12px; padding-left:18px}
+.stat .sl{font-size:24px; font-weight:700; color:var(--sand); white-space:nowrap}
+.clk{position:relative; display:flex; align-items:center; height:56px; padding:0 6px; border-radius:12px;
+  background:linear-gradient(180deg,#3A4E47 0%,#26352F 60%,#1E2B26 100%);
+  box-shadow:0 0 0 2px #070B09, inset 0 1px 0 rgba(255,255,255,.3), 0 4px 10px rgba(0,0,0,.5)}
+.clk .face{position:relative; display:block; padding:0 10px; border-radius:8px; background:linear-gradient(#050807,#0C1210);
+  box-shadow:inset 0 3px 7px rgba(0,0,0,.9)}
+.clk b,.clk i{display:block; font-family:var(--num); font-weight:700; font-size:48px; line-height:46px; font-style:normal;
+  font-variant-numeric:tabular-nums; letter-spacing:2px}
+.clk b{position:relative; color:#FFD98A; text-shadow:0 0 10px rgba(255,190,80,.55)}
+.clk i{position:absolute; left:10px; top:0; color:rgba(255,217,138,.09)}
+#legend{grid-area:lg; gap:2px; padding:4px 8px}
+.lg{display:flex; align-items:center; gap:6px; height:56px; padding:0 10px 0 4px; border-radius:12px; font-size:24px; font-weight:700;
+  color:var(--ink2); white-space:nowrap; cursor:help}
+.lg:hover{background:rgba(255,255,255,.07)}
+.lg svg{display:block; width:var(--lgm); height:calc(var(--lgm) * 1.6); overflow:visible; filter:drop-shadow(0 3px 3px rgba(0,0,0,.6))}
+.seg{grid-area:fl}
+.seg .cap,.pgr .cap{min-height:56px; height:56px; border-radius:12px}
+.seg .cap{flex:1 1 auto}
+.pgr{grid-area:pg}
+.pgr .cap{flex:1 1 0}
+.seg .cap[aria-pressed="true"]{ /* the raised Hall-blue chip */
+  background:linear-gradient(180deg,#2E92CF 0%,#1F6FA3 55%,#185A86 100%); color:#fff;
+  box-shadow:0 0 0 2px #06121B, 0 0 14px rgba(35,132,189,.6), inset 0 1px 0 rgba(255,255,255,.5), 0 5px 10px rgba(0,0,0,.55)}
+.seg .cap[aria-pressed="false"]{background:transparent; box-shadow:none; color:var(--ink2)}
+.seg .cap[aria-pressed="false"]::after{display:none}
+.seg .cap[aria-pressed="false"]:hover{background:rgba(255,255,255,.08)}
+.pbib{position:relative; display:flex; align-items:center; justify-content:center; flex:none; height:56px; min-width:138px;
+  padding:7px 18px 0; border-radius:8px; border-top:9px solid var(--hall); color:#14201B; font-family:var(--num); font-weight:700;
+  font-size:28px; font-variant-numeric:tabular-nums; white-space:nowrap;
+  background:repeating-linear-gradient(0deg, rgba(120,95,60,.05) 0 2px, transparent 2px 5px), linear-gradient(#F4ECDD,#E2D3BA);
+  box-shadow:0 0 0 1px rgba(0,0,0,.45), 0 4px 10px rgba(0,0,0,.5)}
+.pbib .hole{width:7px; height:7px}
+.pbib .hole.a,.pbib .hole.b{top:3px}.pbib .hole.c,.pbib .hole.d{bottom:3px}
+/* a smaller window: the title takes two lines and the banner packs tighter, so the photos keep their share */
+@media (max-width:1599px){
+  header.banner{margin-top:6px; padding:5px 16px 17px 28px; row-gap:5px}
+  :root{--tray:60px}
+  .tray,.stat{padding:2px}
+  .stat{padding-left:14px}
+  #legend{padding:2px 6px}
+  h1{white-space:normal; font-size:50px; line-height:.96}
+  h1 .sp{margin-top:6px}
+  .checker{height:12px; background-size:12px 12px}
+}
 button{font:inherit; color:inherit; cursor:pointer}
 .cap{min-height:58px; padding:0 24px; border-radius:30px; border:0; font-size:24px; font-weight:700; color:var(--ink);
      background:linear-gradient(180deg,#3A4E47 0%,#26352F 55%,#1E2B26 100%);
@@ -74,13 +131,6 @@ button{font:inherit; color:inherit; cursor:pointer}
   box-shadow:0 0 0 2px #0A140F, inset 0 0 0 3px var(--parch), inset 0 0 0 5px #1F3D2E, 0 4px 10px rgba(0,0,0,.45);
   font-variant-numeric:tabular-nums; white-space:nowrap}
 
-/* finish tape */
-.tape{height:16px; border-radius:3px; margin-bottom:var(--gap);
-  background:
-    linear-gradient(90deg, transparent 0 49.7%, rgba(10,18,34,.55) 49.7% 50.3%, transparent 50.3%),
-    repeating-linear-gradient(90deg, var(--parch) 0 26px, #F3EBDC 26px 52px);
-  box-shadow:inset 0 3px 0 var(--hall), inset 0 -3px 0 var(--hall), 0 3px 8px rgba(0,0,0,.5);
-  clip-path:inset(0 100% 0 0); animation:drawx 1s .1s ease-out forwards}
 
 /* ---------- main ---------- */
 main{display:grid; grid-template-columns:minmax(0,1fr) var(--panel); gap:var(--gap); min-height:0}
@@ -117,7 +167,7 @@ main{display:grid; grid-template-columns:minmax(0,1fr) var(--panel); gap:var(--g
 .hole.a{left:5px; top:5px}.hole.b{right:5px; top:5px}.hole.c{left:5px; bottom:5px}.hole.d{right:5px; bottom:5px}
 
 /* a tile without a photo: a whole race bib */
-.bibt{position:absolute; inset:14px 14px 26px; border-radius:12px; display:flex; flex-direction:column; align-items:center;
+.bibt{position:absolute; inset:14px 14px calc(var(--pin) / 2 + 8px); border-radius:12px; display:flex; flex-direction:column; align-items:center;
   justify-content:center; gap:6px; text-align:center; color:#14201B; padding:22px 18px 18px;
   background:
     repeating-linear-gradient(0deg, rgba(120,95,60,.05) 0 2px, transparent 2px 5px),
@@ -131,11 +181,18 @@ main{display:grid; grid-template-columns:minmax(0,1fr) var(--panel); gap:var(--g
 .bibt.race{border-top-color:#2F5A43}
 .bibt.m1,.bibt.m2{align-items:flex-start; text-align:left; justify-content:flex-end; padding-left:22px}
 .bibt.m1{padding:6px calc(var(--medal) + 22px) 10px 20px; gap:2px}
-.bibt.m1 .big{font-size:clamp(52px,7vh,96px)}
+.bibt.m1 .big{font-size:clamp(44px,6.2vh,96px); line-height:.9}
 .bibt .yr i{display:block; font-style:normal; font-family:var(--sans); font-size:22px; line-height:1.1}
+/* a short window: the medal bib's year sits on one line under the initials, so nothing rises past the bib's top */
+@media (max-height:900px){
+  .bibt.m1{justify-content:center}
+  .bibt.m1 .yr{white-space:nowrap; font-size:26px}
+  .bibt.m1 .yr i{display:inline; margin-right:6px}
+}
 
 /* medals hang from the top edge over the photo */
-.medals{position:absolute; right:10px; top:-6px; z-index:4; display:flex; gap:4px; pointer-events:none}
+.medals{position:absolute; left:0; right:0; top:-6px; height:0; z-index:4; pointer-events:none}
+.medals .medal{position:absolute; top:0; right:10px}
 .medal{position:relative; display:block; width:var(--medal); pointer-events:auto}
 .medal svg{display:block; width:100%; height:auto; overflow:visible; filter:drop-shadow(0 6px 6px rgba(0,0,0,.6));
   clip-path:inset(0 0 100% 0); animation:drop .9s ease-out forwards}
@@ -156,6 +213,11 @@ main{display:grid; grid-template-columns:minmax(0,1fr) var(--panel); gap:var(--g
   text-align:center; height:calc(var(--name) * 1.04 * 2); display:flex; align-items:center; justify-content:center; text-wrap:balance}
 .nm span{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden}
 .band.wb .nm{margin-left:calc(var(--bibw) + 8px)}
+/* when a face sits at the photo's foot, the lanyard and the pins move down onto the name band */
+.band.pinband{padding-top:calc(var(--pin) + 12px)}
+.band.pinband .lany{top:0}
+.band.pinband .pins{top:6px}
+.band.pinband.wb .pins{left:calc(var(--bibw) + 22px)}
 
 /* the enamel pin */
 .pin{position:relative; display:block; width:var(--pin); height:var(--pin); flex:none; border-radius:50%}
@@ -229,7 +291,7 @@ table.twin{width:100%; border-collapse:collapse; font-size:24px}
 @keyframes sweep{0%{background-position:120% 0} 40%,100%{background-position:-20% 0}}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none !important; transition:none !important}
-  .pin svg,.medal svg,.bar span,.tape{clip-path:none}
+  .pin svg,.medal svg,.bar span,.checker{clip-path:none}
   .medal .shine{display:none}
 }
 .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
@@ -260,23 +322,25 @@ table.twin{width:100%; border-collapse:collapse; font-size:24px}
  </defs>
 </svg>
 <div class="app">
- <header>
-  <div class="ttl">
-   <h1>Pins and medals<span class="sp" aria-hidden="true"></span></h1>
-   <div class="sub">@@N@@ inductees wear @@TOTAL@@ honours and running marks</div>
+ <header class="banner">
+  <span class="rail" aria-hidden="true"></span>
+  <h1>Pins and medals<span class="sp" aria-hidden="true"></span></h1>
+  <div class="stats">
+   <div class="stat" role="img" aria-label="@@N@@ inductees"><span class="sl" aria-hidden="true">Inductees</span><span class="clk" aria-hidden="true"><span class="face"><i>@@GN@@</i><b>@@N@@</b></span></span></div>
+   <div class="stat" role="img" aria-label="@@TOTAL@@ pins and medals"><span class="sl" aria-hidden="true">Marks</span><span class="clk" aria-hidden="true"><span class="face"><i>@@GT@@</i><b>@@TOTAL@@</b></span></span></div>
   </div>
-  <div class="legend" id="legend" aria-label="Rim key"></div>
-  <div class="ctrls">
-   <div class="seg" role="group" aria-label="Show">
-    <button class="cap" id="fAll" aria-pressed="true">Everyone</button>
-    <button class="cap" id="fMed" aria-pressed="false">Medal holders</button>
-   </div>
+  <div class="tray" id="legend" role="list" aria-label="Medal key"></div>
+  <div class="tray seg" role="group" aria-label="Show">
+   <button class="cap" id="fAll" aria-pressed="true">Everyone</button>
+   <button class="cap" id="fMed" aria-pressed="false">Medal holders</button>
+  </div>
+  <div class="tray pgr" role="group" aria-label="Pages">
    <button class="cap" id="gPrev">Previous</button>
-   <div class="mile" id="gPage" aria-live="polite">Page 1 of 1</div>
+   <div class="pbib" id="gPage" aria-live="polite"><span class="hole a"></span><span class="hole b"></span><span class="hole c"></span><span class="hole d"></span><span id="gPageT">1 of 1</span></div>
    <button class="cap" id="gNext">Next</button>
   </div>
+  <span class="checker" aria-hidden="true"></span>
  </header>
- <div class="tape" aria-hidden="true"></div>
  <main>
   <section class="grid" id="grid" aria-label="Inductee plates"></section>
   <aside class="case" aria-label="The pin case">
@@ -357,7 +421,7 @@ function plateHTML(p){
   return `<button class="plate" data-id="${p.id}" aria-pressed="${p.id===S.sel}" aria-label="${esc(label)}">`+
     `<span class="br tl"></span><span class="br tr"></span><span class="br bl"></span><span class="br brr"></span>`+
     `<span class="pi"><span class="ph">${top}</span>`+
-    `<span class="medals">${gold.map((m,i)=>medalHTML(m.k,i)).join("")}</span>`+
+    `<span class="medals" data-gold="${esc(JSON.stringify(gold.map(m=>m.k)))}">${gold.map((m,i)=>medalHTML(m.k,i)).join("")}</span>`+
     `<span class="band${bib?" wb":""}"><span class="lany" aria-hidden="true"></span><span class="pins" data-rest="${esc(JSON.stringify(rest.map(m=>m.k)))}"></span>${bib}`+
     `<span class="nm"><span>${esc(p.name)}</span></span></span></span></button>`;
 }
@@ -376,9 +440,9 @@ function fitNames(){
     }
   });
 }
-function fitPins(){
+function fitPins(els){
   const pin=css("--pin"), step=css("--step");
-  document.querySelectorAll(".pins").forEach(el=>{
+  (els||document.querySelectorAll(".pins")).forEach(el=>{
     const rest=JSON.parse(el.dataset.rest); const w=el.clientWidth;
     const fit=Math.max(1, Math.floor((w-pin)/step)+1);
     let html="";
@@ -388,14 +452,110 @@ function fitPins(){
     el.innerHTML=html;
   });
 }
+// ---------- faces first: medals and pins go where no face is ----------
+// Face boxes were found at build time (OpenCV Haar cascades, padded for hair and chin) as fractions of the photo. Here
+// each box is carried through the tile's cover crop (object-fit cover at its object-position) into plate pixels.
+const POSY = [22, 30, 15, 40, 8, 50, 0, 60, 75, 100];
+function faceRects(p, W, H, posY){
+  if (!p.faces || !p.iw) return {rects:[], vis:0, visc:0};
+  const s=Math.max(W/p.iw, H/p.ih), dw=p.iw*s, dh=p.ih*s, ox=(W-dw)*.5, oy=(H-dh)*posY/100;
+  const rects=[]; let vis=0, visc=0;
+  for (const [fx,fy,fw,fh] of p.faces){
+    const x=ox+fx*dw, y=oy+fy*dh, w=fw*dw, h=fh*dh;
+    if (x>=-1 && x+w<=W+1 && y>=-1 && y+h<=H+1) vis++;            // the whole head shows
+    const ey=y+.45*h;                                              // the eyes sit about 45 percent down the padded box
+    if (x+w/2>=0 && x+w/2<=W && ey>=0 && ey<=H) visc++;      // the eyes show
+    const x0=Math.max(0,x), y0=Math.max(0,y), x1=Math.min(W,x+w), y1=Math.min(H,y+h);
+    if (x1-x0>2 && y1-y0>2) rects.push({x:x0, y:y0, w:x1-x0, h:y1-y0});
+  }
+  return {rects, vis, visc};
+}
+const hits = (a, rs, m=4) => rs.some(r => a.x < r.x+r.w+m && r.x < a.x+a.w+m && a.y < r.y+r.h+m && r.y < a.y+a.h+m);
+// medals: the top corner farthest from the faces, as large as fits (never under 56 px); two medals may part to both corners
+function medalSpot(rects, W, n, base){
+  if (!n) return {m:base, xs:[]};
+  let far="r";
+  if (rects.length){ let a=0, cx=0; for (const r of rects){ const k=r.w*r.h; a+=k; cx+=k*(r.x+r.w/2); } far = cx/a < W/2 ? "r" : "l"; }
+  const sides = far==="r" ? ["r","l"] : ["l","r"];
+  for (let m=base; m>=56; m-=2){
+    const T=n*m+(n-1)*4;
+    for (const sd of sides){
+      const x0 = sd==="r" ? W-10-T : 10, xs=[...Array(n)].map((_,i)=>x0+i*(m+4));
+      if (!xs.some(x=>hits({x, y:-6, w:m, h:m*1.6}, rects))) return {m, xs};
+    }
+  }
+  if (n===2) for (let m=base; m>=56; m-=2){
+    const xs=[10, W-10-m];
+    if (!xs.some(x=>hits({x, y:-6, w:m, h:m*1.6}, rects))) return {m, xs};
+  }
+  return null;
+}
+// pins at the photo's foot: centred, or to whichever side is clear of faces (the lanyard too)
+function pinSpot(rects, el, W, H){
+  const pin=css("--pin"), step=css("--step"), k=el.children.length;
+  if (rects.some(r=>r.y+r.h > H-14)) return null;                 // the lanyard crosses the whole foot
+  if (!k) return "center";
+  const tot=pin+(k-1)*step, L=el.offsetLeft, RW=el.clientWidth;
+  for (const [al,x0] of [["center",L+(RW-tot)/2],["flex-start",L],["flex-end",L+RW-tot]])
+    if (!hits({x:x0, y:H-pin/2, w:tot, h:pin}, rects)) return al;
+  return null;
+}
+function placeMarks(){
+  const base=css("--medal");
+  document.querySelectorAll("#grid .plate").forEach(pl=>{
+    const p=D.plates.find(x=>x.id===+pl.dataset.id);
+    const pi=pl.querySelector(".pi"), ph=pl.querySelector(".ph"), band=pl.querySelector(".band"), med=pl.querySelector(".medals");
+    const pins=pl.querySelector(".pins"), img=ph.querySelector("img"), gold=JSON.parse(med.dataset.gold);
+    const W=pi.clientWidth;
+    const put=(spot)=>{ [...med.children].forEach((md,i)=>{ md.style.width=spot.m+"px"; md.style.right="auto"; md.style.left=spot.xs[i]+"px"; }); };
+    if (!img){ const s=medalSpot([], W, gold.length, base); if (s) put(s); return; }
+    let done=null, yBand=22;
+    for (const bandMode of [false, true]){
+      band.classList.toggle("pinband", bandMode); fitPins([pins]);
+      const H=ph.clientHeight;
+      // start from the usual crop (22 percent from the top), raised just enough that the topmost head is not cut
+      let y0=22;
+      if (p.faces && p.faces.length){
+        const s=Math.max(W/p.iw, H/p.ih), dh=p.ih*s, top=Math.min(...p.faces.map(f=>f[1]));
+        if (dh-H>1) y0=Math.max(0, Math.min(22, Math.floor(top*dh/(dh-H)*100)));
+        // on the band the photo's foot is free, so a face too tall for the window is centred in it instead
+        const bot=Math.max(...p.faces.map(f=>f[1]+f[3]));
+        if (bandMode && dh-H>1 && (bot-top)*dh>H) y0=Math.round(Math.max(0, Math.min(100, ((top+bot)/2*dh-H/2)/(dh-H)*100)));
+      }
+      const f0=faceRects(p, W, H, y0); yBand=y0;
+      // first every head whole, then every pair of eyes in view; only then do the pins leave the photo
+      for (const [y, need] of [y0, ...POSY.filter(v=>v!==y0)].map(v=>[v,"vis"]).concat(POSY.map(v=>[v,"visc"]))){
+        const fr=faceRects(p, W, H, y), rects=fr.rects;
+        if (fr[need]<f0[need] || fr.visc<f0.visc) continue;
+        const al = bandMode ? "center" : pinSpot(rects, pins, W, H);
+        if (!al) continue;
+        const ms=medalSpot(rects, W, gold.length, base);
+        if (!ms) continue;
+        done={y, al, ms}; break;
+      }
+      if (done) break;
+    }
+    if (done){
+      img.style.objectPosition=`50% ${done.y}%`; pins.style.justifyContent=done.al; put(done.ms);
+      pl.dataset.place=`${band.classList.contains("pinband")?"band":"foot"} ${done.al} y${done.y} m${done.ms.m}`;
+    } else {
+      // faces fill the top: the medals come off the photo and join the pin row on the name band
+      band.classList.add("pinband"); med.innerHTML="";
+      pins.dataset.rest=JSON.stringify([...gold, ...JSON.parse(pins.dataset.rest)]); fitPins([pins]);
+      img.style.objectPosition=`50% ${yBand}%`; pins.style.justifyContent="center";
+      pl.dataset.place="band medals-on-band";
+    }
+  });
+}
 function renderGrid(){
   const L=list(), per=perPage(), pages=Math.max(1,Math.ceil(L.length/per));
   S.page=Math.max(0,Math.min(S.page,pages-1));
   const slice=L.slice(S.page*per,(S.page+1)*per);
   const g=document.getElementById("grid");
   g.innerHTML=slice.map(plateHTML).join("");
-  fitPins(); fitNames();
-  document.getElementById("gPage").textContent=`Page ${S.page+1} of ${pages}`;
+  fitPins(); fitNames(); placeMarks();
+  document.getElementById("gPageT").textContent=`${S.page+1} of ${pages}`;
+  document.getElementById("gPage").setAttribute("aria-label", `Page ${S.page+1} of ${pages}`);
   document.getElementById("gPrev").disabled=S.page===0;
   document.getElementById("gNext").disabled=S.page>=pages-1;
   g.querySelectorAll(".plate").forEach(b=>b.addEventListener("click",()=>{S.sel=+b.dataset.id; S.tab="theirs"; S.pp=0; S.table=false;
@@ -439,13 +599,21 @@ function renderCase(){
   document.getElementById("pPrev").disabled=S.pp===0;
   document.getElementById("pNext").disabled=S.pp>=pages-1;
 }
+function miniMedal(k){
+  const m=D.marks[k];
+  return `<svg viewBox="0 0 100 160" aria-hidden="true"><path d="M22 0H48L58 58H40Z" fill="url(#rib)"/><path d="M52 0H78L60 58H42Z" fill="url(#rib)"/>`+
+   `<path d="M31 0H37L46 50H42Z M63 0H69L58 50H54Z" fill="#E9DDC8"/><path d="M40 58H60L57 66H43Z" fill="#0E3A57"/>`+
+   `<g transform="translate(0 60)">${disc(m, m.tier!=="pewter")}</g></svg>`;
+}
 function legend(){
-  const L=[["h:National Champion","Gold"],["h:Hall of Famer","Silver"],["h:State Champion","Bronze"],["s:Trailblazer","Pewter: how they ran"]];
-  document.getElementById("legend").innerHTML=L.map(([k,w],i)=>`<span class="lg">${pinHTML(k,i)}<span>${w}</span></span>`).join("");
+  document.getElementById("legend").innerHTML=D.legend.map(l=>
+    `<span class="lg" role="listitem" tabindex="0" data-lg="${esc(l.tip)}" data-lgt="${esc(l.title)}" aria-label="${esc(l.word+": "+l.tip)}">${miniMedal(l.k)}<span>${esc(l.word)}</span></span>`).join("");
 }
 // notes behind a hover
 const tip=document.getElementById("tip");
 document.addEventListener("pointerover",e=>{
+  const lg=e.target.closest("[data-lg]");
+  if(lg){ tip.innerHTML=`<b>${esc(lg.dataset.lgt)}</b>${esc(lg.dataset.lg)}`; tip.style.display="block"; return; }
   const t=e.target.closest("[data-k]"); if(!t){tip.style.display="none";return;}
   const m=D.marks[t.dataset.k]; const plate=t.closest(".plate"); let why=t.dataset.tip||"";
   if(!why && plate){ const p=D.plates.find(x=>x.id===+plate.dataset.id); const mm=p&&p.marks.find(x=>x.k===t.dataset.k); why=mm?mm.why:""; }

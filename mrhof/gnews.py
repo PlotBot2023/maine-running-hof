@@ -98,10 +98,21 @@ def page_image(sess, iss: dict, pid: str, h: int = 2000) -> Path | None:
     r = get(sess, page_url(iss, pid) + f"&img=1&hl=en&h={h}")
     if r is None or not r.headers.get("content-type", "").startswith("image"):
         return None
-    tmp = f.with_suffix(".part.png")
+    import os
+    import threading
+    tmp = f.with_name(f"{f.stem}.{os.getpid()}.{threading.get_ident()}.part.png")
     Image.open(io.BytesIO(r.content)).convert("L").save(tmp)
-    tmp.replace(f)                          # written whole, then renamed: a stop never leaves half a page
-    return f
+    for wait in (0.2, 0.5, 1, 2, 4):        # written whole, then renamed: a stop never leaves half a page
+        try:
+            tmp.replace(f)
+            return f
+        except PermissionError:             # the antivirus scanning the new file, or a twin fetch: wait and try again
+            if f.exists():
+                tmp.unlink(missing_ok=True)
+                return f
+            time.sleep(wait)
+    tmp.unlink(missing_ok=True)
+    return None
 
 
 def tile_order(cols: int, rows: int) -> list[tuple[int, int]]:
@@ -201,12 +212,12 @@ HEAD_WORDS = re.compile(r"(?i)sport|boston|marathon|runn|road race|results|finis
 def triage(sess, iss: dict) -> list[dict]:
     """The pages worth reading. Pages go in order, twelve at a time (fetched six at once); the top fifth of each is read
     in one OCR batch and kept when its headlines name sports, Boston, the marathon, running or results. The sports pages
-    sit together, so once they have been passed and a whole batch of twelve shows none, the rest of the issue is skipped
+    sit together, so once they have been passed and two batches of twelve in a row show none, the rest of the issue is skipped
     (the owner, 2026-11-29: "only look in sports"). Kept pages are then read whole and checked for Boston results."""
     from concurrent.futures import ThreadPoolExecutor
     cache = CACHE / "ocr" / f"{iss['id']}_heads.json"
     hres = {k: [tuple(x) for x in v] for k, v in json.loads(cache.read_text(encoding="utf-8")).items()} if cache.exists() else {}
-    cand, seen_sports, pages = [], False, iss["pages"]
+    cand, seen_sports, empty, pages = [], False, 0, iss["pages"]
     for k in range(0, len(pages), 12):
         chunk = pages[k:k + 12]
         with ThreadPoolExecutor(6) as ex:
@@ -230,10 +241,14 @@ def triage(sess, iss: dict) -> list[dict]:
         hit = [(p, img) for p, img, hf in heads if HEAD_WORDS.search(" ".join(t for _, _, t in hres.get(str(hf), [])))]
         cand += hit
         if hit:
-            seen_sports = True
+            seen_sports, empty = True, 0
         elif seen_sports:
-            log(f"  past the sports pages at page {chunk[0]['n']}: {len(pages) - k} pages skipped")
-            break
+            # two empty batches in a row (24 pages), not one: a front-page Boston headline must not end the search
+            # before the sports section itself
+            empty += 1
+            if empty >= 2:
+                log(f"  past the sports pages at page {chunk[0]['n']}: {len(pages) - k} pages skipped")
+                break
     whole_cache = CACHE / "ocr" / f"{iss['id']}_whole.json"
     whole = {k: [tuple(x) for x in v] for k, v in json.loads(whole_cache.read_text(encoding="utf-8")).items()} if whole_cache.exists() else {}
     todo = [img for _, img in cand if str(img) not in whole]
