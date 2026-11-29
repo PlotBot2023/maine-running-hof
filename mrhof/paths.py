@@ -15,7 +15,9 @@ RAW_ARCHIVE = HOME / "archive"    # the Digital Maine PDFs, one folder per colle
 PHOTOS = HOME / "photos"          # the inductee photos as the site serves them
 TEXT = HOME / "text"              # text pulled out of the PDFs, one file per PDF
 
-USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) maine-running-hof/1.0 (research; public sources)"
+# Digital Maine's host answers 403 to browser-shaped agents without cookies and to agents with a parenthesised comment
+# (tested 2026-11-29); this plain, honest one is accepted by both it and WordPress.com.
+USER_AGENT = "Mozilla/5.0 maine-running-hof/1.0"
 
 
 def ensure_dirs() -> None:
