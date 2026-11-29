@@ -51,7 +51,7 @@ SEX_AGE = re.compile(r"^([MFmf])-?(\d{1,2})$|^(\d{1,2})-?([MFmf])$")
 MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
 DATE_RX = re.compile(r"\b(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|"
                      r"Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b\.?\s*(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s*((?:19)\d{2}))?", re.IGNORECASE)
-RACEISH = re.compile(r"(?i)\b(race|run|runs|5k|10k|\d+(?:\.\d)?\s*km?|mile|miler|marathon|half|classic|trot|relay|relays|festival|"
+RACEISH = re.compile(r"(?i)\b(race|run|runs|5k|10k|sk|\d+(?:\.\d)?\s*(?:km?|m|mi)|mile|miler|marathon|half|classic|trot|relay|relays|festival|"
                      r"invitational|championships?|challenge|dash|jog|shuffle|scramble|rover|road|trail|cross[- ]country|x-?c|"
                      r"triathlon|biathlon|duathlon|ski|snowshoe|meet|games)\b")
 CREDIT = re.compile(r"(?i)\b(director|directors|courtesy|results by|timing by|timed by|timer|sponsored|compiled|submitted|thanks|"
@@ -192,6 +192,8 @@ def repair_line(ln: list[dict]) -> list[dict]:
     """Scanning slips on a result line: a place read as a letter ("I" for 1, "l0." for 10.), a time printed with its
     colon lost ("38 04") or apart from its seconds ("39: 56*"). The printed line itself is kept as it was."""
     ln = [dict(w) for w in ln]
+    while len(ln) > 3 and re.fullmatch(r"[\dIl]{1,2}", ln[0]["t"]) and re.fullmatch(r"\d{1,4}[.)]", ln[1]["t"]):
+        ln = ln[1:]                        # a stray mark before the place ("1 71. Don Sanborn")
     t0 = ln[0]["t"]
     if re.fullmatch(r"[\dIlO]{1,4}[.,)]?", t0) and re.search(r"[IlO]", t0) and len(ln) > 2:
         ln[0]["t"] = t0.translate(str.maketrans({"I": "1", "l": "1", "O": "0"}))
@@ -304,6 +306,7 @@ def distance_of(text: str) -> tuple[str, float | None]:
     t = re.sub(r"(?i)\b(" + "|".join(NUMBER_WORDS) + r")(?=[\s-]+(?:mile|k\b|kilometer))",
                lambda m: NUMBER_WORDS[m.group(1).lower()], text)
     t = re.sub(r"(?i)\bhalf[\s-]+mile\b", "0.5 mile", t)
+    t = re.sub(r"\bSK\b", "5K", t)                                       # "SK" is how the scans read 5K
     t = re.sub(r"(?i)\b(\d{1,2}(?:\.\d)?)\s*(?:km|kilometers?|kilometres?)\b", r"\1K", t)
     t = re.sub(r"(?i)\b(\d{1,2})\s*O\s*K\b|\b(\d)OK\b", lambda m: (m.group(1) or m.group(2)) + "0K", t)    # "1OK" is 10K
     m = re.search(r"(?i)\b(\d{1,2}\.\d{2})\s*[- ]?\s*mile", t)          # "6.75 miles": two decimals
@@ -344,7 +347,7 @@ def is_heading(s: str) -> bool:
 def is_section(s: str) -> bool:
     """A short label inside a race: "Men 17-20", "WOMEN", "Senior and Master Men", "Masters"."""
     words = s.replace("-", " - ").split()
-    return 1 <= len(words) <= 6 and all(SECTION_WORDS.match(w) for w in words)
+    return 1 <= len(words) <= 6 and all(SECTION_WORDS.match(w) for w in words) and bool(re.search(r"[A-Za-z]{2}", s))
 
 
 def race_date(text: str, issue_year: int, issue_month: int | None) -> tuple[str, str, int]:
@@ -656,7 +659,7 @@ class IssueParser:
         secs = [p for p in pending if is_section(p)]
         if secs:
             self.section = secs[-1]
-        elif f["place"] and f["place"] <= 3 and cur["last_place"] and f["place"] < cur["last_place"] and self.cur is cur:
+        elif f["place"] and f["place"] <= 2 and cur["last_place"] >= 5 and self.cur is cur:
             # the places start again with no label printed: another list of the same race (a division, the women)
             cur["parts"] = cur.get("parts", 1) + 1
             self.section = f"list {cur['parts']}"
