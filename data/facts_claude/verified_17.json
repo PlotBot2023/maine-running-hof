@@ -1,0 +1,1809 @@
+{
+  "batch": 17,
+  "inductees": [
+    {
+      "page_id": 621,
+      "name": "Maureen Sproul",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": "Maureen D'Amboise Sproul",
+      "nicknames": [],
+      "born_year": 1956,
+      "died_year": null,
+      "hometown": {
+        "town": "Lewiston",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Maureen was born on April 11, 1956, and grew up in Lewiston, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Lewiston",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Maureen was born on April 11, 1956, and grew up in Lewiston, Maine.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "University of Southern Maine",
+          "years": null,
+          "degree": null,
+          "sentence": "Rather than playing sports during high school, Maureen opted to work a part-time job at a bakery, however, she did play lacrosse for 4 years while attending the University of Southern Maine.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "PR Racing",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "Maine Road Hags",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "Trail Monster Running",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "Winner's Circle Running Club",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "Unum Track Team",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "Runaways",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "November Project",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        },
+        {
+          "name": "Portland Sweat Project",
+          "sentence": "She has run and or raced with the Maine Track Club, PR Racing, Maine Road Hags, Trail Monster Running, Winner's Circle Running Club, Unum Track Team, Runaways, November Project, and Portland Sweat Project.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "age_group_wins",
+          "text": "Over 500 races in 4 decades, age group win over 40% of the time, top 3 80%",
+          "year": null,
+          "count": 500,
+          "sentence": "Has run over 500 races in 4 decades of running, winning her age group over 40% of the time or top 3 80%",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "1st Master, Maine Road Racing Grand Prix",
+          "year": 1996,
+          "count": null,
+          "sentence": "1996 Maine Road Racing Grand Prix – 1st Master; Maine Masters Runner of the Year",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Masters Runner of the Year",
+          "year": 1996,
+          "count": null,
+          "sentence": "1996 Maine Road Racing Grand Prix – 1st Master; Maine Masters Runner of the Year",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "1st in age group out of over 200 at the Houston Half Marathon, age 55",
+          "year": 2012,
+          "count": null,
+          "sentence": "2012, at age 55, 1st in age group out of over 200, at the Houston Half Marathon.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "3rd in age group out of 398 at the Boston Marathon, top 1%",
+          "year": 2012,
+          "count": null,
+          "sentence": "At the steamy hot Boston Marathon that year Maureen was 3rd in AG out of 398 for top 1% and was top 4% for all females and top 13% overall.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club Runner of the Year",
+          "year": 2012,
+          "count": null,
+          "sentence": "2012 Maine Track Club Runner of the Year",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "3rd in age group at Mt. Washington, 6th overall female age graded",
+          "year": 2011,
+          "count": null,
+          "sentence": "2011 was 3rd in AG at Mt. Washington. Her time of 1:34:40 was 6th overall female, age graded.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Age group winner of the Bradbury Mountain series 3 times, 'Bad Ass' award",
+          "year": null,
+          "count": 3,
+          "sentence": "Won AG 3 times in the Bradbury Mountain series of races in '11, '14 and '17, earning the coveted \"Bad Ass\" award.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd overall woman, Peak to Peak Maine Alpine Running Series",
+          "year": 1991,
+          "count": null,
+          "sentence": "2nd overall woman finisher in the 1991 Peak to Peak Maine Alpine Running Series.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Met the USATF Age Group Standards a number of times",
+          "year": null,
+          "count": null,
+          "sentence": "Has met the USATF Age Group Standards a number of times",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Completed the Mt. Washington Road Race 8 times",
+          "year": null,
+          "count": 8,
+          "sentence": "Maureen has completed the Mt. Washington Road Race 8 times.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Beach to Beacon 10K Streaker, all 22 races since 1998",
+          "year": null,
+          "count": 22,
+          "sentence": "Both Maureen and her husband Willie are Beach to Beacon 10K \"Streakers\" and have completed all 22 races held since the 1998 inception.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Mt. Washington",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "1:34:40",
+          "time_s": 5680,
+          "year": 2011,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "2011 was 3rd in AG at Mt. Washington. Her time of 1:34:40 was 6th overall female, age graded.",
+          "verified": true
+        },
+        {
+          "event": "Eliot Festival 5K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "19:44",
+          "time_s": 1184,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "19:44 @ Eliot Festival 5K",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "41:24",
+          "time_s": 2484,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "41:24 Great Pumpkin 10K",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf 15K",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "1:05:11",
+          "time_s": 3911,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1:05:11 Sugarloaf 15K",
+          "verified": true
+        },
+        {
+          "event": "Bowdoin and Back 10 Miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:08:08",
+          "time_s": 4088,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1:08:08 Bowdoin and Back 10 Miler",
+          "verified": true
+        },
+        {
+          "event": "Fore River Challenge Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:28:17",
+          "time_s": 5297,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "1:28:17 Fore River Challenge Half Marathon",
+          "verified": true
+        },
+        {
+          "event": "Pine Tree Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:09:57",
+          "time_s": 11397,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "3:09:57 Pine Tree Marathon",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Began running in 1980 with her father and brother at a Thanksgiving 10K, finishing dead last with the police cruiser behind her.",
+        "Trains on alpine hill repeats at Lost Valley and has completed the Mt. Washington Road Race 8 times.",
+        "Over 500 races in 4 decades, winning her age group over 40% of the time.",
+        "1996 Maine Masters Runner of the Year and 2012 Maine Track Club Runner of the Year.",
+        "Beach to Beacon 10K Streaker with husband Willie, all 22 races since 1998, once walking the race on a foot stress fracture.",
+        "Marathon PR 3:09:57 at the Pine Tree Marathon."
+      ],
+      "scalar_checks": {
+        "formal_name": {
+          "verified": true
+        },
+        "born_year": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 562,
+      "name": "Ralph Fletcher",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [],
+      "high_schools": [
+        {
+          "name": "Edward Little High School",
+          "town": null,
+          "years": "late 1960s, graduated 1968",
+          "sentence": "The late 60s found him competing for Edward Little High School where, as a sophomore, finished 2nd in the mile and 3rd in the 880 to help EL win the 1966 State Title.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of New Hampshire",
+          "years": "1968-1974",
+          "degree": "Wildlife Management",
+          "sentence": "He returned to UNH and graduated with a degree in Wildlife Management in December 1974 but did not run.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Edward Little, cross country",
+          "years": null,
+          "sentence": "In addition to competitive running, Ralph has coached cross country at Edward Little and outdoor track at Leavitt, and was a member of the committee that founded The Greater LA Triple Crown 5K Road Race Series for which he remains active.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Leavitt, outdoor track",
+          "years": null,
+          "sentence": "In addition to competitive running, Ralph has coached cross country at Edward Little and outdoor track at Leavitt, and was a member of the committee that founded The Greater LA Triple Crown 5K Road Race Series for which he remains active.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "The Greater LA Triple Crown 5K Road Race Series (founding committee)",
+          "years": null,
+          "sentence": "In addition to competitive running, Ralph has coached cross country at Edward Little and outdoor track at Leavitt, and was a member of the committee that founded The Greater LA Triple Crown 5K Road Race Series for which he remains active.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "First camper to run under 60 seconds for the 440 yard dash at a Sebago Lake summer camp, in moccasins",
+          "year": null,
+          "count": null,
+          "sentence": "At a track and field meet on the grass around an athletic field, he became the first camper ever to run under 60 seconds for the 440 yard dash.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Edward Little State Title, 2nd in the mile and 3rd in the 880",
+          "year": 1966,
+          "count": null,
+          "sentence": "The late 60s found him competing for Edward Little High School where, as a sophomore, finished 2nd in the mile and 3rd in the 880 to help EL win the 1966 State Title.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Led Edward Little to its first ever Cross Country State Title with a 3rd place finish",
+          "year": null,
+          "count": null,
+          "sentence": "The following fall as a junior, he led EL to its first ever Cross Country State Title at the University of Maine in Orono with a third place finish.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "University of New Hampshire freshman indoor mile record",
+          "year": null,
+          "count": null,
+          "sentence": "After graduating from Edward Little in 1968, Ralph continued his running under Coach Paul Sweet at the University of New Hampshire where he had modest success, even setting the freshman indoor mile record.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "880",
+          "distance_km": 0.8,
+          "time_text": "1:56",
+          "time_s": 116,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "880 – 1:56 Mile – 4:22",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:22",
+          "time_s": 262,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "880 – 1:56 Mile – 4:22",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "14:27",
+          "time_s": 867,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "3 Mile – 14:27",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "20:00",
+          "time_s": 1200,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "4 Mile – 20:00 Bridgton 4 on the 4th – 20:10",
+          "verified": true
+        },
+        {
+          "event": "Bridgton 4 on the 4th",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "20:10",
+          "time_s": 1210,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "4 Mile – 20:00 Bridgton 4 on the 4th – 20:10",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:22",
+          "time_s": 1462,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "5 Mile – 24:22",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:40",
+          "time_s": 1900,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "10K – 31:40",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "49:49",
+          "time_s": 2989,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "15K – 49:49",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:12",
+          "time_s": 4320,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "1/2 Marathon – 1:12 Marathon – 2:32",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:32",
+          "time_s": 9120,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "1/2 Marathon – 1:12 Marathon – 2:32",
+          "verified": true
+        },
+        {
+          "event": "State meet (Edward Little 1966 State Title)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": null,
+          "time_s": null,
+          "year": 1966,
+          "place": 2,
+          "pr": false,
+          "surface": "track",
+          "sentence": "The late 60s found him competing for Edward Little High School where, as a sophomore, finished 2nd in the mile and 3rd in the 880 to help EL win the 1966 State Title.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "State meet (Edward Little 1966 State Title)",
+          "distance_text": "880",
+          "distance_km": 0.8,
+          "time_text": null,
+          "time_s": null,
+          "year": 1966,
+          "place": 3,
+          "pr": false,
+          "surface": "track",
+          "sentence": "The late 60s found him competing for Edward Little High School where, as a sophomore, finished 2nd in the mile and 3rd in the 880 to help EL win the 1966 State Title.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Cross Country State Championship, University of Maine, Orono",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 3,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "The following fall as a junior, he led EL to its first ever Cross Country State Title at the University of Maine in Orono with a third place finish.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Began running competitively at a Sebago Lake boys' camp in the early 60s, the first camper under 60 seconds for the 440 in moccasins and two pairs of socks.",
+        "Led Edward Little to its first ever Cross Country State Title as a junior with a 3rd place finish.",
+        "Rode a motorcycle to California and back in 1971 and 1972, then a 7-month cross country trip with his late wife Lyn in 1977 before returning to road racing in 1978.",
+        "At or near the top of the leader board in most races for 6 years from 1978.",
+        "Coached cross country at Edward Little and outdoor track at Leavitt; on the founding committee of the Greater LA Triple Crown 5K Road Race Series.",
+        "His children Ben, Emily and Sam hold numerous high school State and New England championships and several state records."
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 589,
+      "name": "Tim Wakeland",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Bellevue",
+        "state": "NE",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "He began distance running to prepare for an upcoming basketball season and eventually track and field at Logan Fontenelle Middle School in Bellevue Nebraska where his father was stationed.",
+        "verified": true,
+        "why": "bio places him at Logan Fontenelle Middle School in Bellevue Nebraska where his father was stationed; 'grew up' is the nearest reading"
+      },
+      "places": [
+        {
+          "town": "Bellevue",
+          "state": "NE",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "He began distance running to prepare for an upcoming basketball season and eventually track and field at Logan Fontenelle Middle School in Bellevue Nebraska where his father was stationed.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Iowa State University",
+          "years": null,
+          "degree": null,
+          "sentence": "With high school success, he was recruited by many NCAA Division I schools and ultimately accepted a scholarship at Iowa State University.",
+          "verified": true
+        }
+      ],
+      "occupation": "Healthcare professional who has worked with many runners rehabilitating injuries",
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Cornhusker Flyers Track Club",
+          "sentence": "After the school season, he continued participation in club running with the Cornhusker Flyers Track Club in The Athletics Congress (TAC) events.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "Class A cross country state champion, junior year",
+          "year": null,
+          "count": null,
+          "sentence": "In his junior year, he became the Class A cross country state champion followed by three additional state titles in the spring track season competing in the 800m, 1600m, and 3200m events.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Three state track titles in the 800m, 1600m and 3200m, junior year",
+          "year": null,
+          "count": 3,
+          "sentence": "In his junior year, he became the Class A cross country state champion followed by three additional state titles in the spring track season competing in the 800m, 1600m, and 3200m events.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd at the TAC National Championship after winning state and regional qualifiers",
+          "year": null,
+          "count": null,
+          "sentence": "He won the state and regional qualifiers and finished 2 nd at the TAC National Championship where the winner was a college freshman.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State titles in the 1600 and 3200m and 3rd in the 800, senior year",
+          "year": null,
+          "count": 2,
+          "sentence": "At the state meet, he finished 3 rd in the 800, and won state titles in the 1600 and 3200m races.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "NCAA Division I cross country All American at Iowa State",
+          "year": null,
+          "count": null,
+          "sentence": "Success continued to follow while at ISU including NCAA division I cross-country All American and qualifier for national championships in track and field.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "4-time Drake Relays Champion",
+          "year": null,
+          "count": 4,
+          "sentence": "Most notable successes included 4x Drake Relays Champion and qualifying for the 1988 US Olympic Trials in the steeplechase.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Qualified for the US Olympic Trials in the steeplechase",
+          "year": 1988,
+          "count": null,
+          "sentence": "Most notable successes included 4x Drake Relays Champion and qualifying for the 1988 US Olympic Trials in the steeplechase.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Qualifier for NCAA national championships in track and field at Iowa State",
+          "year": null,
+          "count": null,
+          "sentence": "Success continued to follow while at ISU including NCAA division I cross-country All American and qualifier for national championships in track and field.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "#1 runner on the cross-country team as a freshman and top distance runner in track, qualifying for the state championships",
+          "year": 1980,
+          "count": null,
+          "sentence": "He entered high school in the fall of 1980 and had immediate success; #1 runner on the cross- country team and the top distance runner the following spring in Track and Field winning many races and qualifying for the state championships.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:03",
+          "time_s": 243,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "1 Mile- 4:03",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "13:37",
+          "time_s": 817,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "3 mile- 13:37 Steeplechase- 8:42",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Steeplechase",
+          "distance_km": null,
+          "time_text": "8:42",
+          "time_s": 522,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "3 mile- 13:37 Steeplechase- 8:42",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:05",
+          "time_s": 845,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5K- 14:05 (road)",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:05",
+          "time_s": 1445,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5mile -24:05 (road)",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "46:56",
+          "time_s": 2816,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "15K- 46:56 (road)",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Began running in 1979 at age 14, following his father, a life-long distance and marathon runner.",
+        "Class A cross country state champion and five state track titles in the 800m, 1600m and 3200m over his junior and senior years.",
+        "2nd at the TAC National Championship with the Cornhusker Flyers Track Club.",
+        "NCAA Division I cross country All American at Iowa State and 4-time Drake Relays Champion.",
+        "Qualified for the 1988 US Olympic Trials in the steeplechase.",
+        "About 100,000 lifetime miles, with many years of 3,000+ miles."
+      ],
+      "scalar_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 646,
+      "name": "Casco Bay Marathon / Maine Marathon",
+      "kind": "race",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [
+        {
+          "town": "Boston",
+          "state": "MA",
+          "kind": "residence",
+          "years": null,
+          "sentence": "The Maine Marathon's course record was set in 2022 by Ryan Eiler from Boston, who ran a 2:19:19 with the women's course record set in 2021 by Abby Hamilton from Yarmouth, a 2:39:38.",
+          "verified": false,
+          "why": "the sentence names where a course-record holder (Ryan Eiler) is from, not a place of the race itself"
+        },
+        {
+          "town": "Yarmouth",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "The Maine Marathon's course record was set in 2022 by Ryan Eiler from Boston, who ran a 2:19:19 with the women's course record set in 2021 by Abby Hamilton from Yarmouth, a 2:39:38.",
+          "verified": false,
+          "why": "the sentence names where a course-record holder (Abby Hamilton) is from, not a place of the race itself"
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "The Maine Track Club hosts one of the best managed events in the Northeast attracting quality runners in all three events with quality race experience for all participants.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Casco Bay Marathon record 2:20:16 by three-time winner Kurt Lauenstein",
+          "year": null,
+          "count": null,
+          "sentence": "Casco Bay Marathon was first held on September 17,1978, and won by three-time winner and record holder (2:20:16) Kurt Lauenstein in 2:27 flat.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Maine Marathon men's course record 2:19:19 by Ryan Eiler",
+          "year": 2022,
+          "count": null,
+          "sentence": "The Maine Marathon's course record was set in 2022 by Ryan Eiler from Boston, who ran a 2:19:19 with the women's course record set in 2021 by Abby Hamilton from Yarmouth, a 2:39:38.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Maine Marathon women's course record 2:39:38 by Abby Hamilton",
+          "year": 2021,
+          "count": null,
+          "sentence": "The Maine Marathon's course record was set in 2022 by Ryan Eiler from Boston, who ran a 2:19:19 with the women's course record set in 2021 by Abby Hamilton from Yarmouth, a 2:39:38.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:27:00",
+          "time_s": 8820,
+          "year": 1978,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Casco Bay Marathon was first held on September 17,1978, and won by three-time winner and record holder (2:20:16) Kurt Lauenstein in 2:27 flat.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:20:16",
+          "time_s": 8416,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Casco Bay Marathon was first held on September 17,1978, and won by three-time winner and record holder (2:20:16) Kurt Lauenstein in 2:27 flat.",
+          "verified": true,
+          "why": "course record run; the bio does not say it was the winning run, place set to null"
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:06:25",
+          "time_s": 11185,
+          "year": 1978,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Two-time winner Patricia Swenson won the inaugural in 3:06:25.",
+          "verified": true
+        },
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:30:17",
+          "time_s": 9017,
+          "year": 1992,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Following a hiatus from 1988-1991, successor race Maine Marathon was first held on October 4, 1992 won by Bob Winn in 2:30:17 and Cheryl Ann Buckley in 2:59:10.",
+          "verified": true
+        },
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:59:10",
+          "time_s": 10750,
+          "year": 1992,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Following a hiatus from 1988-1991, successor race Maine Marathon was first held on October 4, 1992 won by Bob Winn in 2:30:17 and Cheryl Ann Buckley in 2:59:10.",
+          "verified": true
+        },
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:19:19",
+          "time_s": 8359,
+          "year": 2022,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The Maine Marathon's course record was set in 2022 by Ryan Eiler from Boston, who ran a 2:19:19 with the women's course record set in 2021 by Abby Hamilton from Yarmouth, a 2:39:38.",
+          "verified": true,
+          "why": "course record run; the bio does not say it was the winning run, place set to null"
+        },
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:39:38",
+          "time_s": 9578,
+          "year": 2021,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The Maine Marathon's course record was set in 2022 by Ryan Eiler from Boston, who ran a 2:19:19 with the women's course record set in 2021 by Abby Hamilton from Yarmouth, a 2:39:38.",
+          "verified": true,
+          "why": "course record run; the bio does not say it was the winning run, place set to null"
+        }
+      ],
+      "notable": [
+        "Casco Bay Marathon first held September 17, 1978; Kurt Lauenstein won in 2:27 flat and Patricia Swenson in 3:06:25.",
+        "A must-do 'marquee' race of the running boom and part of the 'Triple Crown of Marathoning'; fields averaged in the 600s in the late 70s and early 80s.",
+        "After a 1988-1991 hiatus, the Maine Marathon was first held October 4, 1992, won by Bob Winn (2:30:17) and Cheryl Ann Buckley (2:59:10).",
+        "Hosted by the Maine Track Club as the Maine Marathon, Half Marathon and Relay; 3,500 registered runners in 2022.",
+        "More than 5.2 million dollars raised for charity since 1997; over $500,000 in 2022.",
+        "Course records: Ryan Eiler 2:19:19 (2022) and Abby Hamilton 2:39:38 (2021); sponsored by Union Mutual (UNUM) then Gorham Savings Bank."
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 691,
+      "name": "Jeremy Lisee",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Milbridge Days Race",
+          "years": "eight years",
+          "sentence": "He has served as the race director for the Milbridge Days Race for eight years, continuing to mark the course in secret.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Cabot Trail Relay Maine-iacs team",
+          "sentence": "In 2003, he joined the Cabot Trail Relay Maine-iacs team, discovering a renewed focus and a profound passion for the event.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "DAC All-Star in high school cross country",
+          "year": null,
+          "count": null,
+          "sentence": "From that moment on, Jeremy was recognized as a DAC All-Star.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Honoured with a 'Cabot' road sign by Maine-iacs teammates for contributing to the team's relay victory",
+          "year": null,
+          "count": null,
+          "sentence": "During his tenure with the Maineiacs, his teammates honored him with a \"Cabot\" road sign, an acknowledgment reserved for team members who contributed to the team's victory in the relay.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Schoodic Point race",
+          "year": null,
+          "count": 1,
+          "sentence": "Despite his preference for family time and reluctance to travel far from home, Jeremy has won the Schoodic Point race, the Machias 5 Miler twice, and the Cobscook 10K at least nine times, just nine seconds shy of the course record, finishing all events in under thirty-seven minutes, commendable for this course.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Machias 5 Miler twice",
+          "year": null,
+          "count": 2,
+          "sentence": "Despite his preference for family time and reluctance to travel far from home, Jeremy has won the Schoodic Point race, the Machias 5 Miler twice, and the Cobscook 10K at least nine times, just nine seconds shy of the course record, finishing all events in under thirty-seven minutes, commendable for this course.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Cobscook 10K at least nine times, nine seconds shy of the course record, all under 37 minutes",
+          "year": null,
+          "count": 9,
+          "sentence": "Despite his preference for family time and reluctance to travel far from home, Jeremy has won the Schoodic Point race, the Machias 5 Miler twice, and the Cobscook 10K at least nine times, just nine seconds shy of the course record, finishing all events in under thirty-seven minutes, commendable for this course.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd in his first marathon, Sugarloaf, entered on a dare",
+          "year": null,
+          "count": null,
+          "sentence": "Jeremy's first marathon was Sugarloaf, which he entered on a dare, with little training leading for twenty miles and ultimately placed second.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Overall Sub 5 Race Series winner twice",
+          "year": null,
+          "count": 2,
+          "sentence": "He has also won the overall Sub 5 Race Series twice.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran 17 legs of the Cabot Trail Relay with the Maine-iacs, final leg in 2019 alongside Tim Wakeland",
+          "year": 2019,
+          "count": 17,
+          "sentence": "In 2019, alongside close friend Tim Wakeland, he completed his final leg of the relay, a total of 17 legs.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "MDI 5K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:56",
+          "time_s": 956,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5K – MDI 5K 15:56 (Unofficial – Milbridge Course 15:30)",
+          "verified": true
+        },
+        {
+          "event": "Milbridge Course (unofficial)",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:30",
+          "time_s": 930,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "5K – MDI 5K 15:56 (Unofficial – Milbridge Course 15:30)",
+          "verified": true
+        },
+        {
+          "event": "Northeast Harbor",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:46",
+          "time_s": 1606,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5 Mile – Northeast Harbor 26:46",
+          "verified": true
+        },
+        {
+          "event": "Orrington",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "33:46",
+          "time_s": 2026,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K – Orrington 33:46",
+          "verified": true
+        },
+        {
+          "event": "Schoodic Point",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "53:01",
+          "time_s": 3181,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "15K – Schoodic Point 53:01 Half Marathon – Bar Harbor YMCA Half Marathon 1:14:43 (Injured), Marathon – Sugarloaf Marathon 2:43:31",
+          "verified": true
+        },
+        {
+          "event": "Bar Harbor YMCA Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:14:43",
+          "time_s": 4483,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "15K – Schoodic Point 53:01 Half Marathon – Bar Harbor YMCA Half Marathon 1:14:43 (Injured), Marathon – Sugarloaf Marathon 2:43:31",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:43:31",
+          "time_s": 9811,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "15K – Schoodic Point 53:01 Half Marathon – Bar Harbor YMCA Half Marathon 1:14:43 (Injured), Marathon – Sugarloaf Marathon 2:43:31",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started as the seventh runner on his high school cross country team after outpacing classmates in gym class, and became a DAC All-Star.",
+        "Returned to running in 1994 after a six-year break and built a structured year-round training regimen.",
+        "Pushed twins Robert and Kirsten in a jogging stroller on his eight-mile route from 1998, and rises at 3:45 AM to train.",
+        "Ran 17 legs of the Cabot Trail Relay with the Maine-iacs from 2003 to 2019, honoured with a 'Cabot' road sign.",
+        "Race director of the Milbridge Days Race for eight years; won the Cobscook 10K at least nine times.",
+        "Marathon PR 2:43:31 at Sugarloaf; 2nd in his first marathon there, entered on a dare."
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 694,
+      "name": "Jim Newett",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [
+        {
+          "town": "Ellsworth",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1981-2018 and after",
+          "sentence": "After UMO, Jim began a 40-year career in education at Ellsworth Middle School.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Northern Highlands Regional HS",
+          "town": null,
+          "years": "from 1972",
+          "sentence": "Jim Newett's 50 plus years of running began freshman year in 1972 at Northern Highlands Regional HS in New Jersey.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "UMO (University of Maine, Orono)",
+          "years": "from 1976",
+          "degree": null,
+          "sentence": "The camaraderie and friendships that Jim enjoyed so much with teammates in high school continued at UMO in 1976.",
+          "verified": true
+        }
+      ],
+      "occupation": "Teacher, cross country and track coach and principal at Ellsworth Middle School over a 40-year career in education",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Ellsworth Middle School cross country (started the team)",
+          "years": "1981-1989",
+          "sentence": "In the fall of 81, he began the school's XC team and coached it through 1989, when he started his 29 year \"run\" as principal of EMS.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Principal of Ellsworth Middle School",
+          "years": "1989-2018 (29 years)",
+          "sentence": "In the fall of 81, he began the school's XC team and coached it through 1989, when he started his 29 year \"run\" as principal of EMS.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Ellsworth Middle School cross country and track",
+          "years": "2018-present",
+          "sentence": "Jim returned to teaching and to coaching XC and track in 2018. He retired from teaching but continues to coach both teams.",
+          "verified": true
+        },
+        {
+          "role": "club_founder",
+          "where": "Hog Bay Trotters",
+          "years": "1983",
+          "sentence": "He helped start Hog Bay Trotters in 1983 and has run for Sub 5 and Crow Athletics.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Local races and high school meets",
+          "years": null,
+          "sentence": "You can find Jim volunteering at local races and cheering at high school meets.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Hog Bay Trotters",
+          "sentence": "He helped start Hog Bay Trotters in 1983 and has run for Sub 5 and Crow Athletics.",
+          "verified": true
+        },
+        {
+          "name": "Sub 5",
+          "sentence": "He helped start Hog Bay Trotters in 1983 and has run for Sub 5 and Crow Athletics.",
+          "verified": true
+        },
+        {
+          "name": "Crow Athletics",
+          "sentence": "He helped start Hog Bay Trotters in 1983 and has run for Sub 5 and Crow Athletics.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "3rd in the North Bergen Interscholastic League two-mile, 9:36",
+          "year": null,
+          "count": null,
+          "sentence": "His outdoor 9:36 two-mile time placed him third in the North Bergen Interscholastic League.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "NBIL First Team in cross country",
+          "year": null,
+          "count": null,
+          "sentence": "Jim is proud to have been on the NBIL's First Team in XC.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Co-captain of the Maine cross country team, senior year",
+          "year": null,
+          "count": null,
+          "sentence": "Jim was co-captain of the Maine XC team his senior year and recorded a 25:25 five-mile time at the New England's and a 31:36 10K at the National Qualifying meet, both at Franklin Park, Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Runner of the Year, Maine Running and Outing Magazine",
+          "year": 1986,
+          "count": null,
+          "sentence": "He was named the 1986 Maine Runner of the Year by \"Maine Running and Outing Magazine.\"",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Top three overall or age group in the Sub 5 Race Series 12 times",
+          "year": null,
+          "count": 12,
+          "sentence": "He placed in the top three overall or his age group of the Sub 5 Race Series 12 times and has finished the Boston Marathon 31 times, a proud member of the Quarter Century Club, with a current streak of 29 consecutive Boston's, setting his sights on number 30 this April.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "31 Boston Marathon finishes, Quarter Century Club, streak of 29 consecutive",
+          "year": null,
+          "count": 31,
+          "sentence": "He placed in the top three overall or his age group of the Sub 5 Race Series 12 times and has finished the Boston Marathon 31 times, a proud member of the Quarter Century Club, with a current streak of 29 consecutive Boston's, setting his sights on number 30 this April.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:35",
+          "time_s": 275,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "indoor",
+          "sentence": "Jim set personal bests in the mile of 4:35 indoors and 4:30 outdoors.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:30",
+          "time_s": 270,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Jim set personal bests in the mile of 4:35 indoors and 4:30 outdoors.",
+          "verified": true
+        },
+        {
+          "event": "North Bergen Interscholastic League",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:36",
+          "time_s": 576,
+          "year": null,
+          "place": 3,
+          "pr": false,
+          "surface": "track",
+          "sentence": "His outdoor 9:36 two-mile time placed him third in the North Bergen Interscholastic League.",
+          "verified": true
+        },
+        {
+          "event": "New England's, Franklin Park",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "25:25",
+          "time_s": 1525,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Jim was co-captain of the Maine XC team his senior year and recorded a 25:25 five-mile time at the New England's and a 31:36 10K at the National Qualifying meet, both at Franklin Park, Boston.",
+          "verified": true
+        },
+        {
+          "event": "National Qualifying meet, Franklin Park",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:36",
+          "time_s": 1896,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Jim was co-captain of the Maine XC team his senior year and recorded a 25:25 five-mile time at the New England's and a 31:36 10K at the National Qualifying meet, both at Franklin Park, Boston.",
+          "verified": true
+        },
+        {
+          "event": "Terry Fox, Bangor",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:31",
+          "time_s": 931,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5K – 15:31, Terry Fox, Bangor, May 1983",
+          "verified": true
+        },
+        {
+          "event": "For Kids' Sake, Portland",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "19:45",
+          "time_s": 1185,
+          "year": 1988,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "4M – 19:45, For Kids' Sake, Portland, October 1988",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys' Club",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "25:05",
+          "time_s": 1505,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5M – 25:05, Portland Boys' Club, April 1984",
+          "verified": true
+        },
+        {
+          "event": "Southwest Harbor Days",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:30",
+          "time_s": 1890,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K – 31:30, Southwest Harbor Days, June 1983",
+          "verified": true
+        },
+        {
+          "event": "Schoodic 15K",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "48:51",
+          "time_s": 2931,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "15K – 48:51, Schoodic 15K, August 1984",
+          "verified": true
+        },
+        {
+          "event": "Tour DuLac, Bucksport",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "55:41",
+          "time_s": 3341,
+          "year": 1988,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10M – 55:41, Tour DuLac, Bucksport, June 1988",
+          "verified": true
+        },
+        {
+          "event": "Hancock Lobster Classic",
+          "distance_text": "10.2 mile",
+          "distance_km": 16.415,
+          "time_text": "54:56",
+          "time_s": 3296,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10.2M – 54:56, Hancock Lobster Classic, July 1984",
+          "verified": true
+        },
+        {
+          "event": "Autumn Gold, Ellsworth",
+          "distance_text": "20K",
+          "distance_km": 20,
+          "time_text": "1:09:07",
+          "time_s": 4147,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "20K – 1:09:07, Autumn Gold, Ellsworth, October 1981 Half-Marathon – 1:10:54, Bar Harbor Half, September 1984 Marathon – 2:40:37, Casco Bay Marathon, October 1984",
+          "verified": true
+        },
+        {
+          "event": "Bar Harbor Half",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:10:54",
+          "time_s": 4254,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "20K – 1:09:07, Autumn Gold, Ellsworth, October 1981 Half-Marathon – 1:10:54, Bar Harbor Half, September 1984 Marathon – 2:40:37, Casco Bay Marathon, October 1984",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:40:37",
+          "time_s": 9637,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "20K – 1:09:07, Autumn Gold, Ellsworth, October 1981 Half-Marathon – 1:10:54, Bar Harbor Half, September 1984 Marathon – 2:40:37, Casco Bay Marathon, October 1984",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "50 plus years of running since freshman year in 1972 at Northern Highlands Regional HS in New Jersey.",
+        "Co-captain of the Maine cross country team at UMO; joins six UMO teammates already in the Hall.",
+        "40-year career in education at Ellsworth Middle School: started its cross country team in 1981, principal for 29 years, back to coaching in 2018.",
+        "Helped start Hog Bay Trotters in 1983; 1986 Maine Runner of the Year (Maine Running and Outing Magazine).",
+        "31 Boston Marathon finishes and a streak of 29 consecutive, a member of the Quarter Century Club.",
+        "Marathon PR 2:40:37 at the Casco Bay Marathon, October 1984."
+      ],
+      "scalar_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 697,
+      "name": "Mike Payson",
+      "kind": "person",
+      "class_year": 2024,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Falmouth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Mike grew up in Falmouth, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Falmouth",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Mike grew up in Falmouth, Maine.",
+          "verified": true
+        },
+        {
+          "town": "Falmouth",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1992",
+          "sentence": "Upon moving back to Falmouth in 1992, Mike was inspired to recommit to competitive running by the remarkable Maine running community and the race performances of high school contemporaries Pete Bottomley, Todd Coffin and others.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Falmouth High School",
+          "town": "Falmouth",
+          "years": null,
+          "sentence": "He recalls running track and cross country for Falmouth High School during a halcyon era that produced several Maine Running Hall of Fame inductees.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Yale",
+          "years": "four years",
+          "degree": null,
+          "sentence": "He was recruited to run for Yale and earned his varsity letter in a breakout freshman XC season.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Junior Olympic cross country teams",
+          "years": null,
+          "sentence": "He coached several Junior Olympic XC teams, was a member of the Maine Track Club and Dirigo Racing Club, serving nine years on the Board, and served on the race planning committee for the New England Mile.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Dirigo Racing Club",
+          "years": "nine years",
+          "sentence": "He coached several Junior Olympic XC teams, was a member of the Maine Track Club and Dirigo Racing Club, serving nine years on the Board, and served on the race planning committee for the New England Mile.",
+          "verified": true,
+          "why": "sentence is ambiguous whether the nine Board years are Dirigo Racing Club's or Maine Track Club's; nearest reading is Dirigo"
+        },
+        {
+          "role": "other",
+          "where": "Race planning committee, New England Mile",
+          "years": null,
+          "sentence": "He coached several Junior Olympic XC teams, was a member of the Maine Track Club and Dirigo Racing Club, serving nine years on the Board, and served on the race planning committee for the New England Mile.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "He coached several Junior Olympic XC teams, was a member of the Maine Track Club and Dirigo Racing Club, serving nine years on the Board, and served on the race planning committee for the New England Mile.",
+          "verified": true
+        },
+        {
+          "name": "Dirigo Racing Club",
+          "sentence": "He coached several Junior Olympic XC teams, was a member of the Maine Track Club and Dirigo Racing Club, serving nine years on the Board, and served on the race planning committee for the New England Mile.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Broke the course record in all but one regular season cross country race, senior year at Falmouth",
+          "year": null,
+          "count": null,
+          "sentence": "Mike especially loved cross country and in his senior year he broke the course records in all but one of his regular season races, and finished second at the state championships.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd at the state cross country championships, senior year",
+          "year": null,
+          "count": null,
+          "sentence": "Mike especially loved cross country and in his senior year he broke the course records in all but one of his regular season races, and finished second at the state championships.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Yale varsity letter in a breakout freshman cross country season",
+          "year": null,
+          "count": null,
+          "sentence": "He was recruited to run for Yale and earned his varsity letter in a breakout freshman XC season.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "4-time Maine Half Marathon overall winner",
+          "year": null,
+          "count": 4,
+          "sentence": "During those 40+ masters years, Mike was a 4-time Maine Half Marathon, (overall) winner, LLBean 10K and Pats Pizza (overall) winner, Beach to Beacon overall masters winner, USATF National Masters Half Marathon and 20K champion, 3-time New England Masters XC champion, National Masters 5K XC silver medalist, and 2-time National Masters 10K XC bronze medalist.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "LLBean 10K and Pats Pizza overall winner",
+          "year": null,
+          "count": null,
+          "sentence": "During those 40+ masters years, Mike was a 4-time Maine Half Marathon, (overall) winner, LLBean 10K and Pats Pizza (overall) winner, Beach to Beacon overall masters winner, USATF National Masters Half Marathon and 20K champion, 3-time New England Masters XC champion, National Masters 5K XC silver medalist, and 2-time National Masters 10K XC bronze medalist.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Beach to Beacon overall masters winner",
+          "year": null,
+          "count": null,
+          "sentence": "During those 40+ masters years, Mike was a 4-time Maine Half Marathon, (overall) winner, LLBean 10K and Pats Pizza (overall) winner, Beach to Beacon overall masters winner, USATF National Masters Half Marathon and 20K champion, 3-time New England Masters XC champion, National Masters 5K XC silver medalist, and 2-time National Masters 10K XC bronze medalist.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "USATF National Masters Half Marathon and 20K champion",
+          "year": null,
+          "count": 2,
+          "sentence": "During those 40+ masters years, Mike was a 4-time Maine Half Marathon, (overall) winner, LLBean 10K and Pats Pizza (overall) winner, Beach to Beacon overall masters winner, USATF National Masters Half Marathon and 20K champion, 3-time New England Masters XC champion, National Masters 5K XC silver medalist, and 2-time National Masters 10K XC bronze medalist.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "3-time New England Masters cross country champion",
+          "year": null,
+          "count": 3,
+          "sentence": "During those 40+ masters years, Mike was a 4-time Maine Half Marathon, (overall) winner, LLBean 10K and Pats Pizza (overall) winner, Beach to Beacon overall masters winner, USATF National Masters Half Marathon and 20K champion, 3-time New England Masters XC champion, National Masters 5K XC silver medalist, and 2-time National Masters 10K XC bronze medalist.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "National Masters 5K cross country silver medalist and 2-time National Masters 10K cross country bronze medalist",
+          "year": null,
+          "count": null,
+          "sentence": "During those 40+ masters years, Mike was a 4-time Maine Half Marathon, (overall) winner, LLBean 10K and Pats Pizza (overall) winner, Beach to Beacon overall masters winner, USATF National Masters Half Marathon and 20K champion, 3-time New England Masters XC champion, National Masters 5K XC silver medalist, and 2-time National Masters 10K XC bronze medalist.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Dirigo masters teams won national USATF 5K and 8K cross country championships, 2nd and 3rd in the national 10K XC",
+          "year": null,
+          "count": 2,
+          "sentence": "He particularly enjoyed being part of the Dirigo masters' teams that won national USATF 5K and 8K XC championships and finished 2nd and 3rd in the national USATF 10K XC championships.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:24",
+          "time_s": 264,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "indoor",
+          "sentence": "He ran a PR 4:24 mile in indoor track while training and competing as an individual for Falmouth, which did not yet have an indoor team.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "1600m",
+          "distance_km": 1.6,
+          "time_text": "4:32",
+          "time_s": 272,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Mike's masters PRs include, 1600, 4:32, 3200, 9:36, 5K, 15:10, 8K, 25:04,10K, 31:52, 20K, 1:05:57 and half-marathon, 1:09:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3200m",
+          "distance_km": 3.2,
+          "time_text": "9:36",
+          "time_s": 576,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Mike's masters PRs include, 1600, 4:32, 3200, 9:36, 5K, 15:10, 8K, 25:04,10K, 31:52, 20K, 1:05:57 and half-marathon, 1:09:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:10",
+          "time_s": 910,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Mike's masters PRs include, 1600, 4:32, 3200, 9:36, 5K, 15:10, 8K, 25:04,10K, 31:52, 20K, 1:05:57 and half-marathon, 1:09:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "8K",
+          "distance_km": 8,
+          "time_text": "25:04",
+          "time_s": 1504,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Mike's masters PRs include, 1600, 4:32, 3200, 9:36, 5K, 15:10, 8K, 25:04,10K, 31:52, 20K, 1:05:57 and half-marathon, 1:09:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:52",
+          "time_s": 1912,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Mike's masters PRs include, 1600, 4:32, 3200, 9:36, 5K, 15:10, 8K, 25:04,10K, 31:52, 20K, 1:05:57 and half-marathon, 1:09:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "20K",
+          "distance_km": 20,
+          "time_text": "1:05:57",
+          "time_s": 3957,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Mike's masters PRs include, 1600, 4:32, 3200, 9:36, 5K, 15:10, 8K, 25:04,10K, 31:52, 20K, 1:05:57 and half-marathon, 1:09:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:09:33",
+          "time_s": 4173,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Mike's masters PRs include, 1600, 4:32, 3200, 9:36, 5K, 15:10, 8K, 25:04,10K, 31:52, 20K, 1:05:57 and half-marathon, 1:09:33.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Grew up in Falmouth, Maine; broke course records in all but one regular season cross country race as a senior and was 2nd at the state championships.",
+        "Ran four years at Yale, earning a varsity letter as a freshman.",
+        "Moved back to Falmouth in 1992 and hit his stride as a masters runner after 10 years of building training.",
+        "4-time Maine Half Marathon overall winner, USATF National Masters Half Marathon and 20K champion, 3-time New England Masters XC champion.",
+        "Dirigo masters teams won national USATF 5K and 8K XC championships; nine years on the Dirigo Racing Club Board.",
+        "Diagnosed with Runner's Dystonia at age 51, ending a 40-year running career."
+      ],
+      "scalar_checks": {}
+    }
+  ],
+  "verification": {
+    "checked": 160,
+    "refuted": 2,
+    "corrected": 3,
+    "added": 6
+  }
+}

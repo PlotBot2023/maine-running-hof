@@ -125,6 +125,21 @@ def load_archive(cur) -> None:
     log(cur, "archive_item", before, count(cur, "mrhof.archive_item"))
 
 
+def load_bio_alt(cur) -> None:
+    f = DATA / "bios_2006.json"
+    if not f.exists():
+        return
+    d = json.loads(f.read_text(encoding="utf-8"))
+    before = count(cur, "mrhof.bio_alt")
+    rows = [(s["inductee_id"], d["source"], s["name_in_pdf"], s["tagline"], s["text"], s["page_from"], s["page_to"], s["score"])
+            for s in d["sections"]]
+    pgx.execute_values(cur, """
+        INSERT INTO mrhof.bio_alt (inductee_id, source, name_in_source, tagline, text, page_from, page_to, match_score) VALUES %s
+        ON CONFLICT (inductee_id, source) DO UPDATE SET name_in_source = EXCLUDED.name_in_source, tagline = EXCLUDED.tagline,
+            text = EXCLUDED.text, page_from = EXCLUDED.page_from, page_to = EXCLUDED.page_to, match_score = EXCLUDED.match_score""", rows)
+    log(cur, "bio_alt", before, count(cur, "mrhof.bio_alt"), d["source"][:120])
+
+
 def load_towns(cur) -> None:
     f = DATA / "maine_towns.json"
     if not f.exists():
@@ -166,17 +181,21 @@ def load_results(cur, results_dir: Path) -> None:
                                        r["method"], r["n_rows"], r["title_lines"], PARSER_VERSION))
             ids[i] = cur.fetchone()[0]
         rows = []
+        seen: dict[tuple, int] = {}
         with open(results_dir / f"rows_{year}.jsonl", encoding="utf-8") as fh:
             for line in fh:
                 x = json.loads(line)
+                key = (x["race_index"], x["page"], x["section"], x["raw_line"])
+                dup = seen.get(key, 0)
+                seen[key] = dup + 1
                 rows.append((ids[x["race_index"]], year, x["page"], x["section"], x["place"], x["name"][:200], name_key(x["name"]),
                              x["age"], x["sex"], x["city"][:120], x["state"][:2], x["gun_s"], x["net_s"], x["time_s"], x["pace_s"],
-                             x["divtot"], x["div"], x["bib"], x["team"][:120], x["raw_line"], x["method"]))
+                             x["divtot"], x["div"], x["bib"], x["team"][:120], x["raw_line"], x["method"], dup))
         for k in range(0, len(rows), 5000):
             pgx.execute_values(cur, """
                 INSERT INTO mrhof.race_result (race_id, volume_year, page, section, place, name, name_key, age, sex, city, state,
-                    gun_s, net_s, time_s, pace_s, divtot, div, bib, team, raw_line, method) VALUES %s
-                ON CONFLICT (race_id, page, raw_line) DO UPDATE SET place = EXCLUDED.place, name = EXCLUDED.name,
+                    gun_s, net_s, time_s, pace_s, divtot, div, bib, team, raw_line, method, dup_n) VALUES %s
+                ON CONFLICT (race_id, page, section, raw_line, dup_n) DO UPDATE SET place = EXCLUDED.place, name = EXCLUDED.name,
                     name_key = EXCLUDED.name_key, age = EXCLUDED.age, sex = EXCLUDED.sex, city = EXCLUDED.city, state = EXCLUDED.state,
                     gun_s = EXCLUDED.gun_s, net_s = EXCLUDED.net_s, time_s = EXCLUDED.time_s, pace_s = EXCLUDED.pace_s,
                     divtot = EXCLUDED.divtot, div = EXCLUDED.div, bib = EXCLUDED.bib, team = EXCLUDED.team, method = EXCLUDED.method""",
@@ -197,6 +216,7 @@ def main(argv=None) -> int:
         cur = conn.cursor()
         load_inductees(cur)
         load_archive(cur)
+        load_bio_alt(cur)
         load_towns(cur)
         conn.commit()
         if not a.skip_results:

@@ -1,0 +1,2470 @@
+{
+  "batch": 0,
+  "inductees": [
+    {
+      "page_id": 53,
+      "name": "Andrew Sockalexis",
+      "kind": "person",
+      "class_year": 1989,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1892,
+      "died_year": 1919,
+      "hometown": {
+        "town": "Indian Island (Old Town)",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Born in 1892, Sockalexis, a Penobscot, grew up on Indian Island across the Penobscot River from the community of Old Town.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Indian Island (Old Town)",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Born in 1892, Sockalexis, a Penobscot, grew up on Indian Island across the Penobscot River from the community of Old Town.",
+          "verified": true
+        },
+        {
+          "town": "South Paris",
+          "state": "ME",
+          "kind": "died",
+          "years": "1919",
+          "sentence": "He was sick for many years and finally died in South Paris in the summer of 1919.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [
+        {
+          "name": "North Dorchester Athletic Club",
+          "sentence": "The Penobscot Indian, age 20, was now a member of the prestigious North Dorchester Athletic Club, from the greater Boston area, and he was widely regarded as a serious contender to win the event.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "olympian",
+          "text": "4th in the 1912 Olympic Marathon in Stockholm",
+          "year": 1912,
+          "count": null,
+          "sentence": "Andrew Sockalexis was the first noteworthy runner in the state to make a mark on the national and international scene and, even to this day, certainly ranks among the five greatest Maine runners of all time, based on his two 2nd place finishes, in 1912 and 1913, in the Boston Marathon and his 4th place finish in the Olympic Marathon of 1912 in Stockholm, Sweden.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Second in the Boston Marathon in 1912 and 1913",
+          "year": null,
+          "count": 2,
+          "sentence": "Andrew Sockalexis was the first noteworthy runner in the state to make a mark on the national and international scene and, even to this day, certainly ranks among the five greatest Maine runners of all time, based on his two 2nd place finishes, in 1912 and 1913, in the Boston Marathon and his 4th place finish in the Olympic Marathon of 1912 in Stockholm, Sweden.",
+          "verified": true
+        },
+        {
+          "award_type": "olympian",
+          "text": "One of 12 American marathoners selected for Stockholm 1912",
+          "year": 1912,
+          "count": null,
+          "sentence": "Sockalexis was selected as one of the 12 American marathoners who would run at Stockholm.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 38.6,
+          "time_text": "2:48:45",
+          "time_s": 10125,
+          "year": 1911,
+          "place": 17,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Race results show that he finished 17th, from among 127 starters, in 2:48:45.",
+          "verified": true,
+          "why": "Bio: 'In these days the Boston Marathon was about 24 miles in distance'; distance_km 42.195 -> 38.6 (about 24 miles), distance_text kept"
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 38.6,
+          "time_text": "2:21:52",
+          "time_s": 8512,
+          "year": 1912,
+          "place": 2,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Sockalexis narrowly missed winning the race as Ryan ran past him in the final two miles, finishing 34 seconds ahead of Sockalexis, in 2:21:18 for a course and world record.",
+          "verified": true,
+          "why": "Bio: 'In these days the Boston Marathon was about 24 miles in distance'; distance_km 42.195 -> 38.6 (about 24 miles), distance_text kept; 2:21:52 is derived: Ryan 2:21:18 plus 34 seconds, not stated outright"
+        },
+        {
+          "event": "Olympic Marathon, Stockholm",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:42:07",
+          "time_s": 9727,
+          "year": 1912,
+          "place": 4,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Although he made up much ground on the leaders, it came too late in the race and he finished fourth in 2:42:07.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 38.6,
+          "time_text": "2:27:12",
+          "time_s": 8832,
+          "year": 1913,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "But Fritz Carlson of Minneapolis had too much of a lead, and even though Sockalexis ran the final miles faster than Carlson, he could not close the gap, finishing second again in 2:27:12 to Carlson’s 2:25:14.",
+          "verified": true,
+          "why": "Bio: 'In these days the Boston Marathon was about 24 miles in distance'; distance_km 42.195 -> 38.6 (about 24 miles), distance_text kept"
+        },
+        {
+          "event": "Old Town to Bangor (Maplewood Park) road race",
+          "distance_text": "19 mile",
+          "distance_km": 30.578,
+          "time_text": null,
+          "time_s": null,
+          "year": 1912,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On a fall day in 1912, he finished second to the great Clarence DeMar, 7-time winner of the Boston Marathon, in a 19-mile race from Old Town to Bangor’s Maplewood Park.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Exhibition one-mile race, Maplewood Park",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "Once, in an exhibition one-mile race at Maplewood Park (known since the 1920s as “Bass Park”), Sockalexis was to race against a team, Archie Neptune and Sylvester Francis. ... winning by decisively against the young duo.",
+          "verified": true,
+          "added": true,
+          "why": "Won the exhibition against a two-man relay; no time given"
+        }
+      ],
+      "notable": [
+        "Fourth in the 1912 Olympic Marathon in Stockholm, in 2:42:07",
+        "Second in the Boston Marathon in both 1912 and 1913",
+        "Ran his first competitive race, the 1911 Boston Marathon, at 19 and finished 17th",
+        "Second to Clarence DeMar in a 19-mile race from Old Town to Bangor in the fall of 1912",
+        "His father Francis Sockalexis built a track around their house for him to train on",
+        "Developed tuberculosis in 1913 and died in South Paris in the summer of 1919, aged 27"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true,
+          "why": "'Born in 1892'"
+        },
+        "died_year": {
+          "verified": true,
+          "why": "'died in South Paris in the summer of 1919'"
+        }
+      }
+    },
+    {
+      "page_id": 10,
+      "name": "Bruce Bickford",
+      "kind": "person",
+      "class_year": 1989,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1957,
+      "died_year": null,
+      "hometown": {
+        "town": "East Benton",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Born on March 12, 1957, Bickford grew up on a farm in East Benton, Maine, the oldest of three boys.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "East Benton",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Born on March 12, 1957, Bickford grew up on a farm in East Benton, Maine, the oldest of three boys.",
+          "verified": true
+        },
+        {
+          "town": "Boston area",
+          "state": "MA",
+          "kind": "residence",
+          "years": null,
+          "sentence": "After graduating from Northeastern, he made his home in the Boston area, doing promotional work for New Balance.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Lawrence High",
+          "town": "Fairfield",
+          "years": "graduated 1975",
+          "sentence": "It isn’t surprising that about 200 colleges offered scholarships to the Lawrence High star, who graduated in 1975.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Northeastern University",
+          "years": null,
+          "degree": null,
+          "sentence": "His choice was Northeastern University in Boston because it was not too far from home and it offered what he wanted in academics and running.",
+          "verified": true
+        }
+      ],
+      "occupation": "Promotional work for New Balance; distance coach; head administrator of Nike Boston",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Northeastern University (distance runners)",
+          "years": "from 1984",
+          "sentence": "Shortly after the 1984 Olympics he began coaching the distance runners at Northeastern where he had been inducted into the Sports Hall of Fame.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Nike Boston, head administrator",
+          "years": "1991",
+          "sentence": "And, in December of 1991, he was appointed head administrator of Nike Boston, overseeing the men’s and women’s elite squads that finished second and fifth, respectively, at the TAC/USA Cross Country Championships.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Villanova and Brandeis (track)",
+          "years": null,
+          "sentence": "He would later coach track at Villanova and Brandeis.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "New Balance, promotional work (Boston area)",
+          "years": "after Northeastern",
+          "sentence": "After graduating from Northeastern, he made his home in the Boston area, doing promotional work for New Balance.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "olympian",
+          "text": "Ran the 10,000 meter final at the 1984 Los Angeles Olympics",
+          "year": 1984,
+          "count": null,
+          "sentence": "Running with Achilles tendon problems, he finished last in the 10,000 meter final.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Won the 1984 Olympic trials 10,000",
+          "year": 1984,
+          "count": null,
+          "sentence": "He won the 1984 Olympic trials, running in horrid humid conditions.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Qualified for the 1980 Olympic trials in three events",
+          "year": 1980,
+          "count": null,
+          "sentence": "He qualified for the Olympic trials in three events: the 3,000 meter steeplechase (8:27), 5,000 meters (13:30), and 10,000 meters.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "Twice All America at Northeastern in track and cross country",
+          "year": null,
+          "count": 2,
+          "sentence": "At Northeastern he twice earned All America honors in track and cross country.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "American record for 3 miles, 13:06.7",
+          "year": null,
+          "count": null,
+          "sentence": "He once held the American record for 3 miles until it was beaten by Alberto Salazar, and over his running career he qualified for seven U.S. national teams.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Qualified for seven U.S. national teams",
+          "year": null,
+          "count": 7,
+          "sentence": "He once held the American record for 3 miles until it was beaten by Alberto Salazar, and over his running career he qualified for seven U.S. national teams.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "New England high school cross country champion",
+          "year": 1974,
+          "count": null,
+          "sentence": "He placed 3rd as a junior, then won the New England championship meet in his senior year.",
+          "verified": true,
+          "why": "Senior-year win; 'That 1974 race' gives the year"
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "New England steeplechase champion (college senior year)",
+          "year": null,
+          "count": null,
+          "sentence": "In his senior year he won the Greater Boston Collegiate Cross Country Championship, the indoor IC4A 2-mile title, and the New England steeplechase championship.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Indoor IC4A 2-mile title and Greater Boston Collegiate Cross Country Championship",
+          "year": null,
+          "count": null,
+          "sentence": "In his senior year he won the Greater Boston Collegiate Cross Country Championship, the indoor IC4A 2-mile title, and the New England steeplechase championship.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State 2-mile champion twice outdoors and once indoors; mile champion twice indoors and once outdoors",
+          "year": null,
+          "count": 6,
+          "sentence": "Bickford won the state 2-mile championship twice outdoors and once indoors, and took 1st place in the mile twice indoors and once outdoors.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Lawrence state titles indoors and outdoors three straight years",
+          "year": null,
+          "count": null,
+          "sentence": "He helped his team win state titles both indoors and outdoors three straight years, the beginning of a long string of championships that Lawrence had under Coach Martin and his assistant, Ray Winship.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "No. 1 world ranking at 10K by Track and Field News",
+          "year": 1985,
+          "count": null,
+          "sentence": "It turned out to be the fastest 10K run that year in the world, and it gave him a No. 1 ranking by Track and Field News.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ranked 2nd in the nation in the 3,000 meter steeplechase",
+          "year": 1982,
+          "count": null,
+          "sentence": "In 1982, Bickord was ranked 2nd in the nation behind world record holder Henry Marsh in the 3,000 meter steeplechase.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Maine Sports Hall of Fame",
+          "year": 1993,
+          "count": null,
+          "sentence": "Bickford was inducted into the Maine Running Hall of Fame at the first induction ceremony held in 1989, and he was inducted into the Maine Sports Hall of Fame in 1993.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Northeastern Sports Hall of Fame",
+          "year": null,
+          "count": null,
+          "sentence": "Shortly after the 1984 Olympics he began coaching the distance runners at Northeastern where he had been inducted into the Sports Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd in the state cross country meet and 8th in the New England’s as a sophomore",
+          "year": 1972,
+          "count": null,
+          "sentence": "That year he finished 2nd in the state meet and took 8th in the New England’s.",
+          "verified": true,
+          "added": true,
+          "why": "Year from 'Steve Russell, who finished three places behind Bickford in the 1972 New England cross country race'"
+        },
+        {
+          "award_type": "other",
+          "text": "3rd in the New England high school cross country championship as a junior",
+          "year": null,
+          "count": null,
+          "sentence": "He placed 3rd as a junior, then won the New England championship meet in his senior year.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Times good enough to qualify for the 1976 Olympic trials at 19; chose not to compete",
+          "year": 1976,
+          "count": null,
+          "sentence": "In 1976, when Bickford was 19, his times were good enough for him to qualify for the Olympic trials, but he decided that he wasn’t quite ready for that level of competition.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Five sub-29:00 10Ks in 1981",
+          "year": 1981,
+          "count": 5,
+          "sentence": "In 1981 alone, he ran five sub-29:00 1OKs.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Track meet, Stockholm",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "27:37.7",
+          "time_s": 1657,
+          "year": 1985,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Bickford will likely be remembered most for his impressive 27:37.7 clocking in a track meet at Stockholm, Sweden on July 2, 1985.",
+          "verified": true
+        },
+        {
+          "event": "Penn Relays",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "27:51",
+          "time_s": 1671,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "When he was 27, he ran the 10,000 at the Penn Relays in 27:51, the best time in the country that year and the third best in the world.",
+          "verified": true
+        },
+        {
+          "event": "Madison Square Garden",
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "13:06.7",
+          "time_s": 786,
+          "year": 1980,
+          "place": null,
+          "pr": true,
+          "surface": "indoor",
+          "sentence": "One of his best career races was a 3-mile run at Madison Square Garden in 1980 where he recorded 13:06.7.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:01.8",
+          "time_s": 241,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His career bests include: mile, 4:01.8; 2 miles, 8:30.6; 3 miles, 13:06.7(American record); 5K, 13:30 (3rd fastest ever by an American); 3,000 meter steeplechase, 8:25.3; IOK, 27:37; 15K, 44:43; 10 miles, 49:29; 13.1 miles, 1:06.32; and marathon, 2:18:57 (Boston, ’87).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "8:30.6",
+          "time_s": 510,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His career bests include: mile, 4:01.8; 2 miles, 8:30.6; 3 miles, 13:06.7(American record); 5K, 13:30 (3rd fastest ever by an American); 3,000 meter steeplechase, 8:25.3; IOK, 27:37; 15K, 44:43; 10 miles, 49:29; 13.1 miles, 1:06.32; and marathon, 2:18:57 (Boston, ’87).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "13:30",
+          "time_s": 810,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "In December, 1983, he ran 5,000 meters in 13:30, the third fastest time ever by an American, the 12th fastest in the world, and the fastest time ever run in New England.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3000m steeplechase",
+          "distance_km": 3.0,
+          "time_text": "8:25.3",
+          "time_s": 505,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His career bests include: mile, 4:01.8; 2 miles, 8:30.6; 3 miles, 13:06.7(American record); 5K, 13:30 (3rd fastest ever by an American); 3,000 meter steeplechase, 8:25.3; IOK, 27:37; 15K, 44:43; 10 miles, 49:29; 13.1 miles, 1:06.32; and marathon, 2:18:57 (Boston, ’87).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "44:43",
+          "time_s": 2683,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His career bests include: mile, 4:01.8; 2 miles, 8:30.6; 3 miles, 13:06.7(American record); 5K, 13:30 (3rd fastest ever by an American); 3,000 meter steeplechase, 8:25.3; IOK, 27:37; 15K, 44:43; 10 miles, 49:29; 13.1 miles, 1:06.32; and marathon, 2:18:57 (Boston, ’87).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "49:29",
+          "time_s": 2969,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His career bests include: mile, 4:01.8; 2 miles, 8:30.6; 3 miles, 13:06.7(American record); 5K, 13:30 (3rd fastest ever by an American); 3,000 meter steeplechase, 8:25.3; IOK, 27:37; 15K, 44:43; 10 miles, 49:29; 13.1 miles, 1:06.32; and marathon, 2:18:57 (Boston, ’87).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:06:32",
+          "time_s": 3992,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His career bests include: mile, 4:01.8; 2 miles, 8:30.6; 3 miles, 13:06.7(American record); 5K, 13:30 (3rd fastest ever by an American); 3,000 meter steeplechase, 8:25.3; IOK, 27:37; 15K, 44:43; 10 miles, 49:29; 13.1 miles, 1:06.32; and marathon, 2:18:57 (Boston, ’87).",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:18:57",
+          "time_s": 8337,
+          "year": 1987,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His career bests include: mile, 4:01.8; 2 miles, 8:30.6; 3 miles, 13:06.7(American record); 5K, 13:30 (3rd fastest ever by an American); 3,000 meter steeplechase, 8:25.3; IOK, 27:37; 15K, 44:43; 10 miles, 49:29; 13.1 miles, 1:06.32; and marathon, 2:18:57 (Boston, ’87).",
+          "verified": true
+        },
+        {
+          "event": "Benjamin’s 10K, Bangor",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "28:31",
+          "time_s": 1711,
+          "year": 1982,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In the Benjamin’s lOK in Bangor, in the fall of 1982, he and Greg Meyer both broke the New England lOK road record, Bickford running 28:31, just a few seconds behind Meyer, the 1983 BAA Boston Marathon winner.",
+          "verified": true,
+          "why": "Place 2 is inferred from 'just a few seconds behind Meyer'; the bio does not state the place"
+        },
+        {
+          "event": "U.S. National Team meet, England",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:04",
+          "time_s": 244,
+          "year": 1984,
+          "place": 3,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "In March, 1984, he went to England to compete as a member of the U.S. National Team, taking third in the mile in 4:04, three seconds off his best time.",
+          "verified": true
+        },
+        {
+          "event": "Lawrence High school record",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:16",
+          "time_s": 556,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He set school records in the 2-mile with a time of 9:16 outdoors and 9:09 indoors.",
+          "verified": true
+        },
+        {
+          "event": "Dartmouth (high school senior year)",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:09",
+          "time_s": 549,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "Bickford’s 9:09 indoor mile, a phenomenal time for a high school runner, was run at Dartmouth in his senior year.",
+          "verified": true,
+          "why": "Bio sentence says 'indoor mile' but the earlier sentence gives 9:09 as the indoor 2-mile school record; 2 mile is the consistent reading"
+        },
+        {
+          "event": "Olympic trials qualifier",
+          "distance_text": "3000m steeplechase",
+          "distance_km": 3.0,
+          "time_text": "8:27",
+          "time_s": 507,
+          "year": 1980,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He qualified for the Olympic trials in three events: the 3,000 meter steeplechase (8:27), 5,000 meters (13:30), and 10,000 meters.",
+          "verified": true,
+          "why": "Year was null; the preceding sentence sets it: 'he felt he was ready when the Olympic year of 1980 arrived'"
+        }
+      ],
+      "notable": [
+        "Won the 1984 Olympic trials 10,000 and ran the 10,000 meter final at the Los Angeles Olympics",
+        "27:37.7 for 10K in Stockholm on July 2, 1985, the fastest in the world that year; ranked No. 1 by Track and Field News",
+        "Held the American record for 3 miles (13:06.7) until Alberto Salazar beat it",
+        "Twice All America at Northeastern in track and cross country; New England steeplechase champion",
+        "Won the 1974 New England high school cross country championship for Lawrence High",
+        "Inducted into the Maine Sports Hall of Fame in 1993"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 23,
+      "name": "Joan Benoit-Samuelson",
+      "kind": "person",
+      "class_year": 1989,
+      "formal_name": null,
+      "nicknames": [
+        "Joanie"
+      ],
+      "born_year": 1957,
+      "died_year": null,
+      "hometown": {
+        "town": "Cape Elizabeth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "The Cape Elizabeth native reached heights in distance running in the late 1970s and ‘80s that are unmatched in women’s distance running.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Cape Elizabeth",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Her hometown of Cape Elizabeth erected a life-sized statue of Benoit at Fort Williams Park depicting her poised on one foot in the middle of a stride holding the American flag shortly after she’d won the first women’s Olympic marathon in Los Angeles.",
+          "verified": true
+        },
+        {
+          "town": "Watertown",
+          "state": "MA",
+          "kind": "residence",
+          "years": "1983",
+          "sentence": "She was now a track coach at Boston University and living in Watertown, Massachusetts.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Cape Elizabeth",
+          "town": "Cape Elizabeth",
+          "years": null,
+          "sentence": "In high school she played J.V. basketball at Cape Elizabeth for three years as well as four years of varsity field hockey.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Bowdoin College",
+          "years": null,
+          "degree": null,
+          "sentence": "After three semesters there she returned to Bowdoin to finish her degree.",
+          "verified": true
+        },
+        {
+          "name": "North Carolina State",
+          "years": "1977",
+          "degree": null,
+          "sentence": "In 1977, after two years at Bowdoin, she accepted a running scholarship to North Carolina State, where she began concentrating solely on her running.",
+          "verified": true
+        }
+      ],
+      "occupation": "Track coach at Boston University; consultant to Nike; author and lecturer; race organizer",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Boston University, long distance coach",
+          "years": "1981-1983",
+          "sentence": "From 1981 through 1983, Benoit was Boston University’s long distance coach.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Beach to Beacon 10-K, Cape Elizabeth",
+          "years": "1997",
+          "sentence": "Starting in 1997 she organized a 10-K race in her hometown of Cape Elizabeth and called it the Beach to Beacon 10-K.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Running Tide; The Complete Book of Women’s Running",
+          "years": "1994",
+          "sentence": "She has been a consultant to Nike, Inc. since 1978, and she has also written an autobiography, Running Tide, as well as The Complete Book of Women’s Running, published in 1994.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Consultant to Nike, Inc.",
+          "years": "since 1978",
+          "sentence": "She has been a consultant to Nike, Inc. since 1978, and she has also written an autobiography, Running Tide, as well as The Complete Book of Women’s Running, published in 1994.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Country Runners",
+          "sentence": "Those who had the greatest influence on her were Ron Thompson, the coach of Country Runners, and Ron Kelly.",
+          "verified": true
+        },
+        {
+          "name": "Liberty AC",
+          "sentence": "Others praised by Benoit were Keith Weatherbie, the Cape Elizabeth boys coach who allowed her to run with the boys teams, and John Babington, coach of Liberty AC, who “provided me with great coaching and the first opportunity to compete at the national level.”",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "olympian",
+          "text": "Won the first women’s Olympic marathon, Los Angeles",
+          "year": 1984,
+          "count": null,
+          "sentence": "Her major achievements are threefold: She won the first women’s Olympic marathon ever held, in 1984 in Los Angeles; she is a two-time winner of the Boston Marathon, where she set a world record of 2:22:43 in 1983; and, two years later, she was honored with the prestigious Sullivan Award as the greatest woman athlete in the United States.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Two-time Boston Marathon winner (1979, 1983)",
+          "year": null,
+          "count": 2,
+          "sentence": "Her major achievements are threefold: She won the first women’s Olympic marathon ever held, in 1984 in Los Angeles; she is a two-time winner of the Boston Marathon, where she set a world record of 2:22:43 in 1983; and, two years later, she was honored with the prestigious Sullivan Award as the greatest woman athlete in the United States.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "World marathon record 2:22:43 at Boston",
+          "year": 1983,
+          "count": null,
+          "sentence": "Benoit crossed the finish in a new world record time of 2:22:43, and she’d beaten Roe’s Boston course record by about four minutes.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Sullivan Award as the greatest woman athlete in the United States",
+          "year": 1985,
+          "count": null,
+          "sentence": "Her major achievements are threefold: She won the first women’s Olympic marathon ever held, in 1984 in Los Angeles; she is a two-time winner of the Boston Marathon, where she set a world record of 2:22:43 in 1983; and, two years later, she was honored with the prestigious Sullivan Award as the greatest woman athlete in the United States.",
+          "verified": true,
+          "why": "'two years later' than the 1983 world record = 1985"
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Won the Olympic trials marathon in 2:31:41",
+          "year": 1984,
+          "count": null,
+          "sentence": "She underwent arthroscopic knee surgery on March 17, 1984, less than two months before she went on to win the Olympic trials marathon in 2:31:41, a feat that drew tremendous public attention to her running.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "9th in the 2000 Olympic trials marathon at age 42",
+          "year": 2000,
+          "count": null,
+          "sentence": "On a hot, humid day on a hilly course in Columbia, Benoit finished 9th in 2:39:59.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "American marathon record 2:35:15 at Boston",
+          "year": 1979,
+          "count": null,
+          "sentence": "She crossed the finish in 2:35:15 to establish a new American record, and erased Liane Winter’s course record of 2:42:24, set in 1975.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "American marathon record 2:21:21, Chicago",
+          "year": 1985,
+          "count": null,
+          "sentence": "As of 2000, Benoit still owned the American record in the marathon, 2:21:21, which is the second fastest time ever run by a woman.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "American record for 10 miles, 53:18",
+          "year": 1982,
+          "count": null,
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "World best for the half marathon, 1:08:31",
+          "year": 1984,
+          "count": null,
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "All America at 3,000 and 10,000 meters at Bowdoin",
+          "year": 1979,
+          "count": null,
+          "sentence": "She was 21 and still a student at Bowdoin College where that spring she had been named to All America at 3,000 and 10,000 meters.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "All-American in college cross country",
+          "year": null,
+          "count": null,
+          "sentence": "Later that fall, Benoit, who had been named an All-American in college cross country from 1972 through 1975, won the Division III National Cross Country Championships.",
+          "verified": true,
+          "why": "Bio says 1972 through 1975 as written, though she entered Bowdoin in 1975; kept as the bio states"
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Division III National Cross Country champion",
+          "year": 1979,
+          "count": null,
+          "sentence": "Later that fall, Benoit, who had been named an All-American in college cross country from 1972 through 1975, won the Division III National Cross Country Championships.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Women’s course record at Falmouth, Massachusetts",
+          "year": 1982,
+          "count": null,
+          "sentence": "Other outstanding achievements include a women’s course record at Falmouth, Massachusetts in 1982, and a fourth-place finish in the World Cross-Country Championships in 1983 in Gateshead, England.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "4th in the World Cross-Country Championships, Gateshead",
+          "year": 1983,
+          "count": null,
+          "sentence": "Other outstanding achievements include a women’s course record at Falmouth, Massachusetts in 1982, and a fourth-place finish in the World Cross-Country Championships in 1983 in Gateshead, England.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Brodrick Award, outstanding college cross country runner in the nation",
+          "year": 1979,
+          "count": null,
+          "sentence": "Among the awards she received were Brodrick Award in 1979 as the outstanding college cross country runner in the nation, and the Jesse Owens Award in 1984.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Jesse Owens Award",
+          "year": 1984,
+          "count": null,
+          "sentence": "Among the awards she received were Brodrick Award in 1979 as the outstanding college cross country runner in the nation, and the Jesse Owens Award in 1984.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Maine Sports Hall of Fame",
+          "year": 1984,
+          "count": null,
+          "sentence": "She was inducted into the Maine Sports Hall of Fame the same year and was also inducted into the National Boys and Girls Club Hall of Fame.",
+          "verified": true,
+          "why": "'the same year' as the 1984 Jesse Owens Award"
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "National Boys and Girls Club Hall of Fame",
+          "year": null,
+          "count": null,
+          "sentence": "She was inducted into the Maine Sports Hall of Fame the same year and was also inducted into the National Boys and Girls Club Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "New England Women’s Leadership Award",
+          "year": 1994,
+          "count": null,
+          "sentence": "In 1994, she received the New England Women’s Leadership Award.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Honorary degrees from Williams College and Colby-Sawyer College",
+          "year": null,
+          "count": 2,
+          "sentence": "Samuelson has also received honorary degrees from Williams College and Colby-Sawyer College.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran the Boston Marathon six times, 1979 through 1993",
+          "year": null,
+          "count": 6,
+          "sentence": "She ran the Boston Marathon six times from 1979 through 1993.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "25 marathons through age 42, winning nine",
+          "year": null,
+          "count": 9,
+          "sentence": "Through age 42, Benoit had run 25 marathons, winning nine.",
+          "verified": true,
+          "added": true,
+          "why": "count = the nine wins"
+        }
+      ],
+      "results": [
+        {
+          "event": "Roland Dyer Memorial Race",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "21:00",
+          "time_s": 1260,
+          "year": 1974,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "It was the 5-K event of the Maine Masters-sponsored road race season-opener, the Roland Dyer Memorial Race in March. Her time was recorded as 21:00.",
+          "verified": true
+        },
+        {
+          "event": "Bermuda marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:54",
+          "time_s": 10440,
+          "year": 1979,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She finished in 2:54.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:35:15",
+          "time_s": 9315,
+          "year": 1979,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She crossed the finish in 2:35:15 to establish a new American record, and erased Liane Winter’s course record of 2:42:24, set in 1975.",
+          "verified": true
+        },
+        {
+          "event": "Auckland marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:31:23",
+          "time_s": 9083,
+          "year": 1980,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1980, she ran another marathon in Auckland, New Zealand, clocking 2:31:23.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:30:16",
+          "time_s": 9016,
+          "year": 1981,
+          "place": 3,
+          "pr": false,
+          "surface": "road",
+          "sentence": "After a third-place showing at Boston in 1981 (2:30:16), Benoit was back again in 1983.",
+          "verified": true
+        },
+        {
+          "event": "Eugene marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:26:11",
+          "time_s": 8771,
+          "year": 1982,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "However, in September, 1982, she had run a 2:26:11 marathon in Eugene, Oregon, for the third fastest time in the world, and she’d run a 31:44 10-K.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:22:43",
+          "time_s": 8563,
+          "year": 1983,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Benoit crossed the finish in a new world record time of 2:22:43, and she’d beaten Roe’s Boston course record by about four minutes.",
+          "verified": true
+        },
+        {
+          "event": "Olympic trials marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:31:41",
+          "time_s": 9101,
+          "year": 1984,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She underwent arthroscopic knee surgery on March 17, 1984, less than two months before she went on to win the Olympic trials marathon in 2:31:41, a feat that drew tremendous public attention to her running.",
+          "verified": true
+        },
+        {
+          "event": "Olympic marathon, Los Angeles",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:24:52",
+          "time_s": 8692,
+          "year": 1984,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She finished 400 meters in front of Waitz in a time of 2:24:52, an amazing time considering the intense heat and humidity.",
+          "verified": true
+        },
+        {
+          "event": "Chicago Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:21:21",
+          "time_s": 8481,
+          "year": 1985,
+          "place": 2,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her record run was in the Chicago Marathon in October, 1985 when she finished 15 seconds behind Ingrid Kristiansen of Norway.",
+          "verified": true
+        },
+        {
+          "event": "Olympic trials marathon, Columbia",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:39:59",
+          "time_s": 9599,
+          "year": 2000,
+          "place": 9,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On a hot, humid day on a hilly course in Columbia, Benoit finished 9th in 2:39:59.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:36.48",
+          "time_s": 276,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "indoor",
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3000m",
+          "distance_km": 3.0,
+          "time_text": "8:53",
+          "time_s": 533,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:43",
+          "time_s": 943,
+          "year": 1980,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:43",
+          "time_s": 1903,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "53:18",
+          "time_s": 3198,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:08:31",
+          "time_s": 4111,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Among her other personal bests are: 4:36.48 for the indoor mile (1983); 8:53 for 3,000 meters (1983); 15:43 for 5-K (1980); 31:43 for 10-K; 53:18 (American record) for 10 miles (1982); 1:08:31 (world best) for the half-marathon (1984).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:44",
+          "time_s": 1904,
+          "year": 1982,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "However, in September, 1982, she had run a 2:26:11 marathon in Eugene, Oregon, for the third fastest time in the world, and she’d run a 31:44 10-K.",
+          "verified": true,
+          "added": true,
+          "why": "Year 1982 from the same sentence; place and venue not given"
+        },
+        {
+          "event": "Olympic trials qualifying marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:41:06",
+          "time_s": 9666,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Her 2:41:06 qualifying time gave her a 27th place ranking in the field, which included four Mainers.",
+          "verified": true,
+          "added": true,
+          "why": "Qualifying time for the February 2000 trials; race and year not named"
+        }
+      ],
+      "notable": [
+        "Won the first women’s Olympic marathon, Los Angeles 1984, in 2:24:52",
+        "Two-time Boston Marathon winner; world record 2:22:43 in 1983",
+        "American marathon record 2:21:21 at Chicago in October 1985, still hers as of 2000",
+        "Sullivan Award as the greatest woman athlete in the United States",
+        "Founded the Beach to Beacon 10-K in Cape Elizabeth in 1997",
+        "Life-sized statue of her at Fort Williams Park in Cape Elizabeth"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 14,
+      "name": "Ken Flanders",
+      "kind": "person",
+      "class_year": 1989,
+      "formal_name": null,
+      "nicknames": [
+        "Kenny"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Flanders, 5-foot-11 and 148 pounds, was born in Portland and went to Deering High.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Flanders, 5-foot-11 and 148 pounds, was born in Portland and went to Deering High.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Deering High",
+          "town": "Portland",
+          "years": null,
+          "sentence": "Flanders, 5-foot-11 and 148 pounds, was born in Portland and went to Deering High.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Northeastern University",
+          "years": "1971-76",
+          "degree": "Physical education major",
+          "sentence": "Recruited by Coach Everett Baker of Northeastern, Flanders got a running scholarship and majored in physical education from 1971-76.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "new_england_champion",
+          "text": "New England collegiate champion in the 2-mile and 6-mile",
+          "year": 1973,
+          "count": null,
+          "sentence": "Flanders went on to Northeastern University and, by 1973, he had been crowned New England collegiate champion in both the 2-mile and 6-mile.",
+          "verified": true,
+          "why": "Bio: 'by 1973'; the 6-mile was 1972 and the indoor 2-mile 1973"
+        },
+        {
+          "award_type": "other",
+          "text": "Seven wins in the Portland Boys Club Five Mile Race",
+          "year": null,
+          "count": 7,
+          "sentence": "And through this decade he would race to seven victories in his favorite race, the Portland Boys Club Five Mile Race.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Runner of the Year",
+          "year": 1980,
+          "count": null,
+          "sentence": "He was named Maine Runner of the Year in 1980, which many knowledgeable runners thought was somewhat belated.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Westbrook Rotary Patriots Day 2.25 Mile course record 10:13; three straight wins from 1968",
+          "year": null,
+          "count": 3,
+          "sentence": "While still in high school he won the Westbrook Rotary Patriots Day 2.25 Mile Race three straight years starting in 1968, setting a course record of 10:13.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Record 9:36 for the 2-mile at the Lewiston 3-in-1-Day Road Race, his first race",
+          "year": 1967,
+          "count": null,
+          "sentence": "He ran in the 2-mile and won in 9:36, a record.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "6th in the NCAA 6-mile, won by Steve Prefontaine",
+          "year": 1972,
+          "count": null,
+          "sentence": "In 1972, Flanders won the New England 6-Mile in 28:45, then went on to take 6th in the NCAAs, a race won by Steve Prefontaine.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Lewiston 3-in-1-Day Road Race",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:36",
+          "time_s": 576,
+          "year": 1967,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He ran in the 2-mile and won in 9:36, a record.",
+          "verified": true
+        },
+        {
+          "event": "Westbrook Rotary Patriots Day 2.25 Mile Race",
+          "distance_text": "2.25 mile",
+          "distance_km": 3.621,
+          "time_text": "10:13",
+          "time_s": 613,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "While still in high school he won the Westbrook Rotary Patriots Day 2.25 Mile Race three straight years starting in 1968, setting a course record of 10:13.",
+          "verified": true
+        },
+        {
+          "event": "New England 6-Mile",
+          "distance_text": "6 mile",
+          "distance_km": 9.656,
+          "time_text": "28:45",
+          "time_s": 1725,
+          "year": 1972,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 1972, Flanders won the New England 6-Mile in 28:45, then went on to take 6th in the NCAAs, a race won by Steve Prefontaine.",
+          "verified": true
+        },
+        {
+          "event": "New England Indoor Track and Field Championships",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "8:50",
+          "time_s": 530,
+          "year": 1973,
+          "place": 1,
+          "pr": true,
+          "surface": "indoor",
+          "sentence": "In 1973, at the New England Indoor Track and Field Championships, he ran a personal best 2-mile, winning in 8:50 while defeating talented Dan Moynahan of Tufts.",
+          "verified": true,
+          "why": "Bio calls 8:50 a personal best, though Gillespie's quote cites an 8:47 two-mile; kept as the bio states"
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "8:47",
+          "time_s": 527,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "He had ability at all distances, from an 8:47 two-mile to a sub-30:00 10-K on the track.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:04",
+          "time_s": 1444,
+          "year": 1981,
+          "place": 1,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His best time was 24:04 in 1981.",
+          "verified": true,
+          "why": "Place 1: he won three straight from 1979, so 1981 was a win"
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:12",
+          "time_s": 252,
+          "year": 1972,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Flanders best career times include: 1 mile, 4:12 in 1972; 3 miles, 13:55; 9 miles, 45:12; and 10 miles, 50:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "13:55",
+          "time_s": 835,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Flanders best career times include: 1 mile, 4:12 in 1972; 3 miles, 13:55; 9 miles, 45:12; and 10 miles, 50:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "9 mile",
+          "distance_km": 14.484,
+          "time_text": "45:12",
+          "time_s": 2712,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Flanders best career times include: 1 mile, 4:12 in 1972; 3 miles, 13:55; 9 miles, 45:12; and 10 miles, 50:33.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "50:33",
+          "time_s": 3033,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Flanders best career times include: 1 mile, 4:12 in 1972; 3 miles, 13:55; 9 miles, 45:12; and 10 miles, 50:33.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1970,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He won his first Portland Boys Club 5-Mile Race in 1970 and won it again in 1972. Then he won three straight, starting in 1979, for a total of seven victories.",
+          "verified": true,
+          "added": true,
+          "why": "First Boys Club win; no time given"
+        },
+        {
+          "event": "Portland Boys Club 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1972,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He won his first Portland Boys Club 5-Mile Race in 1970 and won it again in 1972. Then he won three straight, starting in 1979, for a total of seven victories.",
+          "verified": true,
+          "added": true,
+          "why": "No time given"
+        },
+        {
+          "event": "Portland Boys Club 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1979,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He won his first Portland Boys Club 5-Mile Race in 1970 and won it again in 1972. Then he won three straight, starting in 1979, for a total of seven victories.",
+          "verified": true,
+          "added": true,
+          "why": "First of three straight from 1979; no time given"
+        },
+        {
+          "event": "Portland Boys Club 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1980,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He won his first Portland Boys Club 5-Mile Race in 1970 and won it again in 1972. Then he won three straight, starting in 1979, for a total of seven victories.",
+          "verified": true,
+          "added": true,
+          "why": "Second of three straight from 1979; no time given"
+        }
+      ],
+      "notable": [
+        "Seven victories in his favourite race, the Portland Boys Club Five Mile Race; best 24:04 in 1981",
+        "New England collegiate champion in the 2-mile and 6-mile by 1973",
+        "6th in the 1972 NCAA 6-mile, a race won by Steve Prefontaine",
+        "Maine Runner of the Year 1980",
+        "Won his first race, the 1967 Lewiston 3-in-1-Day 2-mile, in a record 9:36",
+        "Among the first group inducted in 1989 with Joan Benoit, Bruce Bickford and Ralph Thomas"
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 16,
+      "name": "Ralph Thomas",
+      "kind": "person",
+      "class_year": 1989,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1935,
+      "died_year": null,
+      "hometown": {
+        "town": "Gardiner",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "He was a hero as well in his hometown of Gardiner.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Indian Island (Old Town)",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "A dark, muscular, barrel-chested runner, 5-foot-6 and 145 pounds, Thomas was born on Dec. 27, 1935 and grew up on Indian Island in Old Town.",
+          "verified": true
+        },
+        {
+          "town": "Gardiner",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1969",
+          "sentence": "Years later at the age of 33, he was living in Gardiner.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Independent contractor hauling chickens for processing; owned his own business",
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "olympic_trials",
+          "text": "Oldest man to qualify for the 1976 Olympic marathon trials, at 40",
+          "year": 1976,
+          "count": null,
+          "sentence": "He was the oldest man to qualify for the 1976 Olympic marathon trials at age 40, and donations from Maine’s runners, raised by Brian Gillespie, helped pay for his trip to Oregon to compete in the Trials.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "Two American age-group marathon records (2:23:30 at 39, 2:27:21 at 37)",
+          "year": null,
+          "count": 2,
+          "sentence": "It was one of two American age-group records he set in the marathon. His other national record was 2:27:21, run when he was 37.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Perry to Eastport 7 Mile course record, stood for many years",
+          "year": 1970,
+          "count": null,
+          "sentence": "Thomas won the shorter race, then entered the 7 miler and won that, too, setting a course record that stood for many years.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "State of Maine one-hour track record, 11.25 miles 114 yards",
+          "year": 1970,
+          "count": null,
+          "sentence": "Also in 1970, Thomas set a State of Maine one-hour track record of 11.25 miles, 114 yards, beating state college cross country champ Billy Wilson and Hillgrove.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Lost Valley 9.2 Mile course record 48:02, never beaten; four straight wins from 1971",
+          "year": null,
+          "count": 4,
+          "sentence": "At the Lost Valley 9.2 Mile Race in Auburn, Thomas won four straight years, starting in 1971, and set the course record of 48:02, which was never beaten over the history of the race.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Portland Elks Midi-Marathon four straight years",
+          "year": null,
+          "count": 4,
+          "sentence": "He also won the Portland Elks Midi-Marathon four straight years, beating runners like Hank Pfeifle, Chris Chambers, Tom Derderian, Terry Gallagher and Joe Dahl.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Bangor Labor Day 5 Mile course record 25:43; won twice (1971, 1975)",
+          "year": 1971,
+          "count": 2,
+          "sentence": "He twice won the Bangor Labor Day 5 Mile Race, first in 1971 when he set a course record of 25:43, and again in 1975, at age 39.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Champlain Valley Marathon course record 2:27:40",
+          "year": 1973,
+          "count": null,
+          "sentence": "He returned the following year to hack nine minutes off his time in recording 2:27:40, a course record.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Bay State Marathon course record 2:27:21",
+          "year": 1973,
+          "count": null,
+          "sentence": "Thomas won in a course record time of 2:27:21 for a two and a half minute victory over Larry Olson.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ranked 6th best marathoner in the country by Runners World",
+          "year": 1975,
+          "count": null,
+          "sentence": "Thomas was ranked by Runners World Magazine as the 6th best marathoner in the country in 1975.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "New England record in a 10-man 24-hour relay, more than 278 miles (world’s 9th best)",
+          "year": 1973,
+          "count": null,
+          "sentence": "When it was over they had set a New England record and logged the world’s 9th best distance ever run, more than 278 miles.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won Roland Dyer’s 1970 road racing point contest, more than doubling second place",
+          "year": 1970,
+          "count": null,
+          "sentence": "“Ralph Thomas made shambles of the 1970 contest [referring to Dyer’s road racing point system] as he more than doubled the score of second-placer Jerry Crommet,” Dyer wrote in his newsletter, The Pine Tree Road Runner.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Maine Sports Hall of Fame",
+          "year": 1990,
+          "count": null,
+          "sentence": "He was inducted into the Maine Sports Hall of Fame in 1990.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second in the 7.6-mile Mt. Washington Race in 1973 and 1974",
+          "year": null,
+          "count": 2,
+          "sentence": "He placed second in the 7.6-mile Mt. Washington Race in both 1973 and 1974.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "More than a dozen sub-2:30 marathons",
+          "year": null,
+          "count": null,
+          "sentence": "Over the course of his career Thomas ran more than a dozen sub-2:30 marathons.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran nearly 100 races in the 1970 road-racing season",
+          "year": 1970,
+          "count": null,
+          "sentence": "By the end of the 1970 road-racing season, in which Thomas ran nearly 100 races, Roland Dyer was raving about the Gardiner man.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Champlain Valley Marathon, Plattsburg",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:36:37",
+          "time_s": 9397,
+          "year": 1972,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "For example, in 1972 he won the Champlain Valley Marathon in Plattsburg, N.Y. in 2:36:37.",
+          "verified": true
+        },
+        {
+          "event": "Champlain Valley Marathon, Plattsburg",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:27:40",
+          "time_s": 8860,
+          "year": 1973,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He returned the following year to hack nine minutes off his time in recording 2:27:40, a course record.",
+          "verified": true
+        },
+        {
+          "event": "Bay State Marathon, Framingham",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:27:21",
+          "time_s": 8841,
+          "year": 1973,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Thomas won in a course record time of 2:27:21 for a two and a half minute victory over Larry Olson.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:23:30",
+          "time_s": 8610,
+          "year": 1975,
+          "place": 44,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His best was 2:23:30 for 44th place at Boston in 1975 when he was 39 years old.",
+          "verified": true
+        },
+        {
+          "event": "Olympic marathon trials, Oregon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:29",
+          "time_s": 8940,
+          "year": 1976,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He ran 2:29 in a wind storm.",
+          "verified": true
+        },
+        {
+          "event": "Littleton, N.H. 10-miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "51:36",
+          "time_s": 3096,
+          "year": 1973,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In one of them, a 10-miler, he whipped John Dimick by nearly 2 minutes in 51:36.",
+          "verified": true
+        },
+        {
+          "event": "Mt. Washington Race",
+          "distance_text": "7.6 mile",
+          "distance_km": 12.231,
+          "time_text": "1:09:37",
+          "time_s": 4177,
+          "year": null,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "One of those years he clocked 1:09:37, just 11 seconds behind the winner, Roland Cormier.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "51:14",
+          "time_s": 3074,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At age 43, he ran 10 miles in 51:14.",
+          "verified": true
+        },
+        {
+          "event": "Lost Valley 9.2 Mile Race, Auburn",
+          "distance_text": "9.2 mile",
+          "distance_km": 14.806,
+          "time_text": "48:02",
+          "time_s": 2882,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At the Lost Valley 9.2 Mile Race in Auburn, Thomas won four straight years, starting in 1971, and set the course record of 48:02, which was never beaten over the history of the race.",
+          "verified": true
+        },
+        {
+          "event": "Bangor Labor Day 5 Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "25:43",
+          "time_s": 1543,
+          "year": 1971,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He twice won the Bangor Labor Day 5 Mile Race, first in 1971 when he set a course record of 25:43, and again in 1975, at age 39.",
+          "verified": true
+        },
+        {
+          "event": "Roland Dyer 10-K, Portland",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:16",
+          "time_s": 2056,
+          "year": null,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "When he was 44 he took 2nd in the Roland Dyer 10-K in Portland, clocking 34:16; ran a time of 26:31 in the Portland Boys Club 5 Mile Race; beat Ralph Fletcher in a 10-K in Auburn in a time of 34:19; and won one of his favorite races, the Monmouth 15-K, in 50:45.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5 Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:31",
+          "time_s": 1591,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "When he was 44 he took 2nd in the Roland Dyer 10-K in Portland, clocking 34:16; ran a time of 26:31 in the Portland Boys Club 5 Mile Race; beat Ralph Fletcher in a 10-K in Auburn in a time of 34:19; and won one of his favorite races, the Monmouth 15-K, in 50:45.",
+          "verified": true
+        },
+        {
+          "event": "10-K, Auburn",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:19",
+          "time_s": 2059,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "When he was 44 he took 2nd in the Roland Dyer 10-K in Portland, clocking 34:16; ran a time of 26:31 in the Portland Boys Club 5 Mile Race; beat Ralph Fletcher in a 10-K in Auburn in a time of 34:19; and won one of his favorite races, the Monmouth 15-K, in 50:45.",
+          "verified": true
+        },
+        {
+          "event": "Monmouth 15-K",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "50:45",
+          "time_s": 3045,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "When he was 44 he took 2nd in the Roland Dyer 10-K in Portland, clocking 34:16; ran a time of 26:31 in the Portland Boys Club 5 Mile Race; beat Ralph Fletcher in a 10-K in Auburn in a time of 34:19; and won one of his favorite races, the Monmouth 15-K, in 50:45.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:40",
+          "time_s": 1480,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His lifetime bests included: 24:40 for five miles; 31:17 for 10-K, 1:06:39 for the half marathon, and 2:23:30 for the marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:17",
+          "time_s": 1877,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His lifetime bests included: 24:40 for five miles; 31:17 for 10-K, 1:06:39 for the half marathon, and 2:23:30 for the marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:06:39",
+          "time_s": 3999,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His lifetime bests included: 24:40 for five miles; 31:17 for 10-K, 1:06:39 for the half marathon, and 2:23:30 for the marathon.",
+          "verified": true
+        },
+        {
+          "event": "Bowdoin cage",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:43",
+          "time_s": 283,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "And one winter when Thomas was about 40, he ran a 4:43 indoor mile on one of the two slowest tracks in the state, Bowdoin’s cage.",
+          "verified": true
+        },
+        {
+          "event": "Joe’s Pizza 15-miler, Gardiner",
+          "distance_text": "15 mile",
+          "distance_km": 24.14,
+          "time_text": null,
+          "time_s": null,
+          "year": 1970,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The following May, 1970, Thomas was no longer a spectator at the Joe’s Pizza 15-miler in Gardiner. He ran this time and placed 2nd behind Rick Rowley, while beating the previous year’s winner, Bob Hillgrove.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Perry to Eastport 7 Mile Race",
+          "distance_text": "7 mile",
+          "distance_km": 11.265,
+          "time_text": null,
+          "time_s": null,
+          "year": 1970,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In July, he drove up to Perry to run in Dale Lincoln’s inaugural Perry to Eastport 7 Mile Race. ... Thomas won the shorter race, then entered the 7 miler and won that, too, setting a course record that stood for many years.",
+          "verified": true,
+          "added": true,
+          "why": "Inaugural race, July 4, 1970; time not given"
+        },
+        {
+          "event": "Bangor Labor Day 5 Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1975,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He twice won the Bangor Labor Day 5 Mile Race, first in 1971 when he set a course record of 25:43, and again in 1975, at age 39.",
+          "verified": true,
+          "added": true,
+          "why": "Second Bangor win; no time given"
+        }
+      ],
+      "notable": [
+        "Won the inaugural Perry to Eastport 7 Mile Race on July 4, 1970, setting a course record that stood for many years",
+        "More than a dozen sub-2:30 marathons; best 2:23:30 at Boston in 1975 at age 39",
+        "Two American age-group marathon records: 2:23:30 at 39 and 2:27:21 at 37",
+        "Oldest man to qualify for the 1976 Olympic marathon trials, at 40",
+        "Four straight wins at the Lost Valley 9.2 Mile Race from 1971; course record 48:02 never beaten",
+        "Took up running again at 33 in 1969 at the urging of Rev. John Noftel; Maine Sports Hall of Fame 1990"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 35,
+      "name": "Emery Plourde",
+      "kind": "person",
+      "class_year": 1990,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1920,
+      "died_year": null,
+      "hometown": {
+        "town": "North Caribou",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Born on Oct. 4, 1920, Plourde grew up on a small potato farm in North Caribou, and it was there on back country roads that he started running.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "North Caribou",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Born on Oct. 4, 1920, Plourde grew up on a small potato farm in North Caribou, and it was there on back country roads that he started running.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Caribou High School",
+          "town": "Caribou",
+          "years": "late 1930s-1941",
+          "sentence": "Emery Plourde competed during the late 1930s and early 1940s, first for Caribou High School and later at Seton Hall University.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Seton Hall University",
+          "years": null,
+          "degree": null,
+          "sentence": "Plourde decided on Seton Hall.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "official",
+          "where": "Official starter, Caribou High School track and cross country meets and area road races",
+          "years": null,
+          "sentence": "During the years since, Plourde served as official starter at track and cross country meets at Caribou High School. He also served as starter for area road races.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "national_champion",
+          "text": "Won the indoor mile at the National Interscholastic Indoor Track Championship (Madison Square Garden)",
+          "year": 1941,
+          "count": null,
+          "sentence": "He was state champion in track and cross country, set seven county and state records, and won the indoor mile in the National Interscholastic Indoor Track Championship in 1941.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd in the National Prep School Cross Country Championship, Elizabeth Park, N.J.",
+          "year": 1941,
+          "count": null,
+          "sentence": "In the fall of ’41, he took second in the National Prep School Cross Country Championships at Elizabeth Park, N.J.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "Seven county and state records; Caribou Rotary Club special award",
+          "year": 1940,
+          "count": 7,
+          "sentence": "That year he was presented with a special award by the Caribou Rotary Club for setting seven county and state records.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State cross country champion",
+          "year": 1939,
+          "count": null,
+          "sentence": "In 1939, in the absence of the Toothaker twins who had graduated the previous June, Plourde won the state cross country meet and also placed second in the New England’s at Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd in the New England cross country championship, Boston",
+          "year": 1939,
+          "count": null,
+          "sentence": "In 1939, in the absence of the Toothaker twins who had graduated the previous June, Plourde won the state cross country meet and also placed second in the New England’s at Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Won the mile and 880 at the state outdoor track meet, records in both",
+          "year": 1940,
+          "count": 2,
+          "sentence": "In 1940, he won both the mile and 880 in the state outdoor track meet, setting records in both events.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the New Jersey Schoolboy Cross Country Championships at Seton Hall",
+          "year": 1940,
+          "count": null,
+          "sentence": "Later that fall, he won the New Jersey Schoolboy Cross Country Championships held at Seton Hall.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Aroostook County mile record 4:30.4, held over 40 years",
+          "year": 1940,
+          "count": null,
+          "sentence": "In 1940, Plourde set an Aroostook County mile record of 4:30.4, which held for over 40 years.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Caribou won the State Cross Country Championship",
+          "year": 1938,
+          "count": null,
+          "sentence": "Plourde’s team at Caribou won the State Cross Country Championship in 1938.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "15th in the New England Cross Country Championship, Providence",
+          "year": 1938,
+          "count": null,
+          "sentence": "In the fall of 1938, Plourde took 15th in the New England Cross Country Championship at Providence, R.I.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd in the Penn Relays two-mile relay with Seton Hall",
+          "year": 1942,
+          "count": null,
+          "sentence": "He was a member of that school’s two-mile relay team which took third in the Penn Relays in 1942.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "National runner-up in cross country (Seton Hall)",
+          "year": null,
+          "count": null,
+          "sentence": "He was also national runner-up in cross country.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won a 1000-yard handicap race at the New York Knights of Columbus Indoor Meet, Madison Square Garden",
+          "year": 1942,
+          "count": null,
+          "sentence": "Also in 1942, Plourde won a 1000-yard handicap race at the New York Knights of Columbus Indoor Meet at Madison Square Garden.",
+          "verified": true
+        },
+        {
+          "award_type": "military",
+          "text": "Served in the Army Air Corps during WWII",
+          "year": null,
+          "count": null,
+          "sentence": "After college he served in the Army Air Corps during WWII, and after the war he married and raised a family of six children.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd in the 1938 state cross country meet at Orono behind the Toothaker twins",
+          "year": 1938,
+          "count": null,
+          "sentence": "Plourde placed third in the race behind the Toothaker twins from Phillips High.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran the two fastest miles in New England as a senior",
+          "year": null,
+          "count": null,
+          "sentence": "Among his fondest memories were competing against national and Olympic steeplechase bronze medalist Joe McCluskey, running the two fastest miles in New England as a senior, and doubling in the mile and half mile at Portland in record time in atrocious weather conditions.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Caribou against the Maine freshmen",
+          "distance_text": "2.5 mile",
+          "distance_km": 4.023,
+          "time_text": "13:03.25",
+          "time_s": 783,
+          "year": 1938,
+          "place": 1,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Plourde won the race and came within three-tenths of a second of the course record, covering the 2.5-mile route in 13:03.25.",
+          "verified": true
+        },
+        {
+          "event": "Aroostook County mile record",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:30.4",
+          "time_s": 270,
+          "year": 1940,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 1940, Plourde set an Aroostook County mile record of 4:30.4, which held for over 40 years.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Won the indoor mile at the National Interscholastic Indoor Track Championship at Madison Square Garden in 1941",
+        "Set seven county and state records; Caribou Rotary Club special award in 1940",
+        "Aroostook County mile record 4:30.4 in 1940 stood for over 40 years",
+        "Picked potatoes all day in the harvest, then went out running at eight at night",
+        "Seton Hall two-mile relay 3rd at the 1942 Penn Relays; national cross country runner-up",
+        "Official starter at Caribou High School meets and area road races for years"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 31,
+      "name": "Robin Emery-Rappa",
+      "kind": "person",
+      "class_year": 1990,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1946,
+      "died_year": null,
+      "hometown": {
+        "town": "Ellsworth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Born in 1946, Emery grew up in Pennsylvania and Ellsworth, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": null,
+          "state": "PA",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Born in 1946, Emery grew up in Pennsylvania and Ellsworth, Maine.",
+          "verified": true
+        },
+        {
+          "town": "Ellsworth",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Born in 1946, Emery grew up in Pennsylvania and Ellsworth, Maine.",
+          "verified": true
+        },
+        {
+          "town": "Ellsworth",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "An elementary school teacher for many years, in Ellsworth and later in Norfolk, Mass., Emery competed for several clubs, including the Liberty AC, the Seacoast Striders, Down East Striders, and Hog Bay Trotters.",
+          "verified": true
+        },
+        {
+          "town": "Norfolk",
+          "state": "MA",
+          "kind": "worked",
+          "years": null,
+          "sentence": "An elementary school teacher for many years, in Ellsworth and later in Norfolk, Mass., Emery competed for several clubs, including the Liberty AC, the Seacoast Striders, Down East Striders, and Hog Bay Trotters.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Allegheny College",
+          "years": null,
+          "degree": "Teaching degree",
+          "sentence": "There were no competitive sports offered for women at her high school, nor at Allegheny College where Emery got her teaching degree.",
+          "verified": true
+        }
+      ],
+      "occupation": "Elementary school teacher, in Ellsworth and later Norfolk, Mass.",
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Liberty AC",
+          "sentence": "An elementary school teacher for many years, in Ellsworth and later in Norfolk, Mass., Emery competed for several clubs, including the Liberty AC, the Seacoast Striders, Down East Striders, and Hog Bay Trotters.",
+          "verified": true
+        },
+        {
+          "name": "Seacoast Striders",
+          "sentence": "An elementary school teacher for many years, in Ellsworth and later in Norfolk, Mass., Emery competed for several clubs, including the Liberty AC, the Seacoast Striders, Down East Striders, and Hog Bay Trotters.",
+          "verified": true
+        },
+        {
+          "name": "Down East Striders",
+          "sentence": "An elementary school teacher for many years, in Ellsworth and later in Norfolk, Mass., Emery competed for several clubs, including the Liberty AC, the Seacoast Striders, Down East Striders, and Hog Bay Trotters.",
+          "verified": true
+        },
+        {
+          "name": "Hog Bay Trotters",
+          "sentence": "An elementary school teacher for many years, in Ellsworth and later in Norfolk, Mass., Emery competed for several clubs, including the Liberty AC, the Seacoast Striders, Down East Striders, and Hog Bay Trotters.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Runner of the Year 1976, 1980 and 1986",
+          "year": null,
+          "count": 3,
+          "sentence": "She was named Runner of the Year in 1976, 1980, and 1986, but she would likely have won the award numerous other years if the award had been in existence for women.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "More road race wins than any woman in Maine running history, an estimated 255",
+          "year": null,
+          "count": 255,
+          "sentence": "Robin Emery has won more road races in Maine than any woman in Maine running history.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "13 wins in the Portland Boys Club 5-Mile Race",
+          "year": null,
+          "count": 13,
+          "sentence": "Among her estimated 255 victories were 13 first-place finishers in the Portland Boys Club 5-Mile Race and 14 wins in the Bangor Labor Day 5-Mile Road Race.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "14 wins in the Bangor Labor Day 5-Mile Road Race, the last at age 51",
+          "year": null,
+          "count": 14,
+          "sentence": "Among her estimated 255 victories were 13 first-place finishers in the Portland Boys Club 5-Mile Race and 14 wins in the Bangor Labor Day 5-Mile Road Race. Her last win at Bangor came at age 51.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Won the masters division of the Tufts 10-K, $500 prize",
+          "year": 1991,
+          "count": null,
+          "sentence": "But her greatest moment was when she won the master’s division in the Tufts 10-K in 1991, netting her a $500 cash prize.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bangor Labor Day race dedicated in her honor",
+          "year": 1999,
+          "count": null,
+          "sentence": "The following year race organizers dedicated the race in her honor.",
+          "verified": true,
+          "why": "1998 win, 'The following year' = 1999"
+        }
+      ],
+      "results": [
+        {
+          "event": "Portland Boys Club 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "29:06",
+          "time_s": 1746,
+          "year": 1981,
+          "place": 1,
+          "pr": true,
+          "surface": "road",
+          "sentence": "She won the Portland Boys Club 5-Miler an outstanding 13 times, with a personal best of 29:06 in 1981.",
+          "verified": true,
+          "why": "Place 1 inferred: the 29:06 personal best sits inside the sentence about her 13 wins"
+        },
+        {
+          "event": "Bangor Labor Day 5-Mile Road Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "30:01",
+          "time_s": 1801,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She won the Bangor Labor Day 5-Miler 14 times, with a best of 30:01.",
+          "verified": true,
+          "why": "Place 1 inferred the same way from her 14 wins"
+        },
+        {
+          "event": "Portland Boys Club 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "33:04",
+          "time_s": 1984,
+          "year": 1972,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "One of her most memorable races was her first Portland Boys Club race in 1972 when she ran 33:04.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:30",
+          "time_s": 12600,
+          "year": 1977,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Emery ran her first Boston Marathon in 1977, which she finished in 3:30.",
+          "verified": true
+        },
+        {
+          "event": "Bangor Labor Day 5-Mile Road Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1998,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She came up to Bangor on Labor Day that year, just a month shy of her 52nd birthday, and took first place among the women.",
+          "verified": true,
+          "added": true,
+          "why": "Her last Bangor win, at 51; women's division; no time given"
+        },
+        {
+          "event": "Brewer track meet (first race)",
+          "distance_text": "880 yards",
+          "distance_km": 0.805,
+          "time_text": null,
+          "time_s": null,
+          "year": 1971,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Her first race was in 1971 at a track meet in Brewer, and Emery was the only one entered in the 880 that day. “So they dragged two girls out of the stands to start the race and then they dropped out,” said Emery.",
+          "verified": true,
+          "added": true,
+          "why": "Place not stated; the two other entrants dropped out"
+        }
+      ],
+      "notable": [
+        "More road race wins than any woman in Maine running history, an estimated 255",
+        "13 wins in the Portland Boys Club 5-Mile Race and 14 in the Bangor Labor Day 5-Mile",
+        "Last Bangor Labor Day win at 51 in 1998; the race was dedicated in her honor the next year",
+        "Runner of the Year in 1976, 1980 and 1986",
+        "First race, an 880 at a Brewer track meet in 1971: two girls were dragged out of the stands to make a field",
+        "Won the masters division of the Tufts 10-K in 1991"
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    }
+  ]
+}

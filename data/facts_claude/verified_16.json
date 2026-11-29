@@ -1,0 +1,1959 @@
+{
+  "batch": 16,
+  "inductees": [
+    {
+      "page_id": 518,
+      "name": "Mount Desert Island Marathon and Half",
+      "kind": "race",
+      "class_year": 2018,
+      "formal_name": "Mount Desert Island Marathon & Half",
+      "nicknames": [
+        "MDI Marathon",
+        "Big Sur East"
+      ],
+      "born_year": 2002,
+      "died_year": null,
+      "hometown": null,
+      "places": [],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Mount Desert Island Marathon",
+          "years": "2002",
+          "sentence": "Back in 1980 when Gary Allen met Fred Lebow, the master of the New York City Marathon, Gary had what he describes as “a light bulb moment” and thought “I need to do this in Maine”. His vision never dimmed and 22 years later in 2002 the MDI Marathon was born with a mere 392 finishers.",
+          "verified": true,
+          "why": "race entity: Gary Allen's 1980 idea, 'in 2002 the MDI Marathon was born'; no named founder role stated beyond that"
+        }
+      ],
+      "clubs": [],
+      "awards": [],
+      "results": [],
+      "notable": [
+        "Founded in 2002 from Gary Allen's 1980 idea after meeting Fred Lebow; 392 finishers in its first year",
+        "Marketed as \"Big Sur East\" for its hilly, scenic course in a remote part of Maine at the end of tourist season",
+        "A relay was added in 2007 when entries levelled off at 650; a half marathon was added in 2013 and entries jumped to 1000",
+        "1324 runners by 2016, drawn from 47 states and 7 countries; 12% qualify for Boston",
+        "Free 1.8 mile Breakfast Fun Run the Saturday before the race, a 23-page online handbook, a pre-race dinner with speakers such as Joan Samuelson, Sheri Piers, Dick Beardsley and Louis Luchini"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true,
+          "why": "bio title: 'Mount Desert Island Marathon & Half'"
+        },
+        "born_year": {
+          "verified": true,
+          "added": true,
+          "why": "race, not a person: bio says 'in 2002 the MDI Marathon was born with a mere 392 finishers'"
+        },
+        "died_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 583,
+      "name": "Andrew Spaulding",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [
+        "Andy"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Freeport",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Andy Spaulding of Freeport is the first Maine finisher of the 5th annual People’s Beach to Beacon road race in Cape Elizabeth.",
+        "verified": true,
+        "why": "2002 photo caption: 'Andy Spaulding of Freeport'"
+      },
+      "places": [
+        {
+          "town": "Freeport",
+          "state": "ME",
+          "kind": "residence",
+          "years": "2002",
+          "sentence": "Andy Spaulding of Freeport is the first Maine finisher of the 5th annual People’s Beach to Beacon road race in Cape Elizabeth.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Searsport High School",
+          "town": null,
+          "years": null,
+          "sentence": "Andy ran cross-country at Searsport High School, part of the 1987 and 1988 State Champion teams.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": null,
+          "degree": null,
+          "sentence": "He continued running at the University of Maine, placing 3rd in the North Atlantic Conference 10,000 and 6th in the New England Outdoor Track and Field Championship 10,000.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "club_founder",
+          "where": "Dirigo Running Club",
+          "years": "2002",
+          "sentence": "In 2002 Andy co-founded the Dirigo Running Club with Todd Coffin, Barry Logan, and Ethan Hemphill.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Greater Lowell Road Runners",
+          "sentence": "While competing for the Greater Lowell Road Runners, Spaulding ran 30:19 over 10,000 meters and placed third in the 1997 USATF-NE 5K Road Championships in 14:41.",
+          "verified": true
+        },
+        {
+          "name": "Dirigo Running Club",
+          "sentence": "In 2002 Andy co-founded the Dirigo Running Club with Todd Coffin, Barry Logan, and Ethan Hemphill.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Searsport state champion cross country teams",
+          "year": 1988,
+          "count": 2,
+          "sentence": "Andy ran cross-country at Searsport High School, part of the 1987 and 1988 State Champion teams.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd overall at the 1988 state cross country meet",
+          "year": 1988,
+          "count": null,
+          "sentence": "He finished 3rd overall in 1988.",
+          "verified": true,
+          "why": "'He finished 3rd overall in 1988' follows the state champion team sentence; meet not named"
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Class C 3200m state champion, senior year",
+          "year": null,
+          "count": 1,
+          "sentence": "In outdoor track, Spaulding ran 4:30 and 9:41, winning the Class C 3200m State Championship his senior year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd in North Atlantic Conference 10,000; 6th in New England Outdoor 10,000",
+          "year": null,
+          "count": null,
+          "sentence": "He continued running at the University of Maine, placing 3rd in the North Atlantic Conference 10,000 and 6th in the New England Outdoor Track and Field Championship 10,000.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd at USATF-NE 5K Road Championships",
+          "year": 1997,
+          "count": null,
+          "sentence": "While competing for the Greater Lowell Road Runners, Spaulding ran 30:19 over 10,000 meters and placed third in the 1997 USATF-NE 5K Road Championships in 14:41.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine division winner, TD Beach to Beacon 10K, 2001 and 2002",
+          "year": 2002,
+          "count": 2,
+          "sentence": "He has won the Maine division of the TD Beach to Beacon 10K twice, in 2001 and 2002, and also won the TDB2B Maine Masters division on two occasions.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "TD Beach to Beacon Maine Masters division winner, twice",
+          "year": null,
+          "count": 2,
+          "sentence": "He has won the Maine division of the TD Beach to Beacon 10K twice, in 2001 and 2002, and also won the TDB2B Maine Masters division on two occasions.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Wins at Hancock 10 Miler, Camden 10k, Midwinter Classic 10M, Bridgton 4 on the 4th, Oxford Hills 8K",
+          "year": null,
+          "count": 5,
+          "sentence": "Spaulding’s other notable victories include the Hancock 10 Miler, Camden 10k, Midwinter Classic 10M, Bridgton 4 on the 4th , and the Oxford Hills 8K.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "15th at USATF Masters Club XC Nationals 2011; competed 2011, 2012, 2014, 2015, 2019",
+          "year": 2011,
+          "count": 5,
+          "sentence": "Spaulding competed in the USATF Master’s Club XC Nationals in 2011, 2012, 2014, 2015, and 2019, with a 15th place finish in 2011.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "4:30",
+          "time_s": 270,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In outdoor track, Spaulding ran 4:30 and 9:41, winning the Class C 3200m State Championship his senior year.",
+          "verified": true,
+          "why": "bio gives 4:30 and 9:41 in outdoor track without naming distances; left null"
+        },
+        {
+          "event": null,
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "9:41",
+          "time_s": 581,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In outdoor track, Spaulding ran 4:30 and 9:41, winning the Class C 3200m State Championship his senior year.",
+          "verified": true,
+          "why": "bio gives 4:30 and 9:41 in outdoor track without naming distances; left null"
+        },
+        {
+          "event": "Las Vegas Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:27:54",
+          "time_s": 8874,
+          "year": 2000,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He ran a PR of 2:27:54 at the 2000 Las Vegas Marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10,000m",
+          "distance_km": 10,
+          "time_text": "30:19",
+          "time_s": 1819,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "While competing for the Greater Lowell Road Runners, Spaulding ran 30:19 over 10,000 meters and placed third in the 1997 USATF-NE 5K Road Championships in 14:41.",
+          "verified": true
+        },
+        {
+          "event": "USATF-NE 5K Road Championships",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:41",
+          "time_s": 881,
+          "year": 1997,
+          "place": 3,
+          "pr": true,
+          "surface": "road",
+          "sentence": "While competing for the Greater Lowell Road Runners, Spaulding ran 30:19 over 10,000 meters and placed third in the 1997 USATF-NE 5K Road Championships in 14:41.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:06",
+          "time_s": 1866,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K- 30:19 (track); 31:06 (road)",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:07:50",
+          "time_s": 4070,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "13.1M- 1:07:50",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Started running in 8th grade after his father Bruce took up running; Bruce's only head-to-head win over him came at the Great Cranberry Island 5k",
+        "Ran a 2:27:54 marathon PR at the 2000 Las Vegas Marathon; twice finished the Disney and Pittsburgh marathons",
+        "Won the Maine division of the TD Beach to Beacon 10K in 2001 and 2002 and the Maine Masters division twice",
+        "Co-founded the Dirigo Running Club in 2002 with Todd Coffin, Barry Logan and Ethan Hemphill",
+        "PRs: 5K 14:41, 10K 30:19 track, half marathon 1:07:50, marathon 2:27:54"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true
+        },
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 573,
+      "name": "Gladys Ganiel O'Neill",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Harrington",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "Gladys started running when she was in eighth grade at Harrington Elementary School (HES).",
+        "verified": true,
+        "why": "inferred from 'eighth grade at Harrington Elementary School'; bio never says 'of Harrington', kind left unclear"
+      },
+      "places": [
+        {
+          "town": "Dublin",
+          "state": null,
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "After graduating from Providence, Gladys moved to Dublin, Ireland, and earned an M.A. and Ph.D. in Politics at University College Dublin.",
+          "verified": true
+        },
+        {
+          "town": "Dublin",
+          "state": null,
+          "kind": "worked",
+          "years": null,
+          "sentence": "She has since worked as an academic social scientist at Trinity College Dublin and Queen’s University Belfast.",
+          "verified": true
+        },
+        {
+          "town": "Belfast",
+          "state": null,
+          "kind": "worked",
+          "years": null,
+          "sentence": "She has since worked as an academic social scientist at Trinity College Dublin and Queen’s University Belfast.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Narraguagus High School",
+          "town": null,
+          "years": "1991-1995",
+          "sentence": "At Narraguagus High School (1991-1995), Gladys was one of Maine’s top female high school runners.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Providence College",
+          "years": "1995-1999",
+          "degree": null,
+          "sentence": "Gladys earned a scholarship to Providence College to run for legendary coach Ray Treacy (1995-1999).",
+          "verified": true
+        },
+        {
+          "name": "University College Dublin",
+          "years": null,
+          "degree": "M.A. and Ph.D. in Politics",
+          "sentence": "After graduating from Providence, Gladys moved to Dublin, Ireland, and earned an M.A. and Ph.D. in Politics at University College Dublin.",
+          "verified": true
+        }
+      ],
+      "occupation": "Academic social scientist at Trinity College Dublin and Queen's University Belfast",
+      "roles": [
+        {
+          "role": "board",
+          "where": "Athletics Northern Ireland",
+          "years": "2011-2014",
+          "sentence": "She served a term as a member of the Board of Athletics Northern Ireland (2011-2014), the governing body for the sport in the region; and has been a member of the governing committees of Abbey Athletics Club and North Belfast Harriers, specializing on communications and promoting the clubs online.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Abbey Athletics Club and North Belfast Harriers governing committees",
+          "years": null,
+          "sentence": "She served a term as a member of the Board of Athletics Northern Ireland (2011-2014), the governing body for the sport in the region; and has been a member of the governing committees of Abbey Athletics Club and North Belfast Harriers, specializing on communications and promoting the clubs online.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Abbey Athletics Club",
+          "sentence": "She served a term as a member of the Board of Athletics Northern Ireland (2011-2014), the governing body for the sport in the region; and has been a member of the governing committees of Abbey Athletics Club and North Belfast Harriers, specializing on communications and promoting the clubs online.",
+          "verified": true
+        },
+        {
+          "name": "North Belfast Harriers",
+          "sentence": "She served a term as a member of the Board of Athletics Northern Ireland (2011-2014), the governing body for the sport in the region; and has been a member of the governing committees of Abbey Athletics Club and North Belfast Harriers, specializing on communications and promoting the clubs online.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "6th at Footlocker National Cross Country Championship",
+          "year": 1994,
+          "count": null,
+          "sentence": "She placed sixth in the 1994 Footlocker National Cross Country Championship.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Three State Class C cross country titles",
+          "year": null,
+          "count": 3,
+          "sentence": "She won three State Class C cross country titles, three State Class C 3200m titles, and two State Class C 1600m titles.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Three State Class C 3200m titles",
+          "year": null,
+          "count": 3,
+          "sentence": "She won three State Class C cross country titles, three State Class C 3200m titles, and two State Class C 1600m titles.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Two State Class C 1600m titles",
+          "year": null,
+          "count": 2,
+          "sentence": "She won three State Class C cross country titles, three State Class C 3200m titles, and two State Class C 1600m titles.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Five cross country course records in Washington and Hancock Counties",
+          "year": null,
+          "count": 5,
+          "sentence": "She also held five cross-country course records in Washington and Hancock Counties.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Led Narraguagus to State Class C team cross country championship",
+          "year": 1992,
+          "count": 1,
+          "sentence": "She led Narraguagus to the 1992 State Class C team cross country championship.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Member of Providence's NCAA Division I cross country championship team",
+          "year": 1995,
+          "count": 1,
+          "sentence": "She was part of the team that won the 1995 NCAA Division I cross country championship.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Two-time ECAC champion at 10,000m (1998, 1999)",
+          "year": 1999,
+          "count": 2,
+          "sentence": "She was also a two-time East Coast Athletic Conference Champion at 10,000m (1998, 1999), New England Champion at 3,000m (1998), and 13th at 10,000m at NCAA Division I Championship (1998).",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "New England champion at 3,000m",
+          "year": 1998,
+          "count": 1,
+          "sentence": "She was also a two-time East Coast Athletic Conference Champion at 10,000m (1998, 1999), New England Champion at 3,000m (1998), and 13th at 10,000m at NCAA Division I Championship (1998).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "13th at 10,000m, NCAA Division I Championship",
+          "year": 1998,
+          "count": null,
+          "sentence": "She was also a two-time East Coast Athletic Conference Champion at 10,000m (1998, 1999), New England Champion at 3,000m (1998), and 13th at 10,000m at NCAA Division I Championship (1998).",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "Multiple academic All-American",
+          "year": null,
+          "count": null,
+          "sentence": "She was a multiple academic all-American and won the 1999 Walter Byers Award for the top student-athlete in the NCAA.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Walter Byers Award, top student-athlete in the NCAA",
+          "year": 1999,
+          "count": 1,
+          "sentence": "She was a multiple academic all-American and won the 1999 Walter Byers Award for the top student-athlete in the NCAA.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented Ireland and Northern Ireland at major international championships",
+          "year": null,
+          "count": null,
+          "sentence": "She continued to run post-collegiately and upon gaining Irish citizenship represented both Ireland and Northern Ireland at major international championships.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd in the Irish National Marathon Championship at age 42",
+          "year": 2019,
+          "count": null,
+          "sentence": "In 2019, at age 42, she set a personal record of 2.36.42 at the Dublin Marathon, placing third in the Irish National Marathon Championship.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "33rd at European Marathon Championships, Berlin; Team Ireland 8th",
+          "year": 2018,
+          "count": null,
+          "sentence": "In 2018, she ran 2.42.42 on a warm and sunny day to finish 33rd at the European Marathon Championships in Berlin, helping Team Ireland finish 8th.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "12th in the Commonwealth Games marathon for Northern Ireland, Glasgow",
+          "year": 2014,
+          "count": null,
+          "sentence": "In 2014, she ran the Marathon for Northern Ireland at the Commonwealth Games in Glasgow, placing 12th in 2.40.29, in what was then her second fastest time ever.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ireland's alternate for the marathon at the Rio Olympics",
+          "year": 2016,
+          "count": null,
+          "sentence": "She was selected as Ireland’s alternate for the Marathon in the 2016 Rio Olympics.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented Ireland in the half marathon at the European Championships",
+          "year": 2016,
+          "count": null,
+          "sentence": "She also represented Ireland in the Half-Marathon at the 2016 European Championships and at the 2013 European Mountain Running Championships.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented Ireland at the European Mountain Running Championships",
+          "year": 2013,
+          "count": null,
+          "sentence": "She also represented Ireland in the Half-Marathon at the 2016 European Championships and at the 2013 European Mountain Running Championships.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Scored more than 1,000 points in her high school basketball career",
+          "year": null,
+          "count": null,
+          "sentence": "She also scored more than 1,000 points during her basketball career.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "10,000m",
+          "distance_km": 10,
+          "time_text": "34:57",
+          "time_s": 2097,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Her best time at 10,000m was 34.57.",
+          "verified": true
+        },
+        {
+          "event": "Dublin Marathon (Irish National Marathon Championship)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:36:42",
+          "time_s": 9402,
+          "year": 2019,
+          "place": 3,
+          "pr": true,
+          "surface": "road",
+          "sentence": "In 2019, at age 42, she set a personal record of 2.36.42 at the Dublin Marathon, placing third in the Irish National Marathon Championship.",
+          "verified": true,
+          "why": "fixed: 3rd place is in the Irish National Marathon Championship held within the Dublin Marathon, not the overall race"
+        },
+        {
+          "event": "European Marathon Championships, Berlin",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:42:42",
+          "time_s": 9762,
+          "year": 2018,
+          "place": 33,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 2018, she ran 2.42.42 on a warm and sunny day to finish 33rd at the European Marathon Championships in Berlin, helping Team Ireland finish 8th.",
+          "verified": true
+        },
+        {
+          "event": "Commonwealth Games Marathon, Glasgow",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:40:29",
+          "time_s": 9629,
+          "year": 2014,
+          "place": 12,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 2014, she ran the Marathon for Northern Ireland at the Commonwealth Games in Glasgow, placing 12th in 2.40.29, in what was then her second fastest time ever.",
+          "verified": true
+        },
+        {
+          "event": "Dublin Rock n' Roll Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:15:08",
+          "time_s": 4508,
+          "year": 2013,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Half Marathon: 75.08 (Dublin Rock n’ Roll, 2013)",
+          "verified": true
+        },
+        {
+          "event": "Swords 10k, Dublin",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:42",
+          "time_s": 2082,
+          "year": 2013,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10k Road: 34.42 (Swords 10k, Dublin, 2013)",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Sixth at the 1994 Footlocker National Cross Country Championship while at Narraguagus High School",
+        "Won three Class C cross country, three 3200m and two 1600m state titles; held five course records in Washington and Hancock Counties",
+        "Member of Providence College's 1995 NCAA Division I cross country championship team; 1999 Walter Byers Award winner",
+        "Marathon PR 2:36:42 at the 2019 Dublin Marathon at age 42, third in the Irish National Championship",
+        "Ran the marathon for Northern Ireland at the 2014 Commonwealth Games (12th) and for Ireland at the 2018 European Championships (33rd)",
+        "Earned an M.A. and Ph.D. in Politics at University College Dublin; academic at Trinity College Dublin and Queen's University Belfast"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true
+        },
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 578,
+      "name": "Glendon Rand",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Orrington",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Rand is a life-long resident of Orrington and enjoys an active lifestyle with his three sons, Luke, Colby, and Dixon.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Orrington",
+          "state": "ME",
+          "kind": "residence",
+          "years": "life-long",
+          "sentence": "Rand is a life-long resident of Orrington and enjoys an active lifestyle with his three sons, Luke, Colby, and Dixon.",
+          "verified": true
+        },
+        {
+          "town": "Brewer",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1985-",
+          "sentence": "Rand began his career as a science teacher at Brewer High in 1985 and has coached seventy- three seasons and is currently the head cross country and outdoor track coach.",
+          "verified": true,
+          "why": "science teacher at Brewer High since 1985"
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Brewer High",
+          "town": null,
+          "years": null,
+          "sentence": "A parent-teacher conference between his mom and biology teacher (who just happened to be the Brewer High cross-country coach) changed his life as it led to his teacher recommending that he join the outdoor track team.",
+          "verified": true,
+          "why": "attendance implied: his biology teacher was the Brewer High XC coach and he holds Brewer High school records"
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": null,
+          "degree": null,
+          "sentence": "At the University of Maine, Rand competed for the Black Bears.",
+          "verified": true
+        }
+      ],
+      "occupation": "Science teacher at Brewer High since 1985; head cross country and outdoor track coach",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Brewer High (head cross country and outdoor track)",
+          "years": null,
+          "sentence": "Rand began his career as a science teacher at Brewer High in 1985 and has coached seventy- three seasons and is currently the head cross country and outdoor track coach.",
+          "verified": true,
+          "why": "fixed: bio dates the science-teacher start to 1985 and says 'has coached seventy-three seasons'; a coaching start year is not stated, so years cleared"
+        },
+        {
+          "role": "club_founder",
+          "where": "Sub 5 Track Club (first president)",
+          "years": "mid-1980s",
+          "sentence": "He was involved in the creation of the Sub 5 Track Club in the mid-1980s and served as its first president.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Sub 5 Track Club webmaster",
+          "years": "1997-",
+          "sentence": "Beginning in 1997 he has been the webmaster of the club’s popular website which serves as a hub for race information and results for high school, college, and adult long-distance running and track and field.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Maine XC Festival of Champions",
+          "years": "2002",
+          "sentence": "In 2002 he helped create the Maine XC Festival of Champions.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Maine XC Festival of Champions (meet director)",
+          "years": null,
+          "sentence": "As meet director he has guided the meet to be the largest high school sporting event in Maine.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Liaison to the MPA cross country committee",
+          "years": "twenty years",
+          "sentence": "He has served as liaison to the MPA cross country committee for twenty years and in 2020 was the recipient of the MPA State Distinguished Service Award.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Sub 5 Track Club",
+          "sentence": "He was involved in the creation of the Sub 5 Track Club in the mid-1980s and served as its first president.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "High school state champion in the 2 mile",
+          "year": null,
+          "count": 1,
+          "sentence": "Rand improved as a runner in both track and cross country and was the state champion in the 2 mile and broke school records in six events.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Broke Brewer High school records in six events; still holds indoor mile (4:27) and outdoor 2 mile (9:37) records",
+          "year": null,
+          "count": 6,
+          "sentence": "He still holds records in the indoor mile (4:27) and the outdoor 2 miles (9:37).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Four-year varsity letter winner; UMaine cross country captain 1983 and 1984",
+          "year": 1984,
+          "count": null,
+          "sentence": "He was a four-year varsity letter recipient and cross-country team captain in 1983 and 1984.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "29th at New England Intercollegiate XC Championship; competed in NCAA D1 National Qualifier",
+          "year": null,
+          "count": null,
+          "sentence": "He was 29th in the New England Intercollegiate XC Championship and competed in the NCAA D1 National Qualifier.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine collegiate champion in the 5K",
+          "year": 1984,
+          "count": 1,
+          "sentence": "In track, he ran personal best times of 4:21 for the mile, 9:14 for two miles, 14:56 for 5K, and in 1984 was the Maine collegiate champion in the 5K.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the first five Brewer High Turkey Trots and the Kingfield 10K",
+          "year": null,
+          "count": null,
+          "sentence": "He was active on the road racing circuit, winning many local races including the first five Brewer High Turkey Trots and the Kingfield 10K where he ran 31:30.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran Boston three times among seven marathons",
+          "year": null,
+          "count": 3,
+          "sentence": "He has run seven marathons including Boston three times with a personal best time of 2:52.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "As coach, teams won two state titles and numerous conference titles",
+          "year": null,
+          "count": 2,
+          "sentence": "His teams have won two state and numerous conference titles and more importantly produced hundreds of life- long runners.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "MPA State Distinguished Service Award",
+          "year": 2020,
+          "count": 1,
+          "sentence": "He has served as liaison to the MPA cross country committee for twenty years and in 2020 was the recipient of the MPA State Distinguished Service Award.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track and Cross-Country Coaches Association Appreciation Award",
+          "year": 2014,
+          "count": 1,
+          "sentence": "In 2014 he was recognized by his peers in the Maine Track and Cross-Country Coaches Association with its “Appreciation Award”.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Brewer High indoor mile school record",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:27",
+          "time_s": 267,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "He still holds records in the indoor mile (4:27) and the outdoor 2 miles (9:37).",
+          "verified": true
+        },
+        {
+          "event": "Brewer High outdoor 2 mile school record",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:37",
+          "time_s": 577,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He still holds records in the indoor mile (4:27) and the outdoor 2 miles (9:37).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:21",
+          "time_s": 261,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "In track, he ran personal best times of 4:21 for the mile, 9:14 for two miles, 14:56 for 5K, and in 1984 was the Maine collegiate champion in the 5K.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:14",
+          "time_s": 554,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "In track, he ran personal best times of 4:21 for the mile, 9:14 for two miles, 14:56 for 5K, and in 1984 was the Maine collegiate champion in the 5K.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:56",
+          "time_s": 896,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "In track, he ran personal best times of 4:21 for the mile, 9:14 for two miles, 14:56 for 5K, and in 1984 was the Maine collegiate champion in the 5K.",
+          "verified": true
+        },
+        {
+          "event": "Kingfield 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:30",
+          "time_s": 1890,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He was active on the road racing circuit, winning many local races including the first five Brewer High Turkey Trots and the Kingfield 10K where he ran 31:30.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:52:00",
+          "time_s": 10320,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He has run seven marathons including Boston three times with a personal best time of 2:52.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "The slowest runner on Brewer High's track team as a 120-pound sophomore; became state champion in the 2 mile and still holds the school's indoor mile (4:27) and outdoor 2 mile (9:37) records",
+        "UMaine cross country captain in 1983 and 1984; Maine collegiate 5K champion in 1984",
+        "Won the first five Brewer High Turkey Trots and the Kingfield 10K (31:30); marathon PR 2:52 with Boston three times",
+        "First president of the Sub 5 Track Club and its webmaster since 1997",
+        "Helped create the Maine XC Festival of Champions in 2002; as meet director grew it to the largest high school sporting event in Maine (up to 80 schools, close to 2000 runners)",
+        "Science teacher and coach at Brewer High since 1985, seventy-three seasons; 2020 MPA State Distinguished Service Award"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true
+        },
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 606,
+      "name": "Kelly Bennett Brown",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": "Kelly Bennett Brown",
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Lewiston",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "Kelly ran cross country and track at Heidelberg American High School and Lewiston High School.",
+        "verified": true,
+        "why": "inferred: ran at Lewiston High School after moving to Maine before junior year; mother a Lewiston native; kind left unclear"
+      },
+      "places": [
+        {
+          "town": "Heidelberg",
+          "state": null,
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Kelly Bennett Brown was born in Heidelberg, West Germany, and lived for a few months in military housing in Patrick Henry Village before moving to the town of Alt Wiesloch.",
+          "verified": true,
+          "why": "born in Heidelberg, West Germany"
+        },
+        {
+          "town": "Alt Wiesloch",
+          "state": null,
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Kelly Bennett Brown was born in Heidelberg, West Germany, and lived for a few months in military housing in Patrick Henry Village before moving to the town of Alt Wiesloch.",
+          "verified": true
+        },
+        {
+          "town": "Oxford",
+          "state": "ME",
+          "kind": "residence",
+          "years": "summers",
+          "sentence": "Before moving to Maine prior to her junior year in high school, Kelly and the family would spend summers on Whitney Pond in Oxford.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "prior to her junior year in high school",
+          "sentence": "Before moving to Maine prior to her junior year in high school, Kelly and the family would spend summers on Whitney Pond in Oxford.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "VA",
+          "kind": "moved_to",
+          "years": "a few years ago",
+          "sentence": "Her mother Yolande was a native of Lewiston, and Maine was Kelly’s home of record from birth. Until a few years ago, when she moved to Virginia.",
+          "verified": true
+        },
+        {
+          "town": "Patrick Henry Village",
+          "state": null,
+          "kind": "residence",
+          "years": "a few months",
+          "sentence": "Kelly Bennett Brown was born in Heidelberg, West Germany, and lived for a few months in military housing in Patrick Henry Village before moving to the town of Alt Wiesloch.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Heidelberg American High School",
+          "town": "Heidelberg",
+          "years": null,
+          "sentence": "Kelly ran cross country and track at Heidelberg American High School and Lewiston High School.",
+          "verified": true
+        },
+        {
+          "name": "Lewiston High School",
+          "town": "Lewiston",
+          "years": null,
+          "sentence": "Kelly ran cross country and track at Heidelberg American High School and Lewiston High School.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Southern Maine",
+          "years": null,
+          "degree": null,
+          "sentence": "She attended the University of Southern Maine and ran cross country under coaches Jamie Gildard and George Towle.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Number one seeded runner at Heidelberg High and Lewiston High",
+          "year": null,
+          "count": null,
+          "sentence": "She became the number one seeded runner for both Heidelberg High and Lewiston High.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Placed in the Class A State Meet mile in 5:19 in her first mile race",
+          "year": null,
+          "count": null,
+          "sentence": "Although she had never run the mile before, Kelly ran it in 5:19 and placed in the Class A State Meet.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Conference champion in the 100-meter hurdles",
+          "year": null,
+          "count": 1,
+          "sentence": "She had won the 100-meter hurdles at the conference level the year before.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Maine State Cross Country Champion",
+          "year": 1986,
+          "count": 1,
+          "sentence": "In 1986, she was both Maine State Cross Country Champion and ECAC Div. III Champion and qualified as an individual for the NCAA Division III Cross Country Championships, where she placed 71st.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "ECAC Division III cross country champion; 71st at NCAA Division III Championships",
+          "year": 1986,
+          "count": 1,
+          "sentence": "In 1986, she was both Maine State Cross Country Champion and ECAC Div. III Champion and qualified as an individual for the NCAA Division III Cross Country Championships, where she placed 71st.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "USM Husky Hall of Fame",
+          "year": 1993,
+          "count": 1,
+          "sentence": "In 1993, she was named to the USM Husky Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "1st in 50-59 age group, USATF Championship Mountain Running Loon Mountain Race",
+          "year": 2018,
+          "count": 1,
+          "sentence": "Kelly has a few USATF and RRCA national age group titles: 2018 USATF Championship Mountain Running Loon Mountain Race, placing 1st in the 50-59 age group; 2016 RRCA Championship Ten Miler Midwinter Classic, placing 1st in 50-54 age group.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "1st in 50-54 age group, RRCA Championship Ten Miler Midwinter Classic",
+          "year": 2016,
+          "count": 1,
+          "sentence": "Kelly has a few USATF and RRCA national age group titles: 2018 USATF Championship Mountain Running Loon Mountain Race, placing 1st in the 50-59 age group; 2016 RRCA Championship Ten Miler Midwinter Classic, placing 1st in 50-54 age group.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Beach to Beacon Legacy Runner, every race including the virtual 2021",
+          "year": 2021,
+          "count": null,
+          "sentence": "Kelly is a Beach to Beacon Legacy Runner, having completed every race including the 2021, which was held virtually due to the pandemic.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd Maine female at the inaugural Beach to Beacon",
+          "year": null,
+          "count": null,
+          "sentence": "She was 3rd Maine female at the inaugural race and has consistently placed in her age group.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "3rd Senior at Beach to Beacon behind Joan Benoit Samuelson and Mary Zengo",
+          "year": 2017,
+          "count": null,
+          "sentence": "In 2017, she was 3rd Senior behind Joan Benoit Samuelson and Mary Zengo of Connecticut.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "2nd in 50-59 age group at Loon Mountain Race, beating husband Scott",
+          "year": null,
+          "count": null,
+          "sentence": "She recently placed 2nd in her age group of 50-59 at Loon Mountain Race (beating husband Scott, a 2009 MRHOF inductee).",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "1st in 55-59 age group, Army Ten Miler, Washington DC",
+          "year": 2019,
+          "count": 1,
+          "sentence": "In 2019, she placed 1st in the 55-59 age group at the Army Ten Miler in Washington, DC, with a time of 1:09.29.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "2nd in age group behind Mimi Fallon, Cherry Blossom Ten Miler",
+          "year": 2018,
+          "count": null,
+          "sentence": "In 2018, she placed 2nd in her age group, behind Mimi Fallon, at the Cherry Blossom Ten Miler, also in Washington DC, with a time of 1:08.26.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "First master and 7th overall at Patriots 5K, Gray, at age 53",
+          "year": 2017,
+          "count": 1,
+          "sentence": "In 2017, at the age of 53, she placed as the first master at Patriots 5K in Gray, Maine, in a time of 19:10, and 7th overall.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "2nd in 50-54 age group, Army Ten Miler",
+          "year": 2016,
+          "count": null,
+          "sentence": "And in 2016, she placed 2nd in her age group of 50-54 at the Army Ten Miler, in a time of 1:08.36.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Class A State Meet",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "5:19",
+          "time_s": 319,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Although she had never run the mile before, Kelly ran it in 5:19 and placed in the Class A State Meet.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:10:00",
+          "time_s": 11400,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "A few highlights of Kelly’s younger running years include a 3:10 first marathon, a 59:14 Bowdoin and Back Ten Miler, and a 36:17 finish at Tufts Health Plan 10K for Women in Boston.",
+          "verified": true
+        },
+        {
+          "event": "Bowdoin and Back Ten Miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "59:14",
+          "time_s": 3554,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "A few highlights of Kelly’s younger running years include a 3:10 first marathon, a 59:14 Bowdoin and Back Ten Miler, and a 36:17 finish at Tufts Health Plan 10K for Women in Boston.",
+          "verified": true
+        },
+        {
+          "event": "Tufts Health Plan 10K for Women",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "36:17",
+          "time_s": 2177,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "A few highlights of Kelly’s younger running years include a 3:10 first marathon, a 59:14 Bowdoin and Back Ten Miler, and a 36:17 finish at Tufts Health Plan 10K for Women in Boston.",
+          "verified": true
+        },
+        {
+          "event": "Army Ten Miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:09:29",
+          "time_s": 4169,
+          "year": 2019,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 2019, she placed 1st in the 55-59 age group at the Army Ten Miler in Washington, DC, with a time of 1:09.29.",
+          "verified": true
+        },
+        {
+          "event": "Cherry Blossom Ten Miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:08:26",
+          "time_s": 4106,
+          "year": 2018,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 2018, she placed 2nd in her age group, behind Mimi Fallon, at the Cherry Blossom Ten Miler, also in Washington DC, with a time of 1:08.26.",
+          "verified": true
+        },
+        {
+          "event": "Patriots 5K, Gray",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "19:10",
+          "time_s": 1150,
+          "year": 2017,
+          "place": 7,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 2017, at the age of 53, she placed as the first master at Patriots 5K in Gray, Maine, in a time of 19:10, and 7th overall.",
+          "verified": true
+        },
+        {
+          "event": "Army Ten Miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:08:36",
+          "time_s": 4116,
+          "year": 2016,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "And in 2016, she placed 2nd in her age group of 50-54 at the Army Ten Miler, in a time of 1:08.36.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Born in Heidelberg, West Germany, to a Department of Defense auditor father and a Lewiston-native mother; Maine was her home of record from birth",
+        "Ran cross country and track at Heidelberg American High School and Lewiston High School, the number one seed at both",
+        "1986 Maine State Cross Country Champion and ECAC Division III Champion for USM; 71st at NCAA Division III; USM Husky Hall of Fame 1993",
+        "Beach to Beacon Legacy Runner who has completed every race; 3rd Maine female at the inaugural race",
+        "National age-group titles: 2018 USATF Mountain Running (Loon Mountain) and 2016 RRCA Ten Miler (Midwinter Classic)",
+        "Still racing at 57: first master at the 2017 Patriots 5K in 19:10; 1st in the 55-59 group at the 2019 Army Ten Miler"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true
+        },
+        "born_year": {
+          "verified": true,
+          "why": "not stated; 'age of 53' in 2017 and 'age of 57' imply about 1963-64 but no birth year is given, left null"
+        },
+        "died_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 611,
+      "name": "Kevin McDonald",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [
+        "Coach K"
+      ],
+      "born_year": 1950,
+      "died_year": null,
+      "hometown": {
+        "town": "Lowell",
+        "state": null,
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "From running on his high school team as a middle-schooler to capturing the Master’s division of a New England race series, Kevin McDonald of Lowell, long-time coach at Fryeburg Academy, made his mark as a lifetime competitive racer.",
+        "verified": true,
+        "why": "bio: 'Kevin McDonald of Lowell', no state given; note the race he directed is the Lovell 4.5-Mile, spelling kept as written"
+      },
+      "places": [
+        {
+          "town": "Falmouth",
+          "state": "MA",
+          "kind": "birthplace",
+          "years": "1950",
+          "sentence": "Born on April 16, 1950, in Falmouth, Massachusetts, McDonald graduated from Falmouth’s Lawrence High School in 1968, and from Springfield College in Springfield, Massachusetts in 1972.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "early 1970s",
+          "sentence": "After moving to Maine in the early 1970s, McDonald turned his attention to road races, notching impressive times in distances from 5-K through the marathon.",
+          "verified": true
+        },
+        {
+          "town": "Lowell",
+          "state": null,
+          "kind": "residence",
+          "years": null,
+          "sentence": "From running on his high school team as a middle-schooler to capturing the Master’s division of a New England race series, Kevin McDonald of Lowell, long-time coach at Fryeburg Academy, made his mark as a lifetime competitive racer.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Lawrence High School",
+          "town": "Falmouth",
+          "years": "graduated 1968",
+          "sentence": "Born on April 16, 1950, in Falmouth, Massachusetts, McDonald graduated from Falmouth’s Lawrence High School in 1968, and from Springfield College in Springfield, Massachusetts in 1972.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Springfield College",
+          "years": "graduated 1972",
+          "degree": null,
+          "sentence": "Born on April 16, 1950, in Falmouth, Massachusetts, McDonald graduated from Falmouth’s Lawrence High School in 1968, and from Springfield College in Springfield, Massachusetts in 1972.",
+          "verified": true
+        }
+      ],
+      "occupation": "Track and field coach at Fryeburg Academy",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Fryeburg Academy",
+          "years": "1981-1982",
+          "sentence": "McDonald began his coaching career at Fryeburg Academy, where he served during the 1981-1982 seasons.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Lake Region Middle School track and field (assistant)",
+          "years": "2009",
+          "sentence": "After a 17-year hiatus, he returned to coaching when he took the position of assistant coach for Lake Region Middle School track and field in 2009.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Lake Region Middle School cross country (head coach)",
+          "years": "2010-2019",
+          "sentence": "In 2010, he became head coach for the Lake Region Middle School cross country program (a position he held until 2019), as well as serving as head coach for the Fryeburg Academy indoors track and field team and assistant coach for Fryeburg’s outdoors program.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Fryeburg Academy indoor and outdoor track and field (head coach)",
+          "years": "2011-",
+          "sentence": "Since 2011, he has been head coach at Fryeburg Academy for both indoors and outdoors track and field, as well as meet director for all Molly Ockett Middle School home track and field meets.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Molly Ockett Middle School home track and field meets (meet director)",
+          "years": "2011-",
+          "sentence": "Since 2011, he has been head coach at Fryeburg Academy for both indoors and outdoors track and field, as well as meet director for all Molly Ockett Middle School home track and field meets.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Lovell 4.5-Mile Road Race (co-director with his wife Tensy)",
+          "years": "1978 through the mid-1980s",
+          "sentence": "He was co-director, with his wife Tensy, of the Lovell 4.5-Mile Road Race, held from 1978 through the mid-1980s.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Maine USATF; directed Team Dirigo at USATF Cross Country Nationals",
+          "years": "mid-1990s",
+          "sentence": "He was also involved with Maine USATF in the mid-‘90s, working with Ron Kelly, Steve Podgajny, and others, and directed Team Dirigo at USATF Cross Country Nationals.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Fryeburg Academy indoor track and field (head coach) and outdoor program (assistant coach)",
+          "years": "2010",
+          "sentence": "In 2010, he became head coach for the Lake Region Middle School cross country program (a position he held until 2019), as well as serving as head coach for the Fryeburg Academy indoors track and field team and assistant coach for Fryeburg’s outdoors program.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Scoring member of nine Massachusetts state high school championship teams (three each in XC, indoor and outdoor track)",
+          "year": null,
+          "count": 9,
+          "sentence": "He was a scoring member on nine Massachusetts State High School championship teams – three each in cross country, indoor track and field, and outdoor track and field – under a legendary coach, Jim Kalperis.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "All-New England in cross country at Springfield College",
+          "year": null,
+          "count": null,
+          "sentence": "He earned All-New England status in cross country at Springfield College.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Consistent top-10 at Bridgton Four on the Fourth in the late 1970s and 1980s; 2nd in 1980",
+          "year": 1980,
+          "count": null,
+          "sentence": "He was a consistent top- 10 finisher at the highly competitive Bridgton Four on the Fourth during the late ‘70s and ‘80s, finishing as high as second in 1980.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Won the Male Veterans category of the New England Runner Pub Series at age 60",
+          "year": 2010,
+          "count": 1,
+          "sentence": "He continued to set PRs through the early ‘90s, and in 2010, as a newly minted 60-year- old, McDonald won the Male Veterans category in the highly competitive New England Runner Pub Series.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "Coached Corinn (Bedell) Hope to tie the Maine 400m record (57.17)",
+          "year": 2012,
+          "count": null,
+          "sentence": "Corinn (Bedell) Hope, a former Fryeburg Academy athlete and now McDonald’s assistant coach, tied the Maine record for 400 meters in 2012 with a time of 57.17 under his guidance.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:33",
+          "time_s": 273,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His high school personal bests were 4:33 in the Mile and 9:47 in the 2-Mile.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:47",
+          "time_s": 587,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His high school personal bests were 4:33 in the Mile and 9:47 in the 2-Mile.",
+          "verified": true
+        },
+        {
+          "event": "Bates College",
+          "distance_text": "3000m",
+          "distance_km": 3,
+          "time_text": "9:20.8",
+          "time_s": 561,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true,
+          "why": "9:20.8 = 560.8 s, rounded to 561"
+        },
+        {
+          "event": "Woody Allen 5-K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:49",
+          "time_s": 949,
+          "year": 1988,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true
+        },
+        {
+          "event": "April Amble, Westbrook",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "20:35",
+          "time_s": 1235,
+          "year": 1989,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true
+        },
+        {
+          "event": "Gorham, N.H.",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "32:43",
+          "time_s": 1963,
+          "year": 1991,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true
+        },
+        {
+          "event": "Lost Valley, Auburn",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "52:11",
+          "time_s": 3131,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true
+        },
+        {
+          "event": "Good Sports, Brunswick",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "56:39",
+          "time_s": 3399,
+          "year": 1980,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true
+        },
+        {
+          "event": "North Conway, N.H.",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:15:25",
+          "time_s": 4525,
+          "year": 1986,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon, Portland",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:39:11",
+          "time_s": 9551,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "McDonald’s personal bests include: 3000, 9:20.8, Bates College, 1983; 5-K, 15:49, Woody Allen 5-K, 1988; 4-Miles, 20:35, April Amble, Westbrook, 1989; 10-K, 32:43, Gorham, N.H., 1991; 15-K, 52:11, Lost Valley, Auburn, 1984; 10-Miles, 56:39, Good Sports, Brunswick, 1980; Half-Marathon, 1:15. 25, North Conway, N.H., 1986; Marathon, 2:39.11, Casco Bay, Portland, 1982.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Born April 16, 1950 in Falmouth, Massachusetts; ran with the high school team as a middle-schooler and scored on nine state championship teams under Jim Kalperis",
+        "All-New England in cross country at Springfield College (graduated 1972); moved to Maine in the early 1970s",
+        "Second at the Bridgton Four on the Fourth in 1980; marathon PR 2:39:11 at Casco Bay 1982; 10K PR 32:43 in 1991",
+        "Won the Male Veterans category of the New England Runner Pub Series in 2010 at age 60",
+        "Co-directed the Lovell 4.5-Mile Road Race with his wife Tensy from 1978 through the mid-1980s; directed Team Dirigo at USATF XC Nationals",
+        "Head track and field coach at Fryeburg Academy since 2011; coached Corinn (Bedell) Hope to tie the Maine 400m record (57.17) in 2012"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true
+        },
+        "born_year": {
+          "verified": true,
+          "why": "'Born on April 16, 1950'"
+        },
+        "died_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 600,
+      "name": "Louie Luchini",
+      "kind": "person",
+      "class_year": 2020,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Ellsworth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Born and raised in Ellsworth, Maine, Louie Luchini started running in middle school, following in the footsteps of his older brother, Joey.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Ellsworth",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Born and raised in Ellsworth, Maine, Louie Luchini started running in middle school, following in the footsteps of his older brother, Joey.",
+          "verified": true
+        },
+        {
+          "town": "Ellsworth",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Louie lives in Ellsworth, has served in the Maine Senate and House, and currently works for the US Small Business Administration Office of Advocacy.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Ellsworth High School",
+          "town": "Ellsworth",
+          "years": null,
+          "sentence": "At Ellsworth High School, Louie ran under the head coach Andy Beardsley.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Stanford University",
+          "years": null,
+          "degree": null,
+          "sentence": "After visiting multiple colleges, Louie chose to attend Stanford University.",
+          "verified": true
+        }
+      ],
+      "occupation": "Works for the US Small Business Administration Office of Advocacy; former Maine Senate and House member",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Ellsworth High School cross country (head coach by 2018)",
+          "years": "2018",
+          "sentence": "Upon returning to Maine, Louie re- joined his high school coach Andy Beardsley to coach cross-country at Ellsworth High School.",
+          "verified": true
+        },
+        {
+          "role": "camp_director",
+          "where": "Running camps in Ellsworth; Acadian Running Camp staff",
+          "years": null,
+          "sentence": "Locally, Louie and Joey have promoted running to Maine youth, holding running camps in Ellsworth and staffing the Acadian Running Camp for years.",
+          "verified": true,
+          "why": "bio says 'holding running camps in Ellsworth and staffing the Acadian Running Camp'; a director title is not stated for Acadian, kept as the reader's label"
+        },
+        {
+          "role": "other",
+          "where": "Maine Senate and House",
+          "years": null,
+          "sentence": "Louie lives in Ellsworth, has served in the Maine Senate and House, and currently works for the US Small Business Administration Office of Advocacy.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Professional runner with Nike and the Oregon Track Club, coached by Frank Gagliano",
+          "years": null,
+          "sentence": "Following college, Louie ran professionally with Nike and the Oregon Track Club, under the guidance of his good friend and coaching legend Frank Gagliano.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Oregon Track Club",
+          "sentence": "Following college, Louie ran professionally with Nike and the Oregon Track Club, under the guidance of his good friend and coaching legend Frank Gagliano.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Ellsworth cross country state titles, 1997 and 1999",
+          "year": 1999,
+          "count": 2,
+          "sentence": "In 1997, the Luchini brothers led the Ellsworth cross-country team to a state title; and EHS won again in 1999.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Multiple high school state titles",
+          "year": null,
+          "count": null,
+          "sentence": "During his high school years, Louie won multiple state tiles, was the New England Champion in cross-country (1998) and track (1999) and earned multiple All-American awards.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "New England champion in cross country (1998) and track (1999)",
+          "year": 1999,
+          "count": 2,
+          "sentence": "During his high school years, Louie won multiple state tiles, was the New England Champion in cross-country (1998) and track (1999) and earned multiple All-American awards.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "Multiple high school All-American awards",
+          "year": null,
+          "count": null,
+          "sentence": "During his high school years, Louie won multiple state tiles, was the New England Champion in cross-country (1998) and track (1999) and earned multiple All-American awards.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd at Footlocker National Championships, senior year",
+          "year": null,
+          "count": null,
+          "sentence": "He capped off his senior year by finishing 2nd at the Footlocker National Championships.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Member of 3 Stanford NCAA championship teams: outdoor track 2000, cross country 2002 and 2003",
+          "year": 2003,
+          "count": 3,
+          "sentence": "Louie’s favorite moments at Stanford were the team victories, and he was fortunate to be part of 3 NCAA Championship teams – once in outdoor track (2000) and twice in cross-country (2002 and 2003).",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "11 All-American honors at Stanford; team captain",
+          "year": null,
+          "count": 11,
+          "sentence": "While at Stanford, Louie received 11 All-American honors and was named team captain.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "USA Junior National Champion at 5k as a freshman",
+          "year": null,
+          "count": 1,
+          "sentence": "As a freshman, Louie was the USA Junior National Champion at 5k, set the indoor Junior American record for the 5,000 and represented the USA at the Junior World cross-country championships in Portugal.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "Indoor Junior American record for 5,000m",
+          "year": null,
+          "count": 1,
+          "sentence": "As a freshman, Louie was the USA Junior National Champion at 5k, set the indoor Junior American record for the 5,000 and represented the USA at the Junior World cross-country championships in Portugal.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented the USA at Junior World cross country championships in Portugal",
+          "year": null,
+          "count": null,
+          "sentence": "As a freshman, Louie was the USA Junior National Champion at 5k, set the indoor Junior American record for the 5,000 and represented the USA at the Junior World cross-country championships in Portugal.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Pac-10 champion at 5,000 and 10,000; NCAA runner-up at 5000m",
+          "year": 2003,
+          "count": 2,
+          "sentence": "In 2003, Louie won the Pac-10 Championship in the 5,000 and 10,000 and finished runner-up at the NCAA championship (5000m).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Stanford school record in the 5000m (13:25)",
+          "year": 2004,
+          "count": 1,
+          "sentence": "In 2004, he set the Stanford school record in the 5000m (13:25).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Top-5 at USA National Outdoor Track Championships 5k, 2002 and 2003",
+          "year": 2003,
+          "count": 2,
+          "sentence": "Over his years at Stanford, Louie had multiple top-5 NCAA championship finishes, and twice placed in the top-5 at the USA National Outdoor Track Championships for 5k (2002, 2003).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "6th overall at NCAA cross country championships, Stanford's #4 runner in a record 24-point team win",
+          "year": 2003,
+          "count": null,
+          "sentence": "Louie was Stanford’s #4 runner that day, finishing 6th overall.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "US Olympic Trials, 5,000m (2004) and 10,000m (2008)",
+          "year": 2008,
+          "count": 2,
+          "sentence": "Louie competed in the US Olympic Trials in 2004 (5,000m) and 2008 (10,000m).",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "As head coach, EHS girls won the state championship for the first time in 40 years",
+          "year": 2018,
+          "count": 1,
+          "sentence": "As head coach in 2018, the EHS girls won the State Championship for the first time in 40 years.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the MDI Marathon three times",
+          "year": null,
+          "count": 3,
+          "sentence": "Louie also won the MDI Marathon three times.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Multiple top-5 NCAA championship finishes",
+          "year": null,
+          "count": null,
+          "sentence": "Over his years at Stanford, Louie had multiple top-5 NCAA championship finishes, and twice placed in the top-5 at the USA National Outdoor Track Championships for 5k (2002, 2003).",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Stanford school record",
+          "distance_text": "5000m",
+          "distance_km": 5,
+          "time_text": "13:25",
+          "time_s": 805,
+          "year": 2004,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 2004, he set the Stanford school record in the 5000m (13:25).",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Born and raised in Ellsworth; followed older brother Joey into running and led Ellsworth to cross country state titles in 1997 and 1999",
+        "New England champion in cross country (1998) and track (1999); 2nd at the Footlocker National Championships as a senior",
+        "At Stanford: 3 NCAA team championships (2000 outdoor track, 2002 and 2003 cross country), 11 All-American honors, team captain",
+        "USA Junior National 5k champion and indoor Junior American 5,000m record holder as a freshman; Stanford 5000m record 13:25 in 2004",
+        "Ran professionally for Nike and the Oregon Track Club; US Olympic Trials in 2004 (5,000m) and 2008 (10,000m)",
+        "Won the MDI Marathon three times; coached the EHS girls to the 2018 state title; served in the Maine Senate and House"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true
+        },
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    }
+  ],
+  "verification": {
+    "checked": 205,
+    "refuted": 0,
+    "corrected": 2,
+    "added": 6
+  }
+}

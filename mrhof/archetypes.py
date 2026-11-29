@@ -20,7 +20,8 @@ VERSION = "archetypes-2026-11-29.1"
 
 # name: (hue, one-line rule in plain words)
 RACER = {
-    "Olympian": ("gold", "ran for the United States at the Olympic Games, or made the Olympic Trials"),
+    "Olympian": ("gold", "competed at the Olympic Games (the Deaf Olympics included)"),
+    "Trials Qualifier": ("amber", "qualified for or ran the United States Olympic Trials"),
     "Trailblazer": ("cyan", "founded the Hall of Fame, a race, a club or a running camp"),
     "Mentor": ("teal", "coached runners, a school team or a club"),
     "Record Setter": ("amber", "set a state, course, New England, national or American record"),
@@ -56,7 +57,7 @@ COASTAL = {"Portland", "South Portland", "Cape Elizabeth", "Scarborough", "Old O
 
 
 def racer_archetypes(cur) -> dict[int, list[dict]]:
-    cur.execute("SELECT inductee_id, fact_type, value, detail, reader FROM mrhof.bio_fact")
+    cur.execute("SELECT inductee_id, fact_type, value, detail, reader FROM mrhof.bio_fact WHERE verified IS DISTINCT FROM false")
     facts: dict[int, list] = defaultdict(list)
     for iid, ftype, value, detail, reader in cur:
         d = detail if isinstance(detail, dict) else (json.loads(detail) if detail else {})
@@ -72,8 +73,11 @@ def racer_archetypes(cur) -> dict[int, list[dict]]:
         if kind not in ("person", "pair"):
             continue
         fs = facts.get(iid, [])
-        awards = {v for t, v, d, r in fs if t == "award"}
-        rroles = {v for t, v, d, r in fs if t == "role"} | roles.get(iid, set())
+        # the reviewed reader (claude, verified) decides awards and roles when it read this inductee; the rules reader otherwise
+        readers = {r for t, v, d, r in fs}
+        pick = "claude" if "claude" in readers else "rules"
+        awards = {v for t, v, d, r in fs if t == "award" and r == pick}
+        rroles = {v for t, v, d, r in fs if t == "role" and r == pick} | roles.get(iid, set())
         results = [(d.get("distance_km"), d.get("time_s"), d.get("year"), d.get("age"), d.get("city"), d.get("event", ""))
                    for t, v, d, r in fs if t in ("result", "pr") and d.get("time_s")]
         labels = []
@@ -81,8 +85,10 @@ def racer_archetypes(cur) -> dict[int, list[dict]]:
         def add(name_, evidence):
             labels.append({"name": name_, "hue": RACER[name_][0], "rule": RACER[name_][1], "evidence": evidence})
 
-        if awards & {"olympian", "olympic_trials"}:
-            add("Olympian", sorted(awards & {"olympian", "olympic_trials"}))
+        if "olympian" in awards:
+            add("Olympian", ["olympian"])
+        if "olympic_trials" in awards:
+            add("Trials Qualifier", ["olympic_trials"])
         if rroles & {"founder", "club_founder", "race_director", "camp_director"} or "founder" in roles.get(iid, set()):
             add("Trailblazer", sorted(rroles & {"founder", "club_founder", "race_director", "camp_director"}) or ["founder"])
         if "coach" in rroles:
@@ -96,7 +102,7 @@ def racer_archetypes(cur) -> dict[int, list[dict]]:
             add("Marathon Mainstay", [f"{dists[42]} marathon times"])
         # speed: standardised pace by distance band, best at a short distance
         short = [t / (k / 1.609) for k, t, *_ in results if k and k <= 5.1 and t]
-        if len(short) >= 2 and min(short) < 330:
+        if len(short) >= 1 and min(short) < 300:
             add("Speed", [f"best short-distance pace {int(min(short)) // 60}:{int(min(short)) % 60:02d} a mile"])
         if any((k or 0) >= 50 for k, *_ in results) or dists[42] >= 30 or awards & {"boston_marathon"} and dists[42] >= 10:
             add("Endurance", ["ultra distance or thirty-plus marathons"])

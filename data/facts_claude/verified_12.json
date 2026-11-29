@@ -1,0 +1,1847 @@
+{
+  "batch": 12,
+  "inductees": [
+    {
+      "page_id": 338,
+      "name": "Ron Kelly",
+      "kind": "person",
+      "class_year": 2012,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Scarborough",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Ron Kelly currently resides in Scarborough.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Scarborough",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Ron Kelly currently resides in Scarborough.",
+          "verified": true
+        },
+        {
+          "town": "Scarborough",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1972-",
+          "sentence": "In the fall of 1972, he also began coaching boys cross country at Scarborough High School.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Scarborough High School",
+          "town": "Scarborough",
+          "years": "graduated 1970",
+          "sentence": "Ron Kelly ran cross country and outdoor track for three years at Scarborough High School, graduating in 1970.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Southern Maine",
+          "years": null,
+          "degree": null,
+          "sentence": "In college, Kelly ran four year of cross country and outdoor track at the University of Southern Maine, compiling performances of 49.8 in the 400, 1:59 in the 800 and 59 in the 400 hurdles.",
+          "verified": true
+        }
+      ],
+      "occupation": "Agent for Wight's Sporting Goods; high school running coach and USATF track official",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Scarborough High School girls' cross country, indoor and outdoor track",
+          "years": null,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Scarborough High School boys cross country",
+          "years": "1972-",
+          "sentence": "In the fall of 1972, he also began coaching boys cross country at Scarborough High School.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Scarborough High School boys outdoor track (helped)",
+          "years": "1973-",
+          "sentence": "Kelly helped with the boys outdoor track program at Scarborough beginning in 1973, and in 1976 established a girls' outdoor track program.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Scarborough High School girls' outdoor track program",
+          "years": "1976",
+          "sentence": "Kelly helped with the boys outdoor track program at Scarborough beginning in 1973, and in 1976 established a girls' outdoor track program.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Scarborough High School girls' indoor track",
+          "years": "1997-",
+          "sentence": "In 1997 Kelly became coach of girls' high school indoor track.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Junior high and girls' junior varsity basketball",
+          "years": null,
+          "sentence": "Prior to that, his winters had been spent coaching junior high and girls' junior varsity basketball with great success.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Maine AAU / TAC / USATF",
+          "years": "early 1970s-",
+          "sentence": "Beginning by volunteer officiating in the early '70s, Kelly has served as the President, Vice President and Youth Chair of the organization, the latter for nearly 30 years.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine AAU / TAC / USATF: President, Vice President, Youth Chair",
+          "years": "Youth Chair nearly 30 years",
+          "sentence": "Beginning by volunteer officiating in the early '70s, Kelly has served as the President, Vice President and Youth Chair of the organization, the latter for nearly 30 years.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Maine Junior Olympics championship meet",
+          "years": null,
+          "sentence": "Building on the Junior Olympics, which began in Maine in 1960, under Kelly's leadership the summer youth program has expanded from a dozen clubs to more than forty clubs sponsored by recreation departments and organizations, with weekly meets in four locations across the state, culminating in the championship for nearly a thousand young athletes in a meet extravaganza under Kelly's directorship.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Junior Olympics cross country in Maine",
+          "years": null,
+          "sentence": "Kelly also began the Junior Olympics in cross country in Maine.",
+          "verified": true
+        },
+        {
+          "role": "club_founder",
+          "where": "Scarborough Recreation Track Club (with Steve Ross)",
+          "years": "1980",
+          "sentence": "Locally, the Scarborough Recreation Track Club, which Kelly and Ross started in 1980, continues to find talent for the high school programs.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Outdoor track and cross country state championships, road races in Scarborough, regional middle school championships",
+          "years": null,
+          "sentence": "Ron Kelly's executive talents are used in a long list of event directorships, including outdoor track and cross country state championships, well established road races in Scarborough, and regional middle school championships.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Maine's representative at the national USATF convention",
+          "years": null,
+          "sentence": "On the national level, Kelly represents Maine annually at the national USATF convention.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Scarborough Recreation Track Club",
+          "sentence": "Locally, the Scarborough Recreation Track Club, which Kelly and Ross started in 1980, continues to find talent for the high school programs.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Four state championships, girls cross country (Scarborough HS)",
+          "year": null,
+          "count": 4,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Nine state championships, girls indoor track (Scarborough HS)",
+          "year": null,
+          "count": 9,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Ten state championships, girls outdoor track (Scarborough HS)",
+          "year": null,
+          "count": 10,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Seven conference championships, girls cross country (Scarborough HS)",
+          "year": null,
+          "count": 7,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Six regional championships, girls cross country (Scarborough HS)",
+          "year": null,
+          "count": 6,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Thirteen conference championships, girls indoor track (Scarborough HS)",
+          "year": null,
+          "count": 13,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Eleven conference championships, girls' outdoor track (Scarborough HS)",
+          "year": null,
+          "count": 11,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Four regional championships, girls' outdoor track (Scarborough HS)",
+          "year": null,
+          "count": 4,
+          "sentence": "Ron Kelly has a stellar competitive record as the girls' running coach at Scarborough High School, with seven conference, six regional and four state championships in girls cross country, thirteen conference and nine state championships in girls indoor track, and eleven conference, four regional and ten state championships in girls' outdoor track.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "400m",
+          "distance_km": 0.4,
+          "time_text": "49.8",
+          "time_s": 49.8,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In college, Kelly ran four year of cross country and outdoor track at the University of Southern Maine, compiling performances of 49.8 in the 400, 1:59 in the 800 and 59 in the 400 hurdles.",
+          "verified": true,
+          "why": "time_s 50 did not match time_text 49.8; set 49.8"
+        },
+        {
+          "event": null,
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "1:59",
+          "time_s": 119,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In college, Kelly ran four year of cross country and outdoor track at the University of Southern Maine, compiling performances of 49.8 in the 400, 1:59 in the 800 and 59 in the 400 hurdles.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "400m hurdles",
+          "distance_km": 0.4,
+          "time_text": "59",
+          "time_s": 59,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In college, Kelly ran four year of cross country and outdoor track at the University of Southern Maine, compiling performances of 49.8 in the 400, 1:59 in the 800 and 59 in the 400 hurdles.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Scarborough High School girls' coach: 4 state titles in cross country, 9 in indoor track, 10 in outdoor track",
+        "Pioneered running boys' and girls' track meets at the same time, now adopted by most Maine track leagues",
+        "USATF Youth Chair for nearly 30 years; grew the summer youth program from a dozen clubs to more than forty",
+        "Started the Scarborough Recreation Track Club with Steve Ross in 1980",
+        "Helped get Scarborough's all-weather track built, ready in spring 1980",
+        "Began the Junior Olympics in cross country in Maine"
+      ],
+      "field_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 336,
+      "name": "Ron Paquette",
+      "kind": "person",
+      "class_year": 2012,
+      "formal_name": null,
+      "nicknames": [
+        "Maine's Running Ambassador"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Skowhegan",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Ron is a true \"Maine-ah\", born and raised in Skowhegan.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Skowhegan",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Ron is a true \"Maine-ah\", born and raised in Skowhegan.",
+          "verified": true
+        },
+        {
+          "town": "Madison",
+          "state": "ME",
+          "kind": "worked",
+          "years": "38 years, to 2001",
+          "sentence": "Before his retirement in 2001 Ron taught for 42 years, 38 of them at Madison Area High School.",
+          "verified": true
+        },
+        {
+          "town": "Albion",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Ron resides in Albion with his wife and running partner, Donnajean Pohlman.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Skowhegan High School",
+          "town": "Skowhegan",
+          "years": null,
+          "sentence": "He graduated from Skowhegan High School as a three sport athlete, and later being inducted into the Skowhegan Sports Hall of Fame.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine at Orono",
+          "years": null,
+          "degree": null,
+          "sentence": "He continued to be active in sports at University of Maine at Orono.",
+          "verified": true
+        }
+      ],
+      "occupation": "Teacher for 42 years (38 at Madison Area High School) and athletic director; retired 2001",
+      "roles": [
+        {
+          "role": "other",
+          "where": "Madison Area High School athletic director; President of the Maine Interscholastic Athletic Director's Association",
+          "years": null,
+          "sentence": "Ron's numerous roles have included runner (race participant), race director, race volunteer, supporter, sponsor, coach, Madison Area High School athletic director, and as President of the Maine Interscholastic Athletic Director's Association.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Basketball and soccer",
+          "years": null,
+          "sentence": "He continues to officiate basketball and soccer.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Seasons Greetings race, Madison (created and directed)",
+          "years": null,
+          "sentence": "Ron created and directed the Seasons Greetings race in Madison and took over the New Balance 5K in Skowhegan and co-directed it with his wife Donnajean Pohlman for over ten years.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "New Balance 5K, Skowhegan (co-directed with his wife Donnajean Pohlman)",
+          "years": "over ten years",
+          "sentence": "Ron created and directed the Seasons Greetings race in Madison and took over the New Balance 5K in Skowhegan and co-directed it with his wife Donnajean Pohlman for over ten years.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Central Maine Striders events",
+          "years": "30 years",
+          "sentence": "He has volunteered at many Central Maine Strider events for the last 30 years, receiving the running and volunteer Strider of the Year award for his efforts.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Central Maine Striders: Captain, President, board of directors",
+          "years": null,
+          "sentence": "Ron has served as Captain and President and is presently on the board of directors for the Central Maine Striders.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine Running Hall of Fame Board of Directors",
+          "years": null,
+          "sentence": "He also served numerous terms on the Maine Running Hall of Fame Board of Directors.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Coordinator of the Central Maine Striders team entry, Mt Washington Road Race",
+          "years": null,
+          "sentence": "For most of these years, Ron has coordinated the Central Maine Striders team entry for the event.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": null,
+          "years": null,
+          "sentence": "Ron's numerous roles have included runner (race participant), race director, race volunteer, supporter, sponsor, coach, Madison Area High School athletic director, and as President of the Maine Interscholastic Athletic Director's Association.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Central Maine Striders",
+          "sentence": "He proudly wore his Central Maine Strider singlet and promoted Maine to all fellow race participants.",
+          "verified": true
+        },
+        {
+          "name": "50 State Marathon Club",
+          "sentence": "He is a member of the 50 State Marathon Club.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Skowhegan Sports Hall of Fame",
+          "year": null,
+          "count": null,
+          "sentence": "He graduated from Skowhegan High School as a three sport athlete, and later being inducted into the Skowhegan Sports Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Central Maine Striders running and volunteer Strider of the Year",
+          "year": null,
+          "count": null,
+          "sentence": "He has volunteered at many Central Maine Strider events for the last 30 years, receiving the running and volunteer Strider of the Year award for his efforts.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Marathon in every state, completed twice",
+          "year": null,
+          "count": 2,
+          "sentence": "He has just recently completed his second round of running a marathon in every State, enjoying \"this incredibly beautiful country\".",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "30 straight Mt Washington Road Race finishes with Dean Rasmussen",
+          "year": null,
+          "count": 30,
+          "sentence": "Beginning with the 1983 running of the Mt Washington Road Race, Ron and Dean established a streak of 30 straight finishes on the 7.6 mile \"run to the clouds\" course with \"only one hill\".",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "19:51",
+          "time_s": 1191,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "PR's: 5K 19:51 10K 38:55 10 mile 65:03 Marathon 3:14:39",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "38:55",
+          "time_s": 2335,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "PR's: 5K 19:51 10K 38:55 10 mile 65:03 Marathon 3:14:39",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "65:03",
+          "time_s": 3903,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "PR's: 5K 19:51 10K 38:55 10 mile 65:03 Marathon 3:14:39",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:14:39",
+          "time_s": 11679,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "PR's: 5K 19:51 10K 38:55 10 mile 65:03 Marathon 3:14:39",
+          "verified": true
+        },
+        {
+          "event": "Waterville YMCA Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "His first race was the Waterville YMCA Half Marathon, which he ran in leather tennis shoes.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Paul Bunyan Marathon, Bangor",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1978,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Ron ran his first marathon in Bangor in 1978, the Paul Bunyan Marathon.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Marine Corps Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1980,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The Marine Corps Marathon was sis first race outside of the State of Maine in 1980.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Mt Washington Road Race",
+          "distance_text": "7.6 mile",
+          "distance_km": 12.231,
+          "time_text": null,
+          "time_s": null,
+          "year": 1983,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Beginning with the 1983 running of the Mt Washington Road Race, Ron and Dean established a streak of 30 straight finishes on the 7.6 mile \"run to the clouds\" course with \"only one hill\".",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Over 1000 races completed across four decades",
+        "Ran a marathon in every state, twice; member of the 50 State Marathon Club",
+        "30 straight Mt Washington Road Race finishes, starting 1983",
+        "First race: Waterville YMCA Half Marathon, run in leather tennis shoes; first marathon the Paul Bunyan Marathon, Bangor, 1978",
+        "Camp Sunshine Relay Run, Florida to Maine, 2001, raising close to $100,000",
+        "Ultras in the past 12 years: 50Ks, 50 milers and a couple of 100 milers"
+      ],
+      "field_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 389,
+      "name": "Jerry Levasseur",
+      "kind": "person",
+      "class_year": 2014,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Brunswick",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "He resides in Brunswick with his wife, Arden.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": null,
+          "state": "CT",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Jerry's greatest challenge occurred early in life when he and his mother set out from his hometown in Connecticut for the Ringling Bros. and Barnum & Bailey Circus.",
+          "verified": true
+        },
+        {
+          "town": "Brunswick",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "He resides in Brunswick with his wife, Arden.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Certified public accountant",
+      "roles": [
+        {
+          "role": "board",
+          "where": "State Senior Games Boards, Maine and Connecticut",
+          "years": null,
+          "sentence": "He served on the State Senior Games Boards for both Maine and Connecticut and has gotten a multitude of people involved in senior level competition.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine Senior Games; National Senior Games Association; Maine Track Club; New England 65 Plus Running Club",
+          "years": null,
+          "sentence": "Jerry serves as a board member of the Maine Senior Games and the National Senior Games Association as well as the Maine Track Club and New England 65 Plus Running club.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Bowdoin College cross-country and track (volunteer assistant)",
+          "years": null,
+          "sentence": "Jerry also assists with coaching at Bowdoin College for both the cross-country team and track team as a volunteer.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Connecticut USATF Club",
+          "sentence": "Jerry became involved with the Connecticut USATF Club and qualified for the National Senior Games in 1995 at age 55.",
+          "verified": true
+        },
+        {
+          "name": "Maine Track Club",
+          "sentence": "Jerry serves as a board member of the Maine Senior Games and the National Senior Games Association as well as the Maine Track Club and New England 65 Plus Running club.",
+          "verified": true
+        },
+        {
+          "name": "New England 65 Plus Running Club",
+          "sentence": "Jerry serves as a board member of the Maine Senior Games and the National Senior Games Association as well as the Maine Track Club and New England 65 Plus Running club.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "age_group_wins",
+          "text": "First in age group in over 1,000 events",
+          "year": null,
+          "count": 1000,
+          "sentence": "He has placed first in age group competitions for over 1,000 events.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Qualified for the National Senior Games at age 55",
+          "year": 1995,
+          "count": null,
+          "sentence": "Jerry became involved with the Connecticut USATF Club and qualified for the National Senior Games in 1995 at age 55.",
+          "verified": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Survived the Ringling Bros. and Barnum & Bailey circus tent fire as a child; his mother died in it",
+        "Over 1,000 age-group wins as a senior athlete",
+        "Qualified for the National Senior Games in 1995 at age 55",
+        "Began running at age thirty and road racing about a decade later",
+        "Board member of the Maine Senior Games and the National Senior Games Association",
+        "Volunteer assistant coach for Bowdoin College cross-country and track"
+      ],
+      "field_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 399,
+      "name": "Jim Toulouse",
+      "kind": "person",
+      "class_year": 2014,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1948,
+      "died_year": null,
+      "hometown": {
+        "town": "Pittsfield",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "He grew up in Pittsfield where he developed a strong Maine work ethic and sense of community.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Pittsfield",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "He grew up in Pittsfield where he developed a strong Maine work ethic and sense of community.",
+          "verified": true
+        },
+        {
+          "town": "Cape Elizabeth",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "He resides in Cape Elizabeth with his wife Sandy where they raised their 2 daughters, Emily and Laura.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Maine Central Institute",
+          "town": null,
+          "years": null,
+          "sentence": "In high school Jim ran on the Maine Central Institute cross-country team where he was the perennial 6th man.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": "Unum, 37-year career; retired May 2014",
+      "roles": [
+        {
+          "role": "board",
+          "where": "Beach to Beacon 10K Organizing Committee and Board of Directors",
+          "years": null,
+          "sentence": "He served on the Organizing Committee and Board of Directors for the Beach to Beacon 10K.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Organizer of Unum walk teams for the National Alliance on Mental Illness, Maine",
+          "years": null,
+          "sentence": "Jim has organized walk teams at Unum to raise funding to erase the stigma of mental illness for the National Alliance on Mental Illness, Maine.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Long Creek Youth Development Center, running with and mentoring young residents",
+          "years": null,
+          "sentence": "He has volunteered to support the Long Creek Youth Development Center by running with and mentoring the young residents.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club Runner of the Year",
+          "year": 1987,
+          "count": null,
+          "sentence": "Jim has been recognized for his contributions to Maine running with the following awards: Maine Track Club Runner of the Year in '87, MTC Outstanding Master in 1988, 1991 and 1993, Outstanding Senior in 1998 and Outstanding Veteran in 2009.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track Club Outstanding Master (1988, 1991, 1993)",
+          "year": null,
+          "count": 3,
+          "sentence": "Jim has been recognized for his contributions to Maine running with the following awards: Maine Track Club Runner of the Year in '87, MTC Outstanding Master in 1988, 1991 and 1993, Outstanding Senior in 1998 and Outstanding Veteran in 2009.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track Club Outstanding Senior",
+          "year": 1998,
+          "count": null,
+          "sentence": "Jim has been recognized for his contributions to Maine running with the following awards: Maine Track Club Runner of the Year in '87, MTC Outstanding Master in 1988, 1991 and 1993, Outstanding Senior in 1998 and Outstanding Veteran in 2009.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track Club Outstanding Veteran",
+          "year": 2009,
+          "count": null,
+          "sentence": "Jim has been recognized for his contributions to Maine running with the following awards: Maine Track Club Runner of the Year in '87, MTC Outstanding Master in 1988, 1991 and 1993, Outstanding Senior in 1998 and Outstanding Veteran in 2009.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "MECTA Tim Smith Award, Distance Runner of the Year (1988, 2008)",
+          "year": null,
+          "count": 2,
+          "sentence": "Jim also received the MECTA Tim Smith Award for Distance Runner of the Year in 1988 and 2008.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Six Maine Corporate Track Association records (1600, 3200, 5000; master and senior); holds the 60-69 records as of 2014",
+          "year": null,
+          "count": 6,
+          "sentence": "Jim also excelled on the track and has held six Maine Corporate Track Association (MECTA) records in the 1600, 3200 and 5000, both in the master and senior age groups.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Over 100 first place age-group finishes",
+          "year": null,
+          "count": 100,
+          "sentence": "Jim's longevity in competition has spanned four decades and includes over 100 first place finishes in age groups, or top five in each race.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Five overall road race wins, four miles to the marathon",
+          "year": null,
+          "count": 5,
+          "sentence": "He has five overall road wins in his thirties and forties in distances from four miles to the marathon.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Top five overall in nine marathons, including three 2nd-place finishes",
+          "year": null,
+          "count": 9,
+          "sentence": "Jim has placed in the top five overall in nine marathons including three finishes in 2nd place.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "45 marathons run: twelve under 2:40, 30 under 3:00",
+          "year": null,
+          "count": 45,
+          "sentence": "The marathon is his passion and he has run 45 of them, including twelve below 2:40 and 30 under 3:00 hours.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:32:30",
+          "time_s": 9150,
+          "year": 1991,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He was first at the 1991 Sugarloaf Marathon in 2:32:30 at age 43.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "16:07",
+          "time_s": 967,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Jim's personal bests include 16:07 for 5K, 32:57 for 10K and a 2:31:10 marathon, all as a sub-master.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "32:57",
+          "time_s": 1977,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Jim's personal bests include 16:07 for 5K, 32:57 for 10K and a 2:31:10 marathon, all as a sub-master.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:31:10",
+          "time_s": 9070,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Jim's personal bests include 16:07 for 5K, 32:57 for 10K and a 2:31:10 marathon, all as a sub-master.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "2:10",
+          "time_s": 130,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "He achieved the following personal records as a master: 2:10 for 800, 4:36 for 1600, 9:57 for 3200, 20:58 for 4 miles, 26:28 for 5 miles, 55:21 for 10 miles and 1:13:20 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "1600m",
+          "distance_km": 1.6,
+          "time_text": "4:36",
+          "time_s": 276,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "He achieved the following personal records as a master: 2:10 for 800, 4:36 for 1600, 9:57 for 3200, 20:58 for 4 miles, 26:28 for 5 miles, 55:21 for 10 miles and 1:13:20 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3200m",
+          "distance_km": 3.2,
+          "time_text": "9:57",
+          "time_s": 597,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "He achieved the following personal records as a master: 2:10 for 800, 4:36 for 1600, 9:57 for 3200, 20:58 for 4 miles, 26:28 for 5 miles, 55:21 for 10 miles and 1:13:20 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "20:58",
+          "time_s": 1258,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He achieved the following personal records as a master: 2:10 for 800, 4:36 for 1600, 9:57 for 3200, 20:58 for 4 miles, 26:28 for 5 miles, 55:21 for 10 miles and 1:13:20 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:28",
+          "time_s": 1588,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He achieved the following personal records as a master: 2:10 for 800, 4:36 for 1600, 9:57 for 3200, 20:58 for 4 miles, 26:28 for 5 miles, 55:21 for 10 miles and 1:13:20 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "55:21",
+          "time_s": 3321,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He achieved the following personal records as a master: 2:10 for 800, 4:36 for 1600, 9:57 for 3200, 20:58 for 4 miles, 26:28 for 5 miles, 55:21 for 10 miles and 1:13:20 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:13:20",
+          "time_s": 4400,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He achieved the following personal records as a master: 2:10 for 800, 4:36 for 1600, 9:57 for 3200, 20:58 for 4 miles, 26:28 for 5 miles, 55:21 for 10 miles and 1:13:20 for the half marathon.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 2007,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "When a close friend and co-worker was diagnosed with terminal cancer, Jim dedicated his 2007 Boston Marathon to him.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "85,000 miles logged and over 300 road races as of January 2014",
+        "45 marathons: twelve under 2:40, 30 under 3:00, nine top-five finishes including three 2nd places",
+        "Won the 1991 Sugarloaf Marathon in 2:32:30 at age 43",
+        "Marathon best 2:31:10; 5K 16:07; 10K 32:57",
+        "Dedicated the 2007 Boston Marathon to a friend with cancer; with his wife Sandy raised over $75,000 for the Dana-Farber Marathon Challenge",
+        "Member of the running group known as the 'Rat Pack'"
+      ],
+      "field_checks": {
+        "born_year": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 386,
+      "name": "Matt Lane",
+      "kind": "person",
+      "class_year": 2014,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Yarmouth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "A native of Yarmouth, Maine, Matt Lane has earned a top place among Maine's elite runners.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Yarmouth",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "A native of Yarmouth, Maine, Matt Lane has earned a top place among Maine's elite runners.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "NH",
+          "kind": "residence",
+          "years": null,
+          "sentence": "They currently reside in New Hampshire with their three children, Madeleine, Matthew Jr. and Meredith.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Yarmouth High School",
+          "town": "Yarmouth",
+          "years": null,
+          "sentence": "When Matt Lane was a senior at Yarmouth High School, he captured the Northeast Regional Cross Country title at Van Cortland Park in the Bronx, New York.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "College of William & Mary",
+          "years": "graduated spring 2001",
+          "degree": null,
+          "sentence": "By the time he graduated in the spring of 2001, Matt had amassed an astonishing eleven All-American certificates, four in both indoor and outdoor track, as well as three awards in cross-country.",
+          "verified": true
+        }
+      ],
+      "occupation": "Lawyer; professional runner with Nike until retiring in 2006",
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "Three Class C boys' cross-country titles",
+          "year": null,
+          "count": 3,
+          "sentence": "Matt emerged as a competitive force in high school, winning three Class C Boys' Cross-Country titles and numerous track honors.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Northeast Regional Cross Country champion, first male winner from Maine",
+          "year": null,
+          "count": null,
+          "sentence": "When Matt Lane was a senior at Yarmouth High School, he captured the Northeast Regional Cross Country title at Van Cortland Park in the Bronx, New York.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "4th at the Foot Locker National Cross-Country Championship",
+          "year": null,
+          "count": null,
+          "sentence": "Matt capped off a brilliant high school career with a fourth place finish at the Foot Locker National Cross-Country Championship in San Diego, California.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "College of William & Mary athletic Hall of Fame",
+          "year": 2011,
+          "count": null,
+          "sentence": "Matt continued his insurgence as a national-caliber runner while attending the College of William & Mary (W & M), and was inducted into the college's athletic Hall of Fame in 2011.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "Eleven All-American certificates (four indoor, four outdoor, three cross-country)",
+          "year": null,
+          "count": 11,
+          "sentence": "By the time he graduated in the spring of 2001, Matt had amassed an astonishing eleven All-American certificates, four in both indoor and outdoor track, as well as three awards in cross-country.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "U.S. Track Coaches Association Male Athlete of the Year",
+          "year": 2001,
+          "count": null,
+          "sentence": "In 2001, he was selected the U.S. Track Coaches Association Male Athlete of the Year, the \"Heisman\" for collegiate-level track and field.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Academic All-American",
+          "year": 2000,
+          "count": null,
+          "sentence": "He also was an Academic All-American in 2000, and ran for the U.S. in the 2001 World University Games.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran for the U.S. at the World University Games",
+          "year": 2001,
+          "count": null,
+          "sentence": "He also was an Academic All-American in 2000, and ran for the U.S. in the 2001 World University Games.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "4th place at the US Olympic Trials, 2000 and 2004",
+          "year": null,
+          "count": 2,
+          "sentence": "Following college, Matt became a professional runner with Nike, and went on to 4th place finishes in the 2000 and 2004 US Olympic Trials.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "251st American to run a sub-4 minute mile",
+          "year": 2002,
+          "count": null,
+          "sentence": "In 2002, he became the 251st American to run under 4 minutes for the mile running 3:57.57.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "U.S. Cross-Country Championships: 16th as a sophomore, 11th as a junior, 5th in his final meet",
+          "year": null,
+          "count": null,
+          "sentence": "Matt excelled in national competition, finishing 16th in the U.S. Cross-Country Championships as a sophomore, 11th as a junior, and 5th in his final meet.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "3:57.57",
+          "time_s": 238,
+          "year": 2002,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "In 2002, he became the 251st American to run under 4 minutes for the mile running 3:57.57.",
+          "verified": true
+        },
+        {
+          "event": "Beach to Beacon",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:16",
+          "time_s": 1756,
+          "year": 2002,
+          "place": 8,
+          "pr": false,
+          "surface": "road",
+          "sentence": "That same year, Matt was the 2nd American finisher and 8th overall in Maine's Beach to Beacon Road Race, running 29:16.",
+          "verified": true
+        },
+        {
+          "event": "USA Championships",
+          "distance_text": "10,000m",
+          "distance_km": 10,
+          "time_text": "28:44.65",
+          "time_s": 1725,
+          "year": 2005,
+          "place": 10,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 2005 Matt was 10th in the 10,000m in 28:44.65 at the USA Championships; he ran a career best 28:00.01 in 2004.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10,000m",
+          "distance_km": 10,
+          "time_text": "28:00.01",
+          "time_s": 1680,
+          "year": 2004,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "In 2005 Matt was 10th in the 10,000m in 28:44.65 at the USA Championships; he ran a career best 28:00.01 in 2004.",
+          "verified": true
+        },
+        {
+          "event": "USA Half-Marathon, Houston",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:04:18",
+          "time_s": 3858,
+          "year": 2005,
+          "place": 5,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On the roads in 2005, he was 5th in the USA Half-Marathon in Houston in 1:04:18, 3rd in the USA 15K in Jacksonville in 44:08, and 4th in the USA 10-Mile in Louisville in 48:13.",
+          "verified": true
+        },
+        {
+          "event": "USA 15K, Jacksonville",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "44:08",
+          "time_s": 2648,
+          "year": 2005,
+          "place": 3,
+          "pr": true,
+          "surface": "road",
+          "sentence": "On the roads in 2005, he was 5th in the USA Half-Marathon in Houston in 1:04:18, 3rd in the USA 15K in Jacksonville in 44:08, and 4th in the USA 10-Mile in Louisville in 48:13.",
+          "verified": true
+        },
+        {
+          "event": "USA 10-Mile, Louisville",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "48:13",
+          "time_s": 2893,
+          "year": 2005,
+          "place": 4,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On the roads in 2005, he was 5th in the USA Half-Marathon in Houston in 1:04:18, 3rd in the USA 15K in Jacksonville in 44:08, and 4th in the USA 10-Mile in Louisville in 48:13.",
+          "verified": true
+        },
+        {
+          "event": "Chicago Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:17:32",
+          "time_s": 8252,
+          "year": 2005,
+          "place": 14,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Matt's marathon debut came at the Chicago Marathon in 2005, where he placed 14th in 2:17:32, the 5th best ever for a Maine native.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "13:25.38",
+          "time_s": 805,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Personal Bests: Mile 3:57:57 5K 13:25:38 10K 28:00:01 15K 44:08 Marathon 2:17:32",
+          "verified": true
+        },
+        {
+          "event": "Indoor Nationals",
+          "distance_text": "3,000m",
+          "distance_km": 3,
+          "time_text": null,
+          "time_s": null,
+          "year": 1998,
+          "place": 7,
+          "pr": false,
+          "surface": "track",
+          "sentence": "At Indoor Nationals, he placed 7th at 3,000m in 1998, 4th at 5,000m in 1999, 3rd in the 5,000m in 2000, and runner-up at that distance in 2001.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Indoor Nationals",
+          "distance_text": "5,000m",
+          "distance_km": 5,
+          "time_text": null,
+          "time_s": null,
+          "year": 1999,
+          "place": 4,
+          "pr": false,
+          "surface": "track",
+          "sentence": "At Indoor Nationals, he placed 7th at 3,000m in 1998, 4th at 5,000m in 1999, 3rd in the 5,000m in 2000, and runner-up at that distance in 2001.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Indoor Nationals",
+          "distance_text": "5,000m",
+          "distance_km": 5,
+          "time_text": null,
+          "time_s": null,
+          "year": 2000,
+          "place": 3,
+          "pr": false,
+          "surface": "track",
+          "sentence": "At Indoor Nationals, he placed 7th at 3,000m in 1998, 4th at 5,000m in 1999, 3rd in the 5,000m in 2000, and runner-up at that distance in 2001.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Indoor Nationals",
+          "distance_text": "5,000m",
+          "distance_km": 5,
+          "time_text": null,
+          "time_s": null,
+          "year": 2001,
+          "place": 2,
+          "pr": false,
+          "surface": "track",
+          "sentence": "At Indoor Nationals, he placed 7th at 3,000m in 1998, 4th at 5,000m in 1999, 3rd in the 5,000m in 2000, and runner-up at that distance in 2001.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Outdoor Nationals",
+          "distance_text": "5,000m",
+          "distance_km": 5,
+          "time_text": null,
+          "time_s": null,
+          "year": 2000,
+          "place": 2,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Outdoors, he finished 2nd in the nation at 5,000m as a junior in 2000, and 4th as a senior in 2001.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Outdoor Nationals",
+          "distance_text": "5,000m",
+          "distance_km": 5,
+          "time_text": null,
+          "time_s": null,
+          "year": 2001,
+          "place": 4,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Outdoors, he finished 2nd in the nation at 5,000m as a junior in 2000, and 4th as a senior in 2001.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Eleven-time All-American at William & Mary; 2001 U.S. Track Coaches Association Male Athlete of the Year",
+        "4th at the US Olympic Trials in 2000 and 2004",
+        "251st American under 4 minutes for the mile: 3:57.57 in 2002",
+        "First male winner from Maine of the Northeast Regional Cross Country title; 4th at Foot Locker Nationals",
+        "Marathon debut 2:17:32 at Chicago 2005, 5th best ever for a Maine native",
+        "Married to Erin Sullivan, the 1997 and 1998 Foot Locker Cross-Country champion"
+      ],
+      "field_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 383,
+      "name": "Pauline (\"Polly\") Kenniston",
+      "kind": "person",
+      "class_year": 2014,
+      "formal_name": "Pauline Kenniston",
+      "nicknames": [
+        "Polly"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Westbrook",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "She currently resides in Westbrook, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Westbrook",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "She currently resides in Westbrook, Maine.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Team UNUM (MECTA)",
+          "sentence": "Polly runs for team UNUM and holds 8 team records.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "runner_of_the_year",
+          "text": "MECTA Tim Smith Award, outstanding distance runner of the season",
+          "year": 2007,
+          "count": null,
+          "sentence": "One of Polly's proudest accomplishments is being awarded the prestigious Tim Smith Award in 2007.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Holds 8 team UNUM records",
+          "year": null,
+          "count": 8,
+          "sentence": "Polly runs for team UNUM and holds 8 team records.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Age group award, 4-mile race at Community College in South Portland (an Oakhurst milk bottle)",
+          "year": 1991,
+          "count": null,
+          "sentence": "\"I've got an old glass, quart-size, Oakhurst milk bottle that was an age group award from a 4-mile race at Community College in South Portland dated 1991 that I still use for watering plants.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Hamptons half marathon",
+          "year": 2011,
+          "count": null,
+          "sentence": "A case in point is this year's (2014) half marathon at the Hamptons where she hit the finish line with a time of 2:21:15, besting her winning time at the same race back in 2011.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran the NYC Marathon five times",
+          "year": null,
+          "count": 5,
+          "sentence": "\"My favorite race has to be the NYC Marathon, which I've run five times.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Some 20 marathons, 32 half marathons and countless 5Ks",
+          "year": null,
+          "count": 20,
+          "sentence": "Since those early years in the late 1980's Polly has gone on to run some 20 marathons, 32 half- marathons, and countless 5K's.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Vermont City Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "4:57:17",
+          "time_s": 17837,
+          "year": 1996,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Her first marathon was Vermont City in 1996 where she finished in 4:57:17, followed by Ocean State.",
+          "verified": true
+        },
+        {
+          "event": "Covered Bridge Half-Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "2:00:34",
+          "time_s": 7234,
+          "year": 1997,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She tackled the challenging Covered Bridge Half- Marathon in 1997 with a 2:00:34.",
+          "verified": true
+        },
+        {
+          "event": "Vermont City Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "4:16:29",
+          "time_s": 15389,
+          "year": 2000,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her first marathon became the site of her personal best when she returned at age 63 to run a 4:16:29 (2000), a time she duplicated three years later at the Maine Marathon.",
+          "verified": true
+        },
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "4:16:29",
+          "time_s": 15389,
+          "year": 2003,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her first marathon became the site of her personal best when she returned at age 63 to run a 4:16:29 (2000), a time she duplicated three years later at the Maine Marathon.",
+          "verified": true,
+          "why": "year was null; bio says the 4:16:29 of 2000 was duplicated 'three years later at the Maine Marathon', so 2003"
+        },
+        {
+          "event": "Maine Half-Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:55:38",
+          "time_s": 6938,
+          "year": 2004,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "The 2004 Maine Half-Marathon was another personal best where she clocked a 1:55:38 finish time.",
+          "verified": true
+        },
+        {
+          "event": "Hamptons half marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "2:21:15",
+          "time_s": 8475,
+          "year": 2014,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "A case in point is this year's (2014) half marathon at the Hamptons where she hit the finish line with a time of 2:21:15, besting her winning time at the same race back in 2011.",
+          "verified": true
+        },
+        {
+          "event": "Ocean State Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Her first marathon was Vermont City in 1996 where she finished in 4:57:17, followed by Ocean State.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Hamptons half marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": null,
+          "time_s": null,
+          "year": 2011,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "A case in point is this year's (2014) half marathon at the Hamptons where she hit the finish line with a time of 2:21:15, besting her winning time at the same race back in 2011.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Started running in the 1980s by running home from her son's paper route",
+        "First race: a 5 miler in Westbrook just before Thanksgiving, late 1980s",
+        "Some 20 marathons, 32 half marathons and countless 5Ks",
+        "Marathon best 4:16:29 at Vermont City in 2000, at age 63; duplicated at the Maine Marathon three years later",
+        "Favourite race the NYC Marathon, run five times",
+        "Tim Smith Award 2007; runs for team UNUM and holds 8 team records"
+      ],
+      "field_checks": {
+        "formal_name": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 391,
+      "name": "Sheri Piers",
+      "kind": "person",
+      "class_year": 2014,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [],
+      "high_schools": [
+        {
+          "name": "Westbrook High School",
+          "town": "Westbrook",
+          "years": null,
+          "sentence": "Even though Sheri Piers won the Maine State Cross-Country title her junior year at Westbrook High School and had some great offers from Division I colleges, she opted instead to play basketball in college.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "St. Joseph's College",
+          "years": null,
+          "degree": null,
+          "sentence": "Basketball was her first love, and she was an odds-defying 5'2\" point guard at St. Joseph's College.",
+          "verified": true
+        }
+      ],
+      "occupation": "Nurse practitioner, mother and coach",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Westbrook High School and Cheverus High School",
+          "years": null,
+          "sentence": "In her \"spare time\", Sheri has coached at both Westbrook High School and Chevrus High School.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "Maine State Cross-Country champion, junior year",
+          "year": null,
+          "count": null,
+          "sentence": "Even though Sheri Piers won the Maine State Cross-Country title her junior year at Westbrook High School and had some great offers from Division I colleges, she opted instead to play basketball in college.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "St. Joseph's College record for most assists in a basketball game",
+          "year": null,
+          "count": null,
+          "sentence": "Sheri went on to attain the most assists in a game, a basketball record that still stands.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Qualified for and ran the 2008 Olympic Marathon Trials, 16th place",
+          "year": 2008,
+          "count": null,
+          "sentence": "In those Olympic Trials, she placed 16th with a time of 2:38:46.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "24th at the 2012 Olympic Marathon Trials",
+          "year": 2012,
+          "count": null,
+          "sentence": "She continued her winning streak by setting the Maine women's record at the Beach to Beacon 10K with a 34:17 finish, placed 24th in the 2012 Olympic Marathon Trials with a time of 2:37:09, and went on to place 2nd in the Twin Cities National Master's Championship marathon with a personal best of 2:36:59.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "First American woman and masters winner, Boston Marathon",
+          "year": 2012,
+          "count": null,
+          "sentence": "In 2012 Sheri, now a masters' competitor, became the first American woman and number one masters' winner in the Boston Marathon with a time of 2:41:55.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "Maine women's record at the Beach to Beacon 10K, 34:17",
+          "year": null,
+          "count": null,
+          "sentence": "She continued her winning streak by setting the Maine women's record at the Beach to Beacon 10K with a 34:17 finish, placed 24th in the 2012 Olympic Marathon Trials with a time of 2:37:09, and went on to place 2nd in the Twin Cities National Master's Championship marathon with a personal best of 2:36:59.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "2nd, Twin Cities National Master's Championship marathon",
+          "year": null,
+          "count": null,
+          "sentence": "She continued her winning streak by setting the Maine women's record at the Beach to Beacon 10K with a 34:17 finish, placed 24th in the 2012 Olympic Marathon Trials with a time of 2:37:09, and went on to place 2nd in the Twin Cities National Master's Championship marathon with a personal best of 2:36:59.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Named one of the best women masters' marathoners in the country by Running Times",
+          "year": null,
+          "count": null,
+          "sentence": "These performances lead \"Running Times\" Magazine to declare her one of the best women masters' marathoners in the country.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "around 3:42",
+          "time_s": 13320,
+          "year": 1998,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "I ran my very first marathon, the Maine Marathon, in 1998 with a finish time around 3:42.",
+          "verified": true
+        },
+        {
+          "event": "Philadelphia Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:45:37",
+          "time_s": 9937,
+          "year": 2007,
+          "place": 8,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Sheri challenged herself as a budding elite athlete in 2007 at the Philadelphia Marathon finishing 8th with a time of 2:45:37.",
+          "verified": true
+        },
+        {
+          "event": "Olympic Marathon Trials",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:38:46",
+          "time_s": 9526,
+          "year": 2008,
+          "place": 16,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In those Olympic Trials, she placed 16th with a time of 2:38:46.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:37:04",
+          "time_s": 9424,
+          "year": 2009,
+          "place": 11,
+          "pr": false,
+          "surface": "road",
+          "sentence": "A year later she ran the Boston Marathon in 2:37:04, placing 11th overall for women.",
+          "verified": true,
+          "why": "year was null; bio: 'A year later' after the 2008 Olympic Trials, so 2009"
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:41:55",
+          "time_s": 9715,
+          "year": 2012,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 2012 Sheri, now a masters' competitor, became the first American woman and number one masters' winner in the Boston Marathon with a time of 2:41:55.",
+          "verified": true
+        },
+        {
+          "event": "Beach to Beacon",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:17",
+          "time_s": 2057,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She continued her winning streak by setting the Maine women's record at the Beach to Beacon 10K with a 34:17 finish, placed 24th in the 2012 Olympic Marathon Trials with a time of 2:37:09, and went on to place 2nd in the Twin Cities National Master's Championship marathon with a personal best of 2:36:59.",
+          "verified": true
+        },
+        {
+          "event": "Olympic Marathon Trials",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:37:09",
+          "time_s": 9429,
+          "year": 2012,
+          "place": 24,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She continued her winning streak by setting the Maine women's record at the Beach to Beacon 10K with a 34:17 finish, placed 24th in the 2012 Olympic Marathon Trials with a time of 2:37:09, and went on to place 2nd in the Twin Cities National Master's Championship marathon with a personal best of 2:36:59.",
+          "verified": true
+        },
+        {
+          "event": "Twin Cities National Master's Championship marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:36:59",
+          "time_s": 9419,
+          "year": null,
+          "place": 2,
+          "pr": true,
+          "surface": "road",
+          "sentence": "She continued her winning streak by setting the Maine women's record at the Beach to Beacon 10K with a 34:17 finish, placed 24th in the 2012 Olympic Marathon Trials with a time of 2:37:09, and went on to place 2nd in the Twin Cities National Master's Championship marathon with a personal best of 2:36:59.",
+          "verified": true
+        },
+        {
+          "event": "Turkey Trot 5K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": null,
+          "time_s": null,
+          "year": 2005,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At the Turkey Trot 5K (2005) she really got serious about racing again.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Maine State Cross-Country champion as a Westbrook High School junior; chose college basketball at St. Joseph's, where her single-game assists record still stands",
+        "Qualified for the 2008 Olympic Marathon Trials at Philadelphia 2007 (2:45:37), running step for step with Kristin Barry; 16th at the Trials in 2:38:46",
+        "First American woman and masters winner at the 2012 Boston Marathon, 2:41:55",
+        "Maine women's record at the Beach to Beacon 10K, 34:17",
+        "24th at the 2012 Olympic Marathon Trials; marathon best 2:36:59, 2nd at the Twin Cities National Master's Championship",
+        "Nurse practitioner and coach at Westbrook and Cheverus high schools; runs the Sea Dogs Mother's Day 5K with daughter Karley"
+      ],
+      "field_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    }
+  ]
+}

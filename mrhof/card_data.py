@@ -80,7 +80,7 @@ def merge_person(p: dict, rules: dict, cl: dict | None, finishes: list[dict], ar
     facts = rules.get("facts", []) if rules else []
     rule_awards = {f["value"] for f in facts if f["fact_type"] == "award"}
     cl_awards = {a.get("award_type") for a in (cl or {}).get("awards", []) if a.get("award_type")}
-    awards = rule_awards | cl_awards
+    awards = cl_awards if cl else rule_awards       # the reviewed reader decides; the rules reader when it is the only one
     hometown = None
     if cl and cl.get("hometown"):
         h = cl["hometown"]

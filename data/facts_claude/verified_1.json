@@ -1,0 +1,1892 @@
+{
+  "batch": 1,
+  "inductees": [
+    {
+      "page_id": 29,
+      "name": "Roland Dyer",
+      "kind": "person",
+      "class_year": 1990,
+      "formal_name": null,
+      "nicknames": [
+        "A Little Guy with a Big Heart",
+        "Maine's pioneer of road racing"
+      ],
+      "born_year": 1941,
+      "died_year": 1971,
+      "hometown": {
+        "town": "Winslow",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Roland Dyer, a Winslow native born on March 20, 1941, is remembered by many as Maine’s “pioneer of road racing” for his era.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Winslow",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1941",
+          "sentence": "Roland Dyer, a Winslow native born on March 20, 1941, is remembered by many as Maine’s “pioneer of road racing” for his era.",
+          "verified": true
+        },
+        {
+          "town": "Brunswick",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Living in the Brunswick area, Dyer would go out and find businesses to sponsor his races, then direct them and also run in them himself.",
+          "verified": true
+        },
+        {
+          "town": "Brunswick",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1971",
+          "sentence": "While working at Sears at Cooks Corner in Brunswick in May, 1971, Dyer was riding his bicycle across the parking lot and was struck by a car.",
+          "verified": true
+        },
+        {
+          "town": "Winslow",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Carroll, Roland’s younger brother, says he remembers how Roland used to design many different loops starting from their home in Winslow.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Winslow High School",
+          "town": "Winslow",
+          "years": "1959",
+          "sentence": "A Winslow High graduate of 1959, Dyer ran track and cross country.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": "Worked at Sears at Cooks Corner in Brunswick",
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Southern and central Maine road races",
+          "years": "1960s to early 1970s",
+          "sentence": "Almost single-handedly, he developed a road racing program for southern and central Maine by organizing scores of annual road races through the 1960s and early ‘70s.",
+          "verified": true
+        },
+        {
+          "role": "publisher",
+          "where": "The Pine Tree Road Runner newsletter",
+          "years": null,
+          "sentence": "He kept runners informed by putting out, at his own expense, a newsletter which he called The Pine Tree Road Runner.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Maine AAU, state long distance running chairman",
+          "years": "after 1963",
+          "sentence": "It wasn’t long before Ross appointed Dyer as the state’s long distance running chairman.",
+          "verified": true,
+          "why": "Fix: bio says he began attending AAU meetings in 1963 and 'it wasn't long before' Ross appointed him; no appointment year is stated."
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran the Boston Marathon nearly every year",
+          "year": null,
+          "count": null,
+          "sentence": "Dyer was naturally drawn to the Boston Marathon and rarely missed a year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Roland Dyer Memorial Races named for him in Portland and Winslow",
+          "year": null,
+          "count": null,
+          "sentence": "After Dyer’s death, the Riverside 5K and 10K races in Portland in March were renamed the Roland Dyer Memorial Races, and the annual Three-In-One Day Race in Winslow, directed by Steve Ross, was also renamed in honor of the Winslow native.",
+          "verified": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Known as Maine's pioneer of road racing; organized scores of annual road races through the 1960s and early 1970s",
+        "Competed in the same races he directed and published The Pine Tree Road Runner newsletter at his own expense",
+        "Appointed Maine AAU state long distance running chairman after 1963",
+        "Kept entry fees at the standard $1 and ran a point system of his own design",
+        "Encouraged women to enter his races and put on women's-only races years before this became common",
+        "Died in 1971 at age 30 after being struck by a car in the Sears parking lot in Brunswick"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 33,
+      "name": "Sam Ouellet",
+      "kind": "person",
+      "class_year": 1990,
+      "formal_name": null,
+      "nicknames": [
+        "Endurance Man",
+        "Maine's Original Ironman"
+      ],
+      "born_year": 1904,
+      "died_year": null,
+      "hometown": {
+        "town": "Ashland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "In his later years Sam Ouellet owned and ran a ski touring center in Ashland.",
+        "verified": true,
+        "why": "Supported as later-years residence; note the bio also calls a town in Quebec 'his hometown' (300-mile bike race)."
+      },
+      "places": [
+        {
+          "town": null,
+          "state": "Quebec",
+          "kind": "birthplace",
+          "years": "1904",
+          "sentence": "Born on October 5, 1904, in a small town in the Province of Quebec, Ouellet and his family came to northern-most Maine in 1914, settling in Van Buren.",
+          "verified": true
+        },
+        {
+          "town": "Van Buren",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1914",
+          "sentence": "Born on October 5, 1904, in a small town in the Province of Quebec, Ouellet and his family came to northern-most Maine in 1914, settling in Van Buren.",
+          "verified": true
+        },
+        {
+          "town": "Howland",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1919",
+          "sentence": "By 1919 the family moved to Howland, and he focused on several team sports from school, including basketball, baseball and hockey.",
+          "verified": true
+        },
+        {
+          "town": "Ashland",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "In his later years Sam Ouellet owned and ran a ski touring center in Ashland.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Lumberjack; later owned and ran a ski touring center in Ashland",
+      "roles": [
+        {
+          "role": "other",
+          "where": "Ski touring center, Ashland (owner)",
+          "years": null,
+          "sentence": "In his later years Sam Ouellet owned and ran a ski touring center in Ashland.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Ashland A.C.",
+          "sentence": "The year DeMar came to that event, Ouellet’s Ashland A.C. team won the team prize.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran the Boston Marathon 35 times, first in 1928",
+          "year": 1928,
+          "count": 35,
+          "sentence": "Ultimately, he ran the Boston Marathon 35 times, starting with his first one in 1928.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Ashland A.C. team prize at the Brunswick-to-Bath run",
+          "year": 1957,
+          "count": null,
+          "sentence": "The year DeMar came to that event, Ouellet’s Ashland A.C. team won the team prize.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Won a Master's mile at the Portland Exposition Building",
+          "year": null,
+          "count": null,
+          "sentence": "In the late 1950s, Goodie remembered he watched Ouellet win a Master’s mile at the Portland Exposition Building.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the four-day, 184-mile Bangor to Caribou ski race",
+          "year": 1936,
+          "count": null,
+          "sentence": "Ouellet once won a four-day, 184-mile ski race from Bangor to Caribou in 1936.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won a 15-kilometer cross country ski race in New York the same morning he won a Master's mile at the Portland Expo",
+          "year": null,
+          "count": null,
+          "sentence": "At the conclusion of the running events, it was announced that Ouellet had won a 15-kilometer cross country ski race that very morning in New York.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:27:00",
+          "time_s": 8820,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He had a personal best of 2 hours, 27 minutes.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Began skiing at age 3 and running at age 5 and was still doing both into his 80s",
+        "Ran the Boston Marathon 35 times starting in 1928, personal best 2:27",
+        "Won the four-day, 184-mile Bangor to Caribou ski marathon in 1936 at age 32",
+        "Longest bike race he entered was 1,080 miles in eight days in Quebec",
+        "Completed a 62-mile ski race in Canada at age 79 in 1984",
+        "Dubbed Maine's Original Ironman by Dick Goodie in The Maine Quality of Running"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 48,
+      "name": "Bob Hillgrove",
+      "kind": "person",
+      "class_year": 1991,
+      "formal_name": null,
+      "nicknames": [
+        "King of the Roads"
+      ],
+      "born_year": 1945,
+      "died_year": null,
+      "hometown": null,
+      "places": [
+        {
+          "town": null,
+          "state": "CO",
+          "kind": "moved_to",
+          "years": "1984",
+          "sentence": "He moved to Colorado in 1984, and sometimes trained with some of the best runners in the world, among them Steve Cram and marathon great Rob de Castella.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1995",
+          "sentence": "He was named Masters Runner of the Year in Colorado in 1992 and moved back to Maine in 1995.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Rockland High School",
+          "town": "Rockland",
+          "years": null,
+          "sentence": "During high school, he excelled in track and cross country at Rockland High School.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "state_champion",
+          "text": "State 2-mile track champion",
+          "year": 1962,
+          "count": 2,
+          "sentence": "He won the state championship 2-mile track championships in 1962 and 1963, setting a record in 1962.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "State record 10:05 in the 2-mile",
+          "year": 1962,
+          "count": null,
+          "sentence": "That spring in track, Hillgrove set a state record of 10:05 in the 2-mile.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "KVAC Cross Country champion as a junior and senior",
+          "year": null,
+          "count": 2,
+          "sentence": "He won the KVAC Cross Country Championships at Hinckley in his junior and senior years, and he placed second one year and fourth another year in the state meet.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won 8 Portland Boys Club 5-milers, the most of any runner",
+          "year": null,
+          "count": 8,
+          "sentence": "Over the years he won the Portland 5-miler 8 times, the most of any runner in history.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Bangor Labor Day 5-miler 7 times",
+          "year": null,
+          "count": 7,
+          "sentence": "It is doubtful that any male will ever equal his 8 wins in the Portland Boys Club 5-miler or 7 wins in the Bangor Labor Day 5-miler, his favorite race.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won 49 straight road races",
+          "year": null,
+          "count": 49,
+          "sentence": "At one point in his career, he won 49 straight road races.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "About 490 wins in over 700 races",
+          "year": null,
+          "count": 490,
+          "sentence": "Hillgrove ran over 700 races and won about 490, making him one of the most prolific road race winners in recorded state history.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "AAU titles in the mile, 3-mile and 6-mile",
+          "year": null,
+          "count": 3,
+          "sentence": "He won AAU titles in the mile, 3-mile, and 6-mile.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Runner of the Year",
+          "year": 1977,
+          "count": null,
+          "sentence": "That year, when he was chosen Maine Runner of the Year, he was unbeatable at just about any distance, including a 16-mile race in Brewer, the Hampden 8.5 miler, and, again, at the Bangor Labor Day 5-miler.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Masters Runner of the Year in Colorado",
+          "year": 1992,
+          "count": null,
+          "sentence": "He was named Masters Runner of the Year in Colorado in 1992 and moved back to Maine in 1995.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Placed 18th at the New Englands as a junior",
+          "year": null,
+          "count": null,
+          "sentence": "Hillgrove ran in the New England’s in his junior and senior years, placing 18th as a junior and finishing just behind Maine standout Fred Judkins.",
+          "verified": true,
+          "why": "Fix: 18th place at the New Englands is not a New England title; type changed from new_england_champion to other."
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Portland Boys Club 5-miler six straight years 1964-1969; last win 1974 at age 29; third in 1976",
+          "year": 1974,
+          "count": 6,
+          "sentence": "After his win in 1962, he won six straight times from 1964 through 1969. His last win was in 1974 when he was 29. He placed third in 1976.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won his first Bangor Labor Day Race, beating Dave Farley",
+          "year": 1962,
+          "count": null,
+          "sentence": "It was also the year when Hillgrove beat Dave Farley to win his first Bangor Labor Day Race, and he also won a cross-country meet against UMaine freshmen.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won a cross-country meet against UMaine freshmen while in high school",
+          "year": 1962,
+          "count": null,
+          "sentence": "It was also the year when Hillgrove beat Dave Farley to win his first Bangor Labor Day Race, and he also won a cross-country meet against UMaine freshmen.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second one year and fourth another year in the state cross country meet",
+          "year": null,
+          "count": null,
+          "sentence": "He won the KVAC Cross Country Championships at Hinckley in his junior and senior years, and he placed second one year and fourth another year in the state meet.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "State track championships",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "10:05",
+          "time_s": 605,
+          "year": 1962,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "That spring in track, Hillgrove set a state record of 10:05 in the 2-mile.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:18",
+          "time_s": 258,
+          "year": 1977,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His career bests spanned from: 4:18 in the mile (1977), to 30:26 for the 10K (1977), to 2:29:21 in the marathon in 1991 at age 46.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "30:26",
+          "time_s": 1826,
+          "year": 1977,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His career bests spanned from: 4:18 in the mile (1977), to 30:26 for the 10K (1977), to 2:29:21 in the marathon in 1991 at age 46.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:29:21",
+          "time_s": 8961,
+          "year": 1991,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His career bests spanned from: 4:18 in the mile (1977), to 30:26 for the 10K (1977), to 2:29:21 in the marathon in 1991 at age 46.",
+          "verified": true
+        },
+        {
+          "event": "Old-Fashioned Days 3-Miler, Chicago",
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "14:57.2",
+          "time_s": 897,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "At age 48, he won the Old-Fashioned Days 3-Miler on the track in Chicago in 14:57.2.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Quarter mile",
+          "distance_km": 0.402,
+          "time_text": "53.6",
+          "time_s": 54,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "Sanborn noted that Hillgrove’s brother once timed Bob in the quarter mile in 53.6 seconds.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "100 yards",
+          "distance_km": 0.091,
+          "time_text": "10.4",
+          "time_s": 10,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "He also said Hillgrove was once timed in 10.4 seconds for 100 yards.",
+          "verified": true
+        },
+        {
+          "event": "Boy Scouts 1.5 mile road race (organized by his father)",
+          "distance_text": "1.5 mile",
+          "distance_km": 2.414,
+          "time_text": null,
+          "time_s": null,
+          "year": 1957,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In the summer of 1957, his father organized a 1.5 mile road race for the Boy Scouts. Hillgrove won it.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Portland Boys Club 5-miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1962,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Hillgrove’s first road race was the 1962 Portland Boys Club 5-miler, the state’s oldest continuous road race, which began in the early 1930s and is also regarded as one of the country’s oldest continuous races. He won in 1962, when he was only 17 years old.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Ran over 700 races and won about 490, with a streak of 49 straight road race wins",
+        "Won the Portland Boys Club 5-miler 8 times, including his first at age 17 in 1962",
+        "Won the Bangor Labor Day 5-miler, his favorite race, 7 times",
+        "State 2-mile champion in 1962 and 1963 with a state record 10:05",
+        "Maine Runner of the Year in 1977, training 90 to 140 miles a week",
+        "Ran his first marathon at age 46, 2:29:21 in 1991"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 40,
+      "name": "Bruce Ellis",
+      "kind": "person",
+      "class_year": 1991,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1952,
+      "died_year": 1989,
+      "hometown": {
+        "town": "Newcastle",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "After living in Exeter, N.H. for eight years, he moved to Sheepscot Village in Newcastle in 1987 and began running in Maine road races.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Lawrence",
+          "state": "MA",
+          "kind": "birthplace",
+          "years": "1952",
+          "sentence": "Born Feb. 21, 1952, Ellis was a native of Lawrence, MA, and never even gave serious thought about trying out for sports like football or basketball in high school.",
+          "verified": true
+        },
+        {
+          "town": "Exeter",
+          "state": "NH",
+          "kind": "residence",
+          "years": "eight years before 1987",
+          "sentence": "After living in Exeter, N.H. for eight years, he moved to Sheepscot Village in Newcastle in 1987 and began running in Maine road races.",
+          "verified": true
+        },
+        {
+          "town": "Newcastle",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1987",
+          "sentence": "After living in Exeter, N.H. for eight years, he moved to Sheepscot Village in Newcastle in 1987 and began running in Maine road races.",
+          "verified": true
+        },
+        {
+          "town": "Derry",
+          "state": "NH",
+          "kind": "died",
+          "years": "1989",
+          "sentence": "On April 15, 1989, just a few days before he planned to run in the Boston Marathon, he was at his parents home in Derry, New Hampshire. While sitting on a couch talking to his mother he suddenly collapsed and died of heart failure.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Central Connecticut State",
+          "years": "1972",
+          "degree": null,
+          "sentence": "It was during college at Central Connecticut State where Ellis first took to road racing.",
+          "verified": true,
+          "why": "Bio places him at Central Connecticut State as a student in 1972; no graduation year. Bio also says he 'had a degree in physical education' without naming the school, so degree left null."
+        }
+      ],
+      "occupation": "Real estate appraiser; owned Marathon Appraisals",
+      "roles": [
+        {
+          "role": "club_founder",
+          "where": "Seacoast Athletic Club",
+          "years": null,
+          "sentence": "Over the years he ran for several clubs including Winners’ Circle, Seacoast Athletic Club (which he founded), the Maine Track Club, and the Central Maine Striders.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Winners' Circle",
+          "sentence": "Over the years he ran for several clubs including Winners’ Circle, Seacoast Athletic Club (which he founded), the Maine Track Club, and the Central Maine Striders.",
+          "verified": true
+        },
+        {
+          "name": "Seacoast Athletic Club",
+          "sentence": "Over the years he ran for several clubs including Winners’ Circle, Seacoast Athletic Club (which he founded), the Maine Track Club, and the Central Maine Striders.",
+          "verified": true
+        },
+        {
+          "name": "Maine Track Club",
+          "sentence": "Over the years he ran for several clubs including Winners’ Circle, Seacoast Athletic Club (which he founded), the Maine Track Club, and the Central Maine Striders.",
+          "verified": true
+        },
+        {
+          "name": "Central Maine Striders",
+          "sentence": "Over the years he ran for several clubs including Winners’ Circle, Seacoast Athletic Club (which he founded), the Maine Track Club, and the Central Maine Striders.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "olympic_trials",
+          "text": "Ran the Olympic trials marathon, 29th in 2:23:02",
+          "year": 1988,
+          "count": null,
+          "sentence": "He was one of only a few Maine runners to have run in the Olympic trials marathon which he did in 1988, finishing 29th in 2:23:02 at Jersey City, New Jersey.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Runner of the Year",
+          "year": 1987,
+          "count": null,
+          "sentence": "In 1987, Ellis was named Maine Runner of the Year.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Sugarloaf Marathon course record 2:18:37",
+          "year": 1986,
+          "count": null,
+          "sentence": "He ran his first of three sub 2:20 marathons at Sugarloaf in 1986, clocking 2:18:37, a course record that holds to this day.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Schoodic Point 15K course record 46:38",
+          "year": 1986,
+          "count": null,
+          "sentence": "He won the Schoodic Point 15K, his favorite race, three times and set the current course record of 46:38.",
+          "verified": true,
+          "why": "Fix: the best-times list dates the 46:38 Schoodic Point 15K to 1986."
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Schoodic Point 15K three times",
+          "year": null,
+          "count": 3,
+          "sentence": "He won the Schoodic Point 15K, his favorite race, three times and set the current course record of 46:38.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Broke 2:20 in the marathon three times; completed 23 marathons",
+          "year": null,
+          "count": 3,
+          "sentence": "He broke 2:20 three times over his 24 year career during which he completed 23 marathons.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Sugarloaf 2:18:37 was the second fastest marathon ever run in Maine",
+          "year": 1986,
+          "count": null,
+          "sentence": "That also happened to be the second fastest marathon ever run in Maine.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Olympic trials marathon, Jersey City",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:23:02",
+          "time_s": 8582,
+          "year": 1988,
+          "place": 29,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He was one of only a few Maine runners to have run in the Olympic trials marathon which he did in 1988, finishing 29th in 2:23:02 at Jersey City, New Jersey.",
+          "verified": true
+        },
+        {
+          "event": "Connecticut Marathon, Middletown",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:38:05",
+          "time_s": 9485,
+          "year": 1972,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "As a college student in 1972, he entered the hilly Connecticut Marathon in Middletown and turned in a respectable time of 2:38:05.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:09:10",
+          "time_s": 11350,
+          "year": 1972,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He had bad luck at Boston in April and came up with blood blisters and finished a disappointing 3:09:10.",
+          "verified": true
+        },
+        {
+          "event": "Cape Cod Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:26:27",
+          "time_s": 8787,
+          "year": 1983,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1983, when he was 31, he won the Cape Cod Marathon in 2:26:27, the second fastest time ever run on that course.",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:18:37",
+          "time_s": 8317,
+          "year": 1986,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He ran his first of three sub 2:20 marathons at Sugarloaf in 1986, clocking 2:18:37, a course record that holds to this day.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-Miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:17",
+          "time_s": 1457,
+          "year": 1988,
+          "place": 1,
+          "pr": true,
+          "surface": "road",
+          "sentence": "In 1988, he won the Portland Boys Club 5-Miler in 24:17, beating talented Paul Hammond.",
+          "verified": true
+        },
+        {
+          "event": "Schoodic Point 15K",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "46:38",
+          "time_s": 2798,
+          "year": 1986,
+          "place": 1,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Ellis’s best times were: 30:08 for 10K (Boston Milk Run, 1989); 24:17 in the Portland Boys Club, 1988; 50:30 for 10 miles (ten-mile split at the New Bedford Half-Marathon, 1989); 46:38 for 15K (Schoodic Point, 1986; 1:07:32 half-marathon (New Bedford, 1989); and 2:17:54 marathon at Twin Cities, Minnesota, 1986.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:21:04",
+          "time_s": 8464,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He also won the Casco Bay Marathon in 2:21:04, just 48 seconds off the course record, and he won the Maine Coast Marathon in 1988 in 2:25:03.",
+          "verified": true
+        },
+        {
+          "event": "Maine Coast Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:25:03",
+          "time_s": 8703,
+          "year": 1988,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He also won the Casco Bay Marathon in 2:21:04, just 48 seconds off the course record, and he won the Maine Coast Marathon in 1988 in 2:25:03.",
+          "verified": true
+        },
+        {
+          "event": "Twin Cities Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:17:54",
+          "time_s": 8274,
+          "year": 1986,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His greatest races included the Twin Cities Marathon in 1986 where he ran a PR of 2:17:54, the Schoodic Point 15K, and the 1986 Sugarloaf Marathon when he ran 2:18:37.",
+          "verified": true
+        },
+        {
+          "event": "Grandma's Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:19:06",
+          "time_s": 8346,
+          "year": 1987,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "His third fastest marathon was 2:19:06 in Grandma’s Marathon in Minnesota, 1987.",
+          "verified": true
+        },
+        {
+          "event": "Boston Milk Run",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "30:08",
+          "time_s": 1808,
+          "year": 1989,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Ellis’s best times were: 30:08 for 10K (Boston Milk Run, 1989); 24:17 in the Portland Boys Club, 1988; 50:30 for 10 miles (ten-mile split at the New Bedford Half-Marathon, 1989); 46:38 for 15K (Schoodic Point, 1986; 1:07:32 half-marathon (New Bedford, 1989); and 2:17:54 marathon at Twin Cities, Minnesota, 1986.",
+          "verified": true
+        },
+        {
+          "event": "New Bedford Half-Marathon (10-mile split)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "50:30",
+          "time_s": 3030,
+          "year": 1989,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Ellis’s best times were: 30:08 for 10K (Boston Milk Run, 1989); 24:17 in the Portland Boys Club, 1988; 50:30 for 10 miles (ten-mile split at the New Bedford Half-Marathon, 1989); 46:38 for 15K (Schoodic Point, 1986; 1:07:32 half-marathon (New Bedford, 1989); and 2:17:54 marathon at Twin Cities, Minnesota, 1986.",
+          "verified": true
+        },
+        {
+          "event": "New Bedford Half-Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:07:32",
+          "time_s": 4052,
+          "year": 1989,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Some of Ellis’s best times were: 30:08 for 10K (Boston Milk Run, 1989); 24:17 in the Portland Boys Club, 1988; 50:30 for 10 miles (ten-mile split at the New Bedford Half-Marathon, 1989); 46:38 for 15K (Schoodic Point, 1986; 1:07:32 half-marathon (New Bedford, 1989); and 2:17:54 marathon at Twin Cities, Minnesota, 1986.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Ran the 1988 Olympic trials marathon, 29th in 2:23:02 at Jersey City",
+        "Marathon PR 2:17:54 at Twin Cities in 1986; broke 2:20 three times",
+        "Sugarloaf Marathon course record 2:18:37 in 1986, the second fastest marathon ever run in Maine",
+        "Maine Runner of the Year in 1987",
+        "Trained 110 to 150 miles a week on the hilly roads of Newcastle, Sheepscot and Alna",
+        "Died of heart failure at 37 on April 15, 1989, days before he planned to run Boston"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 46,
+      "name": "Diane Fournier",
+      "kind": "person",
+      "class_year": 1991,
+      "formal_name": null,
+      "nicknames": [
+        "Maine's pioneer of women's long distance running"
+      ],
+      "born_year": 1946,
+      "died_year": null,
+      "hometown": {
+        "town": "Topsham",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Diane Fournier of Topsham was the first woman in Maine to run regularly in road races and is known in running circles as Maine’s pioneer of women’s long distance running.",
+        "verified": true,
+        "why": "Supported by 'Diane Fournier of Topsham'; note she calls Rumford 'my hometown' in her 1982 paper (Rumford is in places as grew_up)."
+      },
+      "places": [
+        {
+          "town": "Rumford",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Raised in Rumford, born Nov. 22, 1946, Fournier’s father had been a speed skater in his younger days.",
+          "verified": true
+        },
+        {
+          "town": "Topsham",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Diane Fournier of Topsham was the first woman in Maine to run regularly in road races and is known in running circles as Maine’s pioneer of women’s long distance running.",
+          "verified": true
+        },
+        {
+          "town": "Topsham",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Fournier pursued a career in teaching physical education and was one of the original faculty at Mt. Ararat High School in Topsham.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Western State College, Gunnison, Colorado",
+          "years": null,
+          "degree": null,
+          "sentence": "Just the same, she became an avid skier in both cross country and alpine, competing in college in alpine at Western State College in Gunnison, Colorado.",
+          "verified": true
+        },
+        {
+          "name": "Springfield College (graduate school)",
+          "years": null,
+          "degree": null,
+          "sentence": "Mike and I were attending graduate school at Springfield College and we were training together for skiing.",
+          "verified": true
+        }
+      ],
+      "occupation": "Physical education teacher and coach at Mt. Ararat High School",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Mt. Ararat High School track and cross country",
+          "years": null,
+          "sentence": "Fournier, a teacher and coach at Mt. Ararat, also distinguished herself by becoming one of the most successful high school track and cross country coaches in the state.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Paper: The Evolution of Women's Running in Maine",
+          "years": "1982",
+          "sentence": "In 1982, Fournier wrote down some of her reflections in a paper she called, “The Evolution of Women’s Running in Maine.”",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Liberty Athletic Club",
+          "sentence": "Over the years Fournier belonged to the Liberty Athletic Club, the Ararat Super Striders, and the Central Maine Striders.",
+          "verified": true
+        },
+        {
+          "name": "Ararat Super Striders",
+          "sentence": "Over the years Fournier belonged to the Liberty Athletic Club, the Ararat Super Striders, and the Central Maine Striders.",
+          "verified": true
+        },
+        {
+          "name": "Central Maine Striders",
+          "sentence": "Over the years Fournier belonged to the Liberty Athletic Club, the Ararat Super Striders, and the Central Maine Striders.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran the Boston Marathon in 1970, before women were officially allowed",
+          "year": 1970,
+          "count": null,
+          "sentence": "Among her career highlights was her first race, the Boston Marathon in 1970, run before women were allowed to enter officially.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "First woman in Maine to run regularly in road races",
+          "year": null,
+          "count": null,
+          "sentence": "Diane Fournier of Topsham was the first woman in Maine to run regularly in road races and is known in running circles as Maine’s pioneer of women’s long distance running.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Coached Mt. Ararat women's outdoor track to Class A state titles",
+          "year": 1975,
+          "count": 2,
+          "sentence": "As a high school coach at Mt. Ararat, Fournier’s women’s outdoor track teams won class A state championships in 1975 and 1992.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Coached Mt. Ararat indoor track to state titles in 1993 and 1994",
+          "year": 1993,
+          "count": 2,
+          "sentence": "Her indoor track team won state titles in 1993 and 1994, and her women’s cross country team of 1992 also won the state championship.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Coached Mt. Ararat women's cross country to the state title",
+          "year": 1992,
+          "count": 1,
+          "sentence": "Her indoor track team won state titles in 1993 and 1994, and her women’s cross country team of 1992 also won the state championship.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Many KVAC titles in boys and girls cross country and girls outdoor track as coach",
+          "year": null,
+          "count": null,
+          "sentence": "Her teams also won many KVAC titles in boys and girls cross country and in girls outdoor track.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "At least two Central Maine Indoor League Championships in girls track as coach",
+          "year": null,
+          "count": 2,
+          "sentence": "She has also won at least two Central Maine Indoor League Championships in girls track.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Women's mile run, Gardiner",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "6:11",
+          "time_s": 371,
+          "year": 1970,
+          "place": 1,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "The results in Roland Dyer’s road racing newsletter, the Pine Tree Road Runner, indicate that Fournier won a women’s mile run in Gardiner on May 10th, beating the only other female competitor, Nancy Gillespie.",
+          "verified": true,
+          "why": "Fix: the bio says only 'a women's mile run in Gardiner' reported in a road racing newsletter; surface not stated."
+        },
+        {
+          "event": "Women's 1.5 mile race, Winthrop",
+          "distance_text": "1.5 mile",
+          "distance_km": 2.414,
+          "time_text": "9:31",
+          "time_s": 571,
+          "year": 1970,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In early August in a 1.5 mile race for women in Winthrop, Fournier topped a field of four women with a time of 9:31.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:58:19",
+          "time_s": 10699,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Also among her greatest moments was in 1982 when she ran her best marathon, 2:58:19 at Casco Bay, and then there was a 50-mile race in Brunswick in 1981 when she clocked 7:23:39.",
+          "verified": true
+        },
+        {
+          "event": "50-mile race, Brunswick",
+          "distance_text": "50 mile",
+          "distance_km": 80.467,
+          "time_text": "7:23:39",
+          "time_s": 26619,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Also among her greatest moments was in 1982 when she ran her best marathon, 2:58:19 at Casco Bay, and then there was a 50-mile race in Brunswick in 1981 when she clocked 7:23:39.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "5:29.9",
+          "time_s": 330,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "11:52.7",
+          "time_s": 713,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "17:52",
+          "time_s": 1072,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "18:22",
+          "time_s": 1102,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "24:16",
+          "time_s": 1456,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "31:06",
+          "time_s": 1866,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "38:14",
+          "time_s": 2294,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "66:24",
+          "time_s": 3984,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "1:09:14",
+          "time_s": 4154,
+          "year": 1981,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:26:22",
+          "time_s": 5182,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15 mile",
+          "distance_km": 24.14,
+          "time_text": "1:40:44",
+          "time_s": 6044,
+          "year": 1982,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Fournier’s best times were: Mile: 5:29.9 (1981); 2-mile: 11:52.7 (1982); 3-mile: 17:52 (1981); 5K: 18:22; 4 miles: 24:16 (1982); 5-miles: 31:06 (1982); 10K: 38:14 (1982); 10-miles: 66:24 (1983); 15K: 1:09:14 (1981); 13.1 miles: 1:26:22 (1982); 15-miles: 1:40:44 (1982); marathon: 2:58:19 (1982); 50-miles: 7:23:38 (1981).",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (ran unofficially, before women were admitted)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1970,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She started her competitive road racing with the 1970 Boston Marathon and she ran her first Maine road race early that summer.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "9-mile road race, Winslow (organized by Roland Dyer; her first Maine road race)",
+          "distance_text": "9 mile",
+          "distance_km": 14.484,
+          "time_text": null,
+          "time_s": null,
+          "year": 1970,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "I had received a letter from Roland Dyer asking me if I would be interested in running in a 9 mile race in Winslow.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "First woman in Maine to run regularly in road races; first race was the 1970 Boston Marathon, run before women were officially allowed",
+        "Her first Maine road race was a 9-miler in Winslow organized by Roland Dyer in the summer of 1970",
+        "Best marathon 2:58:19 at Casco Bay in 1982; ran a 50-miler in Brunswick in 1981 in 7:23:39",
+        "One of the original faculty at Mt. Ararat High School and one of the state's most successful track and cross country coaches",
+        "Coached Mt. Ararat to Class A state outdoor track titles in 1975 and 1992, indoor titles in 1993 and 1994, and the 1992 girls cross country title",
+        "Wrote The Evolution of Women's Running in Maine in 1982"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 44,
+      "name": "Ed Shepard",
+      "kind": "person",
+      "class_year": 1991,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1921,
+      "died_year": 2003,
+      "hometown": {
+        "town": "Gorham",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "That performance brought Shepard some of his earliest newspaper headlines, something that regularly followed him when he moved to Maine in 1939 to live with his sister in Gorham.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Leominster",
+          "state": "MA",
+          "kind": "birthplace",
+          "years": "1921",
+          "sentence": "Shepard was born in Leominster, Massachusetts, on October 24, 1921, and graduated in 1939 from Cushing Academy in Ashburnham, where he ran cross country and track and played basketball.",
+          "verified": true
+        },
+        {
+          "town": "Gorham",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1939",
+          "sentence": "That performance brought Shepard some of his earliest newspaper headlines, something that regularly followed him when he moved to Maine in 1939 to live with his sister in Gorham.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Cushing Academy",
+          "town": "Ashburnham",
+          "years": "1939",
+          "sentence": "Shepard was born in Leominster, Massachusetts, on October 24, 1921, and graduated in 1939 from Cushing Academy in Ashburnham, where he ran cross country and track and played basketball.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": "Shipyard electrician (1943)",
+      "roles": [
+        {
+          "role": "official",
+          "where": "Maine Amateur Athletic Association, recruited to promote distance running",
+          "years": "1949",
+          "sentence": "In January of 1949, Shepard was recruited by the Maine Amateur Athletic Association to promote distance running in the state, and the following month he was named to the Long Distance Running Committee of the Amateur Athletic Association of the United States.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Long Distance Running Committee of the Amateur Athletic Association of the United States",
+          "years": "1949",
+          "sentence": "In January of 1949, Shepard was recruited by the Maine Amateur Athletic Association to promote distance running in the state, and the following month he was named to the Long Distance Running Committee of the Amateur Athletic Association of the United States.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Maine AAU secretary-treasurer",
+          "years": "1950",
+          "sentence": "In 1950, he became secretary-treasurer of the Maine AAU.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Montgomery-Ward 10-Miler, Portland",
+          "years": "1950",
+          "sentence": "Shepard worked with Jack Wilson arranging the race, and then he ran 1:03:50 for tenth place after completing his administrative duties.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Maine Amateur Athletic Union Marathon, Presque Isle",
+          "years": "1950",
+          "sentence": "Shepard helped stage the Maine Amateur Athletic Union Marathon in Presque Isle on July 22, 1950.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Maine Open and National Junior AAU combined marathon championship, Old Orchard Beach",
+          "years": "1951",
+          "sentence": "Ed Shepard was instrumental in staging the 1951 Maine Open and National Junior AAU combined marathon championship, held on June 23, 1951, in Old Orchard Beach.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Thomaston 15-K and numerous shorter events",
+          "years": null,
+          "sentence": "In addition to these marathons, he helped direct numerous shorter events, including the Thomaston 15-K, which he won three times.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Track meets",
+          "years": null,
+          "sentence": "He officiated at countless track meets and was involved with other sports in the state.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "North Medford A.C.",
+          "sentence": "On July 31, 1948, Shepard and his teammates on the North Medford A.C. entered the highly competitive Boston-to-Worcester 44-mile relay.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "state_record",
+          "text": "Maine state five-mile record 25:38 at the Brewer-Bangor 5-Mile",
+          "year": 1948,
+          "count": null,
+          "sentence": "Shepard established a Maine state five-mile record of 25:38 at the Second Annual Brewer-Bangor 5-Mile Road Race in 1948, less than one week after setting a new course record of 25:48.4 at the Portland Boys Club race.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Portland Boys Club course record 25:48.4",
+          "year": 1948,
+          "count": null,
+          "sentence": "Shepard established a Maine state five-mile record of 25:38 at the Second Annual Brewer-Bangor 5-Mile Road Race in 1948, less than one week after setting a new course record of 25:48.4 at the Portland Boys Club race.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Won the Portland Boys Club 5-Mile in 26:09, improving the course record",
+          "year": 1940,
+          "count": null,
+          "sentence": "He won the Portland Boys Club 5-Mile “Mini-Marathon” in 1940 in 26:09, improving on the 26:48 course record run by Maurice Toothaker the previous year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Reddish A.A. 10-Miler in Jamaica Plains, Mass.",
+          "year": 1943,
+          "count": null,
+          "sentence": "During the early 1940s he raced frequently out of state, and won the Reddish A. A. 10- Miler in Jamaica Plains, Mass., in April, 1943 after working the 12-to-8 “midnight” shift as a shipyard electrician that morning.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Anchored North Medford A.C. to the Boston-to-Worcester 44-mile relay win",
+          "year": 1948,
+          "count": null,
+          "sentence": "Tony Madeiros, Claude Gillis, and George Waterhouse ran the first three legs, and Ed Shepard, on the anchor leg, came from behind to capture the win.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Gov. Frederick G. Payne trophy as first Maine finisher, Maine AAU Marathon",
+          "year": 1950,
+          "count": null,
+          "sentence": "Ed Shepard ran 3:03:28 for sixth, winning the Gov. Frederick G. Payne trophy for being the first Maine finisher.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Thomaston 15-K three times",
+          "year": null,
+          "count": 3,
+          "sentence": "In addition to these marathons, he helped direct numerous shorter events, including the Thomaston 15-K, which he won three times.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won a handicapped 10-miler in Quincy, Mass. over Hawk Zamparelli and Johnny Kelley",
+          "year": 1939,
+          "count": null,
+          "sentence": "It gave him the victory over such notables as Hawk Zamparelli of Medford in third (elapsed time of 1:03:12, corrected time 57:12) and Johnny Kelley of the Boston Athletic Association in fourth (elapsed time of 1:03:17, corrected time 56:47).",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Handicapped 10-miler, Quincy, Mass.",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:01:14",
+          "time_s": 3674,
+          "year": 1939,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On April 30, 1939, he ran one of the era’s popular, handicapped races, a 10-miler in Quincy, Mass., in a time of 1 hour, 1 minute, 14 seconds, which ultimately gave him the winning elapsed time of 1:02:29 with his assessed “penalty” of 1 minute, 15 seconds.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-Mile Mini-Marathon",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:09",
+          "time_s": 1569,
+          "year": 1940,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He won the Portland Boys Club 5-Mile “Mini-Marathon” in 1940 in 26:09, improving on the 26:48 course record run by Maurice Toothaker the previous year.",
+          "verified": true
+        },
+        {
+          "event": "Second Annual Brewer-Bangor 5-Mile Road Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "25:38",
+          "time_s": 1538,
+          "year": 1948,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Shepard established a Maine state five-mile record of 25:38 at the Second Annual Brewer-Bangor 5-Mile Road Race in 1948, less than one week after setting a new course record of 25:48.4 at the Portland Boys Club race.",
+          "verified": true
+        },
+        {
+          "event": "Portland Boys Club 5-Mile",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "25:48.4",
+          "time_s": 1548,
+          "year": 1948,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Shepard established a Maine state five-mile record of 25:38 at the Second Annual Brewer-Bangor 5-Mile Road Race in 1948, less than one week after setting a new course record of 25:48.4 at the Portland Boys Club race.",
+          "verified": true
+        },
+        {
+          "event": "Montgomery-Ward 10-Miler, Portland",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:03:50",
+          "time_s": 3830,
+          "year": 1950,
+          "place": 10,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Shepard worked with Jack Wilson arranging the race, and then he ran 1:03:50 for tenth place after completing his administrative duties.",
+          "verified": true
+        },
+        {
+          "event": "Maine Amateur Athletic Union Marathon, Presque Isle",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:03:28",
+          "time_s": 11008,
+          "year": 1950,
+          "place": 6,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Ed Shepard ran 3:03:28 for sixth, winning the Gov. Frederick G. Payne trophy for being the first Maine finisher.",
+          "verified": true
+        },
+        {
+          "event": "Reddish A.A. 10-Miler, Jamaica Plains, Mass.",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": null,
+          "time_s": null,
+          "year": 1943,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "During the early 1940s he raced frequently out of state, and won the Reddish A. A. 10- Miler in Jamaica Plains, Mass., in April, 1943 after working the 12-to-8 “midnight” shift as a shipyard electrician that morning.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Won a handicapped 10-miler in Quincy, Mass. in 1939, ahead of Johnny Kelley",
+        "Set the Maine state five-mile record of 25:38 at Brewer-Bangor in 1948, a week after a 25:48.4 course record at the Portland Boys Club",
+        "Anchored North Medford A.C. to the win in the 1948 Boston-to-Worcester 44-mile relay",
+        "Maine AAU secretary-treasurer from 1950 and member of the national AAU Long Distance Running Committee from 1949",
+        "Helped stage the 1950 Maine AAU Marathon in Presque Isle and the 1951 Maine Open and National Junior AAU marathon at Old Orchard Beach",
+        "Won the Thomaston 15-K three times and officiated at countless track meets"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 42,
+      "name": "Frank Sabasteanski",
+      "kind": "person",
+      "class_year": 1991,
+      "formal_name": null,
+      "nicknames": [
+        "Sabe"
+      ],
+      "born_year": 1920,
+      "died_year": 1983,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Sabasteanski, born in 1920 and a native of Portland (often called “Sabe” by his friends), graduated from Bowdoin in 1941.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1920",
+          "sentence": "Sabasteanski, born in 1920 and a native of Portland (often called “Sabe” by his friends), graduated from Bowdoin in 1941.",
+          "verified": true
+        },
+        {
+          "town": "Brunswick",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1946-1983",
+          "sentence": "Frank Sabasteanski was a highly respected track and cross country coach at Bowdoin College, serving in that role for 28 years – from 1955 until his death from cancer at age 62 on January 13, 1983.",
+          "verified": true,
+          "why": "Bio never names Bowdoin's town outright; it pairs 'the air base at Brunswick' with 'the track coach at Bowdoin' and 'the Bowdoin cage'. Accepted on that basis."
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Bowdoin College",
+          "years": "1941",
+          "degree": null,
+          "sentence": "Sabasteanski, born in 1920 and a native of Portland (often called “Sabe” by his friends), graduated from Bowdoin in 1941.",
+          "verified": true
+        },
+        {
+          "name": "Boston University",
+          "years": "1949",
+          "degree": "Masters degree",
+          "sentence": "From 1942 to 1945 he served in the Army in Europe as an aerial photographic interpreter, and upon returning to civilian life, he furthered his education at Boston University where he earned a masters degree in 1949.",
+          "verified": true
+        }
+      ],
+      "occupation": "Track and cross country coach at Bowdoin College",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Bowdoin College, assistant track coach under Jack MaGee",
+          "years": "1946-1955",
+          "sentence": "Starting in 1946, he served as assistant track coach at Bowdoin under Jack MaGee, taking over as head coach in 1955.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Bowdoin College, head track and cross country coach",
+          "years": "1955-1983",
+          "sentence": "Frank Sabasteanski was a highly respected track and cross country coach at Bowdoin College, serving in that role for 28 years – from 1955 until his death from cancer at age 62 on January 13, 1983.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Manager/coach of leading American trackmen touring the Middle East",
+          "years": "1960",
+          "sentence": "In 1960, he was manager/coach of a group of leading American trackmen who traveled to the Middle East.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Ghana national track team, sent by the U.S. State Department",
+          "years": "1964",
+          "sentence": "Four years later, he was sent to Ghana by the U.S. State Department to help train that African nation’s track team for the Tokyo Olympics.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Top American athletes at the pre-Olympic games, Mexico City",
+          "years": "1965",
+          "sentence": "Then in 1965, he coached a group of top American athletes who competed in the pre-Olympic games at Mexico City, and two years later Syria sent its best hammer thrower to Bowdoin to receive instruction from the master.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "President, Eastern Intercollegiate Athletic Association",
+          "years": null,
+          "sentence": "Sabe served as president of the Eastern Intercollegiate Athletic Association and New England Track Coaches Association and was president of the Maine Amateur Athletic Union.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "President, New England Track Coaches Association",
+          "years": null,
+          "sentence": "Sabe served as president of the Eastern Intercollegiate Athletic Association and New England Track Coaches Association and was president of the Maine Amateur Athletic Union.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "President, Maine Amateur Athletic Union",
+          "years": null,
+          "sentence": "Sabe served as president of the Eastern Intercollegiate Athletic Association and New England Track Coaches Association and was president of the Maine Amateur Athletic Union.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "U.S. Olympic Men's Track and Field Committee",
+          "years": "1969",
+          "sentence": "Starting in 1969 he served as a member of the prestigious U.S. Olympic Men’s Track and Field Committee, and in the summer of 1969 coached the U.S. track and field team which competed against Russia and the British Commonwealth in Los Angeles.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "U.S. track and field team against Russia and the British Commonwealth, Los Angeles",
+          "years": "1969",
+          "sentence": "Starting in 1969 he served as a member of the prestigious U.S. Olympic Men’s Track and Field Committee, and in the summer of 1969 coached the U.S. track and field team which competed against Russia and the British Commonwealth in Los Angeles.",
+          "verified": true
+        },
+        {
+          "role": "camp_director",
+          "where": "Co-director, US Olympic summer training camp at Bowdoin",
+          "years": "1971",
+          "sentence": "In 1971, he served at co-director of the US Olympic summer training camp, which brought 30 of the nation’s leading jumpers and vaulters to the Bowdoin campus.",
+          "verified": true
+        },
+        {
+          "role": "camp_director",
+          "where": "Co-director, Olympic training camp at Bowdoin before the Munich Games",
+          "years": "1972",
+          "sentence": "In 1972, he was co-director of an Olympic training camp held at Bowdoin for members of the U.S. track and field team prior to the 20th Olympic Games in Munich.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Instructed Syria's best hammer thrower at Bowdoin",
+          "years": "1967",
+          "sentence": "Then in 1965, he coached a group of top American athletes who competed in the pre-Olympic games at Mexico City, and two years later Syria sent its best hammer thrower to Bowdoin to receive instruction from the master.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "military",
+          "text": "Army service in Europe as an aerial photographic interpreter",
+          "year": 1942,
+          "count": null,
+          "sentence": "From 1942 to 1945 he served in the Army in Europe as an aerial photographic interpreter, and upon returning to civilian life, he furthered his education at Boston University where he earned a masters degree in 1949.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Twice named All-Maine selection in football at Bowdoin",
+          "year": null,
+          "count": 2,
+          "sentence": "At Bowdoin, he was a pole vaulter and weightman and was twice named All-Maine selection in football.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Coached seven All-Americans at Bowdoin",
+          "year": null,
+          "count": 7,
+          "sentence": "As Bowdoin’s track coach he produced seven All-Americans including four hammer throwers, a shot putter, and two runners.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bowdoin cross country record 57 wins, 43 losses, 1972 to 1980",
+          "year": null,
+          "count": 57,
+          "sentence": "Sabe’s cross country teams compiled 57 wins against 43 losses between 1972 and 1980, while his indoor and outdoor track teams had a 72-25 record between 1974 and 1982.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bowdoin indoor and outdoor track record 72-25, 1974 to 1982",
+          "year": null,
+          "count": 72,
+          "sentence": "Sabe’s cross country teams compiled 57 wins against 43 losses between 1972 and 1980, while his indoor and outdoor track teams had a 72-25 record between 1974 and 1982.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Bowdoin College track and cross country coach for 28 years, 1955 until his death in 1983",
+        "Produced seven All-Americans at Bowdoin: four hammer throwers, a shot putter and two runners",
+        "Cross country record 57-43 from 1972 to 1980; indoor and outdoor track 72-25 from 1974 to 1982",
+        "Sent to Ghana by the U.S. State Department in 1964 to help train its track team for the Tokyo Olympics",
+        "Member of the U.S. Olympic Men's Track and Field Committee from 1969; coached the U.S. team against Russia and the British Commonwealth in 1969",
+        "Co-directed U.S. Olympic training camps at Bowdoin in 1971 and 1972"
+      ],
+      "checks": {
+        "born_year": {
+          "verified": true
+        },
+        "died_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    }
+  ],
+  "skeptic": {
+    "checked": 181,
+    "refuted": 0,
+    "corrected": 4,
+    "added": 16
+  }
+}

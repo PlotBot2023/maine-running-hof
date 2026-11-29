@@ -1,0 +1,1977 @@
+{
+  "batch": 13,
+  "inductees": [
+    {
+      "page_id": 379,
+      "name": "Susannah Beck",
+      "kind": "person",
+      "class_year": 2014,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Yarmouth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Susannah Beck grew up in Yarmouth, Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Yarmouth",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Susannah Beck grew up in Yarmouth, Maine.",
+          "verified": true
+        },
+        {
+          "town": "Eugene",
+          "state": "OR",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "Together the two moved out West and settled in Eugene, Oregon with easy access to trails and a vibrant running community.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "2012",
+          "sentence": "Susannah returned to Maine in 2012, where she manages the family company, Maine Environmental Laboratory.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Wayneflete School",
+          "town": "Portland",
+          "years": null,
+          "sentence": "In 8th grade, Susannah attended Wayneflete School in Portland, which did not have a running program at that time.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Yale University",
+          "years": null,
+          "degree": null,
+          "sentence": "Susannah's running suffered a set back in her college years at Yale University.",
+          "verified": true
+        }
+      ],
+      "occupation": "Manages the family company, Maine Environmental Laboratory",
+      "roles": [
+        {
+          "role": "other",
+          "where": "Yale University cross-country team (captain)",
+          "years": null,
+          "sentence": "After captaining the cross-country team her senior year, Susannah quit running altogether in 1989.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Ranked fifth fastest high school cross-country runner in the nation",
+          "year": null,
+          "count": null,
+          "sentence": "By the time she graduated from Wayneflete, Susannah was ranked the fifth fastest high school crosscountry runner in the nation.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented the United States at the first World Junior T&F Championships in Greece and the Junior Pan Am Games as a 1500m runner",
+          "year": 1986,
+          "count": null,
+          "sentence": "She represented the United States at the first World Junior T&F Championships in Greece and the Junior Pan Am Games in 1986 as a 1500m runner, running 4:31 several times (about a 4:51 mile).",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "USATF national 12 km title",
+          "year": 1998,
+          "count": null,
+          "sentence": "Highlights of her career include a national USATF 12Km title in 1998, 4th in the 2000 Olympic Trials Marathon, in only her second marathon, and representing the United States on numerous international roadracing teams.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "4th at the Olympic Trials Marathon, in only her second marathon",
+          "year": 2000,
+          "count": null,
+          "sentence": "Highlights of her career include a national USATF 12Km title in 1998, 4th in the 2000 Olympic Trials Marathon, in only her second marathon, and representing the United States on numerous international roadracing teams.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented the United States on numerous international road racing teams",
+          "year": null,
+          "count": null,
+          "sentence": "Highlights of her career include a national USATF 12Km title in 1998, 4th in the 2000 Olympic Trials Marathon, in only her second marathon, and representing the United States on numerous international roadracing teams.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "8th at the Olympic Marathon Trials in a PR of 2:34:46",
+          "year": 2004,
+          "count": null,
+          "sentence": "Susannah retired from elite competition at age 35 after the 2004 Olympic Marathon Trials (2:34:46 PR, 8th).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Win and course record at the Way Too Cool 50K",
+          "year": null,
+          "count": null,
+          "sentence": "Ultra-running highlights included wins and course records at the Way Too Cool 50K and the USATF National Championship White River 50 Miler, and finishing second in the North Face National 50M Championships in San Francisco.",
+          "verified": true
+        },
+        {
+          "award_type": "national_champion",
+          "text": "Win and course record at the USATF National Championship White River 50 Miler",
+          "year": null,
+          "count": null,
+          "sentence": "Ultra-running highlights included wins and course records at the Way Too Cool 50K and the USATF National Championship White River 50 Miler, and finishing second in the North Face National 50M Championships in San Francisco.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second at the North Face National 50 Mile Championships in San Francisco",
+          "year": null,
+          "count": null,
+          "sentence": "Ultra-running highlights included wins and course records at the Way Too Cool 50K and the USATF National Championship White River 50 Miler, and finishing second in the North Face National 50M Championships in San Francisco.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "USATF female Ultra-Runner of the Year",
+          "year": 2008,
+          "count": null,
+          "sentence": "Susannah was named female Ultra-Runner of the Year by USATF in 2008.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "World Junior T&F Championships / Junior Pan Am Games",
+          "distance_text": "1500m",
+          "distance_km": 1.5,
+          "time_text": "4:31",
+          "time_s": 271,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "She represented the United States at the first World Junior T&F Championships in Greece and the Junior Pan Am Games in 1986 as a 1500m runner, running 4:31 several times (about a 4:51 mile).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "33:02",
+          "time_s": 1982,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "While in Oregon, Susannah developed into a solid national class road racer, with personal bests of 33:02 at 10K distance, 1:13 at half marathon distance and 2:34 in the marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:13",
+          "time_s": 4380,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "While in Oregon, Susannah developed into a solid national class road racer, with personal bests of 33:02 at 10K distance, 1:13 at half marathon distance and 2:34 in the marathon.",
+          "verified": true
+        },
+        {
+          "event": "Olympic Marathon Trials",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:34:46",
+          "time_s": 9286,
+          "year": 2004,
+          "place": 8,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Susannah retired from elite competition at age 35 after the 2004 Olympic Marathon Trials (2:34:46 PR, 8th).",
+          "verified": true
+        },
+        {
+          "event": "County meet (Triple-Cs), Yarmouth Middle School cross-country",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 5,
+          "pr": false,
+          "surface": "cross_country",
+          "sentence": "After finishing third-from-last at her first race, Susannah moved on to finish the season, fifth in the county meet (Triple-Cs), and became hooked on the sport of running.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "One of the fastest U.S. high school runners of the 1980s, ranked fifth in the nation in cross-country when she graduated",
+        "Coached by Bob Morse at Yarmouth Middle School and then by Andy Palmer at Wayneflete",
+        "Ran for the United States at the first World Junior T&F Championships and the 1986 Junior Pan Am Games at 1500m",
+        "4th at the 2000 Olympic Trials Marathon in only her second marathon; 8th in 2004 in a PR of 2:34:46",
+        "USATF national 12 km champion in 1998; USATF female Ultra-Runner of the Year in 2008",
+        "Returned to Maine in 2012 to manage the family company, Maine Environmental Laboratory"
+      ],
+      "verified_scalars": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 401,
+      "name": "Bar Harbor Bank & Trust Half Marathon",
+      "kind": "race",
+      "class_year": 2014,
+      "formal_name": null,
+      "nicknames": [
+        "Bar Harbor 13 miler"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Bar Harbor",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The race began as the Bar Harbor 13 miler located on Mount Desert Island.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Mount Desert Island",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "The race began as the Bar Harbor 13 miler located on Mount Desert Island.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Course records held by Joan Benoit Samuelson (women) and Evan Graves (men)",
+          "year": null,
+          "count": null,
+          "sentence": "Course records have been held by Joan Benoit Samuelson for women and Evan Graves for men.",
+          "verified": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Began as the Bar Harbor 13 miler on Mount Desert Island; the page marks its 37th running",
+        "Nine miles of the course wind through Acadia National Park's carriage road system",
+        "A USATF certified half marathon",
+        "Course records have been held by Joan Benoit Samuelson (women) and Evan Graves (men)",
+        "Proceeds support the scholarship program at the Mount Desert Island YMCA"
+      ],
+      "verified_scalars": {}
+    },
+    {
+      "page_id": 403,
+      "name": "Maine Track Club Turkey Trot 5K",
+      "kind": "race",
+      "class_year": 2014,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Cape Elizabeth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The course starts at Cape Elizabeth High School and initially runs through the center of Cape Elizabeth.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Cape Elizabeth",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "The course starts at Cape Elizabeth High School and initially runs through the center of Cape Elizabeth.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "The Maine Track Club Turkey Trot 5K presented by Fleet Feet Sports Maine Running will take place for the 46th time this year.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Male course record 15:24",
+          "year": 2004,
+          "count": null,
+          "sentence": "Male course record is 15:24 in 2004 and female course record is 17:49 in 2000.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Female course record 17:49",
+          "year": 2000,
+          "count": null,
+          "sentence": "Male course record is 15:24 in 2004 and female course record is 17:49 in 2000.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Maine Track Club Turkey Trot 5K (male course record)",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:24",
+          "time_s": 924,
+          "year": 2004,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Male course record is 15:24 in 2004 and female course record is 17:49 in 2000.",
+          "verified": true
+        },
+        {
+          "event": "Maine Track Club Turkey Trot 5K (female course record)",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "17:49",
+          "time_s": 1069,
+          "year": 2000,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Male course record is 15:24 in 2004 and female course record is 17:49 in 2000.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Presented by Fleet Feet Sports Maine Running; the page marks its 46th running",
+        "Starts at Cape Elizabeth High School and finishes at Cape Elizabeth Middle School; USATF certified course #ME 03003RF",
+        "Registration averaged 850 over the last two years; the cap was raised to 1,000 participants",
+        "Course records: 15:24 (male, 2004) and 17:49 (female, 2000)",
+        "Beneficiary is Wayside Food Programs: $4,395 cash and 2,645 lbs of food donated from the 2013 race"
+      ],
+      "verified_scalars": {}
+    },
+    {
+      "page_id": 444,
+      "name": "Gretchen Read",
+      "kind": "person",
+      "class_year": 2016,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Born in Auburn and residing in Portland, Gretchen is married with two daughters and was so dedicated to volunteerism and building a solid foundation for her daughters to enhance their early experiences that staff in the Portland Schools created an annual volunteer award in her name.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Auburn",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Born in Auburn and residing in Portland, Gretchen is married with two daughters and was so dedicated to volunteerism and building a solid foundation for her daughters to enhance their early experiences that staff in the Portland Schools created an annual volunteer award in her name.",
+          "verified": true
+        },
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Born in Auburn and residing in Portland, Gretchen is married with two daughters and was so dedicated to volunteerism and building a solid foundation for her daughters to enhance their early experiences that staff in the Portland Schools created an annual volunteer award in her name.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "volunteer",
+          "where": "Portland Schools",
+          "years": null,
+          "sentence": "Born in Auburn and residing in Portland, Gretchen is married with two daughters and was so dedicated to volunteerism and building a solid foundation for her daughters to enhance their early experiences that staff in the Portland Schools created an annual volunteer award in her name.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Senate and Gubernatorial campaigns",
+          "years": null,
+          "sentence": "She also is dedicated to activism and participation in the political process having worked on Senate and Gubernatorial races.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "She was the Female Maine Track Club Runner of the Year in 1995 and 2003.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "age_group_wins",
+          "text": "108 masters or age group wins and 5 second places in 113 races",
+          "year": null,
+          "count": 108,
+          "sentence": "Since turning competitive she has run 113 races with 108 masters or age group wins and 5 second place finishes.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Majority of her races equaled or beat USATF National Qualifying Standards for National Rankings",
+          "year": null,
+          "count": null,
+          "sentence": "The majority of her races equaled or beat the National Qualifying Standards for National Rankings as established by the USA Track and Field Association.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "1 world class, 14 national class and 1 regional class age-graded levels in 16 Beach to Beacon races",
+          "year": null,
+          "count": 16,
+          "sentence": "Based on Age-Graded results, which allows runners to judge their performance against any and all others without bias to age or sex, she had 1 world class, 14 national class, and 1 regional class achievement levels in 16 Beach to Beacon races.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "First overall age-graded runner at the Yarmouth Clam Festival",
+          "year": 1994,
+          "count": null,
+          "sentence": "She was the first overall age-graded runner at the 1994 Yarmouth Clam Festival and 1995 Physical Therapy 8k.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "First overall age-graded runner at the Physical Therapy 8k",
+          "year": 1995,
+          "count": null,
+          "sentence": "She was the first overall age-graded runner at the 1994 Yarmouth Clam Festival and 1995 Physical Therapy 8k.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Won the Doc's Tavern 3 miler outright at age 52 in 18:18",
+          "year": 1995,
+          "count": null,
+          "sentence": "She won the 1995 Doc's Tavern 3 miler out right at age 52 in 18:18.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Presidential 5 Miler 33:33 listed on the All Time Ranking of best US performances by 50+ women",
+          "year": 1994,
+          "count": null,
+          "sentence": "Her 1994 Presidential 5 Miler time of 33:33 was listed on the \"All Time Ranking\" list of best performances by a 50+ women in the US.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "New England Runner ranked her first among Maine female runners 50-54 (1995, 1997, 1998) and second, fifth and third in New England",
+          "year": null,
+          "count": 3,
+          "sentence": "In the years 1995, 1997 and 1998, New England Runner ranked her first among Maine female runners in the 50-54 age group and second, fifth and third, respectively for those same years in New England.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Running Times honorable mention, women 50-54 best age-group runners in the world",
+          "year": 1996,
+          "count": null,
+          "sentence": "In 1996 Running Times awarded her honorable mention for women 50-54 best age-group runners in the world.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Female Maine Track Club Runner of the Year",
+          "year": 1995,
+          "count": null,
+          "sentence": "She was the Female Maine Track Club Runner of the Year in 1995 and 2003.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Female Maine Track Club Runner of the Year",
+          "year": 2003,
+          "count": null,
+          "sentence": "She was the Female Maine Track Club Runner of the Year in 1995 and 2003.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "World's 9th and 10th place (age group 50-54) in On The Roads 1995 Female Road Race Performances by equivalent 10 km time",
+          "year": 1995,
+          "count": null,
+          "sentence": "She had the world's 9th and 10th place finishes (age group 50-54) in \"On The Roads\" in 1995 Female Road Race Performances in Order of Equivalent 10km Time.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Portland Schools created an annual volunteer award in her name",
+          "year": null,
+          "count": null,
+          "sentence": "Born in Auburn and residing in Portland, Gretchen is married with two daughters and was so dedicated to volunteerism and building a solid foundation for her daughters to enhance their early experiences that staff in the Portland Schools created an annual volunteer award in her name.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Doc's Tavern 3 miler",
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "18:18",
+          "time_s": 1098,
+          "year": 1995,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She won the 1995 Doc's Tavern 3 miler out right at age 52 in 18:18.",
+          "verified": true
+        },
+        {
+          "event": "Presidential 5 Miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "33:33",
+          "time_s": 2013,
+          "year": 1994,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Her 1994 Presidential 5 Miler time of 33:33 was listed on the \"All Time Ranking\" list of best performances by a 50+ women in the US.",
+          "verified": true
+        },
+        {
+          "event": "Women's Distance Festival",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "19:14",
+          "time_s": 1154,
+          "year": 1996,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5k Women's Distance Festival 1996 (19:14) @ age 54",
+          "verified": true
+        },
+        {
+          "event": "Pat's Pizza",
+          "distance_text": "5 mile/8K",
+          "distance_km": null,
+          "time_text": "31:23",
+          "time_s": 1883,
+          "year": 1995,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5m/8K: Pat's Pizza 1995 (31:23) – Live Your Dreams 1996 (31:23) @ age 53",
+          "verified": true
+        },
+        {
+          "event": "Live Your Dreams",
+          "distance_text": "5 mile/8K",
+          "distance_km": null,
+          "time_text": "31:23",
+          "time_s": 1883,
+          "year": 1996,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5m/8K: Pat's Pizza 1995 (31:23) – Live Your Dreams 1996 (31:23) @ age 53",
+          "verified": true
+        },
+        {
+          "event": "Great Pumpkin",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "39:44",
+          "time_s": 2384,
+          "year": 1996,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K: Great Pumpkin 1996 (39:44) – LL Bean 1996 (40:21) @ age 54",
+          "verified": true
+        },
+        {
+          "event": "LL Bean",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "40:21",
+          "time_s": 2421,
+          "year": 1996,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "10K: Great Pumpkin 1996 (39:44) – LL Bean 1996 (40:21) @ age 54",
+          "verified": true
+        },
+        {
+          "event": "Bowdoin And Back",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "66:41",
+          "time_s": 4001,
+          "year": 1995,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 Miler: Bowdoin And Back 1995 (66:41) @ age 53 Half Marathon: Maine Half Marathon 1996 (1:30:36) @ age 54",
+          "verified": true
+        },
+        {
+          "event": "Maine Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:30:36",
+          "time_s": 5436,
+          "year": 1996,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 Miler: Bowdoin And Back 1995 (66:41) @ age 53 Half Marathon: Maine Half Marathon 1996 (1:30:36) @ age 54",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Did not become a competitive runner until age 50, when her husband forged her signature on a race application",
+        "108 masters or age group wins and 5 second places in 113 races",
+        "Won the 1995 Doc's Tavern 3 miler outright at age 52 in 18:18",
+        "New England Runner ranked her first among Maine women 50-54 in 1995, 1997 and 1998",
+        "Female Maine Track Club Runner of the Year in 1995 and 2003",
+        "Portland Schools created an annual volunteer award in her name"
+      ],
+      "verified_scalars": {}
+    },
+    {
+      "page_id": 422,
+      "name": "Lawrence (Larry) Allen",
+      "kind": "person",
+      "class_year": 2016,
+      "formal_name": "Lawrence Allen",
+      "nicknames": [
+        "Larry"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Great Cranberry Island",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "In Great Cranberry Island native Larry Allen, you have someone who did, and took pride in doing, drawings all over this landscape.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Great Cranberry Island",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "In Great Cranberry Island native Larry Allen, you have someone who did, and took pride in doing, drawings all over this landscape.",
+          "verified": true
+        },
+        {
+          "town": "Bangor",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1978-1983",
+          "sentence": "As a coach and mentor, Allen began running clinics for the YMCA in Bangor and Bar Harbor, from 1979-82; co-founded the Athletics East youth summer track and field program in Bangor, in 1981-82; organized adult road racers' weekly interval training sessions in Bangor, 1978-83.",
+          "verified": true
+        },
+        {
+          "town": "New York City",
+          "state": "NY",
+          "kind": "moved_to",
+          "years": "1998",
+          "sentence": "It was in 1998 when Allen met his soon-to-be wife Kristen and daughter, Emma, moving to New York City.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "FL",
+          "kind": "residence",
+          "years": null,
+          "sentence": "I have lived in Florida, Alabama, Connecticut and New York – but I am a Maine runner: Proud, relentless, passionate and in love with running and the decency and camaraderie of the community around it.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "AL",
+          "kind": "residence",
+          "years": null,
+          "sentence": "I have lived in Florida, Alabama, Connecticut and New York – but I am a Maine runner: Proud, relentless, passionate and in love with running and the decency and camaraderie of the community around it.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "CT",
+          "kind": "residence",
+          "years": null,
+          "sentence": "I have lived in Florida, Alabama, Connecticut and New York – but I am a Maine runner: Proud, relentless, passionate and in love with running and the decency and camaraderie of the community around it.",
+          "verified": true
+        },
+        {
+          "town": "New York City",
+          "state": "NY",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Indeed, the New York City artist, who retired as the director of publishing for the Museum of Modern Art in Manhattan, \"painted\" in many different styles and left a truly remarkable body of work as: a high quality runner, with many impressive performances including top 10 finishes in stellar fields; a proven coach, who helped train many outstanding runners and provided training programs for recreational runners; a founder of running clubs and creator/director of many popular and unique road races; a cross country and track official, who gave many volunteer hours; and ever an innovator, who helped promote women's running and brought digital timing and digital clock services to Maine road races in the late 1970s and 1980s.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Lee Academy",
+          "town": null,
+          "years": null,
+          "sentence": "From his introduction to running, as an elementary schoolboy trying to run the length of the two-mile island road, delivering a weekly community newspaper, he went on to attend Lee Academy where he won his first cross country race and was a member of two state championship cross country teams.",
+          "verified": true
+        },
+        {
+          "name": "Mount Desert Island High School",
+          "town": null,
+          "years": "1972",
+          "sentence": "For his senior year, Allen ran for his hometown Mount Desert Island High School and revered coach Howie Richard Jr., as a member of that school's State B championship cross country team, which also represented Maine in the New England Championships in 1972.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": null,
+          "degree": null,
+          "sentence": "Later, Allen was a four-year letterman on the varsity cross country and track teams at the University of Maine.",
+          "verified": true
+        }
+      ],
+      "occupation": "Artist; retired director of publishing for the Museum of Modern Art in Manhattan",
+      "roles": [
+        {
+          "role": "publisher",
+          "where": "Museum of Modern Art, Manhattan (director of publishing)",
+          "years": null,
+          "sentence": "Indeed, the New York City artist, who retired as the director of publishing for the Museum of Modern Art in Manhattan, \"painted\" in many different styles and left a truly remarkable body of work as: a high quality runner, with many impressive performances including top 10 finishes in stellar fields; a proven coach, who helped train many outstanding runners and provided training programs for recreational runners; a founder of running clubs and creator/director of many popular and unique road races; a cross country and track official, who gave many volunteer hours; and ever an innovator, who helped promote women's running and brought digital timing and digital clock services to Maine road races in the late 1970s and 1980s.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Cross country and track meets",
+          "years": null,
+          "sentence": "Indeed, the New York City artist, who retired as the director of publishing for the Museum of Modern Art in Manhattan, \"painted\" in many different styles and left a truly remarkable body of work as: a high quality runner, with many impressive performances including top 10 finishes in stellar fields; a proven coach, who helped train many outstanding runners and provided training programs for recreational runners; a founder of running clubs and creator/director of many popular and unique road races; a cross country and track official, who gave many volunteer hours; and ever an innovator, who helped promote women's running and brought digital timing and digital clock services to Maine road races in the late 1970s and 1980s.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "YMCA running clinics, Bangor and Bar Harbor",
+          "years": "1979-1982",
+          "sentence": "As a coach and mentor, Allen began running clinics for the YMCA in Bangor and Bar Harbor, from 1979-82; co-founded the Athletics East youth summer track and field program in Bangor, in 1981-82; organized adult road racers' weekly interval training sessions in Bangor, 1978-83.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Athletics East youth summer track and field program, Bangor (co-founder)",
+          "years": "1981-1982",
+          "sentence": "As a coach and mentor, Allen began running clinics for the YMCA in Bangor and Bar Harbor, from 1979-82; co-founded the Athletics East youth summer track and field program in Bangor, in 1981-82; organized adult road racers' weekly interval training sessions in Bangor, 1978-83.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Adult road racers' weekly interval training sessions, Bangor",
+          "years": "1978-1983",
+          "sentence": "As a coach and mentor, Allen began running clinics for the YMCA in Bangor and Bar Harbor, from 1979-82; co-founded the Athletics East youth summer track and field program in Bangor, in 1981-82; organized adult road racers' weekly interval training sessions in Bangor, 1978-83.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Bangor High School track",
+          "years": null,
+          "sentence": "He also coached track at Bangor High School for four years.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "University of Maine Student Government (proposal to fund a women's outdoor track club)",
+          "years": "1977",
+          "sentence": "A further indication of how much Allen supported women's running had come back in 1977, when he prepared and presented a successful proposal, asking the University of Maine Student Government to fund a women's outdoor track club, a pre-Title IX necessity prior to the university fielding a varsity team.",
+          "verified": true
+        },
+        {
+          "role": "club_founder",
+          "where": "Downeast Striders (co-founder)",
+          "years": null,
+          "sentence": "\"I was involved in the Central Maine Striders and co-founded the Downeast Striders, a club which was among the best in what I believe was a golden age of running in the early '80s.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bangor 4th of July 3-k; Benjamin's 10-k; Great Cranberry Island 5-k (created and directed or co-directed)",
+          "years": null,
+          "sentence": "During this period, Allen created and directed/co-directed the following: Bangor 4th of July 3-k; Benjamin's 10-k, which set a New England record for a 10-k, was honored in Runner's World editor Amby Burfoot's book (Guide to Running in New England) as a \"gold medal race,\" and was Maine's first race with computer/bar code-generated results; Great Cranberry Island 5-k, honored in The Runner magazine as \"one of America's most unique races\" and listed in Burfoot's book as a \"gold medal race.\"",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Paul Bunyan Marathon; Bangor Labor Day 5-miler",
+          "years": "1981",
+          "sentence": "He was also instrumental in helping guide established races, like the Bangor Labor Day 5-miler and the Paul Bunyan Marathon (which he directed the year Karen Dunn set an American junior record, in 1981).",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Inaugural Terry Fox 5-k; inaugural Schoodic Point 15-k; first two years of the Mt Desert Island Marathon (helped launch)",
+          "years": null,
+          "sentence": "Among the races he helped launch were: the inaugural Terry Fox 5-k; the inaugural Schoodic Point 15-k; and the first two years of the Mt Desert Island Marathon.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Certified course measurer for Eastern Maine road courses (credentials through Ted Corbitt, National AAU)",
+          "years": "1978",
+          "sentence": "In 1978 Allen began consulting with legendary runner/coach/official Ted Corbitt of the National Amateur Athletic Union to learn and then acquire credentials that would allow him to certify course measurement at standard road race courses in Eastern Maine.",
+          "verified": true
+        },
+        {
+          "role": "timer",
+          "where": "Co-purchased the first digital finish line clock used in Maine; first personal-computer finish line at Benjamin's 10-k",
+          "years": "1982",
+          "sentence": "In very special pioneering moves on the technological front, Allen co-purchased the first digital finish line clock used in Maine and frequently delivered it to races around the state; additionally, in 1982, the Benjamin's 10-k was the first race in Maine using a personal computer (with custom–written software) directly at the finish line.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Maine Running Magazine (monthly column on elite performers; helped develop the Maine Runner of the Year system)",
+          "years": null,
+          "sentence": "For many years, he contributed a monthly column to Maine Running Magazine on elite performers and performances, and helped develop a system for determining the Maine Runner of the Year for that magazine.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Central Maine Striders",
+          "sentence": "\"I was involved in the Central Maine Striders and co-founded the Downeast Striders, a club which was among the best in what I believe was a golden age of running in the early '80s.",
+          "verified": true
+        },
+        {
+          "name": "Downeast Striders",
+          "sentence": "\"I was involved in the Central Maine Striders and co-founded the Downeast Striders, a club which was among the best in what I believe was a golden age of running in the early '80s.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Member of two state championship cross country teams at Lee Academy",
+          "year": null,
+          "count": 2,
+          "sentence": "From his introduction to running, as an elementary schoolboy trying to run the length of the two-mile island road, delivering a weekly community newspaper, he went on to attend Lee Academy where he won his first cross country race and was a member of two state championship cross country teams.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Member of Mount Desert Island High School's State B championship cross country team, which represented Maine at the New England Championships",
+          "year": 1972,
+          "count": null,
+          "sentence": "For his senior year, Allen ran for his hometown Mount Desert Island High School and revered coach Howie Richard Jr., as a member of that school's State B championship cross country team, which also represented Maine in the New England Championships in 1972.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Six medal-winning finishes in state indoor and outdoor championships, all in sprints between 220 and 600 yards",
+          "year": null,
+          "count": 6,
+          "sentence": "In addition he found success on the track with six different medal-winning finishes in state indoor and outdoor championships — all in sprint races between 220 and 600 yards.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Top-10 finisher at Kingfield 10-k (1983), Camden 10-k (1983), Schoodic 15-k (1982) and Bar Harbor 13.1-mile (1982)",
+          "year": null,
+          "count": 4,
+          "sentence": "On the roads of Maine, Allen was a top-10 finisher in a number of impressive fields, including: Kingfield 10-k (1983), Camden 10-k (1983), Schoodic 15-k (1982) and Bar Harbor 13.1-mile (1982).",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "Coached a Bangor High School girls 4x400 relay to an all-class state record and All-America honors; the record stood 26 years, until 2009",
+          "year": 1983,
+          "count": null,
+          "sentence": "Recalls Allen: \"Their mark, set in 1983, was better than the standing University of Maine record, among the best in the country, earning the team All-America honors. They set a record that lasted 26 years, until 2009.\"",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Benjamin's 10-k and Great Cranberry Island 5-k each honored as a \"gold medal race\" in Amby Burfoot's Guide to Running in New England",
+          "year": null,
+          "count": null,
+          "sentence": "During this period, Allen created and directed/co-directed the following: Bangor 4th of July 3-k; Benjamin's 10-k, which set a New England record for a 10-k, was honored in Runner's World editor Amby Burfoot's book (Guide to Running in New England) as a \"gold medal race,\" and was Maine's first race with computer/bar code-generated results; Great Cranberry Island 5-k, honored in The Runner magazine as \"one of America's most unique races\" and listed in Burfoot's book as a \"gold medal race.\"",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "220 yards",
+          "distance_km": 0.201,
+          "time_text": "22.6",
+          "time_s": 22.6,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true,
+          "why": "time_s 23 rounded; bio gives 22.6"
+        },
+        {
+          "event": null,
+          "distance_text": "440 yards",
+          "distance_km": 0.402,
+          "time_text": "51.7",
+          "time_s": 51.7,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true,
+          "why": "time_s 52 rounded; bio gives 51.7"
+        },
+        {
+          "event": null,
+          "distance_text": "600 yards",
+          "distance_km": 0.549,
+          "time_text": "1:18.6",
+          "time_s": 78.6,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true,
+          "why": "time_s 79 rounded; bio gives 1:18.6 = 78.6"
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:34",
+          "time_s": 274,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:58",
+          "time_s": 958,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "20:51",
+          "time_s": 1251,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "26:49",
+          "time_s": 1609,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "33:26",
+          "time_s": 2006,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "51:07",
+          "time_s": 3067,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:15:01",
+          "time_s": 4501,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:46:20",
+          "time_s": 9980,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal bests include: 220-yds, 22.6; 440-yds, 51.7; 600-yds, 1:18.6; 1-mile, 4:34; 5-k, 15:58; 4-mile, 20:51; 5-mile, 26:49; 10-k, 33:26; 15-k, 51:07; 13.1-mile, 1:15:01 and 26.2-mile, 2:46:20.",
+          "verified": true
+        },
+        {
+          "event": "New York City Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 2011,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Despite having three Achilles surgeries, hip surgery, foot surgery (after running the 2011 New York City Marathon with a broken foot) and, most recently, having a pacemaker implanted in the winter of 2016, Larry Allen proudly proclaims that he remains…a runner.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Great Cranberry Island native; artist who retired as director of publishing for the Museum of Modern Art in Manhattan",
+        "Co-founded the Downeast Striders and created or directed the Bangor 4th of July 3-k, Benjamin's 10-k and Great Cranberry Island 5-k",
+        "Brought digital finish line clocks and the first personal-computer finish line (Benjamin's 10-k, 1982) to Maine road racing",
+        "Certified course measurer: the certified Paul Bunyan Marathon course where Karen Dunn ran 2:41 at 19, and Greg Meyer's 28:23 New England record at Benjamin's 10-k",
+        "Coached a Bangor High School girls 4x400 relay to a 1983 all-class state record that stood until 2009",
+        "Marathon best of 2:46:20; 10K best of 33:26"
+      ],
+      "verified_scalars": {
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 425,
+      "name": "Michael Westphal",
+      "kind": "person",
+      "class_year": 2016,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Great Cranberry Island",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "With the induction of Great Cranberry Island's Michael Westphal, the Maine Running Hall of Fame gets not one great story…but two.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Great Cranberry Island",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "With the induction of Great Cranberry Island's Michael Westphal, the Maine Running Hall of Fame gets not one great story…but two.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Mount Desert Island High School",
+          "town": null,
+          "years": "1973-1975",
+          "sentence": "Westphal's running career began at Mount Desert Island High School, where he helped pace the cross country team, in 1973, to a Class B State Championship and a 5th place finish at the New England championships.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": "1975-1979",
+          "degree": null,
+          "sentence": "From 1975-79, Westphal ran for the University of Maine cross country and track teams, setting his 1-mile PR, in 4:19, for the latter.",
+          "verified": true
+        }
+      ],
+      "occupation": "Construction business owner (built 10 homes) and caretaker for 35 summer homes",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "His two sons' Little League teams",
+          "years": null,
+          "sentence": "Westphal coached his two sons' Little League teams for a number of years and also followed their school team sports.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Fund-raising committee for a new sports facility and all-weather track at MDI High School",
+          "years": null,
+          "sentence": "He was part of a fund-raising committee that successfully raised over $400,000 towards a new sports facility and all-weather track at MDI High School.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Fundraiser and guest speaker for the Michael J. Fox Foundation for Parkinson's Research",
+          "years": "2015-2016",
+          "sentence": "Partly because of his success at getting donations, he was asked to be the guest speaker at the Team [actor Michael J.] Fox MVP Awards dinner for top fundraisers in April of 2016.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Mount Desert Island High School Class B State Championship in cross country and 5th at the New England championships",
+          "year": 1973,
+          "count": null,
+          "sentence": "Westphal's running career began at Mount Desert Island High School, where he helped pace the cross country team, in 1973, to a Class B State Championship and a 5th place finish at the New England championships.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "2nd in the 2-mile at the Eastern Maine Indoor Track Championship and 4th at the State Class B Indoor Track Championship",
+          "year": 1975,
+          "count": null,
+          "sentence": "Individually, in 1975, he took 2nd in the 2-mile at the Eastern Maine Indoor Track Championship and 4th in the same event at the State Class B Indoor Track Championship.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "1st in the 2-mile and 2nd in the 1-mile at the AAU State Indoor Track Championship at Bowdoin College",
+          "year": 1979,
+          "count": null,
+          "sentence": "In March of 1979, he placed 2nd in the 1-mile and 1st in the 2-mile at the AAU State Indoor Track Championship held at Bowdoin College.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Second Maine finisher at the Boston Marathon in 2:30:16",
+          "year": 1979,
+          "count": null,
+          "sentence": "There's the Westphal who blazed his way to victory on the roads of Maine, taking 10 of the 20 races he entered in 1980 after being the second Maine finisher in the Boston Marathon in 1979, with a time of 2:30:16.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won 10 of the 20 races he entered",
+          "year": 1980,
+          "count": 10,
+          "sentence": "There's the Westphal who blazed his way to victory on the roads of Maine, taking 10 of the 20 races he entered in 1980 after being the second Maine finisher in the Boston Marathon in 1979, with a time of 2:30:16.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Northeast Harbor 5-miler and the Augusta Elks Club Veteran's Day Half Marathon",
+          "year": 1980,
+          "count": null,
+          "sentence": "Among those career-best 10 road race victories in 1980 are these highlights: Tour du Lac 10-miler, in 53:19; the Paul Bunyan Marathon, in a PR of 2:29:32 (the second fastest time for the event, after Bobby Doyle's 2:28:30 in 1978); Northeast Harbor 5-miler; the Bangor Labor Day 5-miler, in 25:51 (2nd fastest time on the old 5.2-mile course, topped only by Ralph Thomas, and it was Kurt Lauenstein who was 2nd that day, 10 seconds behind him); and the Augusta Elks Club Veteran's Day Half Marathon.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Qualified for the Boston Marathon with his 3:32:56 at the Great Run Marathon; the time was 6 minutes faster than the unofficial world record for a marathoner with Parkinson's",
+          "year": 2015,
+          "count": null,
+          "sentence": "It was also learned that Westphal's time was 6 minutes faster than the unofficial world record for someone with Parkinson's competing in a marathon.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Raised over $38,000 for the Michael J. Fox Foundation for Parkinson's Research",
+          "year": 2015,
+          "count": null,
+          "sentence": "At the same time Westphal also raised over $38,000 for the Michael J. Fox Foundation for Parkinson's disease Research.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Guest speaker at the Team Fox MVP Awards dinner for top fundraisers",
+          "year": 2016,
+          "count": null,
+          "sentence": "Partly because of his success at getting donations, he was asked to be the guest speaker at the Team [actor Michael J.] Fox MVP Awards dinner for top fundraisers in April of 2016.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Regularly top three in the 50-59 age group across more than 25 shorter races in 2015 and 2016",
+          "year": null,
+          "count": null,
+          "sentence": "Besides the Great Run Marathon in June, he has run over 25 shorter races in 2015 and 2016, regularly finishing in the top three in his 50-59 year-old age group.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Raised another $23,000 for the Michael J. Fox Foundation",
+          "year": 2016,
+          "count": null,
+          "sentence": "Thus far, he has raised another $23,000 for the MJ Fox Foundation in 2016….with plans to continue his running and fund-raising.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Second Maine finisher at the 1979 Boston Marathon, behind Andy Palmer",
+          "year": 1979,
+          "count": null,
+          "sentence": "For instance, it was Andy Palmer he followed as second Maine finisher at the Boston Marathon in 1979.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "State Class B Outdoor Track Championship",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:57",
+          "time_s": 597,
+          "year": 1975,
+          "place": 7,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Cherishing quality of performance above winning, Westphal says a favorite memory is finishing…7th…in the 2-mile, in June of 1975, at the State Class B Outdoor Track Championship, with a time of 9:57.",
+          "verified": true
+        },
+        {
+          "event": "University of Maine track",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:19",
+          "time_s": 259,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "From 1975-79, Westphal ran for the University of Maine cross country and track teams, setting his 1-mile PR, in 4:19, for the latter.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:30:16",
+          "time_s": 9016,
+          "year": 1979,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "There's the Westphal who blazed his way to victory on the roads of Maine, taking 10 of the 20 races he entered in 1980 after being the second Maine finisher in the Boston Marathon in 1979, with a time of 2:30:16.",
+          "verified": true
+        },
+        {
+          "event": "Tour du Lac 10-miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "53:19",
+          "time_s": 3199,
+          "year": 1980,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among those career-best 10 road race victories in 1980 are these highlights: Tour du Lac 10-miler, in 53:19; the Paul Bunyan Marathon, in a PR of 2:29:32 (the second fastest time for the event, after Bobby Doyle's 2:28:30 in 1978); Northeast Harbor 5-miler; the Bangor Labor Day 5-miler, in 25:51 (2nd fastest time on the old 5.2-mile course, topped only by Ralph Thomas, and it was Kurt Lauenstein who was 2nd that day, 10 seconds behind him); and the Augusta Elks Club Veteran's Day Half Marathon.",
+          "verified": true
+        },
+        {
+          "event": "Paul Bunyan Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:29:32",
+          "time_s": 8972,
+          "year": 1980,
+          "place": 1,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Among those career-best 10 road race victories in 1980 are these highlights: Tour du Lac 10-miler, in 53:19; the Paul Bunyan Marathon, in a PR of 2:29:32 (the second fastest time for the event, after Bobby Doyle's 2:28:30 in 1978); Northeast Harbor 5-miler; the Bangor Labor Day 5-miler, in 25:51 (2nd fastest time on the old 5.2-mile course, topped only by Ralph Thomas, and it was Kurt Lauenstein who was 2nd that day, 10 seconds behind him); and the Augusta Elks Club Veteran's Day Half Marathon.",
+          "verified": true
+        },
+        {
+          "event": "Bangor Labor Day 5-miler",
+          "distance_text": "5 mile (old 5.2-mile course)",
+          "distance_km": 8.369,
+          "time_text": "25:51",
+          "time_s": 1551,
+          "year": 1980,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among those career-best 10 road race victories in 1980 are these highlights: Tour du Lac 10-miler, in 53:19; the Paul Bunyan Marathon, in a PR of 2:29:32 (the second fastest time for the event, after Bobby Doyle's 2:28:30 in 1978); Northeast Harbor 5-miler; the Bangor Labor Day 5-miler, in 25:51 (2nd fastest time on the old 5.2-mile course, topped only by Ralph Thomas, and it was Kurt Lauenstein who was 2nd that day, 10 seconds behind him); and the Augusta Elks Club Veteran's Day Half Marathon.",
+          "verified": true
+        },
+        {
+          "event": "Southwest Harbor 10-k",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:16",
+          "time_s": 1876,
+          "year": 1983,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of Westphal's fastest times ever occurred in 1983, including: Southwest Harbor 10-k, 31:16; Mad Witch Half Marathon, a 1:10:50 clocking and win; Great Cranberry 5-k, 15:11; and Tour du Lac 10-miler, 51:41 (a 2nd-place finish behind Gerry Clapper's 51:35, setting the 2nd of the three fastest times on the course up to that date).",
+          "verified": true
+        },
+        {
+          "event": "Mad Witch Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:10:50",
+          "time_s": 4250,
+          "year": 1983,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of Westphal's fastest times ever occurred in 1983, including: Southwest Harbor 10-k, 31:16; Mad Witch Half Marathon, a 1:10:50 clocking and win; Great Cranberry 5-k, 15:11; and Tour du Lac 10-miler, 51:41 (a 2nd-place finish behind Gerry Clapper's 51:35, setting the 2nd of the three fastest times on the course up to that date).",
+          "verified": true
+        },
+        {
+          "event": "Great Cranberry 5-k",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "15:11",
+          "time_s": 911,
+          "year": 1983,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of Westphal's fastest times ever occurred in 1983, including: Southwest Harbor 10-k, 31:16; Mad Witch Half Marathon, a 1:10:50 clocking and win; Great Cranberry 5-k, 15:11; and Tour du Lac 10-miler, 51:41 (a 2nd-place finish behind Gerry Clapper's 51:35, setting the 2nd of the three fastest times on the course up to that date).",
+          "verified": true
+        },
+        {
+          "event": "Tour du Lac 10-miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "51:41",
+          "time_s": 3101,
+          "year": 1983,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of Westphal's fastest times ever occurred in 1983, including: Southwest Harbor 10-k, 31:16; Mad Witch Half Marathon, a 1:10:50 clocking and win; Great Cranberry 5-k, 15:11; and Tour du Lac 10-miler, 51:41 (a 2nd-place finish behind Gerry Clapper's 51:35, setting the 2nd of the three fastest times on the course up to that date).",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:29:50",
+          "time_s": 8990,
+          "year": 1984,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In 1984, he also finished in 2nd place, to Peter Millard, in 2:29:50, at the Sugarloaf Marathon.",
+          "verified": true
+        },
+        {
+          "event": "Northeast Harbor 5-miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "35:37",
+          "time_s": 2137,
+          "year": 2013,
+          "place": 22,
+          "pr": false,
+          "surface": "road",
+          "sentence": "I surprised myself with a 22nd-place finish in 35:37.",
+          "verified": true
+        },
+        {
+          "event": "Great Run Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:32:56",
+          "time_s": 12776,
+          "year": 2015,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He finished in 2nd place, in 3:32:56…and that qualified him for the Boston Marathon.",
+          "verified": true
+        },
+        {
+          "event": "MDI Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:44:20",
+          "time_s": 13460,
+          "year": 2015,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He has also completed three more marathons: 2015 MDI Marathon, 3:44:20 (where he unknowingly ran the race with a fractured pelvis); 2016 Boston Marathon, 3:38:59; and 2016 Great Run Marathon, 3:39:08.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:38:59",
+          "time_s": 13139,
+          "year": 2016,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He has also completed three more marathons: 2015 MDI Marathon, 3:44:20 (where he unknowingly ran the race with a fractured pelvis); 2016 Boston Marathon, 3:38:59; and 2016 Great Run Marathon, 3:39:08.",
+          "verified": true
+        },
+        {
+          "event": "Great Run Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:39:08",
+          "time_s": 13148,
+          "year": 2016,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He has also completed three more marathons: 2015 MDI Marathon, 3:44:20 (where he unknowingly ran the race with a fractured pelvis); 2016 Boston Marathon, 3:38:59; and 2016 Great Run Marathon, 3:39:08.",
+          "verified": true
+        },
+        {
+          "event": "Northeast Harbor 5-miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": null,
+          "time_s": null,
+          "year": 1980,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among those career-best 10 road race victories in 1980 are these highlights: Tour du Lac 10-miler, in 53:19; the Paul Bunyan Marathon, in a PR of 2:29:32 (the second fastest time for the event, after Bobby Doyle's 2:28:30 in 1978); Northeast Harbor 5-miler; the Bangor Labor Day 5-miler, in 25:51 (2nd fastest time on the old 5.2-mile course, topped only by Ralph Thomas, and it was Kurt Lauenstein who was 2nd that day, 10 seconds behind him); and the Augusta Elks Club Veteran's Day Half Marathon.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Augusta Elks Club Veteran's Day Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": null,
+          "time_s": null,
+          "year": 1980,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among those career-best 10 road race victories in 1980 are these highlights: Tour du Lac 10-miler, in 53:19; the Paul Bunyan Marathon, in a PR of 2:29:32 (the second fastest time for the event, after Bobby Doyle's 2:28:30 in 1978); Northeast Harbor 5-miler; the Bangor Labor Day 5-miler, in 25:51 (2nd fastest time on the old 5.2-mile course, topped only by Ralph Thomas, and it was Kurt Lauenstein who was 2nd that day, 10 seconds behind him); and the Augusta Elks Club Veteran's Day Half Marathon.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Tour du Lac",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 2015,
+          "place": 20,
+          "pr": false,
+          "surface": "road",
+          "sentence": "These races include: 2015 Tour du Lac, 20th place overall; 2015 Bangor Labor Day Race, 18th place overall.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Bangor Labor Day Race",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": 2015,
+          "place": 18,
+          "pr": false,
+          "surface": "road",
+          "sentence": "These races include: 2015 Tour du Lac, 20th place overall; 2015 Bangor Labor Day Race, 18th place overall.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Second Maine finisher at the 1979 Boston Marathon in 2:30:16; won 10 of 20 races entered in 1980",
+        "Marathon PR of 2:29:32 winning the 1980 Paul Bunyan Marathon, the event's second fastest time",
+        "Fastest times in 1983: 31:16 10K, 1:10:50 half marathon win at Mad Witch, 15:11 at Great Cranberry 5-k",
+        "Diagnosed with Parkinson's disease in November 2006; returned to racing in 2013",
+        "Ran 3:32:56 at the 2015 Great Run Marathon, 6 minutes under the unofficial world record for a marathoner with Parkinson's, and qualified for Boston",
+        "Raised over $38,000 in 2015 and another $23,000 in 2016 for the Michael J. Fox Foundation"
+      ],
+      "verified_scalars": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 434,
+      "name": "Phil Pierce",
+      "kind": "person",
+      "class_year": 2016,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Clinical psychologist",
+      "roles": [
+        {
+          "role": "board",
+          "where": "Maine Track Club (officer)",
+          "years": "1985-1990",
+          "sentence": "Phil became very involved with the running community and was an officer in the Maine Track Club from 1985 through 1990; a race director from 1984 through 2004, and a member of the Maine Running Hall of Fame Board of Directors from 1994 through 2004.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": null,
+          "years": "1984-2004",
+          "sentence": "Phil became very involved with the running community and was an officer in the Maine Track Club from 1985 through 1990; a race director from 1984 through 2004, and a member of the Maine Running Hall of Fame Board of Directors from 1994 through 2004.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine Running Hall of Fame Board of Directors",
+          "years": "1994-2004",
+          "sentence": "Phil became very involved with the running community and was an officer in the Maine Track Club from 1985 through 1990; a race director from 1984 through 2004, and a member of the Maine Running Hall of Fame Board of Directors from 1994 through 2004.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Maine Sports Hall of Fame Board of Directors",
+          "years": "1991-2004",
+          "sentence": "He was also a member of the Maine Sports Hall of Fame's Board of Directors from 1991 through 2004, in an effort to get recognition for outstanding Maine runners, of which there were many.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "New England 65 Plus Runners Club Board of Directors; Chair of the 65+ Runners Hall of Fame",
+          "years": "2006-",
+          "sentence": "He joined the New England 65 Plus Runners Club in 2006 and continues to be active, having been on the Board of Directors and Chair of the 65+ Runners Hal of Fame since that time.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Central Maine Striders",
+          "sentence": "Phil joined the Central Maine Striders and the Maine Track Club in 1983.",
+          "verified": true
+        },
+        {
+          "name": "Maine Track Club",
+          "sentence": "Phil joined the Central Maine Striders and the Maine Track Club in 1983.",
+          "verified": true
+        },
+        {
+          "name": "New England 65 Plus Runners Club",
+          "sentence": "He joined the New England 65 Plus Runners Club in 2006 and continues to be active, having been on the Board of Directors and Chair of the 65+ Runners Hal of Fame since that time.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "masters_champion",
+          "text": "Won the Maine Track Club 50 miler in Brunswick at age 59 in 7:24:05, his first and only race win",
+          "year": 2000,
+          "count": null,
+          "sentence": "He won his first and only race in 2000 at age 59, the Maine Track Club 50 miler in Brunswick, Maine in 7:24:05 at an 8:52 pace.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "25 one hundred mile races, one a year, all but two on trails",
+          "year": null,
+          "count": 25,
+          "sentence": "Phil has run 25 one hundred mile races, one a year, and all but two being trail races.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Four 100K races, 33 fifty-mile races and 60 marathons",
+          "year": null,
+          "count": 60,
+          "sentence": "He has run four 100K road and trail races, thirty-three 50 mile races, and 60 marathons, 30 at Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "30 Boston Marathons",
+          "year": null,
+          "count": 30,
+          "sentence": "He has run four 100K road and trail races, thirty-three 50 mile races, and 60 marathons, 30 at Boston.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "New England 65 Plus Club team won the USATF national championship 70-79 age group at the James Joyce Ramble 10K",
+          "year": 2013,
+          "count": null,
+          "sentence": "He ran his first team race with the New England 65 Plus Club at the James Joyce Ramble 10K in April, 2013; his team winning the USATF national Championship 70-79 age group.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Maine Track Club 50 miler, Brunswick",
+          "distance_text": "50 mile",
+          "distance_km": 80.467,
+          "time_text": "7:24:05",
+          "time_s": 26645,
+          "year": 2000,
+          "place": 1,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "He won his first and only race in 2000 at age 59, the Maine Track Club 50 miler in Brunswick, Maine in 7:24:05 at an 8:52 pace.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "100 mile",
+          "distance_km": 160.934,
+          "time_text": "22:55:21",
+          "time_s": 82521,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "100 Miles 22:55:21 100 K 10:12:00",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "100K",
+          "distance_km": 100,
+          "time_text": "10:12:00",
+          "time_s": 36720,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "100 Miles 22:55:21 100 K 10:12:00",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "50 mile",
+          "distance_km": 80.467,
+          "time_text": "6:43:46",
+          "time_s": 24226,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "50 Miles 06:43:46 Marathon 02:59:08",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:59:08",
+          "time_s": 10748,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "50 Miles 06:43:46 Marathon 02:59:08",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "20 mile",
+          "distance_km": 32.187,
+          "time_text": "2:35:12",
+          "time_s": 9312,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "20 Miles 02:35:12 30K 02:21:01",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "30K",
+          "distance_km": 30,
+          "time_text": "2:21:01",
+          "time_s": 8461,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "20 Miles 02:35:12 30K 02:21:01",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "25K",
+          "distance_km": 25,
+          "time_text": "1:48:20",
+          "time_s": 6500,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "25K 01:48:20 15 Miles 01:39:34 Half Marathon 01:29:40 10 Miles 01:04:00",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15 mile",
+          "distance_km": 24.14,
+          "time_text": "1:39:34",
+          "time_s": 5974,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "25K 01:48:20 15 Miles 01:39:34 Half Marathon 01:29:40 10 Miles 01:04:00",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:29:40",
+          "time_s": 5380,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "25K 01:48:20 15 Miles 01:39:34 Half Marathon 01:29:40 10 Miles 01:04:00",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "1:04:00",
+          "time_s": 3840,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "25K 01:48:20 15 Miles 01:39:34 Half Marathon 01:29:40 10 Miles 01:04:00",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "38:38",
+          "time_s": 2318,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K 38:38 5 Miles 30:42",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "30:42",
+          "time_s": 1842,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10K 38:38 5 Miles 30:42",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "24:02",
+          "time_s": 1442,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "4 Miles 24:02 5K 18:11",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "18:11",
+          "time_s": 1091,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "4 Miles 24:02 5K 18:11",
+          "verified": true
+        },
+        {
+          "event": "Togus VA two miler (first race)",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": null,
+          "time_s": null,
+          "year": 1983,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "After his first race in April, 1983, a two miler at the Togus VA, he had to see a knee specialist and the specialist told Phil to take the summer off and buy Anderson's 1948 book titled STRETCHING.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "First marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": null,
+          "time_s": null,
+          "year": 1984,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "He ran his first marathon in 1984, his first 50 miler in 1985, and his first 100 miler endurance run in New York's Shea Stadium in 1987.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "First 50 miler",
+          "distance_text": "50 mile",
+          "distance_km": 80.467,
+          "time_text": null,
+          "time_s": null,
+          "year": 1985,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "He ran his first marathon in 1984, his first 50 miler in 1985, and his first 100 miler endurance run in New York's Shea Stadium in 1987.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Shea Stadium 100 mile endurance run (first 100 miler)",
+          "distance_text": "100 mile",
+          "distance_km": 160.934,
+          "time_text": null,
+          "time_s": null,
+          "year": 1987,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "He ran his first marathon in 1984, his first 50 miler in 1985, and his first 100 miler endurance run in New York's Shea Stadium in 1987.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "James Joyce Ramble 10K (New England 65 Plus Club team)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": null,
+          "time_s": null,
+          "year": 2013,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He ran his first team race with the New England 65 Plus Club at the James Joyce Ramble 10K in April, 2013; his team winning the USATF national Championship 70-79 age group.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Started running in 1983 at age 42 because he could no longer fit into his clothes",
+        "First marathon 1984, first 50 miler 1985, first 100 miler at New York's Shea Stadium in 1987",
+        "Won his first and only race at age 59: the 2000 Maine Track Club 50 miler in Brunswick in 7:24:05",
+        "25 hundred-mile races, 33 fifty-milers, 60 marathons with 30 at Boston",
+        "Officer of the Maine Track Club 1985-1990; Maine Running Hall of Fame board 1994-2004; chair of the New England 65+ Runners Hall of Fame",
+        "Clinical psychologist; marathon PR 2:59:08, 100 mile PR 22:55:21"
+      ],
+      "verified_scalars": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    }
+  ],
+  "verification": {
+    "batch": 13,
+    "checked": 169,
+    "refuted": 0,
+    "corrected": 3,
+    "added": 13,
+    "scalars_note": "born_year/died_year/formal_name/occupation checked under verified_scalars; null scalars not counted. No fact was refuted: every list entry matches its bio sentence."
+  }
+}

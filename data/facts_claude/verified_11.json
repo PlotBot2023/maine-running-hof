@@ -1,0 +1,1728 @@
+{
+  "batch": 11,
+  "inductees": [
+    {
+      "page_id": 358,
+      "name": "Bridgton 4 on the Fourth Road Race",
+      "kind": "race",
+      "class_year": 2010,
+      "formal_name": null,
+      "nicknames": [
+        "Bridgton 4 on the 4th Road Race"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Bridgton",
+        "state": null,
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "Due to still increasing numbers of runners and shuttle transportation difficulties to the start, the course was changed again in the 1980s to begin and end in downtown Bridgton.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Bridgton",
+          "state": null,
+          "kind": "worked",
+          "years": "1977",
+          "sentence": "Jerry and Phoebe Levine, founders of the Bridgton 4 on the 4th Road Race, started running for exercise in 1975, and conducted the first four- mile race in December 1977 from their farmhouse on Chadbourne Road.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "NC",
+          "kind": "moved_to",
+          "years": "1982",
+          "sentence": "When the Levines moved to North Carolina in 1982, Loraine and Jay Spenciner became the race directors through 2002, when it was turned over to David Fadden.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Bridgton 4 on the 4th Road Race (Jerry and Phoebe Levine)",
+          "years": "1977",
+          "sentence": "Jerry and Phoebe Levine, founders of the Bridgton 4 on the 4th Road Race, started running for exercise in 1975, and conducted the first four- mile race in December 1977 from their farmhouse on Chadbourne Road.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bridgton 4 on the Fourth (Loraine and Jay Spenciner)",
+          "years": "1982-2002",
+          "sentence": "When the Levines moved to North Carolina in 1982, Loraine and Jay Spenciner became the race directors through 2002, when it was turned over to David Fadden.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bridgton 4 on the Fourth (David Fadden)",
+          "years": "2002",
+          "sentence": "When the Levines moved to North Carolina in 1982, Loraine and Jay Spenciner became the race directors through 2002, when it was turned over to David Fadden.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bridgton 4 on the Fourth (Fletcher Carr)",
+          "years": "2004",
+          "sentence": "In 2004, the current race committee assumed direction of the race and Fletcher Carr became the race director, followed in 2006 by Jim Cossey.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bridgton 4 on the Fourth (Jim Cossey)",
+          "years": "2006",
+          "sentence": "In 2004, the current race committee assumed direction of the race and Fletcher Carr became the race director, followed in 2006 by Jim Cossey.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Named New England's top race by New England Runner magazine",
+          "year": 2001,
+          "count": null,
+          "sentence": "In 2001, the race was named New England’s top race by New England Runner magazine.",
+          "verified": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Founded by Jerry and Phoebe Levine; first four-mile race run in December 1977 from their farmhouse on Chadbourne Road, with 28 runners served hot cider in the kitchen afterward.",
+        "Grew to almost a thousand runners in the early 1980s; course moved to Bridgton Highlands Golf Course and Highland Lake, then to start and end in downtown Bridgton; USA Track & Field certified.",
+        "Proceeds have benefited Bridgton Public Library from the beginning; by-laws require 90% to the library, and more than $20,000 a year has gone to it since 2006.",
+        "Named New England's top race by New England Runner magazine in 2001.",
+        "In 2010, 1895 runners registered and 1759 finished; runners come from more than 35 states and numerous foreign countries.",
+        "Race directors after the Levines: Loraine and Jay Spenciner (1982-2002), David Fadden (2002), Fletcher Carr (2004), Jim Cossey (2006); about 100 volunteers make the race possible."
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 360,
+      "name": "Bucksport Tour du Lac 10-Miler",
+      "kind": "race",
+      "class_year": 2010,
+      "formal_name": null,
+      "nicknames": [
+        "Tour du Lac",
+        "The Tour"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Bucksport",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The Bucksport Tour du Lac is one of the signature 10 mile road races in the State of Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Bucksport",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1976",
+          "sentence": "The idea didn’t catch on, and with the help of her husband, Steve Norton, Anne converted it to a foot race in 1976.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": null,
+          "kind": "moved_to",
+          "years": "1983, 1986",
+          "sentence": "Fred and Joan Merriam were interim race directors in 1983 and 1986, while the Nortons were on sabbatical in Norway.",
+          "verified": false,
+          "why": "record names no town or state; the Norway sabbatical is the Nortons', and the race never moved"
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Bucksport High School",
+          "town": "Bucksport",
+          "years": null,
+          "sentence": "Under the direction of Anne Norton, the race began as a bicycle tour in the mid-1970s, associated with her French classes at Bucksport High School.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Bucksport Tour du Lac (Anne Norton, with Steve Norton)",
+          "years": "1976",
+          "sentence": "The idea didn’t catch on, and with the help of her husband, Steve Norton, Anne converted it to a foot race in 1976.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bucksport Tour du Lac (Anne and Steve Norton)",
+          "years": "1976-1986",
+          "sentence": "Under the direction of Anne Norton, the race began as a bicycle tour in the mid-1970s, associated with her French classes at Bucksport High School.",
+          "verified": true,
+          "why": "Vaughn Holyoke directed 1987 and the Merriams took over 1988; the Nortons' run ends by 1986 (Merriams interim in 1983 and 1986), so 1976-1987 was too long"
+        },
+        {
+          "role": "race_director",
+          "where": "Bucksport Tour du Lac (Fred and Joan Merriam, interim)",
+          "years": "1983, 1986",
+          "sentence": "Fred and Joan Merriam were interim race directors in 1983 and 1986, while the Nortons were on sabbatical in Norway.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bucksport Tour du Lac (Vaughn Holyoke)",
+          "years": "1987",
+          "sentence": "Vaughn Holyoke directed the 1987 race, and the Merriams took over the director’s reins again from 1988 through 2004.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bucksport Tour du Lac (Fred and Joan Merriam)",
+          "years": "1988-2004",
+          "sentence": "Vaughn Holyoke directed the 1987 race, and the Merriams took over the director’s reins again from 1988 through 2004.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bucksport Tour du Lac (Joan Merriam)",
+          "years": "2005",
+          "sentence": "In 2005, Joan Merriam directed the race, with assistance from Chris and Margaret Jones.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Bucksport Tour du Lac (Chris and Margaret Jones)",
+          "years": "2006-",
+          "sentence": "Chris and Margaret very capably took over as directors beginning in 2006.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Bucksport cross-country (Anne Norton, coach of Jonathan Beverly)",
+          "years": null,
+          "sentence": "Beverly grew up in Bucksport and his cross-country coach was Anne Norton.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Tour du Lac 100 Mile Club (Fred Merriam)",
+          "years": "2000",
+          "sentence": "In 2000, the late Hall-of-Famer Fred Merriam created the 100 Mile Club to celebrate the Millenium and to honor runners who had completed the race 10 times.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Men's course record 50:48 by Gerry Clapper",
+          "year": 1986,
+          "count": null,
+          "sentence": "Bucksport native Gerry Clapper holds the men’s course record, 50:48, set 24 years ago in 1986.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Women's course record 59:06 by Cassie Hintz",
+          "year": 2006,
+          "count": null,
+          "sentence": "Cassie Hintz holds the women’s course record, 59:06, set in 2006.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Called \"a gem of a race\" by John Rolfe of Maine Sunday Telegram",
+          "year": null,
+          "count": null,
+          "sentence": "Described by John Rolfe of Maine Sunday Telegram as “a gem of a race”, Tour du Lac has remained popular with runners.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Bucksport Tour du Lac (Bill Pike, men's winner, inaugural year)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "53:32",
+          "time_s": 3212,
+          "year": 1976,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Winners in that inaugural year were Bill Pike, with a time of 53:32, and Robin Emery, with a time of 66:40.",
+          "verified": true
+        },
+        {
+          "event": "Bucksport Tour du Lac (Robin Emery, women's winner, inaugural year)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "66:40",
+          "time_s": 4000,
+          "year": 1976,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Winners in that inaugural year were Bill Pike, with a time of 53:32, and Robin Emery, with a time of 66:40.",
+          "verified": true
+        },
+        {
+          "event": "Bucksport Tour du Lac (Gerry Clapper, men's course record)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "50:48",
+          "time_s": 3048,
+          "year": 1986,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Bucksport native Gerry Clapper holds the men’s course record, 50:48, set 24 years ago in 1986.",
+          "verified": true
+        },
+        {
+          "event": "Bucksport Tour du Lac (Cassie Hintz, women's course record)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "59:06",
+          "time_s": 3546,
+          "year": 2006,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Cassie Hintz holds the women’s course record, 59:06, set in 2006.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Began as a bicycle tour in the mid-1970s tied to Anne Norton's French classes at Bucksport High School; Anne and Steve Norton made it a foot race in 1976.",
+        "Inaugural 1976 winners: Bill Pike 53:32 and Robin Emery 66:40.",
+        "Course records: Gerry Clapper 50:48 (1986) and Cassie Hintz 59:06 (2006).",
+        "Three Bucksport running couples have directed the race over 35 years: the Nortons, Fred and Joan Merriam, and Chris and Margaret Jones (from 2006).",
+        "Fred Merriam created the 100 Mile Club in 2000 for runners with 10 finishes; the 200 Mile Club began in 2009 with Chris Jones and Dave Benn.",
+        "Hall of Fame runners who have raced it include Robin Emery, Leona Clapper, Andrea Hatch, Carlton Mendell, Fred Judkins, Rick Krause, Andy Palmer and Gerry Clapper; finishers get a dip in the town pool and a jar of home-made jam."
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 354,
+      "name": "1957 Waterville High School Boys Cross-Country Team",
+      "kind": "team",
+      "class_year": 2010,
+      "formal_name": null,
+      "nicknames": [
+        "Purple Panthers",
+        "Panthers"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Waterville",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "The Panthers had a goal of finishing better than their fourth place in the championship the previous year at Colby College in Waterville.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Waterville",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1957",
+          "sentence": "Waterville High School’s Purple Panthers 1957 cross-country team was undefeated in 12 straight meets.",
+          "verified": true
+        },
+        {
+          "town": "Saxon River",
+          "state": "VT",
+          "kind": "moved_to",
+          "years": "1957",
+          "sentence": "On November 9, 1957, the team traveled to Saxon River, Vermont, to participate in the New England Cross-Country Championship.",
+          "verified": true
+        },
+        {
+          "town": "Augusta",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "First came a luncheon with Governor Ed Muskie at the Blaine House in Augusta.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Waterville High School",
+          "town": "Waterville",
+          "years": "1957",
+          "sentence": "Members of the team included seniors Captain Ted Sack, Wayne Fotter, and Wayne Cochrane; juniors Roger Jeans, Al Veilleux, Carl Cliché, Paul Pierce, and Bert Hawkins.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Waterville High School cross-country (Clair Wood)",
+          "years": "1957",
+          "sentence": "Their coach was Clair Wood, their team manager was Francis Chase.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Waterville High School cross-country team manager (Francis Chase)",
+          "years": "1957",
+          "sentence": "Their coach was Clair Wood, their team manager was Francis Chase.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Waterville High School principal, then first president of Unity College (Clair Wood)",
+          "years": null,
+          "sentence": "Coach Clair Wood went on to become the Waterville High School principal, and later became the first president of Unity College.",
+          "verified": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "new_england_champion",
+          "text": "New England Cross-Country Championship team title, 89 points, beating 17 schoolboy teams",
+          "year": 1957,
+          "count": 1,
+          "sentence": "The Panthers, with five runners finishing among the top 50 in a field of 161, compiled a score of 89 points to defeat 17 top schoolboy teams from the six New England states.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Maine state cross-country meet won three years in a row",
+          "year": 1957,
+          "count": 3,
+          "sentence": "They had won the Maine state meet three years in a row and had not lost the Kennebec Valley Conference (KVC) meet in six years.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Kennebec Valley Conference meet unbeaten for six years",
+          "year": 1957,
+          "count": 6,
+          "sentence": "They had won the Maine state meet three years in a row and had not lost the Kennebec Valley Conference (KVC) meet in six years.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Eastern Regional meet won both times invited",
+          "year": null,
+          "count": 2,
+          "sentence": "The team won the Eastern Regional meet twice, the only two times they had been invited.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Undefeated in 12 straight meets",
+          "year": 1957,
+          "count": 12,
+          "sentence": "Waterville High School’s Purple Panthers 1957 cross-country team was undefeated in 12 straight meets.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Bert Hawkins won the KVC meet at Colby in record time, beating Harold Hatch's New England record",
+          "year": 1957,
+          "count": null,
+          "sentence": "Hawkins had won the KVC in record time at Colby, besting the New England record set by Harold Hatch the year before.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Bert Hawkins won the Maine state individual title by 100 yards",
+          "year": 1957,
+          "count": null,
+          "sentence": "Hawkins also won the Maine state individual title by 100 yards ahead.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Bert Hawkins broke the Bowdoin meet record by over 12 seconds (previously David Rolfe of Deering)",
+          "year": 1957,
+          "count": null,
+          "sentence": "Hawkins broke the record at the Bowdoin meet by over 12 seconds, a record that was held by Deering High School of Portland runner David Rolfe.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the KVC meet with the lowest score ever, 19, a record yet to be broken",
+          "year": 1957,
+          "count": null,
+          "sentence": "Another accomplishment of the team was winning the KVC with the lowest score ever, 19, a record yet to be broken.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Hawkins and Veilleux tied to win the KVC and state titles the following season",
+          "year": 1958,
+          "count": null,
+          "sentence": "The following season Hawkins and Vielleux tied, to win the KVC and state titles!",
+          "verified": true,
+          "why": "'the following season' after 1957 is 1958"
+        },
+        {
+          "award_type": "other",
+          "text": "Roger Jeans won the KVC mile and set a record",
+          "year": 1958,
+          "count": null,
+          "sentence": "Jeans became the KVC mile winner, setting a record.",
+          "verified": true,
+          "why": "'the following spring' after the 1957 season is 1958"
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Bert Hawkins KVC 440 and 880 winner and record holder, state champion in the 880",
+          "year": 1958,
+          "count": null,
+          "sentence": "Hawkins was the KVC 440-yard and 880-yard winner and record holder, and state champion in the 880.",
+          "verified": true,
+          "why": "'the following spring' after the 1957 season is 1958"
+        },
+        {
+          "award_type": "other",
+          "text": "Fourth place at the New England Cross-Country Championship the previous year at Colby College",
+          "year": 1956,
+          "count": null,
+          "sentence": "The Panthers had a goal of finishing better than their fourth place in the championship the previous year at Colby College in Waterville.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Beat 16 high schools, two prep schools, and the freshman teams of the University of Maine and Bowdoin College in the 1957 regular season",
+          "year": 1957,
+          "count": null,
+          "sentence": "During the 1957 regular season, they turned back 16 high schools, two prep schools, and freshman teams from the University of Maine and Bowdoin College.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Undefeated in 12 straight meets in 1957; beat 16 high schools, two prep schools, and the freshman teams of the University of Maine and Bowdoin College.",
+        "Won the New England Cross-Country Championship at Saxon River, Vermont on November 9, 1957, scoring 89 points with five runners in the top 50 of 161, over 17 teams from six states.",
+        "Members: seniors Captain Ted Sack, Wayne Fotter, Wayne Cochrane; juniors Roger Jeans, Al Veilleux, Carl Cliche, Paul Pierce, Bert Hawkins; coach Clair Wood; manager Francis Chase.",
+        "Had won the Maine state meet three years in a row, the KVC meet for six straight years (with a record-low 19 points in 1957), and the Eastern Regional both times invited.",
+        "Bert Hawkins won the KVC in record time (beating Harold Hatch's New England record), the state individual title by 100 yards, and broke the Bowdoin meet record by over 12 seconds.",
+        "Honoured with a luncheon with Governor Ed Muskie at the Blaine House, a Waterville Elks Lodge fete, a school assembly and a cheerleaders' routine naming each team member."
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 342,
+      "name": "Bob Coughlin",
+      "kind": "person",
+      "class_year": 2012,
+      "formal_name": null,
+      "nicknames": [
+        "A Truly Active \"Maine-ah\""
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Cape Elizabeth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Bob continues to run and currently resides in Cape Elizabeth with his spouse, Susan Chandler.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Bob Coughlin was born in Maine and has resided here all his life, now 73 years to date.",
+          "verified": true
+        },
+        {
+          "town": "South Portland",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He began teaching fifth and sixth grades in South Portland and thirty years later retired from teaching.",
+          "verified": true
+        },
+        {
+          "town": "Cape Elizabeth",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Bob continues to run and currently resides in Cape Elizabeth with his spouse, Susan Chandler.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "University of Southern Maine",
+          "years": null,
+          "degree": "Education degree and teaching certification",
+          "sentence": "Bob completed his education degree and teaching certification at the University of Southern Maine shortly thereafter.",
+          "verified": true
+        }
+      ],
+      "occupation": "Fifth and sixth grade teacher in South Portland for thirty years; earlier a bakery worker",
+      "roles": [
+        {
+          "role": "board",
+          "where": "President, Maine Track Club",
+          "years": "1982",
+          "sentence": "Bob joined the Maine Track Club and became President of the club in 1982.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "Bob joined the Maine Track Club and became President of the club in 1982.",
+          "verified": true
+        },
+        {
+          "name": "Maine Rowdies",
+          "sentence": "Bob’s friends had running friends state-wide through the Maine Track Club and the Maine Rowdies.",
+          "verified": false,
+          "why": "bio says Bob's friends had running friends through the Maine Rowdies; it never says Bob was a member"
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "20 consecutive Boston Marathons through 2004",
+          "year": 2004,
+          "count": 20,
+          "sentence": "These include 57 marathons including 20 consecutive Boston Marathons (thru 2004), 15 triathalons, 12 Mt Washington Uphill Climbs and two Peaks to Portland swims.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Qualified for his first Boston Marathon",
+          "year": 1980,
+          "count": null,
+          "sentence": "He qualified for his first Boston Marathon in 1980 and competed seventeen Boston Marathons in a row.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Many age group awards in canoe, bike and run triathlons",
+          "year": null,
+          "count": null,
+          "sentence": "Bob has also won many age group awards in canoe, bike and run triathalons.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "57 marathons, 15 triathlons, 12 Mt Washington Uphill Climbs and two Peaks to Portland swims among 700 road races",
+          "year": null,
+          "count": 57,
+          "sentence": "These include 57 marathons including 20 consecutive Boston Marathons (thru 2004), 15 triathalons, 12 Mt Washington Uphill Climbs and two Peaks to Portland swims.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Has run every marathon in Maine except the newest, Mt Desert Island",
+          "year": null,
+          "count": null,
+          "sentence": "He has run each of the marathons in Maine with the exception of the newest, Mt Desert Island.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Maine Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:44:46",
+          "time_s": 9886,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His best marathon time was 2:44:46 at the Maine Marathon in 1983.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "17:14",
+          "time_s": 1034,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "21:47",
+          "time_s": 1307,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "27:35",
+          "time_s": 1655,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:52",
+          "time_s": 2092,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "55:38",
+          "time_s": 3338,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "50 miles",
+          "distance_km": 80.467,
+          "time_text": "6:55:00",
+          "time_s": 24900,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true
+        },
+        {
+          "event": "Mt Washington Road Race",
+          "distance_text": "7.6 miles",
+          "distance_km": 12.231,
+          "time_text": "1:24:56",
+          "time_s": 5096,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true
+        },
+        {
+          "event": "Kingfield 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "35:04",
+          "time_s": 2104,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Bob finished with a PR of 35:04 and received a much deserved hug from Joanie in the finish chute.",
+          "verified": true
+        },
+        {
+          "event": "Tinman Triathlon",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "2:21:15",
+          "time_s": 8475,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Other personal bests are 5K-17:14, 4 mile-21:47, 5 mile-27:35, 10K-34:52, 15K-55:38, 50 miles 6:55, Mt Washington 7.6 miles – 1:24:56, Tinman Triathalon 2:21:15.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Born in Maine and lived there all his life (73 years at the time of writing); began running at 38 and has run more than 70,000 miles and 700 road races.",
+        "57 marathons, including 20 consecutive Boston Marathons through 2004, 15 triathlons, 12 Mt Washington Uphill Climbs and two Peaks to Portland swims.",
+        "First road race the Olympia 5-miler in Portland in 1977; first marathon the Casco Bay Marathon in 1978; best marathon 2:44:46 at the Maine Marathon in 1983.",
+        "President of the Maine Track Club in 1982; pushed newspapers to print every finisher's name, not just the first 25-50.",
+        "Has run every marathon in Maine except the newest, Mt Desert Island; prided himself on always finishing and never walking a marathon.",
+        "Ran a 35:04 PR at the Kingfield 10K after Joan Benoit Samuelson pulled alongside and said \"Let's Go!\"."
+      ],
+      "scalar_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 344,
+      "name": "Brian Pettingill",
+      "kind": "person",
+      "class_year": 2012,
+      "formal_name": null,
+      "nicknames": [
+        "Fastest Miler in Maine"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Scarborough",
+        "state": null,
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Brian currently resides in Scarborough with his wife, Tina, and their three children, Spencer, Grace and Avery.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Scarborough",
+          "state": null,
+          "kind": "residence",
+          "years": null,
+          "sentence": "Brian currently resides in Scarborough with his wife, Tina, and their three children, Spencer, Grace and Avery.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": null,
+          "kind": "residence",
+          "years": null,
+          "sentence": "He completed several half-ironman triathlons while living in the Midwest with a personal best time of sub-4:30 and then completed the 1999 Lake Placid Ironman in 11:13:58, placing him 258th out of 1,194 male competitors overall.",
+          "verified": false,
+          "why": "record names no town or state; the bio says only 'living in the Midwest'"
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Cheverus",
+          "town": null,
+          "years": "1981",
+          "sentence": "In his Senior year at Cheverus (1981), Brian helped his team to the State championship by winning the 440, the 880, running for a tie with teammate Colin Peddie in the mile, and anchoring the winning 4 x 440 relay team.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Stanford",
+          "years": null,
+          "degree": null,
+          "sentence": "Brian accepted Stanford’s offer and competed in Division I National Championships in Cross Country and Track & Field.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Reebok",
+          "sentence": "After college, Brian ran for Reebok and Asics, including a racing stint in Europe where in 1987 he won a 1500m in England in 3:45, and a 3rd in Paris running 1:50 in the 800m.",
+          "verified": true
+        },
+        {
+          "name": "Asics",
+          "sentence": "After college, Brian ran for Reebok and Asics, including a racing stint in Europe where in 1987 he won a 1500m in England in 3:45, and a 3rd in Paris running 1:50 in the 800m.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "state_record",
+          "text": "Maine high school mile record 4:10.00, standing since 1981",
+          "year": 1981,
+          "count": null,
+          "sentence": "Virtually anyone who follows Maine track and field is quick to note that Brian still holds the Maine high school mile record of 4:10.00 – a record that has stood since 1981.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "High school indoor mile champion at the NYC Millrose Games",
+          "year": 1981,
+          "count": null,
+          "sentence": "Also in 1981, Brian won the high school indoor mile championship at the NYC Millrose Games, running 4:14.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Cheverus state track championship: won the 440 and 880, tied the mile, anchored the winning 4 x 440 relay",
+          "year": 1981,
+          "count": null,
+          "sentence": "In his Senior year at Cheverus (1981), Brian helped his team to the State championship by winning the 440, the 880, running for a tie with teammate Colin Peddie in the mile, and anchoring the winning 4 x 440 relay team.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Class A State Cross-Country Champion as a senior, after three straight top-3 finishes",
+          "year": 1980,
+          "count": null,
+          "sentence": "Brian was a fierce cross country competitor, winning the Class A State X-C Championships as a Senior in 1980 after three consecutive years of top-3 finishes as an underclassman.",
+          "verified": true
+        },
+        {
+          "award_type": "new_england_champion",
+          "text": "Schoolboy Jesuit New England cross-country champion at Van Cortlandt Park, 12:24.8",
+          "year": 1980,
+          "count": null,
+          "sentence": "Brian went on to win the school boy Jesuit New England championships at Van Cortland Park, NY in 1980 with a time of 12:24.8, which ranks him today 20th on the all time Van Cortland Park list.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ranked 1st in the country for junior (under 19) runners in the 1500m as a Stanford freshman",
+          "year": null,
+          "count": null,
+          "sentence": "During his Freshman year, Brian was ranked 1st in the country in 1500m for junior runners (under 19) with a time of 3:43.9 and 3rd in the 5000m with a time of 14:19.",
+          "verified": true
+        },
+        {
+          "award_type": "olympic_trials",
+          "text": "Missed qualifying for the 1984 Olympic Trials 1500m by one tenth of a second",
+          "year": 1984,
+          "count": null,
+          "sentence": "In 1984, he missed qualifying for the Olympic Trials in the 1500m by 1/10 of a second running 3:42.3 at Stanford Stadium (the equivalent of a 3:59 mile).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ranked 3rd in the country in the 5000m for junior (under 19) runners as a Stanford freshman, 14:19",
+          "year": null,
+          "count": null,
+          "sentence": "During his Freshman year, Brian was ranked 1st in the country in 1500m for junior runners (under 19) with a time of 3:43.9 and 3rd in the 5000m with a time of 14:19.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Top-5 member of Stanford's cross-country team for four years, one year with the Cardinal ranked 4th in the country",
+          "year": null,
+          "count": 4,
+          "sentence": "Brian was also a top-5 team member of Stanford’s X-C team for four years, one of which the Cardinal was ranked 4th in the country.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Courted by more than 200 colleges after high school",
+          "year": null,
+          "count": 200,
+          "sentence": "Following graduation from high school, Brian was courted by more than 200 colleges.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Maine high school mile record",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:10.00",
+          "time_s": 250,
+          "year": 1981,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Virtually anyone who follows Maine track and field is quick to note that Brian still holds the Maine high school mile record of 4:10.00 – a record that has stood since 1981.",
+          "verified": true
+        },
+        {
+          "event": "Millrose Games high school mile",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:14",
+          "time_s": 254,
+          "year": 1981,
+          "place": 1,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "Also in 1981, Brian won the high school indoor mile championship at the NYC Millrose Games, running 4:14.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "880",
+          "distance_km": 0.8,
+          "time_text": "1:51",
+          "time_s": 111,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In addition to the mile, Brian excelled at the 880, running 1:51, and the 440, running sub-50 seconds.",
+          "verified": true
+        },
+        {
+          "event": "Jesuit New England championships, Van Cortlandt Park",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "12:24.8",
+          "time_s": 745,
+          "year": 1980,
+          "place": 1,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Brian went on to win the school boy Jesuit New England championships at Van Cortland Park, NY in 1980 with a time of 12:24.8, which ranks him today 20th on the all time Van Cortland Park list.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "1500m",
+          "distance_km": 1.5,
+          "time_text": "3:43.9",
+          "time_s": 224,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "During his Freshman year, Brian was ranked 1st in the country in 1500m for junior runners (under 19) with a time of 3:43.9 and 3rd in the 5000m with a time of 14:19.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5000m",
+          "distance_km": 5,
+          "time_text": "14:19",
+          "time_s": 859,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "He also posted an 8:48 steeplechase as a Senior at Stanford, and had personal bests of 14:19 in the 5,000m and 1:50 in the 800m.",
+          "verified": true
+        },
+        {
+          "event": "Stanford Stadium 1500m (Olympic Trials attempt)",
+          "distance_text": "1500m",
+          "distance_km": 1.5,
+          "time_text": "3:42.3",
+          "time_s": 222,
+          "year": 1984,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "In 1984, he missed qualifying for the Olympic Trials in the 1500m by 1/10 of a second running 3:42.3 at Stanford Stadium (the equivalent of a 3:59 mile).",
+          "verified": true
+        },
+        {
+          "event": "Steeplechase",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "8:48",
+          "time_s": 528,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He also posted an 8:48 steeplechase as a Senior at Stanford, and had personal bests of 14:19 in the 5,000m and 1:50 in the 800m.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "1:50",
+          "time_s": 110,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "He also posted an 8:48 steeplechase as a Senior at Stanford, and had personal bests of 14:19 in the 5,000m and 1:50 in the 800m.",
+          "verified": true
+        },
+        {
+          "event": "1500m in England",
+          "distance_text": "1500m",
+          "distance_km": 1.5,
+          "time_text": "3:45",
+          "time_s": 225,
+          "year": 1987,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "After college, Brian ran for Reebok and Asics, including a racing stint in Europe where in 1987 he won a 1500m in England in 3:45, and a 3rd in Paris running 1:50 in the 800m.",
+          "verified": true
+        },
+        {
+          "event": "800m in Paris",
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "1:50",
+          "time_s": 110,
+          "year": 1987,
+          "place": 3,
+          "pr": false,
+          "surface": "track",
+          "sentence": "After college, Brian ran for Reebok and Asics, including a racing stint in Europe where in 1987 he won a 1500m in England in 3:45, and a 3rd in Paris running 1:50 in the 800m.",
+          "verified": true
+        },
+        {
+          "event": "Lake Placid Ironman",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "11:13:58",
+          "time_s": 40438,
+          "year": 1999,
+          "place": 258,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "He completed several half-ironman triathlons while living in the Midwest with a personal best time of sub-4:30 and then completed the 1999 Lake Placid Ironman in 11:13:58, placing him 258th out of 1,194 male competitors overall.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Still holds the Maine high school mile record of 4:10.00, set in 1981.",
+        "Won the 1981 Millrose Games high school indoor mile in 4:14; also ran 1:51 for 880 and sub-50 for 440.",
+        "Class A State Cross-Country Champion in 1980 and Jesuit New England champion at Van Cortlandt Park (12:24.8, 20th on the all-time list).",
+        "Courted by more than 200 colleges; at Stanford ranked 1st in the country among junior 1500m runners (3:43.9) and missed the 1984 Olympic Trials standard by one tenth of a second (3:42.3).",
+        "Ran for Reebok and Asics after college; won a 1500m in England in 3:45 in 1987 and ran several miles between 4:00 and 4:05 in Sweden, Norway and England.",
+        "Later a triathlete: finished the 1999 Lake Placid Ironman in 11:13:58, 258th of 1,194 men."
+      ],
+      "scalar_checks": {}
+    },
+    {
+      "page_id": 329,
+      "name": "Jeanne Hackett",
+      "kind": "person",
+      "class_year": 2012,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Scarborough",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Jeanne currently resides in Scarborough with her husband, Paul Toohey",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1987",
+          "sentence": "Jeanne move to Maine in 1987, she found the Maine Track Club (MTC) and the Run to Win (RTW) Ladies team.",
+          "verified": true
+        },
+        {
+          "town": "Scarborough",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Jeanne currently resides in Scarborough with her husband, Paul Toohey",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "University of Massachusetts",
+          "years": null,
+          "degree": null,
+          "sentence": "Yet, it wasn’t until her senior year at the University of Massachusetts that she could finally string together five miles.",
+          "verified": true
+        }
+      ],
+      "occupation": "Running coach and owner of \"A Running Conversation\" (RRCA certified)",
+      "roles": [
+        {
+          "role": "founder",
+          "where": "A Running Conversation (running programs and coaching business)",
+          "years": "2007",
+          "sentence": "In 2007, she formed her own business called, “A Running Conversation”, which offered running programs and coaching after earning her RRCA Coaching Certification.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "A Running Conversation, RRCA Coaching Certification",
+          "years": "2007",
+          "sentence": "In 2007, she formed her own business called, “A Running Conversation”, which offered running programs and coaching after earning her RRCA Coaching Certification.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Dan Cardillo Memorial 5K",
+          "years": null,
+          "sentence": "Jeanne has served as race director for the Dan Cardillo Memorial 5K; co-director for the Mid-Winter Classic 10-Miler; fundraiser for Two Trials for Maine Children’s Cancer; mentor at Long Creek Youth Development Center Running Program; MTC NewsRun Editor; and contributed $3500 to the Leukemia Society with pledges from her Midnight Sun Marathon in Anchorage Alaska.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Mid-Winter Classic 10-Miler (co-director)",
+          "years": null,
+          "sentence": "Jeanne has served as race director for the Dan Cardillo Memorial 5K; co-director for the Mid-Winter Classic 10-Miler; fundraiser for Two Trials for Maine Children’s Cancer; mentor at Long Creek Youth Development Center Running Program; MTC NewsRun Editor; and contributed $3500 to the Leukemia Society with pledges from her Midnight Sun Marathon in Anchorage Alaska.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Fundraiser, Two Trials for Maine Children's Cancer",
+          "years": null,
+          "sentence": "Jeanne has served as race director for the Dan Cardillo Memorial 5K; co-director for the Mid-Winter Classic 10-Miler; fundraiser for Two Trials for Maine Children’s Cancer; mentor at Long Creek Youth Development Center Running Program; MTC NewsRun Editor; and contributed $3500 to the Leukemia Society with pledges from her Midnight Sun Marathon in Anchorage Alaska.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Mentor, Long Creek Youth Development Center Running Program",
+          "years": null,
+          "sentence": "Jeanne has served as race director for the Dan Cardillo Memorial 5K; co-director for the Mid-Winter Classic 10-Miler; fundraiser for Two Trials for Maine Children’s Cancer; mentor at Long Creek Youth Development Center Running Program; MTC NewsRun Editor; and contributed $3500 to the Leukemia Society with pledges from her Midnight Sun Marathon in Anchorage Alaska.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Editor, Maine Track Club NewsRun",
+          "years": null,
+          "sentence": "Jeanne has served as race director for the Dan Cardillo Memorial 5K; co-director for the Mid-Winter Classic 10-Miler; fundraiser for Two Trials for Maine Children’s Cancer; mentor at Long Creek Youth Development Center Running Program; MTC NewsRun Editor; and contributed $3500 to the Leukemia Society with pledges from her Midnight Sun Marathon in Anchorage Alaska.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Fundraiser for the Leukemia Society, $3500 in pledges from the Midnight Sun Marathon in Anchorage, Alaska",
+          "years": null,
+          "sentence": "Jeanne has served as race director for the Dan Cardillo Memorial 5K; co-director for the Mid-Winter Classic 10-Miler; fundraiser for Two Trials for Maine Children’s Cancer; mentor at Long Creek Youth Development Center Running Program; MTC NewsRun Editor; and contributed $3500 to the Leukemia Society with pledges from her Midnight Sun Marathon in Anchorage Alaska.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "Jeanne move to Maine in 1987, she found the Maine Track Club (MTC) and the Run to Win (RTW) Ladies team.",
+          "verified": true
+        },
+        {
+          "name": "Run to Win Ladies team",
+          "sentence": "Jeanne move to Maine in 1987, she found the Maine Track Club (MTC) and the Run to Win (RTW) Ladies team.",
+          "verified": true
+        },
+        {
+          "name": "Maine Road Hags",
+          "sentence": "She has also participated in several team events over the years, most recently at the Cabot Trail Relay 2012, 2010 with the Maine Road Hags, 1st place women’s team.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club Runner of the Year (2011, 2010, 2009, 2007, 1999, 1998)",
+          "year": 2011,
+          "count": 6,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track Club Most Outstanding in Age Division (2011, 2008, 1991)",
+          "year": 2011,
+          "count": 3,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track Club Outstanding Race Director, Mid-Winter Classic",
+          "year": 2000,
+          "count": 1,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Maine Track Club Outstanding Service Award",
+          "year": 1993,
+          "count": 1,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Nor'Easter Run Runner of the Year (2010, 2009, 2008)",
+          "year": 2010,
+          "count": 3,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Nor'Easter Run Coach's Award",
+          "year": 2010,
+          "count": 1,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Run to Win Runner of the Year (2007, 2000, 1999, 1998)",
+          "year": 2007,
+          "count": 4,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Run to Win Outstanding Performance",
+          "year": 1997,
+          "count": 1,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "New England Runner Magazine Athlete of the Month, January/February 2010",
+          "year": 2010,
+          "count": 1,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "New England Runner Magazine Age Division Runner of the Year (2010, 2009, 2008)",
+          "year": 2010,
+          "count": 3,
+          "sentence": "MTC Runner of the Year – 2011, 2010, 2009, 2007, 1999, 1998 MTC Most Outstanding in Age Division – 2011, 2008, 1991 MTC Outstanding Race Director – 2000, Mid-Winter Classic MTC Outstanding Service Award – 1993 Nor’Easter Run Runner of the Year – 2010, 2009, 2008 Nor’Easter Run Coach’s Award – 2010 RTW Runner of the Year – 2007, 2000, 1999, 1998 RTW Outstanding Performance – 1997 New England Runner Magazine – Athlete of the Month January/February 2010 New England Runner Magazine Age Division Runner of the Year – 2010, 2009, 2008 Jeanne’s notable race performances include:",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Beach to Beacon 10K age division winner five straight years (2007-2011)",
+          "year": 2011,
+          "count": 5,
+          "sentence": "Beach to Beacon 10K 2011, 2010, 2009, 2008, 2007 – 1st place age division (PR 38:32)",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "First female overall in at least 20 road races",
+          "year": null,
+          "count": 20,
+          "sentence": "Jeanne has placed first female overall in at least 20 road races.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Cabot Trail Relay 1st place women's team with the Maine Road Hags (2012, 2010)",
+          "year": 2012,
+          "count": 2,
+          "sentence": "She has also participated in several team events over the years, most recently at the Cabot Trail Relay 2012, 2010 with the Maine Road Hags, 1st place women’s team.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Led UMass women's lacrosse in scoring with 56 points (1978), captain in senior year, AIAW semifinals",
+          "year": 1978,
+          "count": null,
+          "sentence": "In 1978, the team finished in the USWLA semifinals with Jeanne leading the team in scoring for the season with 56 points and the following year, they went 15-1 and ended as USWLA runner-up.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Tufts 10K for Women: 4th in age division 2010, 2nd in age division 2009",
+          "year": 2010,
+          "count": null,
+          "sentence": "Tufts 10K for Women 2010 4th place age division, 2009 2nd place age division Covered Bridges Half-Marathon 2009 – 2nd female overall (PR 1:30)",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Bar Harbor Half-Marathon 3rd female overall",
+          "year": 2008,
+          "count": null,
+          "sentence": "Bar Harbor Half-Marathon 2008 – 3rd female overall Jeanne has placed first female overall in at least 20 road races.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "UMass women's lacrosse USWLA runner-up after a 15-1 season",
+          "year": 1979,
+          "count": null,
+          "sentence": "In 1978, the team finished in the USWLA semifinals with Jeanne leading the team in scoring for the season with 56 points and the following year, they went 15-1 and ended as USWLA runner-up.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Beach to Beacon 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "38:32",
+          "time_s": 2312,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Beach to Beacon 10K 2011, 2010, 2009, 2008, 2007 – 1st place age division (PR 38:32)",
+          "verified": true
+        },
+        {
+          "event": "Covered Bridges Half-Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:30:00",
+          "time_s": 5400,
+          "year": 2009,
+          "place": 2,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Tufts 10K for Women 2010 4th place age division, 2009 2nd place age division Covered Bridges Half-Marathon 2009 – 2nd female overall (PR 1:30)",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:15:54",
+          "time_s": 11754,
+          "year": 2010,
+          "place": 7,
+          "pr": true,
+          "surface": "road",
+          "sentence": "It was her PR, at age 51, in 3:15:54, 7th in her age division.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "A UMass lacrosse standout (team captain, USWLA runner-up, AIAW semifinals) who turned to competitive running after college and has raced for 32 years at all distances.",
+        "Moved to Maine in 1987 and joined the Maine Track Club and the Run to Win Ladies team.",
+        "Six-time Maine Track Club Runner of the Year (2011, 2010, 2009, 2007, 1999, 1998) and New England Runner Magazine Age Division Runner of the Year 2008-2010.",
+        "Beach to Beacon 10K age division winner five straight years 2007-2011 (PR 38:32); first female overall in at least 20 road races.",
+        "Race director of the Dan Cardillo Memorial 5K, co-director of the Mid-Winter Classic 10-Miler, MTC NewsRun editor; founded the coaching business \"A Running Conversation\" in 2007.",
+        "Marathon PR 3:15:54 at Boston in 2010 at age 51, 7th in her age division, her sixth marathon."
+      ],
+      "scalar_checks": {
+        "occupation": {
+          "verified": true
+        }
+      }
+    },
+    {
+      "page_id": 340,
+      "name": "Michael James Ryan",
+      "kind": "person",
+      "class_year": 2012,
+      "formal_name": "Michael James Ryan",
+      "nicknames": [
+        "Mike",
+        "World's Greatest Long Distance Runner"
+      ],
+      "born_year": 1889,
+      "died_year": null,
+      "hometown": {
+        "town": "New York",
+        "state": "NY",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "The family resided in a section of New York known in those times as “Hell’s Kitchen”.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "New York",
+          "state": "NY",
+          "kind": "grew_up",
+          "years": "1889",
+          "sentence": "The family resided in a section of New York known in those times as “Hell’s Kitchen”.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "NJ",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Mike first coached in New Jersey.",
+          "verified": true
+        },
+        {
+          "town": "Lewiston",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1915-1918",
+          "sentence": "Later he came to Maine to coach at Bates College in Lewiston from 1915-1918.",
+          "verified": true
+        },
+        {
+          "town": "Waterville",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1919-1934",
+          "sentence": "In 1919 he was “summoned” by the president of Colby College in Waterville to fill a coaching position in track and field.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ID",
+          "kind": "worked",
+          "years": "1934-1946",
+          "sentence": "In 1934 Ryan started a 12 year track coach and athletic trainer at the University of Idaho and then coach for 2 years at the University of Wyoming.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "WY",
+          "kind": "worked",
+          "years": "1946-1948",
+          "sentence": "In 1934 Ryan started a 12 year track coach and athletic trainer at the University of Idaho and then coach for 2 years at the University of Wyoming.",
+          "verified": true,
+          "why": "same arithmetic as the Wyoming coaching role: 12 years from 1934, then 2 years"
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Colby College",
+          "years": null,
+          "degree": "Honorary degree",
+          "sentence": "While coaching at Colby College, he received an honorary college degree.",
+          "verified": true
+        }
+      ],
+      "occupation": "Track and field coach and athletic trainer; earlier a post office worker",
+      "roles": [
+        {
+          "role": "coach",
+          "where": "Millrose Athletic Club, New York City",
+          "years": null,
+          "sentence": "Mike both ran and coached for the Millrose Athletic Club in New York City and from there went into coaching as a profession.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "New Jersey",
+          "years": null,
+          "sentence": "Mike first coached in New Jersey.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Bates College, Lewiston",
+          "years": "1915-1918",
+          "sentence": "Later he came to Maine to coach at Bates College in Lewiston from 1915-1918.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Colby College track and field, Waterville",
+          "years": "1919-1934",
+          "sentence": "He kept this position for fifteen years, during which he was also Assistant Coach for the 1920 and 1924 Olympics and trainer in 1928 and 1932.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Assistant Coach, 1920 and 1924 Olympics; trainer, 1928 and 1932 Olympics",
+          "years": "1920-1932",
+          "sentence": "He kept this position for fifteen years, during which he was also Assistant Coach for the 1920 and 1924 Olympics and trainer in 1928 and 1932.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Maine Interscholastic Championship Cross Country Run",
+          "years": null,
+          "sentence": "While at Colby, Coach Ryan started the Maine Interscholastic Championship Cross Country Run.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Physical Training Director for the State of Maine",
+          "years": "1932-1934",
+          "sentence": "From 1932-1934 he also held the position of Physical Training Director for the State of Maine.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "University of Idaho track coach and athletic trainer",
+          "years": "1934-1946",
+          "sentence": "In 1934 Ryan started a 12 year track coach and athletic trainer at the University of Idaho and then coach for 2 years at the University of Wyoming.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "University of Wyoming",
+          "years": "1946-1948",
+          "sentence": "In 1934 Ryan started a 12 year track coach and athletic trainer at the University of Idaho and then coach for 2 years at the University of Wyoming.",
+          "verified": true,
+          "why": "'then coach for 2 years' after the 12 Idaho years that started in 1934 puts Wyoming at 1946-1948"
+        },
+        {
+          "role": "coach",
+          "where": "Co-coach, American Olympic men's track team",
+          "years": "1962",
+          "sentence": "He was also a co-coach for the 1962 American Olympic men’s track team.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "American men's team against the Russians, dual meet at Stanford University",
+          "years": "1964",
+          "sentence": "In 1964 Mike coached the American men’s team that defeated the Russians in a dual meet at Stanford University.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Irish American Club",
+          "sentence": "Mike left school early to work in the post office and at the same time began to compete as a member of the Irish American Club.",
+          "verified": true
+        },
+        {
+          "name": "Millrose Athletic Club",
+          "sentence": "Mike both ran and coached for the Millrose Athletic Club in New York City and from there went into coaching as a profession.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Won the Boston Marathon in 2:21:18",
+          "year": 1912,
+          "count": 1,
+          "sentence": "At age twenty-three, Ryan won the 1912 Boston Marathon with a time of 2:21:18.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Boston Marathon winning time stood as a record for nearly a decade",
+          "year": 1912,
+          "count": null,
+          "sentence": "His finishing time was an unbroken record for nearly a decade.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the 2nd annual Hamilton Marathon, Ontario",
+          "year": 1910,
+          "count": 1,
+          "sentence": "At age twenty-one, Mike won the 2nd annual Hamilton Marathon in Ontario, Canada on May 24th, 1910 in 2:49:19.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Hailed by newspapers as the \"World's Greatest Long Distance Runner\"",
+          "year": null,
+          "count": null,
+          "sentence": "Newspapers of the day hailed him as the “World’s Greatest Long Distance Runner”.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Honorary college degree from Colby College",
+          "year": null,
+          "count": null,
+          "sentence": "While coaching at Colby College, he received an honorary college degree.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "NATA (National Athletic Trainers Association) Hall of Fame",
+          "year": 1962,
+          "count": null,
+          "sentence": "In 1962 Mike was inducted into the NATA (National Athletic Trainers Association) Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Helms Track and Field Hall of Fame",
+          "year": 1966,
+          "count": null,
+          "sentence": "In 1966 he was selected to the Helm’s Track and Field Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Honored at the 100th anniversary of his Boston Marathon win, four great-grandchildren running the race",
+          "year": 2012,
+          "count": null,
+          "sentence": "He was honored at the 100th anniversary of his Boston Marathon win by having four of his great-grandchildren run in this race and over 30 of his grandchildren, great-grandchildren and great–great-grandchildren in attendance to commemorate his win.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Hamilton Marathon, Ontario",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:49:19",
+          "time_s": 10159,
+          "year": 1910,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At age twenty-one, Mike won the 2nd annual Hamilton Marathon in Ontario, Canada on May 24th, 1910 in 2:49:19.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:21:18",
+          "time_s": 8478,
+          "year": 1912,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At age twenty-three, Ryan won the 1912 Boston Marathon with a time of 2:21:18.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Born January 1, 1889, eldest of ten children of Irish immigrants, in New York's Hell's Kitchen; left school early for the post office and raced for the Irish American Club.",
+        "Won the 1912 Boston Marathon in 2:21:18 at age 23, a time that stood as a record for nearly a decade; newspapers called him the World's Greatest Long Distance Runner.",
+        "Won the 2nd annual Hamilton Marathon in Ontario on May 24, 1910 in 2:49:19 over a rough, muddy course.",
+        "Coached at Bates College (1915-1918) and Colby College (from 1919, fifteen years), while serving as Assistant Coach for the 1920 and 1924 Olympics and trainer in 1928 and 1932.",
+        "Started the Maine Interscholastic Championship Cross Country Run at Colby and was Physical Training Director for the State of Maine 1932-1934; then coached 12 years at Idaho and 2 at Wyoming.",
+        "Inducted into the NATA Hall of Fame (1962) and the Helms Track and Field Hall of Fame (1966); coached the 1964 American men's team that beat the Russians at Stanford."
+      ],
+      "scalar_checks": {
+        "born_year": {
+          "verified": true
+        },
+        "formal_name": {
+          "verified": true
+        },
+        "occupation": {
+          "verified": true
+        }
+      }
+    }
+  ],
+  "verification": {
+    "batch": 11,
+    "checked": 174,
+    "refuted": 3,
+    "corrected": 6,
+    "added": 13
+  }
+}

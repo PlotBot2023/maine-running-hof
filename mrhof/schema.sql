@@ -112,8 +112,17 @@ CREATE TABLE IF NOT EXISTS mrhof.race_result (
     team            TEXT,
     raw_line        TEXT NOT NULL,
     method          TEXT,
-    UNIQUE (race_id, page, raw_line)
+    dup_n           INTEGER NOT NULL DEFAULT 0,     -- a line printed twice on one page (a repeat in the source) keeps both copies
+    UNIQUE (race_id, page, section, raw_line, dup_n)
 );
+-- the first cut keyed rows on (race_id, page, raw_line); a page that prints one line twice needs dup_n (2026-11-29, table empty then)
+ALTER TABLE mrhof.race_result DROP CONSTRAINT IF EXISTS race_result_race_id_page_raw_line_key;
+ALTER TABLE mrhof.race_result ADD COLUMN IF NOT EXISTS dup_n INTEGER NOT NULL DEFAULT 0;
+DO $$ BEGIN
+    IF NOT EXISTS (SELECT 1 FROM pg_constraint WHERE conname = 'race_result_line_key') THEN
+        ALTER TABLE mrhof.race_result ADD CONSTRAINT race_result_line_key UNIQUE (race_id, page, section, raw_line, dup_n);
+    END IF;
+END $$;
 CREATE INDEX IF NOT EXISTS race_result_name_key ON mrhof.race_result (name_key);
 CREATE INDEX IF NOT EXISTS race_result_year ON mrhof.race_result (volume_year);
 CREATE INDEX IF NOT EXISTS race_town ON mrhof.race (town, state);
@@ -161,6 +170,20 @@ CREATE TABLE IF NOT EXISTS mrhof.town (
     lat             NUMERIC(9,5),
     lon             NUMERIC(9,5),
     area_km2        NUMERIC(10,2)
+);
+
+-- a second biography of an inductee from another source (the Biographies through 2006 PDF), with its tagline
+CREATE TABLE IF NOT EXISTS mrhof.bio_alt (
+    bio_alt_id      SERIAL PRIMARY KEY,
+    inductee_id     INTEGER NOT NULL REFERENCES mrhof.inductee(inductee_id),
+    source          TEXT NOT NULL,
+    name_in_source  TEXT,
+    tagline         TEXT,
+    text            TEXT NOT NULL,
+    page_from       INTEGER,
+    page_to         INTEGER,
+    match_score     NUMERIC(5,2),
+    UNIQUE (inductee_id, source)
 );
 
 CREATE TABLE IF NOT EXISTS mrhof.load_log (

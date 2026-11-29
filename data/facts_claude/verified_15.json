@@ -1,0 +1,1841 @@
+{
+  "batch": 15,
+  "inductees": [
+    {
+      "page_id": 489,
+      "name": "Faye Gagnon",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Auburn",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Little did I know that when I started walking and jogging around a short neighborhood loop in Auburn that I would be running and racing 41 years later!",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Auburn",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Little did I know that when I started walking and jogging around a short neighborhood loop in Auburn that I would be running and racing 41 years later!",
+          "verified": true
+        },
+        {
+          "town": "Portsmouth",
+          "state": "NH",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Faye continues to be a positive influence and role model in retirement and has coached \"Girls on the Run\" in Portsmouth, N.H.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Teacher for 36 years (retired)",
+      "roles": [
+        {
+          "role": "board",
+          "where": "Androscoggin Harriers (President)",
+          "years": null,
+          "sentence": "Faye has served as President of the Androscoggin Harriers running club and helped organize many local races.",
+          "verified": true
+        },
+        {
+          "role": "volunteer",
+          "where": "Local races (organizer)",
+          "years": null,
+          "sentence": "Faye has served as President of the Androscoggin Harriers running club and helped organize many local races.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Middle school cheerleading; elementary school cross country",
+          "years": null,
+          "sentence": "She was a middle school cheerleader coach, girls club advisor and coached elementary school cross country.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Girls on the Run, Portsmouth, N.H.",
+          "years": null,
+          "sentence": "Faye continues to be a positive influence and role model in retirement and has coached \"Girls on the Run\" in Portsmouth, N.H.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Androscoggin Harriers",
+          "sentence": "Faye found a competitive spirit she didn't realize she had and soon joined the newly formed Androscoggin Harriers where she met her dear friend and mentor, Wendy Sayres.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "age_group_wins",
+          "text": "First or second in her age group throughout her career",
+          "year": null,
+          "count": null,
+          "sentence": "Faye has consistently placed first or second in her age group over the course of her running career.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Pikes to Peak Mountain Series master's division winner in every race over three years",
+          "year": null,
+          "count": null,
+          "sentence": "Pikes to Peak Mountain Series winning the master's division in every race in three years and overall female once at Sunday River",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Overall female winner once at Sunday River (Pikes to Peak Mountain Series)",
+          "year": null,
+          "count": 1,
+          "sentence": "Pikes to Peak Mountain Series winning the master's division in every race in three years and overall female once at Sunday River",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Mt. Washington 1st or 2nd in 10 of 11 years",
+          "year": null,
+          "count": 10,
+          "sentence": "Mt. Washington finishing 1st or 2nd 10 of 11 years with a best time of 1:44:36.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Three Boston Marathons among a dozen marathons",
+          "year": null,
+          "count": 3,
+          "sentence": "a dozen marathons, including 3 Boston's, with a best at Nike Maine Coast in 3:23",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Represented Maine twice in the Master's division at the Freihofer's 10K, Albany NY",
+          "year": null,
+          "count": 2,
+          "sentence": "representing Maine twice in the Master's division at the Freihofer's 10K in Albany NY",
+          "verified": true,
+          "why": "Representing Maine at Freihofer's is a selection, not a title won; award_type was masters_champion"
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Beach to Beacon podium or top ten in age group 14 of 15 appearances",
+          "year": null,
+          "count": 14,
+          "sentence": "including B2B where she has been on the podium or top ten in her age group fourteen out of fifteen appearances.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "New Hampshire Runner of the Year, females 70 plus",
+          "year": null,
+          "count": null,
+          "sentence": "She was named the New Hampshire Runner of the year for females 70 plus.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Boothbay 10K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "41:39",
+          "time_s": 2499,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Boothbay 10K placing in the open or age division with a best of 41:39",
+          "verified": true
+        },
+        {
+          "event": "Spudland Half-Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:37:18",
+          "time_s": 5838,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Spudland Half-Marathon in 1:37:18",
+          "verified": true
+        },
+        {
+          "event": "Nike Maine Coast Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:23",
+          "time_s": 12180,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "a dozen marathons, including 3 Boston's, with a best at Nike Maine Coast in 3:23",
+          "verified": true
+        },
+        {
+          "event": "Mt. Washington",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "1:44:36",
+          "time_s": 6276,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "Mt. Washington finishing 1st or 2nd 10 of 11 years with a best time of 1:44:36.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "21:30",
+          "time_s": 1290,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other PR's include a 21:30 5K run at age 46, 26:20 for 4 miles, and 33:28 for 5 miles.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "26:20",
+          "time_s": 1580,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other PR's include a 21:30 5K run at age 46, 26:20 for 4 miles, and 33:28 for 5 miles.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "33:28",
+          "time_s": 2008,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Other PR's include a 21:30 5K run at age 46, 26:20 for 4 miles, and 33:28 for 5 miles.",
+          "verified": true
+        },
+        {
+          "event": "Bonnie Bell 10K, Boston",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": null,
+          "time_s": null,
+          "year": 1978,
+          "place": 318,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Highlights of her career include her first Bonnie Bell 10K in Boston in 1978 finishing 318/4500 women",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "4-miler, Bridgton (first race)",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": null,
+          "time_s": null,
+          "year": 1977,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Faye Gagnon began running for fitness in 1977, tackling her first race in December, a 4-miler in Bridgton. There were about 50 competitors-mostly men.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Began running for fitness in 1977; first race was a 4-miler in Bridgton that December with about 50 competitors, mostly men",
+        "Has competed in over 400 races, from the 5K to the marathon plus mountain climbs including Mt. Washington",
+        "First Bonnie Bell 10K in Boston in 1978: 318th of 4,500 women",
+        "Still racing competitively at age 73, mostly 5Ks with the occasional 10K",
+        "Teacher for 36 years; President of the Androscoggin Harriers"
+      ],
+      "occupation_verified": true,
+      "notes": "The trailing 'PR's 50+ times' block (2 Mile 9:17, 5K 14:57, 15K 53:24, Half 1:13:26 Bar Harbor...) cannot be Faye's: it contradicts her stated 21:30 5K PR and its 15K 53:24 matches Pete Bottomley. Treated as a page-scrape artifact; nothing added from it."
+    },
+    {
+      "page_id": 477,
+      "name": "Gary Allen",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1957,
+      "died_year": null,
+      "hometown": {
+        "town": "Great Cranberry Island",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "Gary Allen was born on January 29, 1957, in Atwater, California, and was raised on Great Cranberry Island, where his ancestors first settled in the 1650s.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Atwater",
+          "state": "CA",
+          "kind": "birthplace",
+          "years": "1957",
+          "sentence": "Gary Allen was born on January 29, 1957, in Atwater, California, and was raised on Great Cranberry Island, where his ancestors first settled in the 1650s.",
+          "verified": true
+        },
+        {
+          "town": "Great Cranberry Island",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "Gary Allen was born on January 29, 1957, in Atwater, California, and was raised on Great Cranberry Island, where his ancestors first settled in the 1650s.",
+          "verified": true
+        },
+        {
+          "town": "Mount Desert Island",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "He and his wife Lisa Hall live on Mount Desert Island.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Mount Desert Island High School",
+          "town": null,
+          "years": "graduated 1975",
+          "sentence": "He attended Mount Desert Island High School, graduating in 1975.",
+          "verified": true
+        }
+      ],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Cranberry Island 4.8 Mile Road Race (later a 5K), with brother Larry Allen",
+          "years": "1979 (race held through 2004)",
+          "sentence": "Gary and his brother Larry Allen staged the 1st Annual Cranberry Island 4.8 Mile Road Race on June 23d, 1979. The race morphed into a 5K, and was held annually through 2004.",
+          "verified": true,
+          "why": "Bio says the race was held annually through 2004 but names Gary and Larry only as stagers of the 1st Annual in 1979"
+        },
+        {
+          "role": "founder",
+          "where": "Mount Desert Island Marathon",
+          "years": "2002",
+          "sentence": "In 2002, he established the Mount Desert Island Marathon, which is credited with helping extend the tourism season on MDI.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Great Cranberry Island 50K Ultra",
+          "years": "2007-2013",
+          "sentence": "Gary also directed the Great Cranberry Island 50K Ultra from 2007 through 2013 (named 2013 RRCA Road Race of the Year)",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "The Great Run (marathon, six-hour ultra, six-hour ultra relay)",
+          "years": null,
+          "sentence": "The Great Run, which featured a marathon, six-hour ultra, and six-hour ultra relay",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Great Cranberry 100-Miler",
+          "years": "2018",
+          "sentence": "and, new in August 2018, the Great Cranberry 100-Miler.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Around MDI Relay and Down East Sunrise Trail Relay, with codirector Mary Ropp",
+          "years": null,
+          "sentence": "Allen and codirector Mary Ropp are also behind the Around MDI Relay, the Down East Sunrise Trail Relay, and other races.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Millinocket Marathon & Half Marathon",
+          "years": "2015",
+          "sentence": "In 2015, Gary created the Millinocket Marathon & Half Marathon, as a way to help the struggling mill town.",
+          "verified": true
+        },
+        {
+          "role": "club_founder",
+          "where": "Crow Athletics running club",
+          "years": "1991",
+          "sentence": "Allen is the co-founder of Crow Athletics running club, established in 1991.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Crow Athletics",
+          "sentence": "Allen is the co-founder of Crow Athletics running club, established in 1991.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Member of the 1973 Class B State Championship cross country team",
+          "year": 1973,
+          "count": null,
+          "sentence": "He earned six varsity letters for cross-country and indoor and outdoor track, and was a member of the 1973 Class B State Championship cross country team.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Inducted into the MDIHS Hall of Fame",
+          "year": 2015,
+          "count": null,
+          "sentence": "In 2015, he was inducted into the MDIHS Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Sub-three-hour marathon in each of five decades (one of 41 people worldwide as of November 2017)",
+          "year": 2010,
+          "count": null,
+          "sentence": "In 2010, he joined a select group of individuals (as of November 2017, just 41 people worldwide) who has run a sub-three-hour marathon in each of five decades.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Completed the Boston Marathon 24 times",
+          "year": null,
+          "count": 24,
+          "sentence": "He has completed the Boston Marathon 24 times and the New York City Marathon 17 times.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Great Cranberry Island 50K Ultra named 2013 RRCA Road Race of the Year",
+          "year": 2013,
+          "count": null,
+          "sentence": "Gary also directed the Great Cranberry Island 50K Ultra from 2007 through 2013 (named 2013 RRCA Road Race of the Year)",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Six varsity letters for cross-country and indoor and outdoor track at Mount Desert Island High School",
+          "year": null,
+          "count": 6,
+          "sentence": "He earned six varsity letters for cross-country and indoor and outdoor track, and was a member of the 1973 Class B State Championship cross country team.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Completed the New York City Marathon 17 times",
+          "year": null,
+          "count": 17,
+          "sentence": "He has completed the Boston Marathon 24 times and the New York City Marathon 17 times.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "100th career marathon at the 2016 Boston Marathon, 68 of them under three hours",
+          "year": 2016,
+          "count": 100,
+          "sentence": "The 2016 Boston Marathon was his 100th career marathon, with 68 of them under three hours, and he has run more than 110,000 lifetime miles and a number of ultramarathons.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Paul Bunyan Marathon, Bangor",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:52:41",
+          "time_s": 10361,
+          "year": 1978,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Gary's first sub-3-hour marathon was a 2:52:41 at Bangor's Paul Bunyan Marathon on July 15, 1978.",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:39:10",
+          "time_s": 9550,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal best is a 2:39:10 from the 1984 Sugarloaf Marathon.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:58:36",
+          "time_s": 10716,
+          "year": 2014,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "His most recent sub-3:00 was at the 2014 Boston Marathon, where he ran 2:58:36 at age 57.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "The 2016 Boston Marathon was his 100th career marathon, 68 of them under three hours",
+        "More than 110,000 lifetime miles plus a number of ultramarathons; New York City Marathon 17 times",
+        "In 2013 ran 700 miles from Cadillac Mountain to Washington, D.C., for President Obama's second inauguration, raising $13,000 for charity",
+        "In 2014 ran 500 miles from Maine to New Jersey for the Super Bowl, raising more than $21,000 for the Wounded Warrior Project",
+        "Millinocket Marathon grew from 52 runners in 2015 to 1,155 finishers in 2017",
+        "Founded the Mount Desert Island Marathon in 2002, credited with extending the MDI tourism season"
+      ],
+      "born_year_verified": true
+    },
+    {
+      "page_id": 486,
+      "name": "Pete Bottomley",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": null,
+      "places": [
+        {
+          "town": null,
+          "state": "CA",
+          "kind": "residence",
+          "years": "his 20's",
+          "sentence": "During his 20's, when Pete and his wife Marlene lived in California, he joined the Aggies, a large club with many sub-4 milers, a couple of Olympians and lots of outrageous characters.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1990",
+          "sentence": "After moving back to Maine in 1990, Pete raced primarily on the roads until the Dirigo Racing Club formed in the early 2000's and the opportunity arose to join a master's team that would represent Maine regionally and nationally in his favorite sport.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Oxford Hills High School",
+          "town": null,
+          "years": "1979",
+          "sentence": "Pete discovered his passion for running at Oxford Hills High School during the spring of 1979 when he switched to track from golf.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine Orono",
+          "years": "fall 1979 (freshman)",
+          "degree": null,
+          "sentence": "That fall season, as a walk on freshman cross country hopeful at the University of Maine Orono, he was a surprise top-seven finisher and made the travel team.",
+          "verified": true
+        }
+      ],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "founder",
+          "where": "New England Mile (fund raiser for Easter Seals)",
+          "years": "2005",
+          "sentence": "In 2005, he founded and directed the New England Mile, a fund raiser for Easter Seals where Pat Tarpy unleashed a blistering 3:54 in 2007.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "New England Mile",
+          "years": "2005",
+          "sentence": "In 2005, he founded and directed the New England Mile, a fund raiser for Easter Seals where Pat Tarpy unleashed a blistering 3:54 in 2007.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "OJ Logue's Acadia Running Camp (volunteer)",
+          "years": "five years",
+          "sentence": "He also volunteered for five years as a coach at OJ Logue's Acadia Running Camp, a non-profit camp for high school age runners.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Dirigo Racing Club",
+          "years": "5 years",
+          "sentence": "As a member of the Dirigo Club, he served on the Board for 5 years and was the head cheerleader urging all to join him for evening XC workouts at Twin Brook!",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Aggies",
+          "sentence": "During his 20's, when Pete and his wife Marlene lived in California, he joined the Aggies, a large club with many sub-4 milers, a couple of Olympians and lots of outrageous characters.",
+          "verified": true
+        },
+        {
+          "name": "Dirigo Racing Club",
+          "sentence": "After moving back to Maine in 1990, Pete raced primarily on the roads until the Dirigo Racing Club formed in the early 2000's and the opportunity arose to join a master's team that would represent Maine regionally and nationally in his favorite sport.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Oxford Hills High School record in the 3,200 (10:02), still standing",
+          "year": null,
+          "count": null,
+          "sentence": "He improved rapidly and set the school record in the 3,200 (10:02, which still stands).",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Dirigo masters cross country team won the National 5K XC Championship",
+          "year": null,
+          "count": null,
+          "sentence": "The Dirigo masters cross country squad became the top team in New England for five years, won the National 5K XC Championship and placed in the top 4 teams four times at the USATF 10K XC Club Nationals, the sport's most prestigious event.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Dirigo masters top team in New England for five years; top 4 at USATF 10K XC Club Nationals four times",
+          "year": null,
+          "count": null,
+          "sentence": "The Dirigo masters cross country squad became the top team in New England for five years, won the National 5K XC Championship and placed in the top 4 teams four times at the USATF 10K XC Club Nationals, the sport's most prestigious event.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Bronze, 45-49, USATF 5K Road Championship, Syracuse NY",
+          "year": 2011,
+          "count": null,
+          "sentence": "In preparation, he ran 16:08, 2 days before turning 50, at the USATF 5K Road Championship in Syracuse, NY (Good for Bronze 45-49) and then won the Senior Division and top age-graded at the USATF 5K XC Championship in Perinton, NY.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Won the Senior Division and top age-graded at the USATF 5K XC Championship, Perinton NY",
+          "year": 2011,
+          "count": null,
+          "sentence": "In preparation, he ran 16:08, 2 days before turning 50, at the USATF 5K Road Championship in Syracuse, NY (Good for Bronze 45-49) and then won the Senior Division and top age-graded at the USATF 5K XC Championship in Perinton, NY.",
+          "verified": true
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Won the Senior Division at the National 15K Championships, Jacksonville FL",
+          "year": null,
+          "count": null,
+          "sentence": "He finished 4th in Seattle in 34:18 and then went on to win the Senior Division at the National 15K Championships in Jacksonville, FL in 53:24.",
+          "verified": true,
+          "why": "Bio does not date the Jacksonville 15K; it only says he 'then went on' after Seattle. Year 2011 was inferred"
+        },
+        {
+          "award_type": "masters_champion",
+          "text": "Third, 55+, USATF 10K XC Club Nationals",
+          "year": 2016,
+          "count": null,
+          "sentence": "In 2016, he finally got on the podium at the 10K Club Nationals when he finished third in the 55+.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Four on the Fourth",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "21:07",
+          "time_s": 1267,
+          "year": 1979,
+          "place": 3,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Next year will be Pete's 40th anniversary of that exciting first race, where he finished third with a 21:07 at the age of 17....",
+          "verified": true
+        },
+        {
+          "event": "Four on the Fourth (mile split)",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:38",
+          "time_s": 278,
+          "year": 1979,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Pete likes to tell the story of his first road race, on July 4th, 1979, where his 4:38 at the mile split of the Four on the Fourth was a new PR.",
+          "verified": true
+        },
+        {
+          "event": "Oxford Hills High School record",
+          "distance_text": "3200m",
+          "distance_km": 3.2,
+          "time_text": "10:02",
+          "time_s": 602,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "He improved rapidly and set the school record in the 3,200 (10:02, which still stands).",
+          "verified": true
+        },
+        {
+          "event": "USATF 5K Road Championship, Syracuse NY",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "16:08",
+          "time_s": 968,
+          "year": 2011,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "In preparation, he ran 16:08, 2 days before turning 50, at the USATF 5K Road Championship in Syracuse, NY (Good for Bronze 45-49) and then won the Senior Division and top age-graded at the USATF 5K XC Championship in Perinton, NY.",
+          "verified": true
+        },
+        {
+          "event": "USATF 10K XC Club Nationals, Seattle",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "34:18",
+          "time_s": 2058,
+          "year": 2011,
+          "place": 4,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "He finished 4th in Seattle in 34:18 and then went on to win the Senior Division at the National 15K Championships in Jacksonville, FL in 53:24.",
+          "verified": true
+        },
+        {
+          "event": "National 15K Championships, Jacksonville FL",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "53:24",
+          "time_s": 3204,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He finished 4th in Seattle in 34:18 and then went on to win the Senior Division at the National 15K Championships in Jacksonville, FL in 53:24.",
+          "verified": true,
+          "why": "Bio does not date the Jacksonville 15K; it only says he 'then went on' after Seattle. Year 2011 was inferred"
+        }
+      ],
+      "notable": [
+        "First road race was the Four on the Fourth on July 4, 1979: third place in 21:07 at age 17",
+        "Switched from golf to track at Oxford Hills in spring 1979 and set the 3,200 school record (10:02), still standing",
+        "Walk-on freshman at UMaine Orono in fall 1979, a surprise top-seven finisher who made the travel team",
+        "Set his 5K and 10K PRs on the West Coast while running for the Aggies in California",
+        "Missed only one USATF Club National cross country race between 2005 and 2012",
+        "Founded the New England Mile in 2005, where Pat Tarpy ran 3:54 in 2007"
+      ],
+      "notes": "Born year left null: the bio gives age 17 on July 4, 1979 and age 50 in 2011 (together consistent only with 1961) but never states a birth year."
+    },
+    {
+      "page_id": 493,
+      "name": "Rock Green",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": "Rock E. Green",
+      "nicknames": [],
+      "born_year": 1953,
+      "died_year": null,
+      "hometown": {
+        "town": "Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "On October 20, 1976, I awoke in the Men's Homeless Shelter on India Street in Portland, Maine.",
+        "verified": false,
+        "why": "Bio places him in a Portland homeless shelter in 1976; it never calls Portland his hometown or home"
+      },
+      "places": [
+        {
+          "town": "Portland",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1976",
+          "sentence": "On October 20, 1976, I awoke in the Men's Homeless Shelter on India Street in Portland, Maine.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Qualified for the Boston Marathon with his first marathon, Casco Bay 1978",
+          "year": 1978,
+          "count": null,
+          "sentence": "Twenty-three months later, on September 17, 1978, I, now completely clean and sober and no longer homeless, ran my first marathon, the inaugural Casco Bay Marathon, in a time of 2:53:57, qualifying to run officially in the Boston Marathon, a childhood dream.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "At least 9 outright wins at 26.2 miles and over, 1978-1987",
+          "year": null,
+          "count": 9,
+          "sentence": "From 1978 to 1987, Rock completed well over 40 marathons and ultra-marathons, including 50 and 100 milers and 12 and 24 hour runs with at least 9 outright wins in distances 26.2 miles and over, and 9 races where he placed #2 or #3 accomplished during arguably the most competitive period in Maine Running history.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "9 races placing 2nd or 3rd at 26.2 miles and over, 1978-1987",
+          "year": null,
+          "count": 9,
+          "sentence": "From 1978 to 1987, Rock completed well over 40 marathons and ultra-marathons, including 50 and 100 milers and 12 and 24 hour runs with at least 9 outright wins in distances 26.2 miles and over, and 9 races where he placed #2 or #3 accomplished during arguably the most competitive period in Maine Running history.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Maine Running Magazine Triple Crown of Marathoning three times (1981, 1983, 1985)",
+          "year": null,
+          "count": 3,
+          "sentence": "Rock won the \"Triple Crown of Marathoning\" 3 times, a prestigious award in the '80's, sponsored by Maine Running Magazine.",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Casco Bay Marathon (inaugural)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:53:57",
+          "time_s": 10437,
+          "year": 1978,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Twenty-three months later, on September 17, 1978, I, now completely clean and sober and no longer homeless, ran my first marathon, the inaugural Casco Bay Marathon, in a time of 2:53:57, qualifying to run officially in the Boston Marathon, a childhood dream.",
+          "verified": true
+        },
+        {
+          "event": "Nike Maine Coast Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:26:26",
+          "time_s": 8786,
+          "year": 1983,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "His first win was in '81, then again in '83 with Nike Maine Coast in 2:26:26 for 2nd place; Paul Bunyan in 2:32:27 for first place; Casco Bay Marathon in 2:26:02 for first place.",
+          "verified": true
+        },
+        {
+          "event": "Paul Bunyan Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:32:27",
+          "time_s": 9147,
+          "year": 1983,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "His first win was in '81, then again in '83 with Nike Maine Coast in 2:26:26 for 2nd place; Paul Bunyan in 2:32:27 for first place; Casco Bay Marathon in 2:26:02 for first place.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:26:02",
+          "time_s": 8762,
+          "year": 1983,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "His first win was in '81, then again in '83 with Nike Maine Coast in 2:26:26 for 2nd place; Paul Bunyan in 2:32:27 for first place; Casco Bay Marathon in 2:26:02 for first place.",
+          "verified": true
+        },
+        {
+          "event": "Maine Coast Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:30:44",
+          "time_s": 9044,
+          "year": 1985,
+          "place": 3,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Rock ran the Maine Coast in 2:30:44 for #3 overall on a warm day, then followed with a win at Sugarloaf in 2:26:51 and another win at Casco Bay in 2:29:09 on a cold and windy day.",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:26:51",
+          "time_s": 8811,
+          "year": 1985,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Rock ran the Maine Coast in 2:30:44 for #3 overall on a warm day, then followed with a win at Sugarloaf in 2:26:51 and another win at Casco Bay in 2:29:09 on a cold and windy day.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:29:09",
+          "time_s": 8949,
+          "year": 1985,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Rock ran the Maine Coast in 2:30:44 for #3 overall on a warm day, then followed with a win at Sugarloaf in 2:26:51 and another win at Casco Bay in 2:29:09 on a cold and windy day.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "10:40",
+          "time_s": 640,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Prior to the events just described, my running resume consisted of a single 10:40, two-mile result run in high school.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "20:05",
+          "time_s": 1205,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "PR's 4 Mile: 20:05",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:49",
+          "time_s": 1489,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "5 Mile: 24:49",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "31:15",
+          "time_s": 1875,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 K: 31:15",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "51:19",
+          "time_s": 3079,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 Mile: 51:19 Half Marathon: 1:08:31 Marathon: 2:25:26",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:08:31",
+          "time_s": 4111,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 Mile: 51:19 Half Marathon: 1:08:31 Marathon: 2:25:26",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:25:26",
+          "time_s": 8726,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "10 Mile: 51:19 Half Marathon: 1:08:31 Marathon: 2:25:26",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "50 mile",
+          "distance_km": 80.467,
+          "time_text": "5:49:38",
+          "time_s": 20978,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "50 Mile: 5:49:38",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "12 hour (83.1 miles)",
+          "distance_km": 133.74,
+          "time_text": "12:00:00",
+          "time_s": 43200,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "12 hour: 83.1 miles",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": null,
+          "distance_text": "24 hour (124.32 miles)",
+          "distance_km": 200.07,
+          "time_text": "24:00:00",
+          "time_s": 86400,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "unclear",
+          "sentence": "24 hour: 124.32 miles",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Woke up homeless, penniless and addicted in the Men's Homeless Shelter on India Street, Portland, on October 20, 1976, the turning point of his life",
+        "Ran his first marathon clean and sober 23 months later: the inaugural Casco Bay Marathon, September 17, 1978, in 2:53:57, qualifying for Boston",
+        "Completed well over 40 marathons and ultras from 1978 to 1987, including 50 and 100 milers and 12 and 24 hour runs",
+        "Won Maine Running Magazine's Triple Crown of Marathoning three times: 1981, 1983 and 1985",
+        "12 hour PR 83.1 miles; 24 hour PR 124.32 miles",
+        "Marathon PR 2:25:26; half marathon PR 1:08:31"
+      ],
+      "formal_name_verified": true,
+      "born_year_verified": true,
+      "born_year_added": true,
+      "born_year_why": "On October 20, 1976 he was '43 days from my twenty-third birthday': 23rd birthday December 2, 1976, so born 1953"
+    },
+    {
+      "page_id": 503,
+      "name": "Steve Reed",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1947,
+      "died_year": null,
+      "hometown": {
+        "town": "Damariscotta",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Steve Reed was born in Damariscotta, Maine in 1947.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Damariscotta",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1947",
+          "sentence": "Steve Reed was born in Damariscotta, Maine in 1947.",
+          "verified": true
+        },
+        {
+          "town": "Newcastle",
+          "state": "ME",
+          "kind": "school",
+          "years": null,
+          "sentence": "He attended Lincoln Academy in Newcastle, Maine where he participated and lettered in cross country and track for four years.",
+          "verified": true,
+          "why": "Bio says he attended Lincoln Academy in Newcastle; it does not say he grew up there. kind was grew_up"
+        },
+        {
+          "town": "Wiscasset",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1976-2007",
+          "sentence": "Steve began a private medical practice in 1976 in Wiscasset, Maine and practiced until the end of 2007.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Lincoln Academy",
+          "town": "Newcastle",
+          "years": null,
+          "sentence": "He attended Lincoln Academy in Newcastle, Maine where he participated and lettered in cross country and track for four years.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Bowdoin College",
+          "years": "graduated 1969",
+          "degree": null,
+          "sentence": "Steve attended Bowdoin College where he lettered in cross country and track graduating in 1969.",
+          "verified": true
+        },
+        {
+          "name": "University of Vermont College of Medicine",
+          "years": "graduated 1973",
+          "degree": "M.D.",
+          "sentence": "He graduated from the University of Vermont College of Medicine with an M.D. degree in 1973 and completed a 3-year post graduate residency program in Family Practice at Maine Medical Center in 1976.",
+          "verified": true
+        },
+        {
+          "name": "Maine Medical Center (Family Practice residency)",
+          "years": "completed 1976",
+          "degree": "Family Practice residency",
+          "sentence": "He graduated from the University of Vermont College of Medicine with an M.D. degree in 1973 and completed a 3-year post graduate residency program in Family Practice at Maine Medical Center in 1976.",
+          "verified": true
+        }
+      ],
+      "occupation": "Family practice physician in Wiscasset, 1976 to end of 2007",
+      "roles": [],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "Steve was the Maine Track Club runner of the year in 1999 and was elected to the Lincoln Academy Sports Hall of Fame in 2014.",
+          "verified": false,
+          "why": "Bio names a Maine Track Club runner-of-the-year award, not membership in the club"
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Lincoln Academy track team won the league championship four years; captain of cross country and track",
+          "year": null,
+          "count": 4,
+          "sentence": "He was also captain of both teams and the track team won the league championship for four years.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "40-year daily running streak (minimum 3 miles outside), 9th in the U.S. and 10th in the world per the U.S. Running Streak Association",
+          "year": null,
+          "count": null,
+          "sentence": "At the closure of the streak due to an arthritic hip replacement, Steve was 9th in the U.S. and 10th in the World according to the U.S. Running Streak Association.",
+          "verified": true
+        },
+        {
+          "award_type": "boston_marathon",
+          "text": "Consecutive Boston Marathons since 1990, aiming for the 30th in April 2019",
+          "year": 1990,
+          "count": 29,
+          "sentence": "His first Boston Marathon was in 1990 and thus began another streak. Hopefully, he will complete his 30th consecutive Boston Marathon in April 2019.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "5th in age group at Boston at ages 50, 51 and 60",
+          "year": null,
+          "count": 3,
+          "sentence": "At Boston, he was 5th in his age group at 50 (2:48), 51, and 60 years of age.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "Won his age group at the Chicago Marathon at age 56",
+          "year": null,
+          "count": 1,
+          "sentence": "He completed a total of 75 marathons including Chicago, where he won his age group at age 56.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Age-60 course record, Beach to Beacon 10K (38:23)",
+          "year": null,
+          "count": null,
+          "sentence": "He held the course records at age 60 for the Beach to Beacon 10K (38:23) and the Sea Dog's 5K (19:03).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Age-60 course record, Sea Dog's 5K (19:03)",
+          "year": null,
+          "count": null,
+          "sentence": "He held the course records at age 60 for the Beach to Beacon 10K (38:23) and the Sea Dog's 5K (19:03).",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "First or second in age group at Beach to Beacon over many races, earning the USATF standard for excellence each time",
+          "year": null,
+          "count": null,
+          "sentence": "Steve was either first or second in his age group for this very competitive race over many races, earning the coveted USATF standard for excellence each time.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Track Club runner of the year",
+          "year": 1999,
+          "count": null,
+          "sentence": "Steve was the Maine Track Club runner of the year in 1999 and was elected to the Lincoln Academy Sports Hall of Fame in 2014.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Lincoln Academy Sports Hall of Fame",
+          "year": 2014,
+          "count": null,
+          "sentence": "Steve was the Maine Track Club runner of the year in 1999 and was elected to the Lincoln Academy Sports Hall of Fame in 2014.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "U.S. Running Streak Association runner of the year",
+          "year": 2016,
+          "count": null,
+          "sentence": "He was selected as the U.S. Running Streak Association's runner of the year in 2016 and was also inducted in the Midcoast Sports Hall of Fame in 2016.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "Midcoast Sports Hall of Fame",
+          "year": 2016,
+          "count": null,
+          "sentence": "He was selected as the U.S. Running Streak Association's runner of the year in 2016 and was also inducted in the Midcoast Sports Hall of Fame in 2016.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Lettered in cross country and track for four years at Lincoln Academy; captain of both teams",
+          "year": null,
+          "count": 4,
+          "sentence": "He attended Lincoln Academy in Newcastle, Maine where he participated and lettered in cross country and track for four years. He was also captain of both teams and the track team won the league championship for four years.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Lettered in cross country and track at Bowdoin College",
+          "year": null,
+          "count": null,
+          "sentence": "Steve attended Bowdoin College where he lettered in cross country and track graduating in 1969.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Completed 75 marathons",
+          "year": null,
+          "count": 75,
+          "sentence": "He completed a total of 75 marathons including Chicago, where he won his age group at age 56.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Averaged an 86% WAVA age-graded score, a solid national level rating",
+          "year": null,
+          "count": null,
+          "sentence": "He also averaged an 86% WAVA score (World Athletic Veteran's Association) which is a solid national level rating.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:47",
+          "time_s": 10020,
+          "year": 1989,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "His first marathon was the Sugarloaf Marathon in 1989 when he ran 2:47.",
+          "verified": true
+        },
+        {
+          "event": "Boston Marathon (age 50, 5th in age group)",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:48",
+          "time_s": 10080,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At Boston, he was 5th in his age group at 50 (2:48), 51, and 60 years of age.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "16:20",
+          "time_s": 980,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PR's for the 5K and 10K were at age 50, 16:20 and 33:40 respectively.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "33:40",
+          "time_s": 2020,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His PR's for the 5K and 10K were at age 50, 16:20 and 33:40 respectively.",
+          "verified": true
+        },
+        {
+          "event": "Beach to Beacon 10K (age-60 course record)",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "38:23",
+          "time_s": 2303,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He held the course records at age 60 for the Beach to Beacon 10K (38:23) and the Sea Dog's 5K (19:03).",
+          "verified": true
+        },
+        {
+          "event": "Sea Dog's 5K (age-60 course record)",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "19:03",
+          "time_s": 1143,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "He held the course records at age 60 for the Beach to Beacon 10K (38:23) and the Sea Dog's 5K (19:03).",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Ran every day for 40 years from 1976, at least 3 miles outside, ending with a hip replacement; 9th in the U.S. and 10th in the world among streak runners",
+        "Started racing in 1989 at age 41; 75 marathons including every Boston since 1990",
+        "Averaged an 86% WAVA age-graded score, a solid national level rating",
+        "Family practice physician in Wiscasset from 1976 to the end of 2007",
+        "Since hip surgery in 2016 he runs only the Boston Marathon",
+        "Bowdoin College 1969; M.D. from the University of Vermont College of Medicine 1973"
+      ],
+      "born_year_verified": true,
+      "occupation_verified": true
+    },
+    {
+      "page_id": 482,
+      "name": "Tom Blake",
+      "kind": "person",
+      "class_year": 2018,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "South Portland",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Tom is a retired Firefighter/Paramedic for South Portland and was one of the first paramedics in Southern Maine.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "South Portland",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": "1966-1969",
+          "sentence": "Tom proceeded to run cross country, indoor and outdoor track for South Portland for five years, culminating in 1969 as Co-Captain of the cross-country team.",
+          "verified": true
+        },
+        {
+          "town": "South Portland",
+          "state": "ME",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Tom is a retired Firefighter/Paramedic for South Portland and was one of the first paramedics in Southern Maine.",
+          "verified": true
+        },
+        {
+          "town": "South Portland",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "For nine years, he served as a Councilor at Large for South Portland and for three years served as South Portland's Mayor.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "South Portland",
+          "town": "South Portland",
+          "years": "to 1969",
+          "sentence": "Tom proceeded to run cross country, indoor and outdoor track for South Portland for five years, culminating in 1969 as Co-Captain of the cross-country team.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Quinnipiac College",
+          "years": "1970",
+          "degree": null,
+          "sentence": "In 1970 Tom ran for the Quinnipiac College cross country team and as a freshman was their top runner.",
+          "verified": true
+        }
+      ],
+      "occupation": "Retired South Portland firefighter/paramedic; founder and instructor of the SMCC paramedic program since 1985",
+      "roles": [
+        {
+          "role": "official",
+          "where": "Track and field meets in Southern Maine and beyond (49 years, over 5,000 meets)",
+          "years": "49 years",
+          "sentence": "This was the beginning of 49 years of officiating and directing track and field meets in Southern Maine and beyond.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Clerk, indoor meets at the Portland Expo",
+          "years": "30 years",
+          "sentence": "Tom served as the clerk for indoor meets at the Expo for the 30 years before becoming the meet director for the Indoor Conferences.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Southern Maine Girls Indoor Track Conference (founding member and only meet director)",
+          "years": "1985",
+          "sentence": "In 1985 Tom was a founding member of the Southern Maine Girls Indoor Track Conference and remains the only meet director girls track has ever known for Class A in Southern Maine.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Director, Southern Maine boys indoor track conference (meets moved from the Expo to USM in 2012)",
+          "years": "1998",
+          "sentence": "In 1998 Tom took over as the Director of the boy's conference and ultimately oversaw the transition of meets from the Expo to USM in 2012.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Director, Southern Maine Middle School Conference (12 teams, 700 athletes)",
+          "years": null,
+          "sentence": "Tom also continues to direct the Southern Maine Middle School Conference that includes 12 teams and 700 athletes.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Meet director for Bonny Eagle, Windham, Westbrook and Noble; Southwestern, County and Regional championships; Westbrook Relays (twenty years)",
+          "years": null,
+          "sentence": "Tom has directed dozens of Southwestern's, County and Regional championships as well as twenty years of directing the Westbrook Relays.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Starter, middle school cross country championships at South Portland",
+          "years": null,
+          "sentence": "Tom has monitored and started the middle school cross country championships at South Portland for decades.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Teams in Portland, Falmouth and South Portland",
+          "years": "from the mid 70's",
+          "sentence": "Tom began coaching in the mid 70's and coached teams in Portland, Falmouth and South Portland.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "SMCC Cross Country; Mahoney Middle School girls program (6 years)",
+          "years": null,
+          "sentence": "Tom also coached the SMCC Cross Country team and conducted the girls program at Mahoney Middle school for 6 years, leading them to become three-time champions.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Unum corporate track team",
+          "years": "1987-",
+          "sentence": "In 1987 Unum hired Tom to establish and coach their new corporate track team.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "Maine Corporate Track Association (MECTA)",
+          "years": "1987",
+          "sentence": "This included the creation of the Maine Corporate Track Association (MECTA).",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "President, United States Corporate Athletic Association (USCAA)",
+          "years": null,
+          "sentence": "He has served as President of the United States Corporate Athletic Association (USCAA) and in 1997 was elected to their Hall of Fame.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Three USCAA National Championships, including the 1994 Nationals at Colby College",
+          "years": "1994",
+          "sentence": "Tom has directed three National Championships with the 94 Nationals at Colby College being remembered as one of the most memorable with 32 teams and a profit of $23,000.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Founder and director, SMCC Paramedic program; instructor since 1985",
+          "years": "1985-",
+          "sentence": "He started and directed the Paramedic program at SMCC and has taught there since 1985.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "President of Local 1476, the Ferry Village Neighborhood Conservation Association and the South Portland Land Trust",
+          "years": null,
+          "sentence": "Tom also has served as President of Local 1476, The Ferry Village Neighborhood Conservation Association and the South Portland Land Trust.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "South Portland Councilor at Large (nine years) and Mayor (three years)",
+          "years": null,
+          "sentence": "For nine years, he served as a Councilor at Large for South Portland and for three years served as South Portland's Mayor.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "Assistant scorer, middle school track meets at the Portland Expo",
+          "years": "senior year of high school",
+          "sentence": "During his senior year in high school, Tom worked as an assistant scorer for middle school track meets at the Portland Expo.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Unum corporate track team",
+          "sentence": "Tom remains coach of the Unum team that has won 27 State Championships, 25 New England Titles and six National titles.",
+          "verified": true
+        },
+        {
+          "name": "Maine Corporate Track Association (MECTA)",
+          "sentence": "After 32 years, MECTA remains one of the most successful corporate track conferences in America.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "team_championship",
+          "text": "Unum team: 27 State Championships, 25 New England titles, six National titles",
+          "year": null,
+          "count": 27,
+          "sentence": "Tom remains coach of the Unum team that has won 27 State Championships, 25 New England Titles and six National titles.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Mahoney Middle School girls three-time champions",
+          "year": null,
+          "count": 3,
+          "sentence": "Tom also coached the SMCC Cross Country team and conducted the girls program at Mahoney Middle school for 6 years, leading them to become three-time champions.",
+          "verified": true
+        },
+        {
+          "award_type": "other_hall_of_fame",
+          "text": "United States Corporate Athletic Association Hall of Fame",
+          "year": 1997,
+          "count": null,
+          "sentence": "He has served as President of the United States Corporate Athletic Association (USCAA) and in 1997 was elected to their Hall of Fame.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Officiated over 5,000 track meets, more than half as meet director",
+          "year": null,
+          "count": 5000,
+          "sentence": "He has officiated over 5,000 track meets, with over half of those as meet director.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Captain of the Mahoney Junior High cross-country team (eighth grade)",
+          "year": 1966,
+          "count": null,
+          "sentence": "While in the eighth grade at Mahoney Junior High school he joined the Cross-Country team and became team Captain.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Co-Captain of the South Portland cross-country team",
+          "year": 1969,
+          "count": null,
+          "sentence": "Tom proceeded to run cross country, indoor and outdoor track for South Portland for five years, culminating in 1969 as Co-Captain of the cross-country team.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Top runner on the Quinnipiac College cross country team as a freshman",
+          "year": 1970,
+          "count": null,
+          "sentence": "In 1970 Tom ran for the Quinnipiac College cross country team and as a freshman was their top runner.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [],
+      "notable": [
+        "Joined the Mahoney Junior High cross country team in eighth grade in 1966 and became captain; ran for South Portland five years, co-captain in 1969",
+        "Top runner as a freshman on the Quinnipiac College cross country team in 1970; back surgery and a rare asthma later ended his competing",
+        "49 years officiating and directing track meets: over 5,000 meets, more than half as meet director",
+        "Founding member (1985) and only meet director of the Southern Maine Girls Indoor Track Conference; boys conference director from 1998 (17 teams, 1,100 athletes in 2018)",
+        "Coach of the Unum corporate track team since 1987 (27 state, 25 New England, 6 national titles) and creator of MECTA",
+        "Retired South Portland firefighter/paramedic, nine years a city councilor and three years Mayor"
+      ],
+      "occupation_verified": true
+    },
+    {
+      "page_id": 511,
+      "name": "Mid Winter 10 Mile Classic",
+      "kind": "race",
+      "class_year": 2018,
+      "formal_name": "Mid-Winter 10 Mile Classic",
+      "nicknames": [
+        "MWC"
+      ],
+      "born_year": 1982,
+      "died_year": null,
+      "hometown": {
+        "town": "Cape Elizabeth",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Eventually moving to Cape Elizabeth in 1987 at the request of the South Portland Police, the course was changed once more, when the course was reversed for safety reasons.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "South Portland",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": "1982-1986",
+          "sentence": "Originally run out of SMVTI (SMCC) in South Portland, the first race was directed by MRHOF founder Bob Payne, and was held in February 1982.",
+          "verified": true
+        },
+        {
+          "town": "Cape Elizabeth",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1987-",
+          "sentence": "Eventually moving to Cape Elizabeth in 1987 at the request of the South Portland Police, the course was changed once more, when the course was reversed for safety reasons.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": null,
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Bob Payne (MRHOF founder) directed the first race",
+          "years": "1982",
+          "sentence": "Originally run out of SMVTI (SMCC) in South Portland, the first race was directed by MRHOF founder Bob Payne, and was held in February 1982.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Maine Track Club hosts the race with more than 100 volunteers",
+          "years": null,
+          "sentence": "Maine Track Club hosts the race, and more than 100 volunteers assist on race weekend.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Maine Track Club",
+          "sentence": "Maine Track Club hosts the race, and more than 100 volunteers assist on race weekend.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "course_record",
+          "text": "Male course record 50:57, Judson Cake",
+          "year": 2010,
+          "count": null,
+          "sentence": "The male course record is 50:57 by Judson Cake (2010), and the female course record is 57:25 by Sheri Piers (2013).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Female course record 57:25, Sheri Piers",
+          "year": 2013,
+          "count": null,
+          "sentence": "The male course record is 50:57 by Judson Cake (2010), and the female course record is 57:25 by Sheri Piers (2013).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Master's male record 55:19, Todd Coffin",
+          "year": 2007,
+          "count": null,
+          "sentence": "Todd Coffin holds the master's male record of 55:19 (2007) and Sheri Piers for the master's female record of 57:25 (2013).",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Master's female record 57:25, Sheri Piers",
+          "year": 2013,
+          "count": null,
+          "sentence": "Todd Coffin holds the master's male record of 55:19 (2007) and Sheri Piers for the master's female record of 57:25 (2013).",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "RRCA state and regional championship 10 mile race",
+          "year": null,
+          "count": null,
+          "sentence": "The MWC has been the RRCA state and regional championship 10 mile race.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Renamed by Bob Payne from the Max 10 Mile Run (February 1980 and 1981), run on the Brook's Insurance 10 Mile Run course",
+          "year": null,
+          "count": null,
+          "sentence": "The MWC was a re-naming by Payne of the 'Max 10 Mile Run' held in February of 80 and 81 on the same course that hosted the Brook's Insurance 10 Mile Run.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Mid-Winter 10 Mile Classic (male course record, Judson Cake)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "50:57",
+          "time_s": 3057,
+          "year": 2010,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The male course record is 50:57 by Judson Cake (2010), and the female course record is 57:25 by Sheri Piers (2013).",
+          "verified": true
+        },
+        {
+          "event": "Mid-Winter 10 Mile Classic (female course record, Sheri Piers)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "57:25",
+          "time_s": 3445,
+          "year": 2013,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The male course record is 50:57 by Judson Cake (2010), and the female course record is 57:25 by Sheri Piers (2013).",
+          "verified": true
+        },
+        {
+          "event": "Mid-Winter 10 Mile Classic (master's male record, Todd Coffin)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "55:19",
+          "time_s": 3319,
+          "year": 2007,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Todd Coffin holds the master's male record of 55:19 (2007) and Sheri Piers for the master's female record of 57:25 (2013).",
+          "verified": true
+        },
+        {
+          "event": "Mid-Winter 10 Mile Classic (inaugural, male winner Werner Pobatschnig)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": null,
+          "time_s": null,
+          "year": 1982,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "It fielded 52 finishers and was won by Werner Pobatschnig and Hall of Famer, Kim Moody.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Mid-Winter 10 Mile Classic (inaugural, female winner Kim Moody)",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": null,
+          "time_s": null,
+          "year": 1982,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "It fielded 52 finishers and was won by Werner Pobatschnig and Hall of Famer, Kim Moody.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "First run in February 1982 out of SMVTI (SMCC) in South Portland, directed by MRHOF founder Bob Payne: 52 finishers, won by Werner Pobatschnig and Kim Moody",
+        "A renaming by Payne of the Max 10 Mile Run held in February 1980 and 1981 on the Brook's Insurance 10 Mile Run course",
+        "Moved to Cape Elizabeth in 1987 at the request of the South Portland Police; course later reversed for safety",
+        "Averages 800 finishers a year, capped; sells out in hours, with 100 places first opened to Maine Track Club members",
+        "Unique awards by weight class and for the youngest and oldest finishers",
+        "In 2018 donated $500 to each of the top 20 area high school running programs by runner and volunteer zip code; earlier beneficiaries included RRCA Kids Run the Nation and the Bruce Ellis scholarship"
+      ],
+      "born_year_verified": true,
+      "formal_name_verified": true
+    }
+  ],
+  "skeptic": {
+    "checked": 166,
+    "refuted": 2,
+    "corrected": 5,
+    "added": 19
+  }
+}

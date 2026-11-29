@@ -52,7 +52,14 @@ def yearly_series(cur) -> dict:
     for d in DISTANCES:
         series[f"median_{d}"] = []
         series[f"fast10_{d}"] = []
+        series[f"sd_{d}"] = []
         series[f"n_{d}"] = []
+    # the whole span of the volumes as one frame, for a time from a year the volumes do not cover (a 1930s mile)
+    series["all"] = {}
+    for d in DISTANCES:
+        ts = sorted(t for v in by_year.values() for t in v["times"][d])
+        series["all"][d] = {"n": len(ts), "median": int(np.median(ts)) if ts else None, "sd": float(np.std(ts)) if len(ts) > 1 else None,
+                            "fast10": int(np.percentile(ts, 10)) if ts else None, "years": "1999 to 2015"}
     for y in years:
         v = by_year.get(y)
         series["finishers"].append(v["finishers"] if v else None)
@@ -65,6 +72,7 @@ def yearly_series(cur) -> dict:
             series[f"n_{d}"].append(len(ts))
             series[f"median_{d}"].append(int(np.median(ts)) if len(ts) >= 30 else None)
             series[f"fast10_{d}"].append(int(np.percentile(ts, 10)) if len(ts) >= 30 else None)
+            series[f"sd_{d}"].append(float(np.std(ts)) if len(ts) >= 30 else None)
     return series
 
 

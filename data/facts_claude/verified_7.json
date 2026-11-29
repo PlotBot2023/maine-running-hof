@@ -1,0 +1,2265 @@
+{
+  "batch": 7,
+  "inductees": [
+    {
+      "page_id": 180,
+      "name": "Andy Palmer",
+      "kind": "person",
+      "class_year": 2000,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Madawaska",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "Ryan, a New Zealander, served as Andy’s first coach, providing the Madawaska, Maine native with valuable tips on training schedules and discipline.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Madawaska",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "Ryan, a New Zealander, served as Andy’s first coach, providing the Madawaska, Maine native with valuable tips on training schedules and discipline.",
+          "verified": true
+        },
+        {
+          "town": "Boston",
+          "state": "MA",
+          "kind": "moved_to",
+          "years": "late 1970s",
+          "sentence": "He then decided to move to Boston in order to run with the very best in the world. In Boston, in the late 1970s, he trained with Bill Rodgers, Greg Meyer, and Kevin Ryan.",
+          "verified": true
+        },
+        {
+          "town": "Bar Harbor",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1980-",
+          "sentence": "He directed and owned the Maine Running Camp at Bar Harbor, beginning in1980; was Head Coach at Craftsbury, Vermont from 1988 through 1995, and since 1995 has been a Sport Psychology Consultant for Roy Benson’s Nike Running Camps.",
+          "verified": true
+        },
+        {
+          "town": "Craftsbury",
+          "state": "VT",
+          "kind": "worked",
+          "years": "1988-1995",
+          "sentence": "He directed and owned the Maine Running Camp at Bar Harbor, beginning in1980; was Head Coach at Craftsbury, Vermont from 1988 through 1995, and since 1995 has been a Sport Psychology Consultant for Roy Benson’s Nike Running Camps.",
+          "verified": true
+        },
+        {
+          "town": "Lenoir",
+          "state": "NC",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Andy and his wife, Zika, established a fitness center, called ZAP Fitness, in Lenoir, North Carolina.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "University of Maine at Presque Isle",
+          "years": null,
+          "degree": "B.S. in Health, Physical Education and Recreation",
+          "sentence": "Andy pursued an education related to physical and mental health and attained the following degrees: B.S. in Health, Physical Education and Recreation, University of Maine at Presque Isle; M.Ed. Physical Education and Administration, Springfield College; M.Ed. Exceptionality, University of Southern Maine; Ph.D. Educational Psychology, Florida State University.",
+          "verified": true
+        },
+        {
+          "name": "Springfield College",
+          "years": null,
+          "degree": "M.Ed. Physical Education and Administration",
+          "sentence": "Andy pursued an education related to physical and mental health and attained the following degrees: B.S. in Health, Physical Education and Recreation, University of Maine at Presque Isle; M.Ed. Physical Education and Administration, Springfield College; M.Ed. Exceptionality, University of Southern Maine; Ph.D. Educational Psychology, Florida State University.",
+          "verified": true
+        },
+        {
+          "name": "University of Southern Maine",
+          "years": null,
+          "degree": "M.Ed. Exceptionality",
+          "sentence": "Andy pursued an education related to physical and mental health and attained the following degrees: B.S. in Health, Physical Education and Recreation, University of Maine at Presque Isle; M.Ed. Physical Education and Administration, Springfield College; M.Ed. Exceptionality, University of Southern Maine; Ph.D. Educational Psychology, Florida State University.",
+          "verified": true
+        },
+        {
+          "name": "Florida State University",
+          "years": null,
+          "degree": "Ph.D. Educational Psychology",
+          "sentence": "Andy pursued an education related to physical and mental health and attained the following degrees: B.S. in Health, Physical Education and Recreation, University of Maine at Presque Isle; M.Ed. Physical Education and Administration, Springfield College; M.Ed. Exceptionality, University of Southern Maine; Ph.D. Educational Psychology, Florida State University.",
+          "verified": true
+        }
+      ],
+      "occupation": "Teacher and mentor; from 1995 a sport psychology consultant with a private performance enhancement practice",
+      "roles": [
+        {
+          "role": "camp_director",
+          "where": "Maine Running Camp, Bar Harbor",
+          "years": "1980-",
+          "sentence": "He directed and owned the Maine Running Camp at Bar Harbor, beginning in1980; was Head Coach at Craftsbury, Vermont from 1988 through 1995, and since 1995 has been a Sport Psychology Consultant for Roy Benson’s Nike Running Camps.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Craftsbury, Vermont (Head Coach)",
+          "years": "1988-1995",
+          "sentence": "He directed and owned the Maine Running Camp at Bar Harbor, beginning in1980; was Head Coach at Craftsbury, Vermont from 1988 through 1995, and since 1995 has been a Sport Psychology Consultant for Roy Benson’s Nike Running Camps.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Sport Psychology Consultant, Roy Benson’s Nike Running Camps",
+          "years": "1995-",
+          "sentence": "He directed and owned the Maine Running Camp at Bar Harbor, beginning in1980; was Head Coach at Craftsbury, Vermont from 1988 through 1995, and since 1995 has been a Sport Psychology Consultant for Roy Benson’s Nike Running Camps.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Road Racing Club of America’s Committee for Certification of Coaches of Adult Road Runners",
+          "years": "1996-",
+          "sentence": "Andy was on the Road Racing Club of America’s Committee for Certification of Coaches of Adult Road Runners since 1996 and consultant for Reebok, Nike, and New Balance companies over the past several years.",
+          "verified": true
+        },
+        {
+          "role": "founder",
+          "where": "ZAP Fitness, Lenoir, North Carolina",
+          "years": null,
+          "sentence": "Andy and his wife, Zika, established a fitness center, called ZAP Fitness, in Lenoir, North Carolina.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Private coaching and counseling of Olympic trials qualifiers",
+          "years": null,
+          "sentence": "Andy was involved in private coaching and counseling with four athletes who qualified for their respective Olympic trials and a fifth person who made the USA National l00-K Team.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Consultant for Reebok, Nike and New Balance",
+          "years": "past several years",
+          "sentence": "Andy was on the Road Racing Club of America’s Committee for Certification of Coaches of Adult Road Runners since 1996 and consultant for Reebok, Nike, and New Balance companies over the past several years.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "olympic_trials",
+          "text": "Ran the Olympic Trials Marathon in 1984 and 1988",
+          "year": null,
+          "count": 2,
+          "sentence": "He qualified for and ran in the Olympic Trials Marathon in 1984 and 1988, and was 13th in the trials for the World Championship Marathon in 1986.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "13th in the trials for the World Championship Marathon",
+          "year": 1986,
+          "count": null,
+          "sentence": "He qualified for and ran in the Olympic Trials Marathon in 1984 and 1988, and was 13th in the trials for the World Championship Marathon in 1986.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ranked 10th fastest American at 10 miles after Cherry Blossom",
+          "year": 1984,
+          "count": null,
+          "sentence": "At the prestigious Cherry Blossom 10-mile Road Race, Andy ran 47 minutes, 52 seconds, a finish good enough to be ranked 10th fastest American for the distance.",
+          "verified": true
+        },
+        {
+          "award_type": "american_record",
+          "text": "Ran for an American record at 30-K for 29-year-olds",
+          "year": 1984,
+          "count": null,
+          "sentence": "In 1984, he also ran for an American record at the 30-K distance for 29-year-olds.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Nationally-ranked runner",
+          "year": 1984,
+          "count": null,
+          "sentence": "Things really began to fall into place for Andy in 1984, and he became a nationally-ranked runner.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won a race in Fort Kent, the first of many wins",
+          "year": 1977,
+          "count": null,
+          "sentence": "By the fall of 1977, he was competing against Maine’s very best runners and took fourth place in two straight Aroostook County races. He won a race held in Fort Kent, the first of many wins.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won a marathon in the Maritime Provinces",
+          "year": null,
+          "count": null,
+          "sentence": "Following this, Andy soon realized that he had endurance and moved up to the marathon, winning a race in the Maritime Provinces.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Fourth place in two straight Aroostook County races",
+          "year": 1977,
+          "count": 2,
+          "sentence": "By the fall of 1977, he was competing against Maine’s very best runners and took fourth place in two straight Aroostook County races.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Cherry Blossom 10-mile Road Race",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "47:52",
+          "time_s": 2872,
+          "year": 1984,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At the prestigious Cherry Blossom 10-mile Road Race, Andy ran 47 minutes, 52 seconds, a finish good enough to be ranked 10th fastest American for the distance.",
+          "verified": true,
+          "why": "year set to 1984: the paragraph opens 'Things really began to fall into place for Andy in 1984' and the next sentence reads 'In 1984, he also ran...'"
+        },
+        {
+          "event": null,
+          "distance_text": "1500m",
+          "distance_km": 1.5,
+          "time_text": "3:55",
+          "time_s": 235,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Among his other times were: 3 minutes, 55 seconds, 1500 meter run; 4 minutes, 13 seconds, 1 mile; 29 minutes, 4 seconds, 10-K; 2 hours, 16 minutes, marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:13",
+          "time_s": 253,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "Among his other times were: 3 minutes, 55 seconds, 1500 meter run; 4 minutes, 13 seconds, 1 mile; 29 minutes, 4 seconds, 10-K; 2 hours, 16 minutes, marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:04",
+          "time_s": 1744,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "Among his other times were: 3 minutes, 55 seconds, 1500 meter run; 4 minutes, 13 seconds, 1 mile; 29 minutes, 4 seconds, 10-K; 2 hours, 16 minutes, marathon.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:16:00",
+          "time_s": 8160,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Among his other times were: 3 minutes, 55 seconds, 1500 meter run; 4 minutes, 13 seconds, 1 mile; 29 minutes, 4 seconds, 10-K; 2 hours, 16 minutes, marathon.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "Did not begin running until age 23; trained in Boston with Bill Rodgers, Greg Meyer and Kevin Ryan",
+        "Ran the Olympic Trials Marathon in 1984 and 1988; 13th in the 1986 World Championship Marathon trials",
+        "Marathon 2:16, 10K 29:04, 10 miles 47:52 (10th fastest American, 1984)",
+        "Often ran 150 to 190 miles a week; one February averaged 27 miles a day, 670 for the month",
+        "Four degrees ending in a Ph.D. in Educational Psychology; founded ZAP Fitness in Lenoir, North Carolina with his wife Zika",
+        "Died of a heart attack at age 48 while finishing an easy run"
+      ],
+      "occupation_verified": true
+    },
+    {
+      "page_id": 182,
+      "name": "Anne-Marie Davee",
+      "kind": "person",
+      "class_year": 2000,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Pownal",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Currently, Anne- Marie lives in Pownal with her husband (also an avid runner) and two daughters who enjoy fun runs.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Pownal",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "Currently, Anne- Marie lives in Pownal with her husband (also an avid runner) and two daughters who enjoy fun runs.",
+          "verified": true
+        },
+        {
+          "town": "Acton-Boxborough",
+          "state": "MA",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "One of Maine’s premier runners in her era, she has run competitively for 30 years, beginning when she was a teenager with the Acton- Boxborough (Massachusetts) girls track team, competing in the half mile.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Acton-Boxborough",
+          "town": null,
+          "years": null,
+          "sentence": "One of Maine’s premier runners in her era, she has run competitively for 30 years, beginning when she was a teenager with the Acton- Boxborough (Massachusetts) girls track team, competing in the half mile.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine",
+          "years": null,
+          "degree": null,
+          "sentence": "After high school, Anne-Marie competed in the mile on the University of Maine’s women’s track team.",
+          "verified": true
+        }
+      ],
+      "occupation": "Registered dietitian and self-syndicated nutrition columnist",
+      "roles": [
+        {
+          "role": "writer",
+          "where": "Nutrition column in Mainely Running, Maine Running & Outing, the Connecticut Runner, New England Runner and Sports Nutrition News",
+          "years": null,
+          "sentence": "In addition to her speaking presentations, her nutrition column has been carried in Mainely Running, Maine Running & Outing, the Connecticut Runner, New England Runner and Sports Nutrition News.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Speaking presentations and nutrition counselling for athletes",
+          "years": null,
+          "sentence": "As a self-syndicated columnist and registered dietitian, she has helped many athletes with her knowledge of proper nutrition, physical training techniques and psychological conditioning to maximize one’s chances for top performance and overall good health.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Central Maine Striders",
+          "sentence": "She has been an active member of the Central Maine Striders for 12 years.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "olympic_trials",
+          "text": "Qualified for and ran the first Women’s Olympic Trials Marathon in Olympia, Washington",
+          "year": null,
+          "count": null,
+          "sentence": "The opportunity to compete with the top 200 women runners in the country in the first Women’s Olympic Trials Marathon in Olympia, Washington was truly the highlight of her running career.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Central Maine Striders “Strider of the Year”",
+          "year": 1991,
+          "count": null,
+          "sentence": "She was awarded the honor of “Strider of the Year” in 1991.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the women’s division of the Norway Triathlon",
+          "year": 1983,
+          "count": null,
+          "sentence": "Anne-Marie has also completed two triathlons, winning the women’s division in the Norway Triathlon in 1983 and placing in the top 10 women in the Camden Tinman Triathlon in 1993.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Completed 18 marathons, three under 3 hours",
+          "year": null,
+          "count": 18,
+          "sentence": "Anne-Marie has completed 18 marathons as of this writing; three of them are sub-3 hour marathons – the Bostonfest, Boston Marathon and the Sugarloaf Marathon.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Eight Mt. Washington Uphill Climb races between 1989 and 2000",
+          "year": null,
+          "count": 8,
+          "sentence": "In addition to road racing, Anne-Marie has completed eight Mt. Washington Uphill Climb races between 1989 and 2000.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Top 10 women, Camden Tinman Triathlon",
+          "year": 1993,
+          "count": null,
+          "sentence": "Anne-Marie has also completed two triathlons, winning the women’s division in the Norway Triathlon in 1983 and placing in the top 10 women in the Camden Tinman Triathlon in 1993.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Competed in over 160 road races",
+          "year": null,
+          "count": 160,
+          "sentence": "This race began her competitive career in distance road racing; to date she has competed in over 160 road races.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the women’s division, Sugarloaf Marathon",
+          "year": 1986,
+          "count": null,
+          "sentence": "At Sugarloaf in 1986, she won the women’s division with a time of 2:54:40 and the following year she ran 3:03:59, finishing as the third female.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Paul Bunyan Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:45:00",
+          "time_s": 13500,
+          "year": 1977,
+          "place": 3,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Anne-Marie completed the marathon, taking third place in the women’s division, in 3:45:00.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:04:07",
+          "time_s": 11047,
+          "year": 1982,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Anne-Marie’s breakthrough in marathoning came five years later at the Casco Bay Marathon, when she completed the course in 3:04:07, dropping 41 minutes from her previous marathon best.",
+          "verified": true,
+          "why": "year set to 1982: 'five years later' than her 1977 first marathon"
+        },
+        {
+          "event": "Bostonfest Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:50:40",
+          "time_s": 10240,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "As a result of his guidance and a lot of hard work, Anne-Marie made the Olympic Qualifying Standard with a personal best of 2:50:40 at the Bostonfest Marathon in October, 1983.",
+          "verified": true
+        },
+        {
+          "event": "Women’s Olympic Trials Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:11:00",
+          "time_s": 11460,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "She completed the Olympic Trials Marathon in 3:11:00.",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:54:40",
+          "time_s": 10480,
+          "year": 1986,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At Sugarloaf in 1986, she won the women’s division with a time of 2:54:40 and the following year she ran 3:03:59, finishing as the third female.",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:03:59",
+          "time_s": 11039,
+          "year": 1987,
+          "place": 3,
+          "pr": false,
+          "surface": "road",
+          "sentence": "At Sugarloaf in 1986, she won the women’s division with a time of 2:54:40 and the following year she ran 3:03:59, finishing as the third female.",
+          "verified": true,
+          "why": "year set to 1987: 'the following year' after Sugarloaf 1986"
+        },
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:58:12",
+          "time_s": 10692,
+          "year": 1983,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "The Boston Marathon was another of her favorites where she ran a 2:58:12 in 1983.",
+          "verified": true
+        },
+        {
+          "event": "Skyward Mother’s Day",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "18:09",
+          "time_s": 1089,
+          "year": 1986,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A versatile competitor, Anne-Marie has the following personal records: 5-K, Skyward Mother’s Day in 1986, 18:09; 4 miles, Maine Milk Run in 1987, 24:54; 5 miles, Belfast in 1985, 29:50; 10-K, Kingfield in 1983, 37:00; 15-K, Schoodic Point in 1987, 57:09; half marathon, Bangor in 1984, 1:23:54.",
+          "verified": true
+        },
+        {
+          "event": "Maine Milk Run",
+          "distance_text": "4 mile",
+          "distance_km": 6.437,
+          "time_text": "24:54",
+          "time_s": 1494,
+          "year": 1987,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A versatile competitor, Anne-Marie has the following personal records: 5-K, Skyward Mother’s Day in 1986, 18:09; 4 miles, Maine Milk Run in 1987, 24:54; 5 miles, Belfast in 1985, 29:50; 10-K, Kingfield in 1983, 37:00; 15-K, Schoodic Point in 1987, 57:09; half marathon, Bangor in 1984, 1:23:54.",
+          "verified": true
+        },
+        {
+          "event": "Belfast",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "29:50",
+          "time_s": 1790,
+          "year": 1985,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A versatile competitor, Anne-Marie has the following personal records: 5-K, Skyward Mother’s Day in 1986, 18:09; 4 miles, Maine Milk Run in 1987, 24:54; 5 miles, Belfast in 1985, 29:50; 10-K, Kingfield in 1983, 37:00; 15-K, Schoodic Point in 1987, 57:09; half marathon, Bangor in 1984, 1:23:54.",
+          "verified": true
+        },
+        {
+          "event": "Kingfield",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "37:00",
+          "time_s": 2220,
+          "year": 1983,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A versatile competitor, Anne-Marie has the following personal records: 5-K, Skyward Mother’s Day in 1986, 18:09; 4 miles, Maine Milk Run in 1987, 24:54; 5 miles, Belfast in 1985, 29:50; 10-K, Kingfield in 1983, 37:00; 15-K, Schoodic Point in 1987, 57:09; half marathon, Bangor in 1984, 1:23:54.",
+          "verified": true
+        },
+        {
+          "event": "Schoodic Point",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "57:09",
+          "time_s": 3429,
+          "year": 1987,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A versatile competitor, Anne-Marie has the following personal records: 5-K, Skyward Mother’s Day in 1986, 18:09; 4 miles, Maine Milk Run in 1987, 24:54; 5 miles, Belfast in 1985, 29:50; 10-K, Kingfield in 1983, 37:00; 15-K, Schoodic Point in 1987, 57:09; half marathon, Bangor in 1984, 1:23:54.",
+          "verified": true
+        },
+        {
+          "event": "Bangor",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:23:54",
+          "time_s": 5034,
+          "year": 1984,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "A versatile competitor, Anne-Marie has the following personal records: 5-K, Skyward Mother’s Day in 1986, 18:09; 4 miles, Maine Milk Run in 1987, 24:54; 5 miles, Belfast in 1985, 29:50; 10-K, Kingfield in 1983, 37:00; 15-K, Schoodic Point in 1987, 57:09; half marathon, Bangor in 1984, 1:23:54.",
+          "verified": true
+        },
+        {
+          "event": "Mt. Washington Uphill Climb",
+          "distance_text": "7.6 mile",
+          "distance_km": 12.231,
+          "time_text": "1:29:20",
+          "time_s": 5360,
+          "year": null,
+          "place": 13,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Her best finish over the difficult 7.6 mile uphill course ranked her as 13th female with a time of 1:29:20.",
+          "verified": true
+        },
+        {
+          "event": "Blue Hill Mountain 10-K",
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "45:01",
+          "time_s": 2701,
+          "year": 1987,
+          "place": 1,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "She competed in another uphill cross country run in 1987, the Blue Hill Mountain 10-K, placing as first female with a time of 45:01.",
+          "verified": true
+        },
+        {
+          "event": "Sugarloaf Uphill Climb",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": "41:10",
+          "time_s": 2470,
+          "year": 2000,
+          "place": 1,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "She most recently won the Sugarloaf Uphill Climb, 2000, in 41:10.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "“I was born to run”: 30 years of competitive running, from the Acton-Boxborough girls track team to Maine’s roads",
+        "First marathon as a college senior in 1977 at the Paul Bunyan Marathon in Bangor, 3:45:00, third woman",
+        "Marathon best 2:50:40 at Bostonfest, October 1983, qualifying for the first Women’s Olympic Trials Marathon",
+        "18 marathons, three under 3 hours; won the women’s division at Sugarloaf in 1986 in 2:54:40",
+        "Registered dietitian whose nutrition column ran in Mainely Running, New England Runner and others",
+        "Central Maine Striders member for 12 years; Strider of the Year in 1991"
+      ],
+      "occupation_verified": true
+    },
+    {
+      "page_id": 184,
+      "name": "Bruce Freme",
+      "kind": "person",
+      "class_year": 2000,
+      "formal_name": null,
+      "nicknames": [
+        "The Bull"
+      ],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Caribou",
+        "state": "ME",
+        "country": "USA",
+        "kind": "unclear",
+        "sentence": "In 1971 a 5-foot-4 Caribou High School sophomore came out for the track team, but after one season of competition in the hurdle event it became obvious to Bruce Freme that the hurdles were not his event.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Caribou",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "After a full summer of training Freme began his racing career as a distance runner for the Caribou High School Vikings.",
+          "verified": true
+        },
+        {
+          "town": "Caribou",
+          "state": "ME",
+          "kind": "residence",
+          "years": null,
+          "sentence": "By serving two terms on the Caribou Board of Education he has been a strong voice for athletics and academic excellence.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Caribou High School",
+          "town": "Caribou",
+          "years": null,
+          "sentence": "In 1971 a 5-foot-4 Caribou High School sophomore came out for the track team, but after one season of competition in the hurdle event it became obvious to Bruce Freme that the hurdles were not his event.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "Bowdoin College",
+          "years": "-1978",
+          "degree": null,
+          "sentence": "In 1978, Freme graduated from Bowdoin and the next year attended the University of Maine where he trained with many outstanding UMaine runners.",
+          "verified": true
+        },
+        {
+          "name": "University of Maine",
+          "years": "1979",
+          "degree": null,
+          "sentence": "In 1978, Freme graduated from Bowdoin and the next year attended the University of Maine where he trained with many outstanding UMaine runners.",
+          "verified": true
+        },
+        {
+          "name": "University of Pennsylvania School of Dentistry",
+          "years": "-1984",
+          "degree": null,
+          "sentence": "In 1984 Freme graduated from the University of Pennsylvania School of Dentistry and soon after married Gina Buckley.",
+          "verified": true
+        }
+      ],
+      "occupation": "Dentist with his own dental practice",
+      "roles": [
+        {
+          "role": "club_founder",
+          "where": "Musterd Racing Team (with Bob Duprey, Sam Hamilton and Conrad Walton)",
+          "years": "1979",
+          "sentence": "In 1979 Freme, along with Bob Duprey, Sam Hamilton, and Conrad Walton, founded the Musterd Racing Team.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Musterd Mile",
+          "years": "five years",
+          "sentence": "Also important to Bruce is promoting road racing in Aroostook County and he was race director for the Musterd Mile for five years and the Helen P. Knight 5- K for four years.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Helen P. Knight 5-K",
+          "years": "four years",
+          "sentence": "Also important to Bruce is promoting road racing in Aroostook County and he was race director for the Musterd Mile for five years and the Helen P. Knight 5- K for four years.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Caribou Board of Education (two terms)",
+          "years": null,
+          "sentence": "By serving two terms on the Caribou Board of Education he has been a strong voice for athletics and academic excellence.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Musterd Racing Team",
+          "sentence": "Serving as “The Bull” for several years Freme says, “The Musterds were a way for ‘The County’ to showcase quality runners in all age divisions.”",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "2nd, Eastern Maine Cross Country Regionals; 3rd at the state meet behind Bruce Bickford",
+          "year": 1973,
+          "count": null,
+          "sentence": "In 1973 he placed 2nd in the Eastern Maine Cross Country Regionals and took 3rd place in the state meet behind future Olympian Bruce Bickford.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State outdoor two-mile champion; 2nd in the 2-mile at the state indoor meet",
+          "year": null,
+          "count": null,
+          "sentence": "At the state indoor meet he was the second place finisher in the 2-mile and the state outdoor two-mile champion.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "All ECAS, all New England, all NESCAC and IC4A runner at Bowdoin",
+          "year": null,
+          "count": null,
+          "sentence": "After graduating from Caribou High School as an outstanding athlete and scholar Freme attended Bowdoin College where, under the tutelage of coach Frank Sebasteanski, he was selected all ECAS, all New England, all NESCAC and IC4A runner.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Bowdoin school records in the indoor and outdoor 2-mile, the 3-mile record and the cross country course record",
+          "year": null,
+          "count": null,
+          "sentence": "During his tenure at Bowdoin, Freme set school records in the indoor and outdoor 2-mile, held the 3-mile record of 14:21, and set the long-standing cross country course record.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Maine AAU indoor mile and 2-mile champion",
+          "year": 1978,
+          "count": null,
+          "sentence": "In 1978 he was the Maine AAU indoor mile and 2-mile champion and was recognized as the Maine Runner of the Year in 1979.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Runner of the Year",
+          "year": 1979,
+          "count": null,
+          "sentence": "In 1978 he was the Maine AAU indoor mile and 2-mile champion and was recognized as the Maine Runner of the Year in 1979.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Course records lasting 11 years at the Bar Harbor Half Marathon and the Apple Blossom Festival 5-Miler",
+          "year": null,
+          "count": 2,
+          "sentence": "He set course records, lasting 11 years, at the Bar Harbor Half Marathon and the Apple Blossom Festival 5-Miler.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Caribou Labor Day Road Race four times",
+          "year": null,
+          "count": 4,
+          "sentence": "In Aroostook County Freme dominated road racing by winning his favorite race, the Caribou Labor Day Road Race four times and the Potato Blossom 5-Miler four times.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Potato Blossom 5-Miler four times",
+          "year": null,
+          "count": 4,
+          "sentence": "In Aroostook County Freme dominated road racing by winning his favorite race, the Caribou Labor Day Road Race four times and the Potato Blossom 5-Miler four times.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Sam Ouellette trophy, Aroostook’s premier runner",
+          "year": 1995,
+          "count": null,
+          "sentence": "Freme says, “The highlight of my running career was winning the Sam Ouellette trophy in 1995.”",
+          "verified": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": "14:21",
+          "time_s": 861,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "During his tenure at Bowdoin, Freme set school records in the indoor and outdoor 2-mile, held the 3-mile record of 14:21, and set the long-standing cross country course record.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half mile",
+          "distance_km": 0.805,
+          "time_text": "1:59.3",
+          "time_s": 119.3,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His development as an outstanding college runner is underscored by personal best times of a 1:59.3 half mile, a 4:14 mile, and a 9:14 two-mile.",
+          "verified": true,
+          "why": "bio says 'half mile', not 800m; distance renamed and time_s given the stated tenth"
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:14",
+          "time_s": 254,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His development as an outstanding college runner is underscored by personal best times of a 1:59.3 half mile, a 4:14 mile, and a 9:14 two-mile.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:14",
+          "time_s": 554,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "His development as an outstanding college runner is underscored by personal best times of a 1:59.3 half mile, a 4:14 mile, and a 9:14 two-mile.",
+          "verified": true
+        },
+        {
+          "event": "Casco Bay Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:27:12",
+          "time_s": 8832,
+          "year": null,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Freme’s most satisfying accomplishment was a 2nd place finish in the Casco Bay marathon (2:27.12) that was followed by a 9th place in the very competitive Philadelphia Half Marathon (1:07.19).",
+          "verified": true
+        },
+        {
+          "event": "Philadelphia Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:07:19",
+          "time_s": 4039,
+          "year": null,
+          "place": 9,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Freme’s most satisfying accomplishment was a 2nd place finish in the Casco Bay marathon (2:27.12) that was followed by a 9th place in the very competitive Philadelphia Half Marathon (1:07.19).",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:51",
+          "time_s": 891,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal best times – 14:51 for 5-K, 30:13 for 10-K, 24:17 for 5 miles, and 51:20 for 10 miles, indicate a quality and range of distances that set him apart as one of the top runners in the state.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "30:13",
+          "time_s": 1813,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal best times – 14:51 for 5-K, 30:13 for 10-K, 24:17 for 5 miles, and 51:20 for 10 miles, indicate a quality and range of distances that set him apart as one of the top runners in the state.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:17",
+          "time_s": 1457,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal best times – 14:51 for 5-K, 30:13 for 10-K, 24:17 for 5 miles, and 51:20 for 10 miles, indicate a quality and range of distances that set him apart as one of the top runners in the state.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "51:20",
+          "time_s": 3080,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "His personal best times – 14:51 for 5-K, 30:13 for 10-K, 24:17 for 5 miles, and 51:20 for 10 miles, indicate a quality and range of distances that set him apart as one of the top runners in the state.",
+          "verified": true
+        }
+      ],
+      "notable": [
+        "“The Bull”: from 1972 to 1999 logged 50 to 450 miles every month without missing one, and once ran 395 consecutive days",
+        "Caribou High School state outdoor two-mile champion; 3rd at the 1973 state cross country meet behind Bruce Bickford",
+        "At Bowdoin: all New England, all NESCAC and IC4A; school records in the 2-mile and 3-mile (14:21)",
+        "Maine Runner of the Year 1979; 2nd at the Casco Bay Marathon in 2:27:12; 9th at the Philadelphia Half Marathon in 1:07:19",
+        "Course records lasting 11 years at the Bar Harbor Half Marathon and Apple Blossom Festival 5-Miler; Sam Ouellette trophy 1995",
+        "Co-founded the Musterd Racing Team in 1979; race director of the Musterd Mile and Helen P. Knight 5-K; dentist and Caribou school board member"
+      ],
+      "occupation_verified": true
+    },
+    {
+      "page_id": 186,
+      "name": "Leo Cloutier",
+      "kind": "person",
+      "class_year": 2000,
+      "formal_name": null,
+      "nicknames": [
+        "The Natural"
+      ],
+      "born_year": 1909,
+      "died_year": 2000,
+      "hometown": {
+        "town": "Brunswick",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Cloutier was born on April 16, 1909 and spent his entire life in the Brunswick area.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Brunswick",
+          "state": "ME",
+          "kind": "residence",
+          "years": "1909-2000",
+          "sentence": "Cloutier was born on April 16, 1909 and spent his entire life in the Brunswick area.",
+          "verified": true
+        },
+        {
+          "town": "Bath",
+          "state": "ME",
+          "kind": "worked",
+          "years": "1938-1974",
+          "sentence": "Leo worked for the Bath Iron Works from 1938 to 1974, when he had to retire due to poor health.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [],
+      "occupation": "Shoeshine boy, then railroad worker, then Bath Iron Works employee from 1938 to 1974",
+      "roles": [
+        {
+          "role": "official",
+          "where": "Bowdoin College track meets",
+          "years": "1972-1998",
+          "sentence": "Leo also served as a track official at Bowdoin College from 1972 until 1998 when he was 89 years old.",
+          "verified": true
+        },
+        {
+          "role": "other",
+          "where": "Competed in the Senior Games through 1995",
+          "years": "-1995",
+          "sentence": "He continued to compete in the Senior Games through 1995.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [],
+      "awards": [
+        {
+          "award_type": "world_record",
+          "text": "World 100 meter dash record for his age, 13.4, at age 66",
+          "year": 1975,
+          "count": null,
+          "sentence": "1975: At age 66, he broke the world 100 meter dash record by nearly 1 second, clocking 13.4, and at the Greater Bangor Open Invitational Meet, he set a world record in the 12-pound shot put with a 25-feet, 8-inch toss.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "World record in the 12-pound shot put, 25 feet 8 inches, Greater Bangor Open",
+          "year": 1975,
+          "count": null,
+          "sentence": "1975: At age 66, he broke the world 100 meter dash record by nearly 1 second, clocking 13.4, and at the Greater Bangor Open Invitational Meet, he set a world record in the 12-pound shot put with a 25-feet, 8-inch toss.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "World record in the 16 pound hammer throw, 56 feet, at age 67",
+          "year": 1976,
+          "count": null,
+          "sentence": "1976: At age 67, he broke the world record in the 16 pound hammer throw with a toss of 56 feet.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "Broke the 100 meter world record twice at age 68 (14.1, then 13.9)",
+          "year": 1977,
+          "count": 2,
+          "sentence": "1977: At age 68, at the Greater Bangor Open, he broke the 100 meter world record by a full second with a 14:1 clocking. Later that year, he again broke his own world record in the 100 meter dash with a time of 13.9.",
+          "verified": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "World record in power lifting for his size and age, 325 pounds",
+          "year": 1979,
+          "count": null,
+          "sentence": "1979: At age 69, he set a world record in power lifting for his size and age, lifting 325 pounds.",
+          "verified": true
+        },
+        {
+          "award_type": "state_record",
+          "text": "State of Maine and National Records, Senior Games 100 meters, 17.46 at age 80",
+          "year": 1989,
+          "count": null,
+          "sentence": "1989: At age 80, State of Maine and National Records in the Senior Games 100 meters at 17.46 seconds.",
+          "verified": true
+        },
+        {
+          "award_type": "age_group_wins",
+          "text": "First place, Maine Senior Games 100 meter dash at age 81; also won the mile race walk and football throw",
+          "year": 1990,
+          "count": null,
+          "sentence": "1990: At age 81, first place in the Maine Senior Games 100 meter dash in 17.67 seconds.",
+          "verified": true
+        },
+        {
+          "award_type": "all_american",
+          "text": "All-American Masters Track and Field Certificate from the TAC",
+          "year": null,
+          "count": null,
+          "sentence": "There were dozens of certificates and awards, including an All-American Masters Track and Field Certificate from the TAC, a certificate from the State of Maine Senate and House of Representatives honoring Leo, and a letter from the Congress of the United States, signed by Congressman Brennan, recognizing Leo for his many achievements.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Featured in Sports Illustrated “Faces in the Crowd”; Ford Motors film; CBS and NBC",
+          "year": 1989,
+          "count": null,
+          "sentence": "There was a 1989 copy of Sports Illustrated with Leo featured in “Faces in the Crowd.” Ford Motors made a film on Leo, and he was featured on CBS and NBC.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Named “Track Official Emeritus” by Bowdoin track coach Peter Slovenski",
+          "year": null,
+          "count": null,
+          "sentence": "He was honored with the title “Track Official Emeritus” by Bowdoin track coach Peter Slovenski.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Certificate from the State of Maine Senate and House of Representatives",
+          "year": null,
+          "count": null,
+          "sentence": "There were dozens of certificates and awards, including an All-American Masters Track and Field Certificate from the TAC, a certificate from the State of Maine Senate and House of Representatives honoring Leo, and a letter from the Congress of the United States, signed by Congressman Brennan, recognizing Leo for his many achievements.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "other",
+          "text": "Letter from the Congress of the United States signed by Congressman Brennan",
+          "year": null,
+          "count": null,
+          "sentence": "There were dozens of certificates and awards, including an All-American Masters Track and Field Certificate from the TAC, a certificate from the State of Maine Senate and House of Representatives honoring Leo, and a letter from the Congress of the United States, signed by Congressman Brennan, recognizing Leo for his many achievements.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "award_type": "world_record",
+          "text": "Broke the 16 pound hammer world record with each of three successive throws",
+          "year": 1976,
+          "count": 3,
+          "sentence": "He broke the record with each of three successive throws!",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "100m",
+          "distance_km": 0.1,
+          "time_text": "13.4",
+          "time_s": 13.4,
+          "year": 1975,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "1975: At age 66, he broke the world 100 meter dash record by nearly 1 second, clocking 13.4, and at the Greater Bangor Open Invitational Meet, he set a world record in the 12-pound shot put with a 25-feet, 8-inch toss.",
+          "verified": true,
+          "why": "time_s 13 did not match 13.4"
+        },
+        {
+          "event": "Greater Bangor Open",
+          "distance_text": "100m",
+          "distance_km": 0.1,
+          "time_text": "14.1",
+          "time_s": 14.1,
+          "year": 1977,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "1977: At age 68, at the Greater Bangor Open, he broke the 100 meter world record by a full second with a 14:1 clocking.",
+          "verified": true,
+          "why": "time_s 14 did not match 14.1 (bio prints '14:1', a typo for 14.1)"
+        },
+        {
+          "event": null,
+          "distance_text": "100m",
+          "distance_km": 0.1,
+          "time_text": "13.9",
+          "time_s": 13.9,
+          "year": 1977,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Later that year, he again broke his own world record in the 100 meter dash with a time of 13.9.",
+          "verified": true,
+          "why": "time_s 14 did not match 13.9"
+        },
+        {
+          "event": "Rowdy Ultimate 24 Hour Run",
+          "distance_text": "35 miles",
+          "distance_km": 56.327,
+          "time_text": "24:00:00",
+          "time_s": 86400,
+          "year": 1983,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "1983: At age 74, he completed 35 miles in 24 hours in the Rowdy Ultimate 24 Hour Run.",
+          "verified": true
+        },
+        {
+          "event": "Rowdy Ultimate 24 Hour Run",
+          "distance_text": "46 miles",
+          "distance_km": 74.03,
+          "time_text": "24:00:00",
+          "time_s": 86400,
+          "year": 1985,
+          "place": null,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "1985: At age 76, he completed 46 miles in 24 hours in the Rowdy Ultimate 24 Hour Run.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "60m",
+          "distance_km": 0.06,
+          "time_text": "9.9",
+          "time_s": 9.9,
+          "year": 1988,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "1988: Leo missed a world record indoor attempt in the 60 meter dash, clocking 9.9 (28/100 of a second off the world record).",
+          "verified": true,
+          "why": "time_s 10 did not match 9.9"
+        },
+        {
+          "event": "Senior Games",
+          "distance_text": "100m",
+          "distance_km": 0.1,
+          "time_text": "17.46",
+          "time_s": 17.46,
+          "year": 1989,
+          "place": null,
+          "pr": false,
+          "surface": "track",
+          "sentence": "1989: At age 80, State of Maine and National Records in the Senior Games 100 meters at 17.46 seconds.",
+          "verified": true,
+          "why": "time_s 17 did not match 17.46"
+        },
+        {
+          "event": "Maine Senior Games",
+          "distance_text": "100m",
+          "distance_km": 0.1,
+          "time_text": "17.67",
+          "time_s": 17.67,
+          "year": 1990,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "1990: At age 81, first place in the Maine Senior Games 100 meter dash in 17.67 seconds.",
+          "verified": true,
+          "why": "time_s 18 did not match 17.67"
+        }
+      ],
+      "notable": [
+        "Born April 16, 1909; quit school in the 8th grade; worked for the railroad and then Bath Iron Works from 1938 to 1974",
+        "Crippled by arthritis at retirement, he walked the Bowdoin football field back to health and at 66 began setting world records",
+        "World age records in the 100 meters (13.4 in 1975, 13.9 in 1977), 12-pound shot put, 16-pound hammer and power lifting",
+        "Completed 35 miles (1983) and 46 miles (1985) in the Rowdy Ultimate 24 Hour Run at ages 74 and 76",
+        "Track official at Bowdoin College from 1972 to 1998, named Track Official Emeritus; Sports Illustrated Faces in the Crowd 1989",
+        "Died June 7, 2000, 13 days before his election to the Maine Running Hall of Fame"
+      ],
+      "born_year_verified": true,
+      "died_year_verified": true,
+      "occupation_verified": true
+    },
+    {
+      "page_id": 188,
+      "name": "Michael Gaige",
+      "kind": "person",
+      "class_year": 2000,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": null,
+      "died_year": null,
+      "hometown": {
+        "town": "Bangor",
+        "state": "ME",
+        "country": "USA",
+        "kind": "residence",
+        "sentence": "Recruited out of paralegal school by a Bangor law firm, Michael arrived in Bangor, Maine in February 1980.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": null,
+          "state": "PA",
+          "kind": "worked",
+          "years": null,
+          "sentence": "He worked for a few years as a social worker in Pennsylvania before attending paralegal school in Waltham, Mass.",
+          "verified": true
+        },
+        {
+          "town": "Bangor",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1980",
+          "sentence": "Recruited out of paralegal school by a Bangor law firm, Michael arrived in Bangor, Maine in February 1980.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "NH",
+          "kind": "residence",
+          "years": "1986-1987",
+          "sentence": "He also lived and competed in New Hampshire during 1986 and 1987 before returning to Maine to marry Beth Drake Putnam of Bucksport, Maine.",
+          "verified": true
+        },
+        {
+          "town": "Waltham",
+          "state": "MA",
+          "kind": "studied",
+          "years": null,
+          "sentence": "He worked for a few years as a social worker in Pennsylvania before attending paralegal school in Waltham, Mass.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Lock Haven State College",
+          "years": null,
+          "degree": null,
+          "sentence": "The running career of Michael Gaige began his sophomore year at Lock Haven State College in central Pennsylvania.",
+          "verified": true
+        }
+      ],
+      "occupation": "Paralegal with a Bangor law firm; earlier a social worker",
+      "roles": [
+        {
+          "role": "club_founder",
+          "where": "Downeast Striders Running Club",
+          "years": null,
+          "sentence": "Gaige helped establish the Downeast Striders Running Club and resumed his winning ways on the Maine road racing circuit in the fall of 1981.",
+          "verified": true
+        },
+        {
+          "role": "official",
+          "where": "High school track meets around Maine and college meets at UMaine and USM (starter and clerk)",
+          "years": null,
+          "sentence": "It was late in his running career that Gaige began officiating at high school track meets around the state and then college track meets at UMaine and USM, and he has become one of the most respected starters and clerks in the state.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Downeast Striders Running Club",
+          "sentence": "Gaige helped establish the Downeast Striders Running Club and resumed his winning ways on the Maine road racing circuit in the fall of 1981.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Won the mile at the State College Conference Meet as a junior",
+          "year": null,
+          "count": null,
+          "sentence": "Michael enjoyed a brief but successful college career, winning the mile run at the State College Conference Meet his junior year and recording personal bests of 4:10 for the mile, 1:56 for the half mile, and 52 seconds for 440 yards.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Course records at Bangor Labor Day, Great Cranberry Island 5-K, Schoodic Point 15-K, Machias Blueberry Festival 5 miler and Bar Harbor Half Marathon",
+          "year": null,
+          "count": 5,
+          "sentence": "Some of his most outstanding races include the following course record performances: Bangor Labor Day race (old 5.1 mile course) in 1981, 25:05; Great Cranberry Island 5-K in 1982, 14:51; Schoodic Point 15-K in 1982, 46:51; Machias Blueberry Festival 5 miler in 1982, 24:45; and Bar Harbor Half Marathon in 1982, 1:08:36.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Bar Harbor Half Marathon five times between 1980 and 1988",
+          "year": null,
+          "count": 5,
+          "sentence": "Winner of the Bar Harbor Half Marathon five times, between 1980 and 1988, Gaige established a course record in 1982.",
+          "verified": true
+        },
+        {
+          "award_type": "runner_of_the_year",
+          "text": "Maine Running Magazine Runner of the Year; on its cover three times",
+          "year": null,
+          "count": null,
+          "sentence": "Michael had the honor of being on the cover of the Maine Running. Magazine three times in his career and one year was honored as the Maine Running Magazine’s Runner of the Year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Seven top-three finishes at the Kingfield 10-K without a win",
+          "year": null,
+          "count": 7,
+          "sentence": "A friend once brought it to his attention that he had seven finishes in the top three spots at the Kingfield 10-K, but that it was one race that never yielded a victory.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "4th at the USATF National Masters 8K Cross-Country Championships in Boston, November 1992, and 4th again in November 1993",
+          "year": 1992,
+          "count": 2,
+          "sentence": "He was able to hang on and finish 4th in the race and even managed another 4th place finish at the same meet the following November, but nagging hamstring problems have made it impossible to train with any consistency.",
+          "verified": true,
+          "why": "award_type changed from masters_champion to other: he finished 4th, he did not win"
+        },
+        {
+          "award_type": "other",
+          "text": "Ran the New York City Marathon in the early 1980s",
+          "year": null,
+          "count": null,
+          "sentence": "He made a couple not so notable trips to the New York City Marathon in the early 1980s but problems with high arches in his feet made it difficult to compete in the longer races.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:10",
+          "time_s": 250,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Michael enjoyed a brief but successful college career, winning the mile run at the State College Conference Meet his junior year and recording personal bests of 4:10 for the mile, 1:56 for the half mile, and 52 seconds for 440 yards.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half mile",
+          "distance_km": 0.805,
+          "time_text": "1:56",
+          "time_s": 116,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Michael enjoyed a brief but successful college career, winning the mile run at the State College Conference Meet his junior year and recording personal bests of 4:10 for the mile, 1:56 for the half mile, and 52 seconds for 440 yards.",
+          "verified": true,
+          "why": "bio says 'half mile', not 800m"
+        },
+        {
+          "event": null,
+          "distance_text": "440 yards",
+          "distance_km": 0.402,
+          "time_text": "52",
+          "time_s": 52,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Michael enjoyed a brief but successful college career, winning the mile run at the State College Conference Meet his junior year and recording personal bests of 4:10 for the mile, 1:56 for the half mile, and 52 seconds for 440 yards.",
+          "verified": true
+        },
+        {
+          "event": "Bangor Labor Day race (old 5.1 mile course)",
+          "distance_text": "5.1 mile",
+          "distance_km": 8.208,
+          "time_text": "25:05",
+          "time_s": 1505,
+          "year": 1981,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of his most outstanding races include the following course record performances: Bangor Labor Day race (old 5.1 mile course) in 1981, 25:05; Great Cranberry Island 5-K in 1982, 14:51; Schoodic Point 15-K in 1982, 46:51; Machias Blueberry Festival 5 miler in 1982, 24:45; and Bar Harbor Half Marathon in 1982, 1:08:36.",
+          "verified": true
+        },
+        {
+          "event": "Great Cranberry Island 5-K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:51",
+          "time_s": 891,
+          "year": 1982,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of his most outstanding races include the following course record performances: Bangor Labor Day race (old 5.1 mile course) in 1981, 25:05; Great Cranberry Island 5-K in 1982, 14:51; Schoodic Point 15-K in 1982, 46:51; Machias Blueberry Festival 5 miler in 1982, 24:45; and Bar Harbor Half Marathon in 1982, 1:08:36.",
+          "verified": true
+        },
+        {
+          "event": "Schoodic Point 15-K",
+          "distance_text": "15K",
+          "distance_km": 15,
+          "time_text": "46:51",
+          "time_s": 2811,
+          "year": 1982,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of his most outstanding races include the following course record performances: Bangor Labor Day race (old 5.1 mile course) in 1981, 25:05; Great Cranberry Island 5-K in 1982, 14:51; Schoodic Point 15-K in 1982, 46:51; Machias Blueberry Festival 5 miler in 1982, 24:45; and Bar Harbor Half Marathon in 1982, 1:08:36.",
+          "verified": true
+        },
+        {
+          "event": "Machias Blueberry Festival 5 miler",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:45",
+          "time_s": 1485,
+          "year": 1982,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of his most outstanding races include the following course record performances: Bangor Labor Day race (old 5.1 mile course) in 1981, 25:05; Great Cranberry Island 5-K in 1982, 14:51; Schoodic Point 15-K in 1982, 46:51; Machias Blueberry Festival 5 miler in 1982, 24:45; and Bar Harbor Half Marathon in 1982, 1:08:36.",
+          "verified": true
+        },
+        {
+          "event": "Bar Harbor Half Marathon",
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:08:36",
+          "time_s": 4116,
+          "year": 1982,
+          "place": 1,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Some of his most outstanding races include the following course record performances: Bangor Labor Day race (old 5.1 mile course) in 1981, 25:05; Great Cranberry Island 5-K in 1982, 14:51; Schoodic Point 15-K in 1982, 46:51; Machias Blueberry Festival 5 miler in 1982, 24:45; and Bar Harbor Half Marathon in 1982, 1:08:36.",
+          "verified": true
+        },
+        {
+          "event": "USATF National Masters 8K Cross-Country Championships, Boston",
+          "distance_text": "8K",
+          "distance_km": 8,
+          "time_text": null,
+          "time_s": null,
+          "year": 1992,
+          "place": 4,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Unfortunately, he strained his hamstring about two weeks before he turned 40 in August of 1992, and then reinjured it badly in the USATF National Masters 8K Cross-Country Championships in Boston, Massachusetts in November of 1992. He was able to hang on and finish 4th in the race and even managed another 4th place finish at the same meet the following November, but nagging hamstring problems have made it impossible to train with any consistency.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "USATF National Masters 8K Cross-Country Championships, Boston",
+          "distance_text": "8K",
+          "distance_km": 8,
+          "time_text": null,
+          "time_s": null,
+          "year": 1993,
+          "place": 4,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "Unfortunately, he strained his hamstring about two weeks before he turned 40 in August of 1992, and then reinjured it badly in the USATF National Masters 8K Cross-Country Championships in Boston, Massachusetts in November of 1992. He was able to hang on and finish 4th in the race and even managed another 4th place finish at the same meet the following November, but nagging hamstring problems have made it impossible to train with any consistency.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Started running as a sophomore at Lock Haven State College; college bests of 4:10 mile, 1:56 half mile, 52 for 440 yards",
+        "Arrived in Bangor in February 1980 as a paralegal and helped found the Downeast Striders Running Club",
+        "Dominated Maine roads for almost a decade: course records at Bangor Labor Day (25:05), Great Cranberry Island 5-K (14:51), Schoodic Point 15-K (46:51) and Bar Harbor Half Marathon (1:08:36)",
+        "Won the Bar Harbor Half Marathon five times between 1980 and 1988; Maine Running Magazine Runner of the Year",
+        "Had donuts and coffee with Jesse Owens, Wilma Rudolph and Jack Rose at the National Track and Field Hall of Fame 15-Miler",
+        "Became one of Maine’s most respected track starters and clerks at high school, UMaine and USM meets"
+      ],
+      "occupation_verified": true
+    },
+    {
+      "page_id": 204,
+      "name": "Dale Lincoln",
+      "kind": "person",
+      "class_year": 2002,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1937,
+      "died_year": null,
+      "hometown": {
+        "town": "Perry",
+        "state": "ME",
+        "country": "USA",
+        "kind": "birthplace",
+        "sentence": "It was a man named Dale Lincoln who had returned to his native Perry that year and began developing opportunities for runners.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Perry",
+          "state": "ME",
+          "kind": "birthplace",
+          "years": null,
+          "sentence": "It was a man named Dale Lincoln who had returned to his native Perry that year and began developing opportunities for runners.",
+          "verified": true
+        },
+        {
+          "town": "South Portland",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "early 1960s",
+          "sentence": "The years passed by and during the early 1960s, Lincoln married Elsie Lee from Eastport and they moved to South Portland where he was employed at Southern Maine Vocational Technical Institute for three years.",
+          "verified": true
+        },
+        {
+          "town": "Boston",
+          "state": "MA",
+          "kind": "worked",
+          "years": null,
+          "sentence": "Most of the next 25 years he was a school teacher, but an engineering job in Boston allowed him to get serious about running.",
+          "verified": true
+        },
+        {
+          "town": "Woodland",
+          "state": "ME",
+          "kind": "moved_to",
+          "years": "1970",
+          "sentence": "In many ways, Dale said, Dyer would become his mentor, and this would begin in 1970, when he took a teaching job in industrial arts at Woodland and moved back to his old stomping grounds.",
+          "verified": true
+        }
+      ],
+      "high_schools": [],
+      "colleges": [
+        {
+          "name": "Maine Maritime Academy",
+          "years": null,
+          "degree": null,
+          "sentence": "Lincoln went on to college at Maine Maritime Academy in Castine, and there he continued baseball and his running.",
+          "verified": true
+        }
+      ],
+      "occupation": "School teacher (industrial arts) for most of 25 years; earlier a merchant marine engineer",
+      "roles": [
+        {
+          "role": "race_director",
+          "where": "Perry to Eastport 7-Miler",
+          "years": "1970-",
+          "sentence": "It was on this day that 15 runners, led by a steady, strong, Ralph Thomas traversed the 7-mile long causeway, ending at the Eastport municipal pier.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Southern Maine Vocational Technical Institute cross country program",
+          "years": "early 1960s, three years",
+          "sentence": "While there, Lincoln started up a cross country program. As a coach, he became a pioneer in one special way, as he trained right alongside his runners.",
+          "verified": true
+        },
+        {
+          "role": "club_founder",
+          "where": "Sunrise County Roadrunners (with Brian Manza)",
+          "years": "1970",
+          "sentence": "In the fall of 1970, the two decided to start a running club which they called the Sunrise County Roadrunners.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Calais 7.2 miler, Woodland 6-miler, a 29-mile event in April and frequent weekend fun runs",
+          "years": null,
+          "sentence": "He had a 7.2 miler in Calais in May, and a 6-miler in Woodland in October, in addition to the Eastport race. Later came a 29-mile event the first week of April. In addition, he put on frequent weekend fun runs.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "High school cross country at Calais, Woodland and Eastport; grade school programs",
+          "years": null,
+          "sentence": "He revived the high school cross country programs at Calais, Woodland and Eastport, and developed all-new cross country programs at the grade schools.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Elementary cross country teams",
+          "years": "18 years",
+          "sentence": "He coached elementary cross country teams for 18 years and did the ground work for establishing grade school competitions that continue to be very popular with youngsters to this day.",
+          "verified": true
+        },
+        {
+          "role": "race_director",
+          "where": "Super Joggers Day (Calais to Eastport, 29 miles)",
+          "years": "1972-",
+          "sentence": "It became an annual event in 1972. The event, which he called “Super Joggers Day,” was meant to be a challenge to anyone, regardless of their ability, as the purpose was to see just how far you could run.",
+          "verified": true
+        },
+        {
+          "role": "writer",
+          "where": "Book “Clyde Found Fruitflies in the Berries” (433 pages)",
+          "years": "1999",
+          "sentence": "He produced a 433-page book about his life and the history of the area and, within its chapters (which include many historical photos), are at least two chapters of his experiences in running and coaching. He called the book “Clyde Found Fruitflies in the Berries.”",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Shead High School (Eastport) girls and boys cross country",
+          "years": "1986-1987",
+          "sentence": "His 1987 Shead High girls cross country squad was Eastern Maine champions and took third in the state meet, and his 1986 boys team at Shead placed second in the state meet, losing by only three points.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Sunrise County Roadrunners",
+          "sentence": "In the fall of 1970, the two decided to start a running club which they called the Sunrise County Roadrunners.",
+          "verified": true
+        },
+        {
+          "name": "Maine Masters",
+          "sentence": "Also during these years in the Portland area he started running in some of Roland Dyer’s road races with the Maine Masters.",
+          "verified": false,
+          "why": "bio says he ran in Roland Dyer’s road races 'with the Maine Masters'; membership of the Maine Masters is not stated"
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "boston_marathon",
+          "text": "Ran the Boston Marathon three straight years from 1969",
+          "year": 1969,
+          "count": 3,
+          "sentence": "He would run at Boston three straight years, posting a best time of 3:35:27 in 1970.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Shead High girls cross country, Eastern Maine champions and 3rd in the state meet",
+          "year": 1987,
+          "count": null,
+          "sentence": "His 1987 Shead High girls cross country squad was Eastern Maine champions and took third in the state meet, and his 1986 boys team at Shead placed second in the state meet, losing by only three points.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Shead boys cross country 2nd in the state meet by three points",
+          "year": 1986,
+          "count": null,
+          "sentence": "His 1987 Shead High girls cross country squad was Eastern Maine champions and took third in the state meet, and his 1986 boys team at Shead placed second in the state meet, losing by only three points.",
+          "verified": true
+        },
+        {
+          "award_type": "team_championship",
+          "text": "Calais girls cross country, Downeast Athletic Conference champions",
+          "year": 1993,
+          "count": null,
+          "sentence": "His 1993 girls team from Calais were Downeast Athletic Conference champs.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Downeast Athletic Conference Coach of the Year, 1986 and 1987",
+          "year": null,
+          "count": 2,
+          "sentence": "Lincoln was named Conference Coach of the Year in 1986 and 1987.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "First Washington County resident inducted into the Maine Running Hall of Fame",
+          "year": 2002,
+          "count": null,
+          "sentence": "He became the first resident of Washington County to be inducted into the Maine Running Hall of Fame in November 2002.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Ran the full 29-mile Super Joggers Day course seven times, more than any other runner",
+          "year": null,
+          "count": 7,
+          "sentence": "Lincoln ran the full distance seven times, more than any other runner, and recorded his personal best in 1977 when he was 40, clocking 3:50.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Perry to Eastport 7-Miler, which he started in 1970, is now the third oldest annual road race in Maine",
+          "year": 1970,
+          "count": null,
+          "sentence": "Also, the Perry to Eastport 7-Miler is now the third oldest annual road race in the state.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "Boston Marathon",
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "3:35:27",
+          "time_s": 12927,
+          "year": 1970,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He would run at Boston three straight years, posting a best time of 3:35:27 in 1970.",
+          "verified": true
+        },
+        {
+          "event": "Super Joggers Day (Calais to Eastport)",
+          "distance_text": "29 miles",
+          "distance_km": 46.671,
+          "time_text": "3:50:00",
+          "time_s": 13800,
+          "year": 1977,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "Lincoln ran the full distance seven times, more than any other runner, and recorded his personal best in 1977 when he was 40, clocking 3:50.",
+          "verified": true
+        },
+        {
+          "event": "National Maritime Day 2-mile intramural race, Maine Maritime Academy",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": null,
+          "time_s": null,
+          "year": 1956,
+          "place": 2,
+          "pr": false,
+          "surface": "unclear",
+          "sentence": "Then in May 1956, on National Maritime Day, a 2-mile intramural race was organized. “A midshipman with a lot of cross country experience crossed the finish line immediately ahead of me. The race was fun,” said Lincoln.",
+          "verified": true,
+          "added": true
+        },
+        {
+          "event": "Castine Fourth of July 3-mile race",
+          "distance_text": "3 mile",
+          "distance_km": 4.828,
+          "time_text": null,
+          "time_s": null,
+          "year": 1956,
+          "place": 2,
+          "pr": false,
+          "surface": "road",
+          "sentence": "Later that summer there was a 3-mile race held in Castine as part of the Fourth of July activities. Lincoln entered and took second again, but this time to a Castine high school junior named Harold Hatch who would, within a year, win the New England Interscholastic Cross Country Championship.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Born January 5, 1937 in Perry; staged the first Perry to Eastport 7-Miler on July 5, 1970, now the third oldest annual road race in Maine",
+        "Co-founded the Sunrise County Roadrunners in 1970, the first Maine running club open to all and still the oldest in the state",
+        "Ran Boston three straight years from 1969, best 3:35:27 in 1970; ran the 29-mile Super Joggers Day seven times, best 3:50 at age 40",
+        "Revived high school cross country at Calais, Woodland and Eastport and coached elementary teams for 18 years",
+        "Shead girls Eastern Maine champions 1987; Conference Coach of the Year 1986 and 1987",
+        "First Washington County resident in the Hall; wrote the 433-page book “Clyde Found Fruitflies in the Berries” in 1999"
+      ],
+      "born_year_verified": true,
+      "occupation_verified": true
+    },
+    {
+      "page_id": 206,
+      "name": "Gerry Clapper",
+      "kind": "person",
+      "class_year": 2002,
+      "formal_name": null,
+      "nicknames": [],
+      "born_year": 1961,
+      "died_year": null,
+      "hometown": {
+        "town": "Bucksport",
+        "state": "ME",
+        "country": "USA",
+        "kind": "grew_up",
+        "sentence": "On the roads, Gerry has held several course records for well-respected races in Maine, including 14:24 for the Terry Fox 5-K, 24:22 for the Bangor Labor Day 5-Mile Race, and 50:48 for the 10-Mile Tour du Lac in his hometown of Bucksport, among others.",
+        "verified": true
+      },
+      "places": [
+        {
+          "town": "Bucksport",
+          "state": "ME",
+          "kind": "grew_up",
+          "years": null,
+          "sentence": "On the roads, Gerry has held several course records for well-respected races in Maine, including 14:24 for the Terry Fox 5-K, 24:22 for the Bangor Labor Day 5-Mile Race, and 50:48 for the 10-Mile Tour du Lac in his hometown of Bucksport, among others.",
+          "verified": true
+        },
+        {
+          "town": null,
+          "state": "MD",
+          "kind": "moved_to",
+          "years": null,
+          "sentence": "After moving to Maryland, to pursue professional work in mathematics and software development, Gerry has come to regard the nationally-popular Cherry Blossom 10-miler in Washington, D.C. as another great favorite.",
+          "verified": true
+        }
+      ],
+      "high_schools": [
+        {
+          "name": "Bucksport High School",
+          "town": "Bucksport",
+          "years": null,
+          "sentence": "After languishing on the bench for the freshman high school football team, then failing to make the freshman basketball team Gerry Clapper laced up his basketball sneakers in 1975 once more and found the sport, running, that would ultimately bring him track and cross country glory, at Bucksport High School and the University of Maine.",
+          "verified": true
+        }
+      ],
+      "colleges": [
+        {
+          "name": "University of Maine at Orono",
+          "years": null,
+          "degree": null,
+          "sentence": "Gerry went to the University of Maine at Orono where he established himself as one of the greatest runners in school history in cross country, indoor and outdoor track.",
+          "verified": true
+        }
+      ],
+      "occupation": "Mathematics and software development professional",
+      "roles": [
+        {
+          "role": "founder",
+          "where": "Cross country race held at a winery",
+          "years": "1994",
+          "sentence": "Creator, in 1994, of a cross country race held at a winery (prizes include wine as well as loaves of different varieties of banana bread, the latter of which he himself makes!), Gerry also serves as treasurer and a member of the board of directors for his running club, the Howard County Striders in Maryland.",
+          "verified": true
+        },
+        {
+          "role": "board",
+          "where": "Howard County Striders (treasurer and board of directors)",
+          "years": null,
+          "sentence": "Creator, in 1994, of a cross country race held at a winery (prizes include wine as well as loaves of different varieties of banana bread, the latter of which he himself makes!), Gerry also serves as treasurer and a member of the board of directors for his running club, the Howard County Striders in Maryland.",
+          "verified": true
+        },
+        {
+          "role": "coach",
+          "where": "Track and cross country at a local school (with his wife)",
+          "years": null,
+          "sentence": "He and his wife have also coached track and cross country at a local school.",
+          "verified": true
+        }
+      ],
+      "clubs": [
+        {
+          "name": "Howard County Striders",
+          "sentence": "Creator, in 1994, of a cross country race held at a winery (prizes include wine as well as loaves of different varieties of banana bread, the latter of which he himself makes!), Gerry also serves as treasurer and a member of the board of directors for his running club, the Howard County Striders in Maryland.",
+          "verified": true
+        }
+      ],
+      "awards": [
+        {
+          "award_type": "other",
+          "text": "Won 62 of 93 road races from 1978 through 1999",
+          "year": null,
+          "count": 62,
+          "sentence": "In 93 foot races on the roads of Maine and elsewhere in the country, starting in 1978 and continuing through 1999, Gerry was 1st to the tape in a truly awe inspiring 62 of those competitions.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Twice seconds short of Olympic trials qualification at 5-K and 10-K",
+          "year": 1988,
+          "count": 2,
+          "sentence": "Twice, in 1988, he was just seconds short of Olympic trials qualification for both 5-K and l0-K.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "State Class B Cross Country Champion as a senior",
+          "year": null,
+          "count": null,
+          "sentence": "Highlights of Gerry’s stellar high school career at Bucksport, include winning the State Class B Cross Country Championship in his senior year, and his 9:20 performance to win the 2-Mile State Championship in spring track.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "2-Mile State Champion in spring track (9:20)",
+          "year": null,
+          "count": null,
+          "sentence": "Highlights of Gerry’s stellar high school career at Bucksport, include winning the State Class B Cross Country Championship in his senior year, and his 9:20 performance to win the 2-Mile State Championship in spring track.",
+          "verified": true
+        },
+        {
+          "award_type": "state_champion",
+          "text": "Indoor 2-Mile State Champion as a junior",
+          "year": null,
+          "count": null,
+          "sentence": "He also won the 2-Mile State Championship for indoor track his junior year.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "5th overall and 2nd Maine runner at the New England Championships as a junior",
+          "year": null,
+          "count": null,
+          "sentence": "After my signature slow start I kept picking up steam as I was passing people and finished in 5th place overall and was 2nd Maine runner.”",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the 2-Mile at Easterns in 8:51.7",
+          "year": null,
+          "count": null,
+          "sentence": "Gerry won the 2-Mile at Easterns in a personal best of 8:51.7, beating two outstanding Providence College runners in the final stages of the race.",
+          "verified": true
+        },
+        {
+          "award_type": "course_record",
+          "text": "Course records at the Terry Fox 5-K, Bangor Labor Day 5-Mile and 10-Mile Tour du Lac, some still standing 15 to 20 years on",
+          "year": null,
+          "count": 3,
+          "sentence": "On the roads, Gerry has held several course records for well-respected races in Maine, including 14:24 for the Terry Fox 5-K, 24:22 for the Bangor Labor Day 5-Mile Race, and 50:48 for the 10-Mile Tour du Lac in his hometown of Bucksport, among others.",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "Won the Gasping Gobbler 10-K in Augusta the first seven times it was held",
+          "year": null,
+          "count": 7,
+          "sentence": "Thinking back to early in his road racing career he considers the Gasping Gobbler 10-K in Augusta as his favorite race – and why not, he won the race the first seven times it was held!",
+          "verified": true
+        },
+        {
+          "award_type": "other",
+          "text": "4th in the Class B state cross country meet as a junior, tied for 7th best time overall",
+          "year": null,
+          "count": null,
+          "sentence": "The week before, at the State Championships, Gerry had finished 4th in the Class B meet and was tied for 7th for best time overall.",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "results": [
+        {
+          "event": "First indoor track meet",
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "5:25",
+          "time_s": 325,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "indoor",
+          "sentence": "All of this would hardly have seemed likely to the novice Gerry Clapper, clad in those basketball sneakers, running what was actually a very respectable 5:25 mile in his first indoor track meet.",
+          "verified": true
+        },
+        {
+          "event": "2-Mile State Championship, spring track",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "9:20",
+          "time_s": 560,
+          "year": null,
+          "place": 1,
+          "pr": false,
+          "surface": "track",
+          "sentence": "Highlights of Gerry’s stellar high school career at Bucksport, include winning the State Class B Cross Country Championship in his senior year, and his 9:20 performance to win the 2-Mile State Championship in spring track.",
+          "verified": true
+        },
+        {
+          "event": "Easterns",
+          "distance_text": "2 mile",
+          "distance_km": 3.219,
+          "time_text": "8:51.7",
+          "time_s": 531.7,
+          "year": null,
+          "place": 1,
+          "pr": true,
+          "surface": "indoor",
+          "sentence": "Gerry won the 2-Mile at Easterns in a personal best of 8:51.7, beating two outstanding Providence College runners in the final stages of the race.",
+          "verified": true,
+          "why": "time_s 532 did not match 8:51.7"
+        },
+        {
+          "event": "Terry Fox 5-K",
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:24",
+          "time_s": 864,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On the roads, Gerry has held several course records for well-respected races in Maine, including 14:24 for the Terry Fox 5-K, 24:22 for the Bangor Labor Day 5-Mile Race, and 50:48 for the 10-Mile Tour du Lac in his hometown of Bucksport, among others.",
+          "verified": true
+        },
+        {
+          "event": "Bangor Labor Day 5-Mile Race",
+          "distance_text": "5 mile",
+          "distance_km": 8.047,
+          "time_text": "24:22",
+          "time_s": 1462,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On the roads, Gerry has held several course records for well-respected races in Maine, including 14:24 for the Terry Fox 5-K, 24:22 for the Bangor Labor Day 5-Mile Race, and 50:48 for the 10-Mile Tour du Lac in his hometown of Bucksport, among others.",
+          "verified": true
+        },
+        {
+          "event": "10-Mile Tour du Lac",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "50:48",
+          "time_s": 3048,
+          "year": null,
+          "place": null,
+          "pr": false,
+          "surface": "road",
+          "sentence": "On the roads, Gerry has held several course records for well-respected races in Maine, including 14:24 for the Terry Fox 5-K, 24:22 for the Bangor Labor Day 5-Mile Race, and 50:48 for the 10-Mile Tour du Lac in his hometown of Bucksport, among others.",
+          "verified": true
+        },
+        {
+          "event": "Cherry Blossom 10-miler",
+          "distance_text": "10 mile",
+          "distance_km": 16.093,
+          "time_text": "48:45",
+          "time_s": 2925,
+          "year": 1986,
+          "place": 22,
+          "pr": true,
+          "surface": "road",
+          "sentence": "He ran his first one in 1986 “and ran a great time of 48:45. This only got me 22nd place.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "800m",
+          "distance_km": 0.8,
+          "time_text": "1:58.4",
+          "time_s": 118.4,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Gerry’s personal bests on the track include: 800 – 1:58.4; Mile – 4:09.5; 2-Mile – 8:51.7; 3000 – 8:09.9; 5000 – 13:55; and 10,000 –28:49.",
+          "verified": true,
+          "why": "time_s 118 did not match 1:58.4"
+        },
+        {
+          "event": null,
+          "distance_text": "Mile",
+          "distance_km": 1.609,
+          "time_text": "4:09.5",
+          "time_s": 249.5,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Gerry’s personal bests on the track include: 800 – 1:58.4; Mile – 4:09.5; 2-Mile – 8:51.7; 3000 – 8:09.9; 5000 – 13:55; and 10,000 –28:49.",
+          "verified": true,
+          "why": "time_s 250 did not match 4:09.5"
+        },
+        {
+          "event": null,
+          "distance_text": "3000m",
+          "distance_km": 3.0,
+          "time_text": "8:09.9",
+          "time_s": 489.9,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Gerry’s personal bests on the track include: 800 – 1:58.4; Mile – 4:09.5; 2-Mile – 8:51.7; 3000 – 8:09.9; 5000 – 13:55; and 10,000 –28:49.",
+          "verified": true,
+          "why": "time_s 490 did not match 8:09.9"
+        },
+        {
+          "event": null,
+          "distance_text": "5000m",
+          "distance_km": 5,
+          "time_text": "13:55",
+          "time_s": 835,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Gerry’s personal bests on the track include: 800 – 1:58.4; Mile – 4:09.5; 2-Mile – 8:51.7; 3000 – 8:09.9; 5000 – 13:55; and 10,000 –28:49.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10000m",
+          "distance_km": 10,
+          "time_text": "28:49",
+          "time_s": 1729,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "track",
+          "sentence": "Gerry’s personal bests on the track include: 800 – 1:58.4; Mile – 4:09.5; 2-Mile – 8:51.7; 3000 – 8:09.9; 5000 – 13:55; and 10,000 –28:49.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "5K",
+          "distance_km": 5,
+          "time_text": "14:14",
+          "time_s": 854,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "On the roads, his PRs read: 5-K – 14:14; l0-K – 29:15; 10-Mile – 48:45; 13.1 – 1:06:01; and Marathon – 2:30:53.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "10K",
+          "distance_km": 10,
+          "time_text": "29:15",
+          "time_s": 1755,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "On the roads, his PRs read: 5-K – 14:14; l0-K – 29:15; 10-Mile – 48:45; 13.1 – 1:06:01; and Marathon – 2:30:53.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Half marathon",
+          "distance_km": 21.0975,
+          "time_text": "1:06:01",
+          "time_s": 3961,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "On the roads, his PRs read: 5-K – 14:14; l0-K – 29:15; 10-Mile – 48:45; 13.1 – 1:06:01; and Marathon – 2:30:53.",
+          "verified": true
+        },
+        {
+          "event": null,
+          "distance_text": "Marathon",
+          "distance_km": 42.195,
+          "time_text": "2:30:53",
+          "time_s": 9053,
+          "year": null,
+          "place": null,
+          "pr": true,
+          "surface": "road",
+          "sentence": "On the roads, his PRs read: 5-K – 14:14; l0-K – 29:15; 10-Mile – 48:45; 13.1 – 1:06:01; and Marathon – 2:30:53.",
+          "verified": true
+        },
+        {
+          "event": "New England Cross Country Championships, Montpelier, Vermont",
+          "distance_text": null,
+          "distance_km": null,
+          "time_text": null,
+          "time_s": null,
+          "year": null,
+          "place": 5,
+          "pr": false,
+          "surface": "xc",
+          "sentence": "After my signature slow start I kept picking up steam as I was passing people and finished in 5th place overall and was 2nd Maine runner.”",
+          "verified": true,
+          "added": true
+        }
+      ],
+      "notable": [
+        "Won 62 of 93 road races from 1978 through 1999; in 1988 twice seconds short of Olympic trials qualification at 5-K and 10-K",
+        "Bucksport High School: State Class B cross country champion as a senior, 2-mile state champion indoors and outdoors (9:20)",
+        "At the University of Maine won the 2-Mile at Easterns in 8:51.7, his best race",
+        "Course records: Terry Fox 5-K 14:24, Bangor Labor Day 5-Mile 24:22, Tour du Lac 10-Mile 50:48; won the Gasping Gobbler 10-K its first seven years",
+        "Road PRs 5-K 14:14, 10-K 29:15, half marathon 1:06:01, marathon 2:30:53; track 5000 13:55, 10,000 28:49",
+        "Seventh of twelve children in the Clapper Family Runners of Bucksport; mother Leona inducted in 1992; treasurer of the Howard County Striders in Maryland"
+      ],
+      "born_year_verified": true,
+      "occupation_verified": true
+    }
+  ],
+  "verification": {
+    "checked": 201,
+    "refuted": 1,
+    "corrected": 16,
+    "added": 21
+  }
+}
