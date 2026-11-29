@@ -29,7 +29,7 @@ from mrhof.magazine_results import PARSER_VERSION, progress
 from mrhof.paths import DATA
 
 READER = "magazines"
-READER_VERSION = "magazine-match-1"
+READER_VERSION = "magazine-match-2"
 
 RACE_COLUMNS = (("source_title", "TEXT"), ("source_url", "TEXT"), ("source_collection", "TEXT"), ("issue_date", "TEXT"),
                 ("column_from", "INTEGER"), ("date_from", "TEXT"), ("heading_found", "BOOLEAN"))
@@ -119,11 +119,39 @@ def candidates(name: str) -> list[str]:
     return [name]
 
 
+def birth_years() -> dict[int, tuple[int, str]]:
+    """Each inductee's birth year for the age check: the cards' reviewed reading when it has one, otherwise the year the
+    ages printed beside their matched finishes in the results volumes agree on (three or more, most within a year)."""
+    out: dict[int, tuple[int, str]] = {}
+    cards = DATA / "cards.json"
+    if cards.exists():
+        for c in json.loads(cards.read_text(encoding="utf-8")).get("cards", []):
+            if c.get("born_year"):
+                out[int(c["page_id"])] = (int(c["born_year"]), "the bio")
+    vol = DATA / "inductee_results.json"
+    if vol.exists():
+        for iid, ms in json.loads(vol.read_text(encoding="utf-8")).get("matches", {}).items():
+            if int(iid) in out:
+                continue
+            ys = sorted((int(m["race_date"][:4]) if m.get("race_date") else m["volume_year"]) - m["age"] for m in ms if m.get("age"))
+            if len(ys) >= 3:
+                mid = ys[len(ys) // 2]
+                if sum(1 for y in ys if abs(y - mid) <= 1) >= 0.6 * len(ys):
+                    out[int(iid)] = (mid, f"the ages printed in the results volumes ({len(ys)} finishes)")
+    return out
+
+
 def match() -> dict:
     from mrhof.match import canon, inductee_names
     conn = db.connect()
     cur = conn.cursor()
     people = inductee_names(cur)
+    born = birth_years()
+    for p in people:
+        if not p["birth_year"] and p["inductee_id"] in born:
+            p["birth_year"], p["birth_from"] = born[p["inductee_id"]]
+        elif p["birth_year"]:
+            p["birth_from"] = "the bio"
     by_key: dict[tuple[str, str], list[dict]] = defaultdict(list)
     for p in people:
         by_key[(p["first"], p["last"])].append(p)
@@ -160,16 +188,19 @@ def match() -> dict:
                         grounds.append("hometown")
                     elif state and state != "ME":
                         continue
-                dkey = (race, year, time_s)
-                if dkey in seen[p["inductee_id"]]:
+                keys = {("race", race, year, time_s), ("place", year, place, time_s)}
+                if rdate:
+                    keys.add(("date", rdate.isoformat(), time_s))
+                if keys & seen[p["inductee_id"]]:
                     continue                     # the same finish printed in a second issue
-                seen[p["inductee_id"]].add(dkey)
+                seen[p["inductee_id"]] |= keys
                 matches[p["inductee_id"]].append({
                     "result_id": rid, "race_id": race_id, "volume_year": year_v, "name_as_printed": name, "age": age, "sex": sex,
                     "city": city, "state": state, "time_s": time_s, "place": place, "race": race,
                     "race_date": rdate.isoformat() if rdate else None, "date_from": date_from, "distance_text": dtext,
                     "distance_km": float(dkm) if dkm is not None else None, "race_town": rtown, "grounds": grounds,
-                    "inductee": p["name"], "issue": issue, "page": page, "url": url, "section": section, "line": raw})
+                    "inductee": p["name"], "issue": issue, "page": page, "url": url, "section": section, "line": raw,
+                    "birth_year_used": p["birth_year"], "birth_year_from": p.get("birth_from")})
     out = {"source": "the Maine running magazines, 1978 to 1997 (Digital Maine), read by mrhof.magazine_results",
            "rows_scanned": n_rows, "inductees_matched": len(matches), "finishes": sum(len(v) for v in matches.values()),
            "held_for_check": held, "matches": matches}
@@ -187,6 +218,8 @@ def match() -> dict:
     if facts:
         pgx.execute_values(cur, """INSERT INTO mrhof.bio_fact (inductee_id, fact_type, value, detail, sentence, reader, reader_version, confidence)
                                    VALUES %s ON CONFLICT DO NOTHING""", facts, page_size=1000)
+    # a fact an earlier match wrote and this one no longer finds stays in the table, marked as not confirmed
+    cur.execute("""UPDATE mrhof.bio_fact SET verified = false WHERE reader = %s AND reader_version <> %s""", (READER, READER_VERSION))
     log(cur, "bio_fact magazines", before, count(cur, "mrhof.bio_fact"), f"{len(facts)} magazine finishes, {len(matches)} inductees")
     conn.commit()
     conn.close()
