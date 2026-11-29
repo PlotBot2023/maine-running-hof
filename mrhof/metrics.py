@@ -161,17 +161,23 @@ def main(argv=None) -> int:
     sexes = sex_by_card(cards)
     for c in cards:
         c["_sex"] = sexes.get(c["page_id"])
+    from mrhof import conditions
     from mrhof import dedication as ded_mod
     try:
-        wx = ded_mod.weather_by_result([r["result_id"] for c in cards for r in c.get("results", []) if r.get("result_id")])
+        vol = ded_mod.volume_rows([r["result_id"] for c in cards for r in c.get("results", []) if r.get("result_id")])
+        starts = conditions.race_starts()
     except Exception as e:
-        print("weather not read:", str(e).splitlines()[0])
-        wx = {}
-    people, earned_all = [], {}
+        print("race conditions not read:", str(e).splitlines()[0])
+        vol, starts = {}, {}
+    people, earned_all, cond_all = [], {}, {}
     for c in cards:
         rows = finishes_of(c)
         self_check(rows, c)
-        ded_mod.attach(rows, wx)
+        ded_mod.attach(rows, c, vol, starts)
+        for r in rows:                              # every finish's race conditions, for the cards and the check list
+            if r.get("cond"):
+                key = str(r["result_id"]) if r.get("result_id") else f"boston-{c['page_id']}-{r['year']}"
+                cond_all[key] = r["cond"]
         ded = ded_mod.dedication(rows)
         earned_all[str(c["page_id"])] = ded_mod.earned(rows, ded)
         by: dict[str, list] = {}
@@ -211,6 +217,7 @@ def main(argv=None) -> int:
     out["coverage"] = ("Counted races: the Results Project volumes, 1999 to 2015, and Boston finishes from the B.A.A. archive "
                        "(2001 to 2019), Maine Running magazine (1981 to 1989) and Maine newspapers. Miles raced before 1999 "
                        "or outside these lists are not in the totals.")
+    (DATA / "race_conditions.json").write_text(json.dumps(cond_all, ensure_ascii=False), encoding="utf-8")
     (DATA / "archetypes_earned.json").write_text(json.dumps(earned_all, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "metrics.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     app = DATA.parent / "build" / "app"

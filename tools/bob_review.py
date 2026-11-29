@@ -175,43 +175,26 @@ def items() -> list[dict]:
     return out
 
 
+def add_weather(out: list[dict], t: dict) -> None:
+    """Race conditions from data/race_conditions.json (mrhof.metrics): the weather from Bob's own start to his finish."""
+    cond = json.loads((DATA / "race_conditions.json").read_text(encoding="utf-8"))
+    for i in out:
+        if i.get("rid") and str(i["rid"]) in cond:
+            i["wx"] = cond[str(i["rid"])]
+        elif i["tab"] == "Boston" and i["id"][7:].isdigit():
+            y = int(i["id"][7:])
+            c = cond.get(f"boston-{PID}-{y}")
+            if c:
+                i["wx"] = c
+                i["when"] = f"{day(patriots_day(y))}, Patriots' Day"
+
+
 def patriots_day(y: int) -> str:
     import datetime as dt
     d = dt.date(y, 4, 15)
     while d.weekday() != 0:
         d += dt.timedelta(days=1)
-    return d.isoformat()                            # the third Monday of April (from 1969); Boston runs that day
-
-
-def add_weather(out: list[dict], t: dict) -> None:
-    sys.path.insert(0, str(ROOT))
-    from mrhof import db, weather
-    rids = [i["rid"] for i in out if i.get("rid")]
-    w = {}
-    try:
-        conn = db.connect()
-        cur = conn.cursor()
-        cur.execute("""SELECT x.result_id, w.temp_f::FLOAT, w.feels_max_f::FLOAT, w.feels_min_f::FLOAT, w.rain_in::FLOAT,
-                              w.snow_in::FLOAT, w.wind_mph::FLOAT, w.gust_mph::FLOAT, w.sky, w.humidity::FLOAT, w.town
-                       FROM mrhof.race_result x JOIN mrhof.race_weather w USING (race_id) WHERE x.result_id = ANY(%s)""", (rids,))
-        for r in cur.fetchall():
-            w[r[0]] = dict(zip(["temp", "feels_max", "feels_min", "rain", "snow", "wind", "gust", "sky", "hum", "wtown"], r[1:]))
-        conn.close()
-    except Exception as e:
-        print("weather not read:", str(e).splitlines()[0])
-    for i in out:
-        if i.get("rid") in w:
-            i["wx"] = w[i["rid"]]
-    for i in out:                                    # Boston: the Back Bay finish, on Patriots' Day morning
-        if i["tab"] == "Boston" and i["id"].startswith("boston-") and i["id"][7:].isdigit():
-            y = int(i["id"][7:])
-            j = weather.fetch(*weather.BOSTON, patriots_day(y)) if y >= 1969 else None
-            if j:
-                m = weather.morning(j)
-                i["wx"] = {"temp": m["temp_f"], "feels_max": m["feels_max_f"], "feels_min": m["feels_min_f"], "rain": m["rain_in"],
-                           "snow": m["snow_in"], "wind": m["wind_mph"], "gust": m["gust_mph"], "sky": m["sky"], "hum": m["humidity"],
-                           "wtown": "Boston"}
-                i["when"] = f"{day(patriots_day(y))}, Patriots' Day"
+    return d.isoformat()
 
 
 PAGE = r"""<!DOCTYPE html>

@@ -186,20 +186,29 @@ const ICON = {
   fog:'<svg viewBox="0 0 32 32"><g stroke="#C9D3DA" stroke-width="2.5" stroke-linecap="round"><path d="M4 11h24M7 16h20M4 21h24"/></g></svg>'};
 function skyIcon(s){ s = s || ""; if (/snow/.test(s)) return "snow"; if (/rain|drizzle|shower|downpour|thunder/.test(s)) return "rain"; if (/fog/.test(s)) return "fog";
   if (/overcast|cloud/.test(s)) return "cloud"; return "sun"; }
+/* race conditions: the weather from this runner's own start to their finish (issue 7, amended) */
 function hardKinds(w){ if (!w) return []; const k = [];
   if (w.feels_max >= 80) k.push("Heat"); if (w.feels_min != null && w.feels_min <= 25) k.push("Cold");
-  if (w.rain >= 0.05 || /rain|drizzle|shower|downpour|thunder/.test(w.sky||"")) k.push("Rain");
-  if (w.snow > 0 || /snow/.test(w.sky||"")) k.push("Snow"); if (w.wind >= 20 || w.gust >= 30) k.push("Wind"); return k; }
+  if (w.rain_during >= 0.05 || /rain|drizzle|shower|downpour|thunder/.test(w.sky||"")) k.push("Rain");
+  if (w.snow_during > 0 || /snow/.test(w.sky||"")) k.push("Snow"); if (w.wind_max >= 20 || w.gust_max >= 30) k.push("Wind"); return k; }
+const hhmm = h => { if (h == null) return ""; let H = Math.floor(h), M = Math.round((h - H) * 60); if (M === 60){ H++; M = 0; }
+  const ap = H >= 12 ? "p.m." : "a.m."; return `${((H + 11) % 12) + 1}:${String(M).padStart(2,"0")} ${ap}`; };
+const signed = (x, unit) => x == null ? "" : (Math.abs(x) < 0.5 ? "steady" : `${x > 0 ? "up" : "down"} ${Math.abs(Math.round(x))}${unit}`);
 function wxStrip(w){
   const box = el("div","wx");
-  if (!w){ box.append(el("span","w","No weather: the race town is not printed.")); return box; }
+  if (!w){ box.append(el("span","w","No race conditions: the race town is not printed.")); return box; }
   const hk = hardKinds(w);
   const p = (ic, txt, hard) => { const s = el("span","pill" + (hard ? " hard" : "")); s.append(svg(ICON[ic])); s.append(document.createTextNode(txt)); box.append(s); };
-  p(skyIcon(w.sky), (w.sky || "fair") , false);
-  p(hk.includes("Heat") ? "hot" : hk.includes("Cold") ? "cold" : "sun", `${Math.round(w.temp)}°F, feels ${Math.round(hk.includes("Cold") ? w.feels_min : w.feels_max)}°F`, hk.includes("Heat") || hk.includes("Cold"));
-  if (w.rain >= 0.01) p("rain", `${w.rain.toFixed(2)} in rain`, hk.includes("Rain"));
-  if (w.snow > 0) p("snow", `${w.snow.toFixed(1)} in snow`, true);
-  p("wind", `wind ${Math.round(w.wind)} mph`, hk.includes("Wind"));
+  p(skyIcon(w.sky), `${hhmm(w.start_h)} to ${hhmm(w.finish_h)}, ${w.sky || "fair"}`, false);
+  p(hk.includes("Heat") ? "hot" : hk.includes("Cold") ? "cold" : "sun",
+    `${Math.round(w.temp_start)}°F to ${Math.round(w.temp_finish)}°F, feels ${Math.round(hk.includes("Cold") ? w.feels_min : w.feels_max)}°F`, hk.includes("Heat") || hk.includes("Cold"));
+  if (w.hum_start != null) p("fog", `humidity ${Math.round(w.hum_start)}% to ${Math.round(w.hum_finish)}%`, false);
+  if (w.rain_during >= 0.01) p("rain", `${w.rain_during.toFixed(2)} in rain while running`, hk.includes("Rain"));
+  if (w.snow_during > 0) p("snow", `${w.snow_during.toFixed(1)} in snow while running`, true);
+  p("wind", `wind ${Math.round(w.wind_start)} to ${Math.round(w.wind_finish)} mph${w.gust_max >= 20 ? ", gusts " + Math.round(w.gust_max) : ""}`, hk.includes("Wind"));
+  if (w.waves){ const v = w.waves, ahead = v.ahead_by > 0;
+    p("sun", ahead ? `seeded in ${v.unit} ${v.seeded}, finished like ${v.unit} ${v.finished}: ran ahead of the seed` : `seeded in ${v.unit} ${v.seeded} of ${v.of}, finished in ${v.unit} ${v.finished}`, false); }
+  if (w.start_how){ const n = el("span","w"); n.textContent = "Start: " + w.start_how + "."; n.style.fontSize = "22px"; box.append(n); }
   return box;
 }
 /* ---- answers ---- */

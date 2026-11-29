@@ -236,7 +236,7 @@ def main(argv=None) -> int:
     boston: dict = defaultdict(list)
     for b in load_json(DATA / "boston.json", []):
         boston[b["inductee_id"]].append({k: b.get(k) for k in ("race_year", "official_s", "net_s", "age", "town", "overall_place", "overall_field",
-                                                                 "age_group", "age_group_place", "source", "source_url", "line")})
+                                                                 "age_group", "age_group_place", "source", "source_url", "line", "bib", "sex")})
     cards = []
     for p in people:
         pid = p["page_id"]
