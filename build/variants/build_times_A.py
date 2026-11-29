@@ -87,6 +87,13 @@ def tidy_name(raw: str, town: str) -> tuple[str, str]:
     s = re.sub(r"\s+(Ra|Roa|Ru|D)$", "", s.strip())  # names cut short in the volumes
     s = re.sub(r"\s+", " ", s).strip()
     s = s.replace("Run/walk", "Run and Walk").replace("Run/Walk", "Run and Walk").replace(" 5k ", " 5K ")
+    # one line on the plate (the owner, 2026-11-29: "unorganized, uncentered, messy"): the words the plate already shows
+    # (the distance sign, and that it is a race) come off the end; the full name stays in the hover note and the table
+    if re.fullmatch(r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+\d{4}", s):
+        return (f"Race in {town}" if town else "Race, place not listed"), edition   # a date read as the race's name
+    short = re.sub(r"\s+(Road Race|Road Run|Race|Run and Walk|and Walk|Walk|Run)$", "", s, flags=re.I) if len(s) > 24 else s
+    short = re.sub(r"\s+(5K|10K|8K|5 Miler|4 Miler|10 Miler|\d+(\.\d+)? Mile[r]?)$", "", short, flags=re.I) if len(short) > 22 else short
+    s = short.strip(" ,-") if len(short.strip(" ,-")) >= 6 else s
     return s or (f"Race in {town}" if town else "Race, place not listed"), edition
 
 

@@ -426,6 +426,16 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
   .srow .clockcap { --dh:34px; }
   .tpane .para { font-size:23px; }
 }
+/* ---------- organised plates (the owner, 2026-11-29: "unorganized, uncentered, messy 5.5/10") ----------
+   Every plate has the same three rows, so discs, clocks and pills line up across the grid: a name band always two lines
+   tall with the name centred in it, the disc, distance and clock centred in the middle, and the pill tray centred at
+   the foot. Nothing is cut: draw() shows only as many plates as fit whole. */
+.plate { --pn:32px; grid-template-rows: calc(1.2 * var(--pn) + 4px) minmax(0,1fr) auto; align-content:stretch; row-gap:6px; }
+.compact .plate { --pn:28px; }
+.prow1 { align-items:center; padding:0 22px; min-height:0; }
+.pname { font-size:var(--pn); line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
+.prow2 { align-self:center; padding:0 4px; }
+.mat { justify-content:center; justify-self:center; max-width:100%; }
 </style>
 </head>
 <body>
@@ -821,9 +831,9 @@ function plateHTML(f, i, span) {
 }
 function fitNames() {
   document.querySelectorAll(".pname").forEach(el => {
+    /* one line: the font steps down to 24 px before a long name ends with an ellipsis (full name in the hover) */
     let s = parseFloat(getComputedStyle(el).fontSize);
-    while (el.scrollWidth > el.clientWidth + 1 && s > 24) { s -= 1; el.style.fontSize = s + "px"; }
-    if (el.scrollWidth > el.clientWidth + 1) { el.style.whiteSpace = "normal"; el.style.lineHeight = "1.2"; }
+    while ((el.scrollHeight > el.clientHeight + 1 || el.scrollWidth > el.clientWidth + 1) && s > 24) { s -= 1; el.style.fontSize = s + "px"; }
   });
 }
 function fitWheres() {
@@ -865,6 +875,20 @@ function draw() {
   $("grid").innerHTML = items.map((f, i) => plateHTML(f, i, !FEW && items.length % 2 === 1 && i === items.length - 1)).join("");
   $("grid").style.display = st.table ? "none" : "grid";
   fitNames(); fitMats(); fitWheres();
+  /* the draw-in never decides what is seen: after it, or if animations cannot run, the plates show whole */
+  clearTimeout(window.__drawDone);
+  window.__drawDone = setTimeout(() => document.querySelectorAll(".plate.draw").forEach(p => p.classList.remove("draw")), 1400);
+  /* every plate whole: with a plate cut off, show one row fewer per page (never under two rows) */
+  const squeezed = p => {                         // the three rows' own heights, against the plate's room
+    const cs = getComputedStyle(p), need = p.querySelector(".prow1").offsetHeight + p.querySelector(".prow2").scrollHeight
+      + p.querySelector(".mat").offsetHeight + 2 * (parseFloat(cs.rowGap) || 0) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+    return need > p.clientHeight + 1 || p.scrollHeight > p.clientHeight + 1;
+  };
+  if (!FEW && !st.table && st.rows > 2 && [...$("grid").children].some(squeezed)) {
+    const first = st.page * st.per;
+    st.rows -= 1; st.per = st.rows * 2; st.page = Math.floor(first / st.per);
+    return draw();
+  }
   $("pageof").textContent = FEW && pages === 1 ? plural(all.length, "counted race finish", "counted race finishes") : `Page ${st.page + 1} of ${pages}`;
   $("prev").disabled = st.page === 0; $("next").disabled = st.page >= pages - 1;
   const twin = $("twin");
