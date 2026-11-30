@@ -81,6 +81,7 @@ SMALL = {"a", "an", "and", "at", "by", "for", "in", "of", "on", "or", "the", "to
 def race_name(name: str) -> str:
     """The race's name without a leading year, edition or "annual"; words inside the name stay ("on the Fourth")."""
     n = LEAD.sub("", " ".join(name.split())).strip(" -,.'")
+    n = re.sub(r"\bS[kK]\b", "5K", n)                 # a scan slip: "Turkey Trot Sk" is the Turkey Trot 5K
     return tidy(n) if n else tidy(name)
 
 

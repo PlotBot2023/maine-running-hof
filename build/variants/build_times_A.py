@@ -61,6 +61,28 @@ KEEP_CASE = {"l.l.bean": "L.L.Bean", "l/a": "L/A", "l-a": "L-A", "td": "TD", "ym
              "10k": "10K", "8k": "8K", "10m": "10 Mile"}
 
 
+_LOGOS = None
+
+
+def race_hue(title: str) -> str:
+    """The race's own logo colour (tools/race_logos.py; lightened where it would not read on the dark ground), for a
+    soft accent on its plate (the owner, 2026-11-29: "break up the green with some accents and details", "soft")."""
+    global _LOGOS
+    if _LOGOS is None:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("race_logos", ROOT / "tools" / "race_logos.py")
+        _LOGOS = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(_LOGOS)
+    c = _LOGOS.colours_for(title) or {}
+    v = c.get("primary") or {}
+    if v.get("lightened") or v.get("hex"):
+        return v.get("lightened") or v.get("hex")
+    # no logo found: one of the dashboard's own accents, always the same one for the same race
+    soft = ["#2384BD", "#4A7891", "#DDC4A5", "#C8874A", "#D8B25E", "#5FA8A0"]
+    key = re.sub(r"[^a-z]+", "", re.sub(r"\b(19|20)\d\d\b|\d+(st|nd|rd|th)|annual", "", title.lower()))
+    return soft[sum(map(ord, key)) % len(soft)] if key else soft[0]
+
+
 def tidy_name(raw: str, town: str) -> tuple[str, str]:
     """A plain display name and the edition note; the raw line is kept for the hover and the table."""
     s = raw.strip().replace("&", "and").replace("”", "").replace("“", "").replace('"', "")
@@ -132,6 +154,7 @@ def build_finishes(vol, boston):
         name, edition = tidy_name(r["race"], r.get("town") or "")
         z = r.get("z_vs_field")
         row = {
+            "rc": race_hue(r["race"]),
             "name": name, "edition": edition, "raw": r["race"], "year": r.get("year"),
             "date": r.get("date") or "", "town": r.get("town") or "", "dist": r.get("distance") or "",
             "time": clock(r["time_s"]), "secs": r["time_s"], "age_words": age_words(r),
