@@ -142,7 +142,7 @@ footer .left{position:absolute;left:var(--pad)}
 <script>
 {
 const ITEMS = @@ITEMS@@;
-const TABS = ["Races","Boston","Best times","Facts","Badges","Torch","Photos"];
+const TABS = ["Please check","Races","Boston","Best times","Facts","Badges","Torch","Photos"];
 const ans = {};
 let tab = "Races", show = "all", start = 0, lastPP = 6, db = null, open = null, yStart = 0, yPP = 3;
 const $ = s => document.querySelector(s);
@@ -344,6 +344,7 @@ addEventListener("keydown", e => { if (e.target.tagName === "TEXTAREA") return;
   const [p, n] = open ? ["#shPrev","#shNext"] : ["#prev","#next"];
   if (e.key === "ArrowRight" && !$(n).disabled) $(n).click(); if (e.key === "ArrowLeft" && !$(p).disabled) $(p).click(); });
 let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => open ? drawSheet() : draw(), 150); });
+tab = TABS.find(t => ITEMS.some(i => i.tab === t)) || "Races";   // what disagrees comes first
 draw();
 const timer = setTimeout(() => { $("#note").hidden = false; }, 10000);
 (async () => {
