@@ -567,9 +567,12 @@ const GLYPH = {
   trophy: (h) => `<path ${RW} d="M15 7h18v9a9 9 0 0 1-18 0z"/><path ${RC(h)} d="M15 10H9a6 6 0 0 0 6 8M33 10h6a6 6 0 0 1-6 8"/><path ${RW} d="M24 25v8M16 41h16M19 33h10"/>`,
   watch: (h) => `<circle ${RW} cx="24" cy="27" r="14"/><path ${RC(h)} d="M24 27v-8M24 27l6 4"/><path ${RW} d="M20 6h8M24 6v7"/>`,
   arrow: (h) => `<path ${RW} d="M24 40V9M13 20l11-11 11 11"/><path ${RC(h)} d="M12 41h24"/>`,
+  chair: (h) => `<path d="M18 9h12v13H18z" fill="${h}" fill-opacity=".38"/><circle cx="21" cy="12.5" r="1.5" fill="${h}"/><circle cx="27" cy="12.5" r="1.5" fill="${h}"/><circle cx="21" cy="18.5" r="1.5" fill="${h}"/><circle cx="27" cy="18.5" r="1.5" fill="${h}"/><path ${RW} d="M14 24V9q0-4 4-4h12q4 0 4 4v15"/><path ${RW} d="M9 17h7M32 17h7M11 17v8M37 17v8"/><path ${RW} d="M9 25h30v5H9z"/><path ${RW} d="M12 30l-1 11M36 30l1 11"/>`,
+  torch: (h) => `<path d="M24 20c-6.5-1-9.5-6-7.5-11 1.5 2.5 3.5 3.5 5 3.5-1.5-4.5 1-8.5 4.5-11 0 4.5 4.5 6.5 4.5 11 0 4.5-2.5 7-6.5 7.5z" fill="${h}" fill-opacity=".9" stroke="#F5F1EA" stroke-width="2.5" stroke-linejoin="round"/><path d="M24 19c-2.5-.8-3.5-3-2.5-5.2 1 1.2 2 1.4 2.8 1.4-.5-2.2.6-4 2.2-5 .3 2.4 2 3.6 2 5.6 0 2-1.6 3-4.5 3.2z" fill="#FFF3D6"/><path ${RW} d="M13 21h22l-4.5 7h-13z"/><path ${RC(h)} d="M16 24.5h16"/><path ${RW} d="M19.5 28l2.2 15h4.6l2.2-15"/><path ${RC(h)} d="M20.9 33.5h6.2" stroke-width="3"/><path ${RC(h)} d="M8 8l3 2.5M40 8l-3 2.5M6 17h3.5M42 17h-3.5" stroke-width="3"/>`,
+  foundry: (h) => `<g transform="translate(10 3) rotate(50)"><path d="M1 1.2h15l-.6 2.6H1.6z" fill="${h}"/><path ${RW} d="M0 0h17l-3.5 15h-10z"/><path ${RW} d="M1.8 7.5H-7"/></g><path d="M21.5 16c2.5 1.8 3.5 6 3.5 12" fill="none" stroke="${h}" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="21" r="1.5" fill="${h}"/><circle cx="32.5" cy="26" r="1.1" fill="${h}"/><circle cx="20" cy="25" r="1.1" fill="${h}"/><path ${RW} d="M6 31h36v11H6z"/><path ${RW} d="M21.5 31l2-3h3l2 3"/><rect x="29.5" y="33.5" width="10.5" height="6.5" rx="1" fill="#050708" fill-opacity=".7"/><path d="M34.75 33.4l1.15 2.35 2.6.35-1.9 1.8.45 2.6-2.3-1.25-2.3 1.25.45-2.6-1.9-1.8 2.6-.35z" fill="${h}"/><path ${RC(h)} d="M9 36.5h17" stroke-width="2" stroke-opacity=".75"/>`,
   people: (h) => `<circle ${RW} cx="17" cy="15" r="6"/><circle ${RC(h)} cx="32" cy="15" r="6"/><path ${RW} d="M6 41c0-8 4-14 11-14s11 6 11 14"/><path ${RC(h)} d="M28 28c1-1 3-1 4-1 7 0 11 6 11 14"/>`
 };
-const BADGE_LOOK = { "Founder":["shield","building"], "Olympic Torchbearer":["gem","flame"], "Chair":["hex","star"],
+const BADGE_LOOK = { "Founder":["shield","foundry"], "Olympic Torchbearer":["gem","torch"], "Chair":["hex","chair"],
   "Olympian":["gem","rings"], "Hall of Famer":["shield","hall"], "National Champion":["shield","trophy"],
   "New England Champion":["hex","trophy"], "State Champion":["gem","trophy"], "All-American":["shield","star"],
   "Record Setter":["gem","arrow"], "Course Record":["hex","watch"], "Board":["hex","people"] };
@@ -586,7 +589,7 @@ function crestSVG(shape, glyph, hue, id) {
     <polygon points="${pts(P)}" fill="none" stroke="${hue}" stroke-width="4"/>
     <polygon points="${pts(inner(P, c, .84))}" fill="url(#b${id})" stroke="${hue}" stroke-opacity=".55" stroke-width="1.6"/>
     <polygon points="${pts(inner(P, c, .93))}" fill="none" stroke="#050708" stroke-width="1.4" stroke-opacity=".8"/>
-    <g transform="translate(${c[0]-26} ${c[1]-27}) scale(1.08)">${GLYPH[glyph](hue)}</g>
+    <g transform="translate(${c[0]-30} ${c[1]-31}) scale(1.25)">${GLYPH[glyph](hue)}</g>
   </svg>`;
 }
 function ribbonLabel(name) {
