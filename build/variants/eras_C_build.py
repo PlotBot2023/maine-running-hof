@@ -15,6 +15,11 @@ import shutil
 import statistics
 from pathlib import Path
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
+
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -981,7 +986,7 @@ def main():
                 clocks[r["time"]] = sevenseg(r["time"], "__L__")
     bp = next(c for c in cards["cards"] if c["name"] == "Bob Payne")
     out = OUT / "eras_C.html"
-    out.write_text(page(decades, clocks, photo_src(bp), plain(bp["photos"][0].get("alt") or "Bob Payne")), encoding="utf8")
+    out.write_text(with_phone(page(decades, clocks, photo_src(bp), plain(bp["photos"][0].get("alt") or "Bob Payne")), "eras_C"), encoding="utf8")
     for d in decades:
         print(d["label"], d["n"], "tiles", len(d["tiles"]), "photos", d["n_photo"], "races", len(d["races"]),
               "vol", d["vol"] and {k: d["vol"][k] for k in ("span", "finishers", "races", "m5t", "m10t")},

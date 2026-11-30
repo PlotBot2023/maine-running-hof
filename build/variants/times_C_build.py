@@ -26,6 +26,11 @@ from pathlib import Path
 
 from PIL import Image
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
+
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 HERE = Path(__file__).resolve().parent
@@ -1406,9 +1411,9 @@ def render(M: dict, prefix: str) -> str:
 def write(pid: int) -> dict:
     M = build(pid)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    (OUT_DIR / f"{pid}.html").write_text(render(M, "../assets/"), encoding="utf-8")
+    (OUT_DIR / f"{pid}.html").write_text(with_phone(render(M, "../assets/"), "times_C"), encoding="utf-8")
     if pid == BOB:
-        (HERE / "times_C.html").write_text(render(M, "../app/assets/"), encoding="utf-8")
+        (HERE / "times_C.html").write_text(with_phone(render(M, "../app/assets/"), "times_C"), encoding="utf-8")
     return M
 
 

@@ -25,6 +25,11 @@ from pathlib import Path
 
 from PIL import Image
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
+
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 OUT = ROOT / "build" / "variants"
@@ -752,9 +757,9 @@ def main() -> None:
     built = 0
     for pid in pids:
         m = load(pid, by_date, cards, versions, faces)
-        (PAGES / f"{pid}.html").write_text(render(m, "../assets/"), encoding="utf8")
+        (PAGES / f"{pid}.html").write_text(with_phone(render(m, "../assets/"), "times_B"), encoding="utf8")
         if pid == BOB:
-            (OUT / "times_B.html").write_text(render(m, "../app/assets/"), encoding="utf8")
+            (OUT / "times_B.html").write_text(with_phone(render(m, "../app/assets/"), "times_B"), encoding="utf8")
         built += 1
         print(f"{pid:>7} {m['mode']:<5} lanes {len(m['lanes']):>2} dots {len(m['kept']):>3} clocks {len(m['tiles']):>3} "
               f"set aside {len(m['set_aside']):>2} photo {'yes' if m['photo'] else 'no '} {m['name']}")

@@ -12,6 +12,11 @@ import shutil
 import sys
 from pathlib import Path
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
+
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -313,7 +318,7 @@ def main():
             .replace("@@GT@@", "8" * len(f"{total:,}")).replace("@@GN@@", "8" * len(str(len(plates))))
             .replace("@@TOTAL@@", f"{total:,}").replace("@@N@@", str(len(plates)))
             .replace("@@GROUND@@", ground_svg()))
-    (OUT / "badges_B.html").write_text(html, encoding="utf8")
+    (OUT / "badges_B.html").write_text(with_phone(html, "badges_B"), encoding="utf8")
     print("wrote", OUT / "badges_B.html", len(plates), "plates", total, "marks",
           sum(1 for p in plates if p["photo"]), "photos")
 

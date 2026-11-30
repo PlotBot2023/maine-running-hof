@@ -19,6 +19,7 @@ from pathlib import Path
 
 import sys as _sys  # noqa: E402
 _sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
 from face_frame import FRAME_JS, faces_attr  # noqa: E402
 
 
@@ -244,7 +245,7 @@ def build() -> Path:
     page = page.replace("@@TOPO@@", topo_uri()).replace("@@GRAIN@@", grain_uri()).replace("@@PIN@@", pin_uri())
     page = page.replace("@@N@@", str(len(plates))).replace("@@NM@@", str(len(marks)))
     out = OUT / "badges_C.html"
-    out.write_text(page.replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf8")
+    out.write_text(with_phone(page, "badges_C").replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf8")
     return out
 
 

@@ -63,6 +63,34 @@
 .bm-twin td { padding:6px 10px; background:linear-gradient(180deg,#0b1012,#111819); }
 .bm-note { font:600 22px/1.25 var(--body); color:var(--ink2); }
 @media (max-width:1500px) { .bm-title h1 { font-size:36px; } .bm-stat:nth-child(n+4) { display:none; } }
+/* ---------- a phone (the owner, 2026-11-30: "Make the phone version viewable"): one column that scrolls; each panel
+   keeps a set height, so the fitting that pages its contents works as on a desktop ---------- */
+@media (max-width:760px) {
+  html, body { height:auto; overflow:visible; overflow-x:hidden; }
+  body { font-size:20px; }
+  .bar { position:sticky; bottom:0; z-index:4; flex-wrap:wrap; gap:8px; padding:8px 10px; }
+  .btn { min-height:44px; padding:0 16px; }
+  .sign { font-size:20px; }
+  .clockcap { --dh:34px; padding:4px 10px; }
+  .bm-page { display:block; height:auto; padding:10px; }
+  .bm-page > * { margin-bottom:10px; }
+  .bm-top { display:block; padding:10px 12px 12px 0; }
+  .bm-title h1 { font-size:28px; white-space:normal; } .bm-title h1 small { font-size:18px; }
+  .bm-stats { justify-content:flex-start; flex-wrap:wrap; gap:10px; padding:10px 0 0 12px; overflow:visible; }
+  .bm-stat .who2 { display:block; font-size:16px; }
+  .bm-mid { display:block; } .bm-mid > * { margin-bottom:10px; }
+  .bm-chart { height:400px; grid-template-rows:auto minmax(0,1fr) auto; } .bm-chart .bm-key { display:flex; flex-wrap:wrap; font-size:16px; gap:8px; }
+  .bm-head { flex-wrap:wrap; } .bm-head h2, .bm-ph h2 { font-size:24px; } .bm-head h2 small { display:block; margin:2px 0 0; font-size:18px; }
+  .bm-lead { height:520px; grid-template-columns:minmax(0,1fr); }
+  .bm-lead .seg { overflow-x:auto; scrollbar-width:none; max-width:100%; } .bm-lead .seg .btn { flex:none; }
+  .bm-grid .prow1 { flex-wrap:wrap; row-gap:0; padding:0 14px; } .bm-grid .plate { grid-template-rows:auto minmax(0,1fr) auto; }
+  .bm-grid .pname { flex:1 1 100%; }
+  .bm-row .nm { font-size:20px; } .bm-row .nm small { font-size:18px; } .bm-row .vl { font-size:22px; }
+  .bm-ph { flex-wrap:wrap; } .bm-ph span { font-size:18px; }
+  .bm-grid { height:auto; --ph:auto; grid-template-columns:minmax(0,1fr) !important; }
+  .bm-grid .plate { height:230px; }
+  #note { flex:1 1 100%; font-size:16px; }
+}
 </style></head><body>
 <div class="bm-page">
   <header class="bm-top panel">
@@ -122,9 +150,10 @@ function chart() {
     s += `<rect x="${x + bw * .12}" y="${T + ih - h}" width="${Math.max(1, bw * .76)}" height="${h}" fill="${sel ? "#DDC4A5" : "#8B949C"}" opacity="${sel ? 1 : .55}"/>`;
     if (ind[y]) { const r = Math.max(3, Math.min(14, bw * .48)) * (0.55 + 0.45 * ind[y] / maxI);   // a band of its own: inductees ran that year
       s += `<circle cx="${x + bw / 2}" cy="${16 + band / 2}" r="${r}" fill="#2384BD" stroke="#0a0f10" stroke-width="2" filter="drop-shadow(0 0 4px rgba(35,132,189,.8))"/>`; }
-    if (y === 2001) s += `<text x="${W - R}" y="${T + ih - 8}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Segoe UI">No Maine count after 2000</text>`;
+    if (y === 2001) s += `<text x="${W - R}" y="${T + ih - 8}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Segoe UI">${W < 520 ? "No count after 2000" : "No Maine count after 2000"}</text>`;
     s += `<rect class="hit" data-y="${y}" x="${x}" y="${T}" width="${bw}" height="${ih}" fill="transparent" style="cursor:pointer"><title>${y}: ${m} Maine finishers${ind[y] ? ", " + ind[y] + " inductee finishes" : ""}${y > 2000 ? " (Maine count from the B.A.A. file ends in 2000)" : ""}</title></rect>`; });
-  const step = st.boom ? 5 : 10;
+  /* a year label needs about 64 px: a narrow chart labels every 20, 30 or 50 years */
+  let step = st.boom ? 5 : 10; while (bw * step < 64) step = step < 10 ? 10 : step === 10 ? 20 : step === 20 ? 30 : 50;
   yrs.forEach((y, i) => { if (y % step === 0) s += `<text x="${L + i * bw + bw / 2}" y="${H - 10}" text-anchor="middle" fill="#DDC4A5" font-size="22" font-family="Bahnschrift,Segoe UI">${y}</text>`; });
   s += `<text x="${L - 10}" y="${16 + band / 2 + 8}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Segoe UI">Hall</text>`;
   s += `</svg>`; fig.innerHTML = s;

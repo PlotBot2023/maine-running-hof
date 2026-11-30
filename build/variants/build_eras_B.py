@@ -23,6 +23,7 @@ from urllib.parse import quote
 
 import sys as _sys  # noqa: E402
 _sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
 from face_frame import FRAME_JS, faces_attr  # noqa: E402
 
 
@@ -178,7 +179,7 @@ def main() -> int:
             .replace("@@CLASSREAD@@", html.escape(f"{len(cls)} classes, {n_ind} inducted"))
             .replace("@@Y0@@", str(cls[0]["year"])).replace("@@Y1@@", str(cls[-1]["year"]))
             .replace("@@R0@@", str(river[0]["year"])).replace("@@R1@@", str(river[-1]["year"])))
-    (OUT / "eras_B.html").write_text(page.replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf-8")
+    (OUT / "eras_B.html").write_text(with_phone(page, "eras_B").replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf-8")
     print("wrote", OUT / "eras_B.html", len(page), "bytes;", len(river), "river years,", len(cls), "classes")
     return 0
 

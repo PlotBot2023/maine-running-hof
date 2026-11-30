@@ -37,6 +37,28 @@
 @media (max-height:820px) { .cc-title h1 { font-size:34px; } .cc-stat .clockcap { --dh:34px; padding:4px 10px; } .cc-stat .who2 { display:none; }
   .cc-chart .cc-key { display:none; } .cc-chart { grid-template-rows:auto minmax(0,1fr); } }
 @media (max-width:1500px) { .cc-stat:nth-child(n+4) { display:none; } }
+/* ---------- a phone (the owner, 2026-11-30: "Make the phone version viewable"): one column that scrolls; each panel
+   keeps a set height, so the fitting that pages its contents works as on a desktop ---------- */
+@media (max-width:760px) {
+  html, body { height:auto; overflow:visible; overflow-x:hidden; }
+  body { font-size:20px; }
+  .bar { position:sticky; bottom:0; z-index:4; flex-wrap:wrap; gap:8px; padding:8px 10px; }
+  .btn { min-height:44px; padding:0 16px; }
+  .sign { font-size:20px; }
+  .clockcap { --dh:34px; padding:4px 10px; }
+  .cc-page { display:block; height:auto; padding:10px; }
+  .cc-page > * { margin-bottom:10px; }
+  .cc-top { display:block; padding:10px 12px 12px 0; }
+  .cc-title h1 { font-size:28px; white-space:normal; } .cc-title h1 small { font-size:18px; }
+  .cc-stats { justify-content:flex-start; flex-wrap:wrap; gap:10px; padding:10px 0 0 12px; overflow:visible; }
+  .cc-stat, .cc-stat:nth-child(n+4) { display:flex; } .cc-stat .who2 { display:block; font-size:16px; }
+  .cc-mid { display:block; } .cc-mid > * { margin-bottom:10px; }
+  .cc-chart { height:460px; grid-template-rows:auto minmax(0,1fr) auto; } .cc-chart .cc-key { display:flex; font-size:16px; gap:8px; }
+  .cc-side { height:560px; }
+  .cc-head h2, .cc-side h2 { font-size:24px; } .cc-head h2 small { display:block; margin:2px 0 0; font-size:18px; }
+  .cc-row .nm { font-size:20px; } .cc-row .nm small { font-size:18px; }
+  .cc-note { flex:1 1 100%; font-size:16px; }
+}
 </style></head><body>
 <div class="cc-page">
   <header class="cc-top panel">
@@ -101,11 +123,13 @@ function draw() {
   let s = `<svg viewBox="0 0 ${W} ${H}">`;
   if (m.held) s += `<rect x="${X(m.held[0] - 0.5)}" y="${T}" width="${X(m.held[1] + 0.5) - X(m.held[0] - 0.5)}" height="${H - T - B}" fill="rgba(62,142,110,.14)"/>` +
     `<text x="${X(m.held[0] - 0.5) + 8}" y="${T + 26}" fill="#8fd1b2" font-size="22" font-family="Segoe UI" font-weight="700">Held their level</text>`;
-  for (let g = g0; g <= g1 + 1e-9; g += 0.05) { const y = Y(g);
+  /* a grade label needs about 30 px: a short chart labels every 10 or 20 points */
+  let gs = 0.05; while ((H - T - B) / ((g1 - g0) / gs) < 30) gs *= 2;
+  for (let g = Math.ceil(g0 / gs - 1e-9) * gs; g <= g1 + 1e-9; g += gs) { const y = Y(g);
     s += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="rgba(233,221,200,.12)"/><text x="${L - 10}" y="${y + 7}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Bahnschrift,Segoe UI">${Math.round(g * 100)}%</text>`; }
   const step = (a1 - a0) > 30 ? 10 : 5;
   for (let a = Math.ceil(a0 / step) * step; a <= a1; a += step) s += `<text x="${X(a)}" y="${H - 12}" text-anchor="middle" fill="#DDC4A5" font-size="22" font-family="Bahnschrift,Segoe UI">${a}</text>`;
-  s += `<text x="${W - R}" y="${H - 12}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Segoe UI">age</text>`;
+  s += `<text x="${W - R}" y="${H - 12}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Segoe UI">${W < 520 ? "" : "age"}</text>`;
   /* the typical line, broken where a year has no typical value */
   let path = "", prev = null;
   for (const t of m.typ) { path += (prev !== null && t.age - prev === 1 ? "L" : "M") + `${X(t.age)},${Y(t.g)}`; prev = t.age; }
