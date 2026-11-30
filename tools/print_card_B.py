@@ -337,7 +337,7 @@ body { font: 600 14pt/1.25 var(--body); -webkit-print-color-adjust: exact; print
   background: radial-gradient(circle at 34% 28%, #fbf3e3 0, #E9DDC8 26%, var(--a2) 64%, color-mix(in srgb, var(--a2) 60%, #000) 100%);
   box-shadow: 0 0 0 3px #0a0f10, 0 0 0 5px var(--a1), 0 0 18px color-mix(in srgb, var(--a1) 70%, transparent),
     inset 0 -5px 9px rgba(0,0,0,.35), inset 0 3px 3px rgba(255,255,255,.65), 0 6px 12px rgba(0,0,0,.6); }
-.medal svg { width: 38px; height: 38px; }
+.medal svg { width: 54px; height: 54px; }
 .hof { display: grid; gap: 5px; min-width: 0; }
 .hof b { display: block; overflow: hidden; font: 700 25pt/1 var(--disp); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); white-space: nowrap;
   text-shadow: 0 2px 0 rgba(0,0,0,.55), 0 0 18px color-mix(in srgb, var(--a1) 45%, transparent); }
@@ -494,7 +494,8 @@ const crest = (look, hue, label, id, hero) => {
 /* the banner (the owner, 2026-11-29: "banner should be simpler, these should be details", "more polish and presence,
    pop, depth and character"): the Hall's name and the class year; the achievement lines go to the highlights below */
 (function () {
-  const runner = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="30" cy="9" r="5" fill="#14201B"/><path d="M27 16l-8 7 4 9-7 9M27 16l6 9 8 1M23 32l9 3 2 10M19 23l-9 1" fill="none" stroke="#14201B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  /* the Hall medallion: a Maine white pine in a laurel wreath (the owner, 2026-11-30, of the stick-figure runner: "terrible choice") */
+  const runner = '<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="#14201B"><ellipse cx="19.4" cy="42.9" rx="1.9" ry="4.9" transform="rotate(132 19.4 42.9)"/><ellipse cx="13.7" cy="40.4" rx="1.9" ry="4.9" transform="rotate(151 13.7 40.4)"/><ellipse cx="9.0" cy="36.2" rx="1.9" ry="4.9" transform="rotate(170 9.0 36.2)"/><ellipse cx="6.0" cy="30.7" rx="1.9" ry="4.9" transform="rotate(189 6.0 30.7)"/><ellipse cx="5.0" cy="24.5" rx="1.9" ry="4.9" transform="rotate(208 5.0 24.5)"/><ellipse cx="6.0" cy="18.3" rx="1.9" ry="4.9" transform="rotate(227 6.0 18.3)"/><ellipse cx="9.0" cy="12.8" rx="1.9" ry="4.9" transform="rotate(246 9.0 12.8)"/><ellipse cx="28.6" cy="42.9" rx="1.9" ry="4.9" transform="rotate(-132 28.6 42.9)"/><ellipse cx="34.3" cy="40.4" rx="1.9" ry="4.9" transform="rotate(-151 34.3 40.4)"/><ellipse cx="39.0" cy="36.2" rx="1.9" ry="4.9" transform="rotate(-170 39.0 36.2)"/><ellipse cx="42.0" cy="30.7" rx="1.9" ry="4.9" transform="rotate(-189 42.0 30.7)"/><ellipse cx="43.0" cy="24.5" rx="1.9" ry="4.9" transform="rotate(-208 43.0 24.5)"/><ellipse cx="42.0" cy="18.3" rx="1.9" ry="4.9" transform="rotate(-227 42.0 18.3)"/><ellipse cx="39.0" cy="12.8" rx="1.9" ry="4.9" transform="rotate(-246 39.0 12.8)"/><path d="M21.5 44.2q2.5 1.6 5 0" fill="none" stroke="#14201B" stroke-width="1.8" stroke-linecap="round"/><path d="M24 8.5l-5.2 7h3l-5.6 7h3.6l-6 7.4h20.4l-6-7.4h3.6l-5.6-7h3z"/><rect x="22.6" y="29.9" width="2.8" height="5.2" rx=".6"/><path d="M24 1.6l.9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1-1.5-1.5 2.1-.3z"/></g></svg>';
   $("head").innerHTML = `<span class="medal">${runner}</span><span class="hof"><b>Maine Running Hall of Fame</b><span class="split"></span><span class="tape"></span></span>` +
     (D.class_year ? `<span class="hbib"><i></i><i></i><i></i><i></i><small>Class of</small><strong>${esc(D.class_year)}</strong></span>` : "");
   D.headline = null;
