@@ -1,0 +1,21 @@
+{
+ "key": "boston marathon",
+ "name": "Boston Marathon",
+ "race_keys": [
+  "boston marathon"
+ ],
+ "years": "1924 to today",
+ "distance_m": 42195,
+ "method": "relation",
+ "relation": 11680552,
+ "anchor": "none",
+ "sources": [
+  {
+   "url": "https://www.openstreetmap.org/relation/11680552",
+   "what": "the course, mapped in OpenStreetMap as a running route"
+  }
+ ],
+ "official": {},
+ "notes": "Hopkinton to Boylston Street, as mapped in OpenStreetMap. The line follows the middle of each road, so it is about 220 m (half of one percent) longer than the measured race line, which cuts every corner. The course has moved over the years: an Ashland start until 1923 and short changes near the finish.",
+ "valid_from": 1924
+}
