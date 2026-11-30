@@ -77,6 +77,25 @@ def photo_data_uri(rel: str, max_side: int = 1500) -> str | None:
     return "data:image/jpeg;base64," + base64.b64encode(raw).decode("ascii")
 
 
+def faces_in(data_uri: str) -> str:
+    """The faces in a photo as "x,y,w,h" fractions of the picture, joined by ";" (the owner, 2026-11-30: the tab must
+    "stop covering his face and important other features"). The card's script keeps its overlays off these boxes.
+    OpenCV's bundled frontal-face finder; an old scan it cannot read gives "" and the card keeps its usual corners."""
+    try:
+        import cv2
+        import numpy as np
+
+        raw = base64.b64decode(data_uri.split(",", 1)[1])
+        im = cv2.imdecode(np.frombuffer(raw, dtype=np.uint8), cv2.IMREAD_GRAYSCALE)
+        h, w = im.shape
+        m = max(24, int(min(h, w) * 0.05))
+        det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_alt2.xml")
+        boxes = det.detectMultiScale(cv2.equalizeHist(im), 1.08, 5, minSize=(m, m))
+        return ";".join(f"{x / w:.4f},{y / h:.4f},{bw / w:.4f},{bh / h:.4f}" for x, y, bw, bh in boxes)
+    except Exception:  # noqa: BLE001 - no OpenCV, or an unreadable picture: the usual corners
+        return ""
+
+
 def lifetime_bests(card: dict) -> list[dict]:
     """The bio's own lifetime bests; a longer distance is always slower than a shorter one (a time that matches a
     shorter distance's is a misread of the sentence and stays off the card)."""
@@ -377,7 +396,7 @@ def front_html(d: dict, n_crests: int) -> str:
         emb = (f'<div class="emblem">{crest_svg(HUES.get(e.get("hue"), SAND), 74, e["name"], rim=a["main"])}'
                f'<b>{esc(e["name"])}</b></div>')
     if d["photo"]:
-        art = f'<div class="photo" style="background-image:url({d["photo"]})"></div>'
+        art = f'<div class="photo" data-faces="{faces_in(d["photo"])}" style="background-image:url({d["photo"]})"></div>'
     else:
         # no photo: a race bib with their name on it, pinned at four corners
         art = (f'<div class="bibwrap"><div class="bib"><i class="pin a"></i><i class="pin b"></i><i class="pin c"></i>'
@@ -461,13 +480,13 @@ def back_html(d: dict, lv: dict) -> str:
             chips += f'<span class="chip more">and {more} more</span>'
         types = f'<div class="chips"><span class="ck">Also</span>{chips}</div>'
 
+    # highlights as bullets (the owner, 2026-11-30: "bullet point highlights with style"): the biography's best lines,
+    # or the story's own sentences when the biography gives none, under the story's title
     story = ""
-    if d["story"] and lv["lines"]:
-        story = (f'<div class="story">{"<h4>" + esc(d["story"].get("title")) + "</h4>" if lv["title"] else ""}'
-                 f'<p>{" ".join(esc(x) for x in d["lines"][:lv["lines"]])}</p></div>')
-    elif d["highlight"] and lv["lines"]:
-        story = ('<div class="story"><h4>From the Hall biography</h4>'
-                 + "".join(f"<p>{esc(x)}</p>" for x in d["highlight"][:lv["lines"]]) + "</div>")
+    bl = bullets_of(d)
+    if bl and lv["lines"]:
+        story = (f'<div class="story">{"<h4>Highlights</h4>" if lv["title"] else ""}<ul>'
+                 + "".join(f"<li>{esc(x)}</li>" for x in bl[:lv["lines"]]) + "</ul></div>")
 
     mp = maine_svg(d["town"], "#B5452A") if lv["map"] else ""
     sources = list(d["sources"])
@@ -515,6 +534,15 @@ body {{ font-family: "Segoe UI", Arial, sans-serif; font-weight: 600; color: {IN
 .tab {{ position: absolute; left: 0; top: .18in; z-index: 2; background: {EVERGREEN_DK}; color: #fff;
   font: 800 14pt/1.1 Rockwell, Georgia, serif; letter-spacing: .02em; padding: .07in .16in .07in .14in;
   border-radius: 0 .2in .2in 0; box-shadow: 0 2px 0 {SAND_LT}, 0 6px 12px rgba(0,0,0,.45) }}
+.tab.at-tr {{ left: auto; right: 0; border-radius: .2in 0 0 .2in; text-align: right; padding: .07in .14in .07in .16in }}
+.tab.at-bl {{ top: auto; bottom: .18in }}
+.tab.at-br {{ top: auto; bottom: .18in; left: auto; right: 0; border-radius: .2in 0 0 .2in; text-align: right; padding: .07in .14in .07in .16in }}
+.medal.at-tl {{ right: auto; left: .14in }}
+.medal.at-bl {{ right: auto; left: .14in; top: auto; bottom: .14in }}
+.medal.at-br {{ top: auto; bottom: .14in }}
+.emblem.at-tr {{ bottom: auto; top: .1in }}
+.emblem.at-tl {{ bottom: auto; top: .1in; right: auto; left: .12in }}
+.emblem.at-bl {{ right: auto; left: .12in }}
 .medal {{ position: absolute; right: .14in; top: .1in; z-index: 2; width: 1.26in; height: 1.26in; border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.28), transparent 55%), {a["medal"]};
   border: 4px solid {SAND}; box-shadow: 0 0 0 2px {INK}, inset 0 0 0 5px rgba(255,255,255,.16), inset 0 0 0 6.5px rgba(0,0,0,.25), 0 8px 16px rgba(0,0,0,.5);
@@ -572,19 +600,19 @@ body {{ font-family: "Segoe UI", Arial, sans-serif; font-weight: 600; color: {IN
 .tiles.n0 {{ display: none }} .tiles.n1 {{ grid-template-columns: 1fr }} .tiles.n2 {{ grid-template-columns: 1fr 1fr }}
 .tiles.n3, .tiles.n6 {{ grid-template-columns: repeat(3, 1fr) }}
 .tile {{ background: #fff; border: 2px solid {SLATE}; border-left: .08in solid {a["band"]}; border-radius: .06in;
-  padding: .03in .06in .04in .08in; display: flex; flex-direction: column }}
+  padding: .03in .06in .04in .06in; display: flex; flex-direction: column; align-items: center; text-align: center; justify-content: center }}
 .tile b {{ font: 700 25pt/1 Bahnschrift, "Arial Narrow", sans-serif; font-stretch: condensed; color: {EVERGREEN_DK} }}
 .tile span {{ font: 700 14pt/1.05 "Segoe UI", Arial, sans-serif; color: {SLATE_DK} }}
 .place {{ display: flex; gap: .1in; align-items: stretch }}
 .mainemap {{ flex: 0 0 auto; width: 1.0in; height: auto; align-self: center }}
 .pcol {{ flex: 1 1 auto; display: flex; flex-direction: column; gap: .05in; min-width: 0 }}
 .sig {{ background: #fff; border: 2px solid {a["band"]}; border-radius: .06in; padding: .04in .1in; display: flex;
-  align-items: center; gap: .1in }}
+  align-items: center; justify-content: center; gap: .1in }}
 .sig .k {{ display: block; font: 700 14pt/1.1 "Segoe UI", Arial, sans-serif; color: {SLATE_DK} }}
 .sig b {{ display: block; font: 800 15pt/1.15 Rockwell, Georgia, serif; color: {INK} }}
 .sig em {{ font: 700 34pt/1 Bahnschrift, "Arial Narrow", sans-serif; font-stretch: condensed; font-style: normal; color: {EVERGREEN_DK} }}
 .bq {{ background: {SLATE}; color: #fff; border-radius: .06in; padding: .04in .1in; display: flex; align-items: center;
-  gap: .07in }}
+  justify-content: center; gap: .07in }}
 .bq b {{ font: 700 26pt/1 Bahnschrift, "Arial Narrow", sans-serif; font-stretch: condensed; color: #fff }}
 .bq span {{ font: 700 14pt/1.05 "Segoe UI", Arial, sans-serif; color: {SAND}; margin-right: .08in }}
 .sec {{ display: flex; align-items: baseline; gap: .1in; white-space: nowrap; border-bottom: 2px solid {EVERGREEN}; padding-bottom: .02in }}
@@ -602,9 +630,14 @@ table.bests {{ width: 100%; border-collapse: collapse; font: 700 14pt/1.2 "Segoe
   padding: .05in .12in; box-shadow: inset 0 1px 0 rgba(255,255,255,.3) }}
 .chip.more {{ background: {SLATE} }}
 .story {{ background: #fff; border-left: .08in solid {a["main"]}; border-radius: .06in; padding: .06in .12in }}
-.story h4 {{ font: 800 15pt/1.15 Rockwell, Georgia, serif; color: {EVERGREEN_DK} }}
-.story p {{ font: 600 14pt/1.22 "Segoe UI", Arial, sans-serif; margin-top: .03in }}
-.back footer {{ flex: 0 0 auto; padding: .05in .16in .08in; font: 600 14pt/1.15 "Segoe UI", Arial, sans-serif; color: {SLATE};
+.story h4 {{ font: 800 15pt/1.15 Rockwell, Georgia, serif; color: {EVERGREEN_DK}; padding-left: .3in }}
+.story ul {{ list-style: none; margin: .04in 0 0; padding: 0 }}
+.story li {{ position: relative; font: 600 13.5pt/1.2 "Segoe UI", Arial, sans-serif; padding: .04in 0 .04in .3in;
+  border-top: 1px solid {SAND} }}
+.story li:first-child {{ border-top: 0 }}
+.story li::before {{ content: ""; position: absolute; left: .07in; top: calc(.04in + .6em - .06in); width: .12in; height: .12in;
+  background: {a["main"]}; transform: rotate(45deg); box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px {a["main"]} }}
+.back footer {{text-align: center;  flex: 0 0 auto; padding: .05in .16in .08in; font: 600 14pt/1.15 "Segoe UI", Arial, sans-serif; color: {SLATE};
   border-top: 2px solid {SAND} }}
 """
 
@@ -621,6 +654,49 @@ def cut_marks() -> str:
     return "".join(out)
 
 
+PLACE_JS = """
+/* Keep the tab, the Class-of medal and the emblem off the faces in the photo: every way of giving the three a
+   corner each is scored by how much face it covers, at three photo heights; the least covering wins, and a tie
+   keeps the usual corners (tab top left, medal top right, emblem bottom right). */
+(function () {
+  const ph = document.querySelector('.front .photo'); if (!ph || !ph.dataset.faces) return;
+  const art = ph.parentElement, A = art.getBoundingClientRect();
+  const img = new Image();
+  img.onload = () => {
+    const faces = ph.dataset.faces.split(';').map(f => f.split(',').map(Number));
+    const els = ['tab', 'medal', 'emblem'].map(c => art.querySelector('.' + c)).filter(Boolean);
+    const corners = ['tl', 'tr', 'bl', 'br'], usual = { tab: 'tl', medal: 'tr', emblem: 'br' };
+    const kind = e => ['tab', 'medal', 'emblem'].find(c => e.classList.contains(c));
+    const set = (e, c) => { corners.forEach(k => e.classList.remove('at-' + k)); if (c !== usual[kind(e)]) e.classList.add('at-' + c); };
+    const box = {};
+    els.forEach(e => { box[kind(e)] = {}; corners.forEach(c => { set(e, c); const r = e.getBoundingClientRect();
+      box[kind(e)][c] = [r.left - A.left, r.top - A.top, r.width, r.height]; }); });
+    const s = Math.max(A.width / img.naturalWidth, A.height / img.naturalHeight), dw = img.naturalWidth * s, dh = img.naturalHeight * s;
+    const faceBoxes = py => faces.map(([x, y, w, h]) => {           /* a head is wider and taller than its face */
+      const gx = w * dw * 0.35, gt = h * dh * 0.45, gb = h * dh * 0.3;
+      return [(A.width - dw) * 0.5 + x * dw - gx, (A.height - dh) * py + y * dh - gt, w * dw + 2 * gx, h * dh + gt + gb]; });
+    const over = (a, b) => Math.max(0, Math.min(a[0] + a[2], b[0] + b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[1] + a[3], b[1] + b[3]) - Math.max(a[1], b[1]));
+    const perms = []; (function go(i, used, cur) { if (i === els.length) return perms.push(cur.slice());
+      corners.forEach(c => { if (!used.includes(c)) go(i + 1, used.concat(c), cur.concat(c)); }); })(0, [], []);
+    let best = null;
+    for (const py of [0.22, 0.08, 0.4, 0]) { const fb = faceBoxes(py);
+      for (const pm of perms) {
+        let cover = 0, moved = 0;
+        pm.forEach((c, i) => { const k = kind(els[i]); fb.forEach(f => cover += over(box[k][c], f)); moved += c !== usual[k]; });
+        /* a face cut off by the frame is as bad as a face under a badge */
+        fb.forEach(f => { const vis = over(f, [0, 0, A.width, A.height]); cover += f[2] * f[3] - vis; });
+        const score = cover * 1000 + moved * 10 + (py !== 0.22);
+        if (!best || score < best.score) best = { score, pm, py };
+      } }
+    best.pm.forEach((c, i) => set(els[i], c));
+    ph.style.backgroundPosition = 'center ' + (best.py * 100) + '%';
+    document.body.dataset.placed = best.pm.join(',') + ' y' + best.py;
+  };
+  img.src = ph.style.backgroundImage.slice(5, -2);
+})();
+"""
+
+
 def page_html(d: dict, lv: dict) -> str:
     marks = cut_marks()
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
@@ -628,7 +704,39 @@ def page_html(d: dict, lv: dict) -> str:
 <body><div class="sheet">
 <div class="slot">{front_html(d, lv["crests"])}{marks}</div>
 <div class="slot">{back_html(d, lv)}{marks}</div>
-</div></body></html>"""
+</div><script>{PLACE_JS}</script></body></html>"""
+
+
+def short_points(text: str) -> list[str]:
+    """One sentence as bullet-length points: split at semicolons, and a long clause keeps its main part (up to the
+    first comma) when that part can stand alone. No word is rewritten; a point is always the biography's own words."""
+    out = []
+    for part in re.split(r";\s+", text.strip()):
+        part = part.strip().rstrip(".")
+        if len(part) > 72:
+            head = part.split(", ")[0]
+            if len(head) >= 24:
+                part = head
+        if part:
+            out.append(part[0].upper() + part[1:])
+    return out
+
+
+def bullets_of(d: dict) -> list[str]:
+    """The back's bullets: the story's title first, then the biography's best lines as short points (the story's own
+    sentences when the biography gives none). Nothing repeats the headline above them."""
+    out = []
+    if d["story"] and d["story"].get("title"):
+        out.append(d["story"]["title"])
+    for line in (d["highlight"] or d["lines"] or []):
+        out += short_points(line)
+    seen, keep = {re.sub(r"\W+", "", (d.get("headline") or "").lower())[:40]}, []
+    for b in out:
+        k = re.sub(r"\W+", "", b.lower())[:40]
+        if k and k not in seen:
+            seen.add(k)
+            keep.append(b)
+    return keep
 
 
 def levels(d: dict):
@@ -636,10 +744,12 @@ def levels(d: dict):
     lifetime bests down to two, then the second story sentence; the headline, numbers, signature race, map, story
     and Boston stay."""
     has_story = bool(d["story"] and d["lines"])
-    base = {"lines": min(2, len(d["lines"])) if has_story else max(1, min(4, len(d["highlight"]))), "bests": 5, "types": 6, "extra": not has_story,
+    base = {"lines": max(1, min(5, len(bullets_of(d)))), "bests": 5, "types": 6, "extra": not has_story,
             "headline": True, "map": True, "tiles": 4 if has_story else 6, "crests": 3, "title": True}
+    # the bullets outlast the lifetime bests: the bests are on the certificate and the race plate too
     steps = [{}, {"types": 4}, {"types": 3}, {"bests": 4}, {"types": 2}, {"bests": 3}, {"types": 0}, {"tiles": 4},
-             {"bests": 2}, {"lines": 3}, {"lines": 2}, {"lines": 1}, {"bests": 1}, {"title": False}, {"bests": 0}, {"lines": 0}, {"headline": False}]
+             {"bests": 2}, {"lines": 4}, {"bests": 1}, {"bests": 0}, {"lines": 3}, {"lines": 2}, {"title": False},
+             {"lines": 1}, {"lines": 0}, {"headline": False}]
     lv = dict(base)
     for st in steps:
         lv.update(st)
