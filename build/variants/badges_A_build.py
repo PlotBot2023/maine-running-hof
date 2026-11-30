@@ -16,6 +16,7 @@ from pathlib import Path
 
 import sys as _sys  # noqa: E402
 _sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
 from face_frame import FRAME_JS, faces_attr  # noqa: E402
 
 
@@ -471,7 +472,7 @@ def main():
             "family": FAMILY_WORD}
     tpl = (HERE / "badges_A_template.html").read_text(encoding="utf8")
     out = tpl.replace("/*__DATA__*/", "const D = " + json.dumps(data, ensure_ascii=False) + ";").replace("<!--__DEFS__-->", DEFS).replace("/*__TOPO__*/", topo_uri())
-    (HERE / "badges_A.html").write_text(out.replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf8")
+    (HERE / "badges_A.html").write_text(with_phone(out, "badges_A").replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf8")
     print("wrote", HERE / "badges_A.html", len(out) // 1024, "KB;", len(people), "plates;", len(marks), "marks")
 
 

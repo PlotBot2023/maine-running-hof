@@ -18,6 +18,7 @@ from pathlib import Path
 
 import sys as _sys  # noqa: E402
 _sys.path.insert(0, str(Path(__file__).resolve().parent))
+from phone_css import with_phone  # noqa: E402
 from face_frame import FRAME_JS, faces_attr  # noqa: E402
 
 
@@ -863,5 +864,5 @@ window.addEventListener('load',fit);
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "eras_A.html").write_text(build().replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf-8")
+    (OUT / "eras_A.html").write_text(with_phone(build(), "eras_A").replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf-8")
     print("wrote", OUT / "eras_A.html")
