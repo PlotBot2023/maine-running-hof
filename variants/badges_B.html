@@ -295,6 +295,19 @@ table.twin{width:100%; border-collapse:collapse; font-size:24px}
   .medal .shine{display:none}
 }
 .sr{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ---------- a phone (phone_css.py): one column that scrolls ---------- */
+@media (max-width:760px){
+html,body{height:auto!important;overflow:visible!important;overflow-x:hidden!important}
+
+.app{display:block!important;height:auto!important;padding:10px!important}
+.banner{display:flex!important;flex-wrap:wrap;height:auto!important;gap:8px;padding:10px 10px 22px 20px!important}
+.banner h1{font-size:28px;white-space:normal;flex:1 1 100%}
+.banner .tray,.banner .stats{flex-wrap:wrap;max-width:100%}
+main{display:block!important;margin-top:10px}
+main>#grid{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:none!important;grid-auto-rows:540px;height:auto!important;gap:10px;margin-bottom:10px}
+main>.case{height:820px}
+}
 </style>
 </head>
 <body>

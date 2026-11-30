@@ -298,6 +298,16 @@ body.few .nm{font-size:calc(var(--name) + 6px)}
 .nt li::before{content:"";position:absolute;left:4px;top:.42em;width:18px;height:18px;border-radius:50%;background:var(--wood);
   border:2px solid #0A1222;box-shadow:0 0 10px -2px var(--wood)}
 @media (max-height:899px){ .nt{--ntf:26px} }
+
+/* ---------- a phone (phone_css.py): one column that scrolls ---------- */
+@media (max-width:760px){
+html,body{height:auto!important;overflow:visible!important;overflow-x:hidden!important}
+
+.page{display:block!important;height:auto!important;padding:10px!important}
+.page>.who{height:940px;margin-bottom:10px}
+.page>.race{height:900px}
+.race .head{flex-wrap:wrap;gap:8px}.race .legend{flex-wrap:wrap}
+}
 </style>
 </head>
 <body class="">

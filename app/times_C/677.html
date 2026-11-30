@@ -360,6 +360,19 @@ dialog .drow .close { margin-top:0; }
   .plate i:nth-of-type(1), .plate i:nth-of-type(2) { top:56px; }
 }
 
+
+/* ---------- a phone (phone_css.py): one column that scrolls ---------- */
+@media (max-width:760px){
+html,body{height:auto!important;overflow:visible!important;overflow-x:hidden!important}
+
+.page{display:block!important;height:auto!important;padding:10px!important}
+.hdr{display:block!important;height:auto!important;padding-bottom:20px}
+.hdr .bib{margin-bottom:8px}.hdr .crests{flex-wrap:wrap;justify-content:flex-start;margin-top:8px}
+.main{display:block!important}
+.main>.shelf{height:820px;margin:10px 0}
+.main>.torch{height:640px;margin-bottom:10px}
+.main>#strip{height:auto;min-height:240px}
+}
 </style></head>
 <body>
 <svg class="ground" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1920 1080" id="topo"></svg>
