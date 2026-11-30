@@ -58,6 +58,32 @@
 @media (max-width:1620px) { .co-stat:nth-child(n+4) { display:none; } }
 @media (max-width:1500px) { .co-mid, .co-mid.tall { grid-template-columns:minmax(0,1fr) minmax(360px,30vw); }
   .co-mid.tall { grid-template-columns:minmax(260px,.6fr) minmax(0,1fr) minmax(340px,28vw); } }
+/* ---------- a phone (the owner, 2026-11-30: "Make the phone version viewable"): one column that scrolls; each panel
+   keeps a set height, so the fitting that pages its contents works as on a desktop ---------- */
+@media (max-width:760px) {
+  html, body { height:auto; overflow:visible; overflow-x:hidden; }
+  body { font-size:20px; }
+  .bar { position:sticky; bottom:0; z-index:4; flex-wrap:wrap; gap:8px; padding:8px 10px; }
+  .btn { min-height:44px; padding:0 16px; }
+  .sign { font-size:20px; }
+  .clockcap { --dh:34px; padding:4px 10px; }
+  .co-page { display:block; height:auto; padding:10px; }
+  .co-page > * { margin-bottom:10px; }
+  .co-top { display:block; padding:10px 12px 12px 0; }
+  .co-title h1 { font-size:28px; white-space:normal; } .co-title h1 small { font-size:18px; }
+  .co-pick { margin:10px 0 10px 12px; flex-wrap:wrap; }
+  .co-stats { justify-content:flex-start; flex-wrap:wrap; gap:10px; padding-left:12px; overflow:visible; }
+  .co-stat, .co-stat:nth-child(n+4) { display:flex; } .co-stat .who2 { display:block; font-size:16px; }
+  .co-mid, .co-mid.tall { display:block; }
+  .co-mid > * { margin-bottom:10px; }
+  .co-map { height:440px; } .co-prof { height:360px; } .co-side { height:560px; }
+  .co-box h2, .co-side h2 { font-size:24px; } .co-box h2 small, .co-side h2 small { display:block; margin:2px 0 0; font-size:18px; }
+  .co-read { display:block; font-size:18px; }
+  .co-box { grid-template-rows:auto minmax(0,1fr) auto; }
+  .co-twin, .co-mid.tall .co-twin { height:520px; }
+  .co-row .bt small { display:none; } .co-row .nm { font-size:20px; } .co-row .nm small, .co-chk, .co-chk h3, .co-chk b { font-size:18px; }
+  .co-note { white-space:normal; flex:1 1 100%; font-size:16px; }
+}
 </style></head><body>
 <div class="co-page">
   <header class="co-top panel">
@@ -153,7 +179,7 @@ function drawProfile(c) {
   const nm = Math.floor(total / MI), ev = nm > 12 ? ((W - L - R) / nm < 62 ? 5 : 2) : 1, word = (W - L - R) / nm * ev >= 110;
   g += TX(X(0), H - 12, "Start", { a: "start" });
   for (let m = ev; m <= nm; m += ev) { g += `<line x1="${X(m * MI)}" x2="${X(m * MI)}" y1="${H - B}" y2="${H - B + 8}" stroke="${SAND}"/>` + TX(X(m * MI), H - 12, (word ? "Mile " : "") + m, { a: "middle" }); }
-  if (!word) g += TX(W - R, Tp - 14, "miles along the course →", { a: "end", ff: "Segoe UI" });
+  if (!word && W >= 520) g += TX(W - R, Tp - 14, "miles along the course →", { a: "end", ff: "Segoe UI" });
   const pts = c.profile.map(p => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(" L");
   g += `<path d="M${X(0)},${Y(0)} L${pts} L${X(total)},${Y(0)} Z" fill="url(#ar)"/><path d="M${pts}" fill="none" stroke="${CY}" stroke-width="4" stroke-linejoin="round"/>`;
   const sa = c.steepest_mile * MI, seg = c.profile.filter(p => p[0] >= sa - 1 && p[0] <= sa + 201);
