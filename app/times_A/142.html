@@ -436,6 +436,28 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
 .pname { font-size:var(--pn); line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
 .prow2 { align-self:center; padding:0 4px; }
 .mat { justify-content:center; justify-self:center; max-width:100%; }
+/* ---------- soft accents to break up the green (the owner, 2026-11-29: "break up the green with some accents and
+   details", "soft"): each plate wears a whisper of its own race's logo colour, the panels a gentle tint each ---------- */
+.plate.rc::after { content:""; position:absolute; left:18px; right:18px; top:9px; height:3px; border-radius:2px; pointer-events:none;
+  background:linear-gradient(90deg, transparent, color-mix(in srgb, var(--rc) 70%, transparent) 18%, color-mix(in srgb, var(--rc) 70%, transparent) 82%, transparent); }
+.plate.rc { background-image:
+    radial-gradient(300px 150px at 100% 0%, color-mix(in srgb, var(--rc) 18%, transparent), transparent 70%),
+    radial-gradient(circle at 16px 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at 16px calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    repeating-linear-gradient(90deg, #DDC4A5 0 30px, transparent 30px 52px),
+    linear-gradient(180deg, #2a3237 0 9px, transparent 9px),
+    linear-gradient(180deg, rgba(233,221,200,.07), transparent 30%),
+    linear-gradient(160deg, #233330 0%, #1b2624 50%, #1a2329 100%);
+  background-size: auto, auto, auto, auto, auto, 100% 5px, auto, auto, auto; background-repeat: no-repeat;
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 2px, 0 0, 0 0, 0 0;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px color-mix(in srgb, var(--rc) 22%, transparent), 0 14px 28px rgba(0,0,0,.5); }
+.portrait { background-image: radial-gradient(420px 220px at 0% 0%, rgba(74,120,145,.20), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.crests { box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px rgba(74,120,145,.30), 0 18px 36px rgba(0,0,0,.48); }
+.bests { background-image: radial-gradient(600px 140px at 50% 0%, rgba(221,196,165,.10), transparent 70%), linear-gradient(180deg, #212b28 0%, #1a2321 60%, #182124 100%); }
+.story { background-image: radial-gradient(380px 200px at 100% 100%, rgba(200,135,74,.10), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.bar { background-image: linear-gradient(90deg, rgba(74,120,145,.10), transparent 30%, transparent 70%, rgba(221,196,165,.08)), linear-gradient(180deg, #1f2b28, #172024); }
 </style>
 </head>
 <body>
@@ -822,7 +844,7 @@ function plateHTML(f, i, span) {
   const sign = f.dist ? `<span class="sign">${esc(f.dist)}</span>` : "";
   const town = f.town ? `<span class="town">${esc(f.town)}</span>` : "";
   const ap = f.age_words ? `<span class="ap">${f.ag_first ? LAUREL : ""}${esc(f.age_words)}</span>` : "";
-  return `<article class="plate draw${span ? " span2" : ""}" style="--i:${i}" title="${esc(note)}">
+  return `<article class="plate draw${span ? " span2" : ""}${f.rc ? " rc" : ""}" style="--i:${i}${f.rc ? ";--rc:" + f.rc : ""}" title="${esc(note)}">
     <div class="prow1"><h3 class="pname">${esc(f.name)}</h3></div>
     <div class="prow2">${disc}<div class="where">${sign}${town}</div>
       <span class="clockcap">${seg7(f.time, "Time " + spoken(f.time))}</span></div>

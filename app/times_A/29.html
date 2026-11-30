@@ -436,6 +436,28 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
 .pname { font-size:var(--pn); line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
 .prow2 { align-self:center; padding:0 4px; }
 .mat { justify-content:center; justify-self:center; max-width:100%; }
+/* ---------- soft accents to break up the green (the owner, 2026-11-29: "break up the green with some accents and
+   details", "soft"): each plate wears a whisper of its own race's logo colour, the panels a gentle tint each ---------- */
+.plate.rc::after { content:""; position:absolute; left:18px; right:18px; top:9px; height:3px; border-radius:2px; pointer-events:none;
+  background:linear-gradient(90deg, transparent, color-mix(in srgb, var(--rc) 70%, transparent) 18%, color-mix(in srgb, var(--rc) 70%, transparent) 82%, transparent); }
+.plate.rc { background-image:
+    radial-gradient(300px 150px at 100% 0%, color-mix(in srgb, var(--rc) 18%, transparent), transparent 70%),
+    radial-gradient(circle at 16px 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at 16px calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    repeating-linear-gradient(90deg, #DDC4A5 0 30px, transparent 30px 52px),
+    linear-gradient(180deg, #2a3237 0 9px, transparent 9px),
+    linear-gradient(180deg, rgba(233,221,200,.07), transparent 30%),
+    linear-gradient(160deg, #233330 0%, #1b2624 50%, #1a2329 100%);
+  background-size: auto, auto, auto, auto, auto, 100% 5px, auto, auto, auto; background-repeat: no-repeat;
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 2px, 0 0, 0 0, 0 0;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px color-mix(in srgb, var(--rc) 22%, transparent), 0 14px 28px rgba(0,0,0,.5); }
+.portrait { background-image: radial-gradient(420px 220px at 0% 0%, rgba(74,120,145,.20), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.crests { box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px rgba(74,120,145,.30), 0 18px 36px rgba(0,0,0,.48); }
+.bests { background-image: radial-gradient(600px 140px at 50% 0%, rgba(221,196,165,.10), transparent 70%), linear-gradient(180deg, #212b28 0%, #1a2321 60%, #182124 100%); }
+.story { background-image: radial-gradient(380px 200px at 100% 100%, rgba(200,135,74,.10), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.bar { background-image: linear-gradient(90deg, rgba(74,120,145,.10), transparent 30%, transparent 70%, rgba(221,196,165,.08)), linear-gradient(180deg, #1f2b28, #172024); }
 </style>
 </head>
 <body>
@@ -492,7 +514,7 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
 </div>
 
 <script>
-const D = {"pid": 29, "name": "Roland Dyer", "class_year": 1990, "kind": "person", "town": "Winslow, Maine", "school": "Winslow High School", "occupation": "Worked at Sears at Cooks Corner in Brunswick", "photo": null, "photo_link": "", "photo_alt": "Photo of Roland Dyer", "badges": [], "story": null, "notable": ["Known as Maine's pioneer of road racing; organized scores of annual road races through the 1960s and early 1970s", "Competed in the same races he directed and published The Pine Tree Road Runner newsletter at his own expense", "Appointed Maine AAU state long distance running chairman after 1963", "Kept entry fees at the standard $1 and ran a point system of his own design", "Encouraged women to enter his races and put on women's-only races years before this became common", "Died in 1971 at age 30 after being struck by a car in the Sears parking lot in Brunswick"], "about": [["1941", "Born 1941, lived to 1971"], ["Home", "Winslow, Maine"], ["School", "Winslow High School"], ["Work", "Worked at Sears at Cooks Corner in Brunswick"], ["Called", "A Little Guy with a Big Heart, Maine's pioneer of road racing"]], "finishes": [{"name": "July 31, 1964 creep in.", "edition": "", "raw": "July 31, 1964 creep in.", "year": 1964, "date": "1964-07-31", "town": "", "dist": "", "time": "19:36", "secs": 1176, "age_words": "", "age": null, "ag_first": false, "boston": false, "z": -0.43, "heat": "#F7EC94", "heat_words": "Near the middle", "step": 3, "beat_words": "beat 3 of 10", "field": 10, "beat": 3}, {"name": "5K, Ken Dion, 934-2242. (+Y)", "edition": "", "raw": "5K, Ken Dion, 934-2242. (+Y)", "year": 1996, "date": "1996-08-18", "town": "Heath.", "dist": "5K", "time": "26:13", "secs": 1573, "age_words": "", "age": null, "ag_first": false, "boston": false, "z": -0.84, "heat": "#E9CD6B", "heat_words": "In the pack", "step": 2, "beat_words": "beat 2 of 11", "field": 11, "beat": 2}], "bests": [], "stats": [{"v": "2", "wide": "race finishes", "narrow": "finishes"}, {"v": "5", "wide": "runners beaten", "narrow": "beaten"}, {"v": "2", "wide": "years racing", "narrow": "years"}], "story_times": [], "years": [1964, 1996], "mode": "few", "aside": {"volume": 0, "dupes": 0, "bio": 0, "why": {}}, "heat": ["#E8574F", "#F39B44", "#E9CD6B", "#F7EC94", "#FFFFFF", "#D1F2D3", "#90E199", "#6DC97A", "#389E4C"], "heat_words": ["In the pack", "In the pack", "In the pack", "Near the middle", "Middle of the field", "Ahead of the middle", "Well ahead", "Far ahead", "Front of the field"], "neutral": "#A9C6D6"};
+const D = {"pid": 29, "name": "Roland Dyer", "class_year": 1990, "kind": "person", "town": "Winslow, Maine", "school": "Winslow High School", "occupation": "Worked at Sears at Cooks Corner in Brunswick", "photo": null, "photo_link": "", "photo_alt": "Photo of Roland Dyer", "badges": [], "story": null, "notable": ["Known as Maine's pioneer of road racing; organized scores of annual road races through the 1960s and early 1970s", "Competed in the same races he directed and published The Pine Tree Road Runner newsletter at his own expense", "Appointed Maine AAU state long distance running chairman after 1963", "Kept entry fees at the standard $1 and ran a point system of his own design", "Encouraged women to enter his races and put on women's-only races years before this became common", "Died in 1971 at age 30 after being struck by a car in the Sears parking lot in Brunswick"], "about": [["1941", "Born 1941, lived to 1971"], ["Home", "Winslow, Maine"], ["School", "Winslow High School"], ["Work", "Worked at Sears at Cooks Corner in Brunswick"], ["Called", "A Little Guy with a Big Heart, Maine's pioneer of road racing"]], "finishes": [{"rc": "#2384BD", "name": "July 31, 1964 creep in.", "edition": "", "raw": "July 31, 1964 creep in.", "year": 1964, "date": "1964-07-31", "town": "", "dist": "", "time": "19:36", "secs": 1176, "age_words": "", "age": null, "ag_first": false, "boston": false, "z": -0.43, "heat": "#F7EC94", "heat_words": "Near the middle", "step": 3, "beat_words": "beat 3 of 10", "field": 10, "beat": 3}, {"rc": "#2384BD", "name": "5K, Ken Dion, 934-2242. (+Y)", "edition": "", "raw": "5K, Ken Dion, 934-2242. (+Y)", "year": 1996, "date": "1996-08-18", "town": "Heath.", "dist": "5K", "time": "26:13", "secs": 1573, "age_words": "", "age": null, "ag_first": false, "boston": false, "z": -0.84, "heat": "#E9CD6B", "heat_words": "In the pack", "step": 2, "beat_words": "beat 2 of 11", "field": 11, "beat": 2}], "bests": [], "stats": [{"v": "2", "wide": "race finishes", "narrow": "finishes"}, {"v": "5", "wide": "runners beaten", "narrow": "beaten"}, {"v": "2", "wide": "years racing", "narrow": "years"}], "story_times": [], "years": [1964, 1996], "mode": "few", "aside": {"volume": 0, "dupes": 0, "bio": 0, "why": {}}, "heat": ["#E8574F", "#F39B44", "#E9CD6B", "#F7EC94", "#FFFFFF", "#D1F2D3", "#90E199", "#6DC97A", "#389E4C"], "heat_words": ["In the pack", "In the pack", "In the pack", "Near the middle", "Middle of the field", "Ahead of the middle", "Well ahead", "Far ahead", "Front of the field"], "neutral": "#A9C6D6"};
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const FEW = D.mode === "few";
@@ -822,7 +844,7 @@ function plateHTML(f, i, span) {
   const sign = f.dist ? `<span class="sign">${esc(f.dist)}</span>` : "";
   const town = f.town ? `<span class="town">${esc(f.town)}</span>` : "";
   const ap = f.age_words ? `<span class="ap">${f.ag_first ? LAUREL : ""}${esc(f.age_words)}</span>` : "";
-  return `<article class="plate draw${span ? " span2" : ""}" style="--i:${i}" title="${esc(note)}">
+  return `<article class="plate draw${span ? " span2" : ""}${f.rc ? " rc" : ""}" style="--i:${i}${f.rc ? ";--rc:" + f.rc : ""}" title="${esc(note)}">
     <div class="prow1"><h3 class="pname">${esc(f.name)}</h3></div>
     <div class="prow2">${disc}<div class="where">${sign}${town}</div>
       <span class="clockcap">${seg7(f.time, "Time " + spoken(f.time))}</span></div>
