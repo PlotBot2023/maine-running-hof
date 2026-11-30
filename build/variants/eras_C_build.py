@@ -171,7 +171,7 @@ BADGES = {
     "Record Setter": ("hex", "stopwatch", "#2384BD", 3),
     "Course Record": ("hex", "flag", "#2C6F9A", 3),
     "All-American": ("chevron", "stripes", "#9C7E56", 3),
-    "Hall of Famer": ("chevron", "laurel", "#A88A60", 3),
+    "Another Hall of Fame": ("chevron", "laurel", "#A88A60", 3),
     "Chair": ("kite", "gavel", "#6E7780", 4),
     "Board": ("kite", "compass", "#5B636B", 4),
 }

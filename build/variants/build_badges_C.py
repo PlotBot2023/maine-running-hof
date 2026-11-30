@@ -25,9 +25,9 @@ DATA = ROOT / "data"
 # Honours (from a card's badges) are race bibs; running styles (archetypes) are embroidered club patches.
 TOP = {"Olympian", "Founder", "Olympic Torchbearer", "National Champion"}
 HONOURS = {
-    "Olympian": ("rings", "#D9BC7E"), "Founder": ("lighthouse", "#D9BC7E"),
+    "Olympian": ("rings", "#D9BC7E"), "Founder": ("foundry", "#D9BC7E"),
     "Olympic Torchbearer": ("torch", "#D9BC7E"), "National Champion": ("star", "#5AA9DB"),
-    "Chair": ("gavel", "#E9DDC8"), "Hall of Famer": ("laurel", "#DDC4A5"),
+    "Chair": ("chair", "#E9DDC8"), "Another Hall of Fame": ("laurel", "#DDC4A5"),
     "New England Champion": ("compass", "#7FA7C0"), "All-American": ("flagstar", "#9DB4C8"),
     "Board": ("table", "#AEB5BC"), "Record Setter": ("bolt", "#4FA3D6"),
     "Course Record": ("stopwatch", "#8FB0C9"), "State Champion": ("pine", "#5FA884"),
@@ -38,6 +38,7 @@ STYLES = {
     "Champion": ("trophy", "#E9DDC8"), "Speed": ("shoe", "#67B7D1"),
     "Trailblazer": ("trail", "#6FAF8E"), "Marathon Mainstay": ("milepost", "#9DC3B0"),
     "Endurance": ("road", "#8FB0C9"), "Ironwill": ("mountain", "#AEB5BC"),
+    "All-Weather": ("cloud", "#8FD0F5"), "Hill Climber": ("mountain", "#9CC08A"),
     "Keeper of the Story": ("book", "#C9B08A"), "Community Builder": ("bridge", "#C9B08A"),
     "Masters Standout": ("medal", "#D8C29A"), "Hometown Hero": ("home", "#5FA884"),
 }
@@ -72,7 +73,13 @@ def leaves() -> str:
     return out
 
 
+from badge_marks import mark  # noqa: E402
+
 GLYPHS = {
+    # the owner, 2026-11-29: a chair, a proper torch, a foundry pour for Founder (shared drawings, badge_marks.py)
+    "chair": mark("chair", 'currentColor', 48),
+    "foundry": mark("foundry", 'currentColor', 48),
+    "torch": mark("torch", 'currentColor', 48),
     "pine": F("M24 2L35 16H29.5L38 27H31.5L41 39H7L16.5 27H10L18.5 16H13Z") + '<rect x="21" y="39" width="6" height="7" rx="1" fill="currentColor"/>',
     "stopwatch": '<circle cx="24" cy="28" r="15.5" fill="none" stroke="currentColor" stroke-width="5"/>'
     '<rect x="18" y="2" width="12" height="6" rx="2" fill="currentColor"/><rect x="22" y="7" width="4" height="6" fill="currentColor"/>'
@@ -134,6 +141,8 @@ GLYPHS = {
     "watch": '<circle cx="24" cy="27" r="16" fill="none" stroke="currentColor" stroke-width="4.5"/>'
     '<rect x="19" y="3" width="10" height="5" rx="2" fill="currentColor"/>' + S("M24 27V17", 4),
 }
+GLYPHS["torch"] = mark("torch", 'currentColor', 48)   # the shared torch replaces the old one above
+GLYPHS["cloud"] = mark("cloud", 'currentColor', 48)
 
 
 def two_lines(name: str) -> list[str]:

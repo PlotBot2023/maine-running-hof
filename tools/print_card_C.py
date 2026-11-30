@@ -334,6 +334,13 @@ def gather(pid: int) -> dict:
 STAR = ("M20 12 l3.1 6.6 7.2.8-5.4 4.9 1.5 7.1L20 27.8l-6.4 3.6 1.5-7.1-5.4-4.9 7.2-.8z")
 # a few runner types get their own mark struck in the crest; the rest wear the star
 GLYPH = {
+    "Chair": '<path d="M13 22V12q0-3 3-3h8q3 0 3 3v10z"/><rect x="9" y="22" width="22" height="4" rx="1"/>'
+             '<rect x="9" y="17" width="3" height="6"/><rect x="28" y="17" width="3" height="6"/>'
+             '<path d="M11 26l-1 9h2.6l1-9zM29 26l1 9h-2.6l-1-9z"/>',
+    "Olympic Torchbearer": '<path d="M20 19c-4.5-.8-6.5-4-5-7.5 1 1.6 2.4 2.3 3.4 2.3-1-3 .7-5.8 3-7.5 0 3 3 4.4 3 7.5 0 3-1.7 4.7-4.4 5.2z"/>'
+                           '<path d="M12.5 20h15l-3 5h-9z"/><path d="M17 25h6l-1.5 11h-3z"/>',
+    "Founder": '<path d="M9 9l9-3 3 7.5-8 3z"/><path d="M20 12.5c2 1.5 2.8 4.5 2.8 9" fill="none" stroke-width="2.6"/>'
+               '<rect x="8" y="23" width="24" height="9" rx="1"/><path d="M27.5 24.3l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z" fill="#fff" stroke="none"/>',
     "Olympian": '<g fill="none" stroke-width="2.2"><circle cx="12" cy="20" r="4.6"/><circle cx="20" cy="20" r="4.6"/>'
                 '<circle cx="28" cy="20" r="4.6"/><circle cx="16" cy="25" r="4.6"/><circle cx="24" cy="25" r="4.6"/></g>',
     "Trailblazer": '<path d="M20 11 C27 18 26 25 20 32 C14 25 13 18 20 11Z"/><rect x="18.4" y="30" width="3.2" height="7" rx="1"/>',

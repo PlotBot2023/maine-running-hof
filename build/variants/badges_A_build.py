@@ -23,15 +23,15 @@ ASSETS = HERE / "assets"
 # family: "hon" laurel wreath (an honour won), "role" shield (a role in the Hall), "sty" gem (a running style).
 # tier: 1 gold with a holographic sweep and double piping, 2 silver with single piping, 3 bronze, 0 pewter (styles).
 BADGE_MARKS = {
-    "Founder": ("role", 1, "lighthouse"),
+    "Founder": ("role", 1, "foundry"),
     "Olympic Torchbearer": ("hon", 1, "torch"),
     "Olympian": ("hon", 1, "cauldron"),
-    "Chair": ("role", 2, "gavel"),
+    "Chair": ("role", 2, "chair"),
     "Board": ("role", 3, "clipboard"),
     "Record Setter": ("hon", 2, "stopwatch"),
     "National Champion": ("hon", 2, "podium"),
     "All-American": ("hon", 2, "star"),
-    "Hall of Famer": ("hon", 2, "hall"),
+    "Another Hall of Fame": ("hon", 2, "hall"),
     "New England Champion": ("hon", 3, "compass"),
     "State Champion": ("hon", 3, "pine"),
     "Course Record": ("hon", 3, "flagroad"),
@@ -76,7 +76,13 @@ def ln(d, c=W, w=4, extra=""):
 FLAME = ("M24 3C31 9 33 14 30 19C29 21 27 22 24 22C20 22 17 20 17 16C17 12 21 10 21 6"
          "C23 8 23 10 24 11C25 8 25 6 24 3Z")
 
+from badge_marks import mark  # noqa: E402
+
 GLYPHS = {
+    # the owner, 2026-11-29: a chair, a proper torch, a foundry pour for Founder (shared drawings, badge_marks.py)
+    "chair": mark("chair", W, 48),
+    "foundry": mark("foundry", W, 48),
+    "torch": mark("torch", W, 48),
     "torch": f'<path d="{FLAME}" fill="{H}"/><path d="M24 11C27 14 27.5 17 26 19C25 20 23 20 22 19C21 17 22 15 24 11Z" fill="{W}"/>'
              f'<rect x="16.5" y="22" width="15" height="5" rx="2" fill="{H}"/><path d="M18.5 27H29.5L26.5 46H21.5Z" fill="{W}"/>'
              + ln("M20.5 33H27.5M21 39H27", K, 1.8),
@@ -144,6 +150,7 @@ GLYPHS = {
              f'<circle cx="24" cy="32" r="13.5" fill="{W}"/><circle cx="24" cy="32" r="9.6" fill="none" stroke="{H}" stroke-width="2"/>'
              f'<polygon points="{star(24, 32, 6.4, 2.7)}" fill="{K}"/>',
 }
+GLYPHS["torch"] = mark("torch", W, 48)   # the shared torch replaces the old one above
 
 SHIELD = [[10, 6], [50, 0], [90, 6], [90, 54], [79, 82], [50, 106], [21, 82], [10, 54]]
 GEM = [[30, 2], [70, 2], [97, 28], [97, 76], [70, 104], [30, 104], [3, 76], [3, 28]]

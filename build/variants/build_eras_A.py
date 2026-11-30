@@ -100,7 +100,7 @@ CREST = {
     "New England Champion": ("shield", "#4A7891", "pine", False),
     "State Champion": ("shield", "#2384BD", "pine", False),
     "Course Record": ("hex", "#8B949C", "flag", False),
-    "Hall of Famer": ("gem", "#C9B08A", "peak", False),
+    "Another Hall of Fame": ("gem", "#C9B08A", "peak", False),
     "Chair": ("gem", "#8B949C", "bib", False),
     "Board": ("gem", "#5B636B", "bib", False),
 }

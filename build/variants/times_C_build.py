@@ -181,19 +181,14 @@ SHAPES = {
 LIGHT = (-0.55, -0.83)
 STAR = ('<path d="M50 14 l9.4 19 21 3-15.2 14.8 3.6 20.9L50 61.8 31.2 71.7l3.6-20.9L19.6 36l21-3z" '
         'fill="var(--h)"/>')
+from badge_marks import MARKS  # noqa: E402
+
 GLYPH = {
-    # founder: a cornerstone keystone with a star
-    "founder": '<path d="M30 74 L36 40 H64 L70 74 Z" fill="#F5F1EA"/><path d="M50 18 l4.4 9 9.9 1.4-7.2 7 1.7 9.8'
-               '-8.8-4.6-8.8 4.6 1.7-9.8-7.2-7 9.9-1.4z" fill="var(--h)"/><path d="M42 50h16M40 62h20" '
-               'stroke="#1F3D2E" stroke-width="4" stroke-linecap="round"/>',
-    # torch: a flame over a handle
-    "torch": '<path d="M50 12 C62 26 66 34 60 44 C58 36 54 34 52 30 C52 40 44 42 42 50 C36 40 40 26 50 12 Z" '
-             'fill="var(--h)"/><path d="M36 50 H64 L58 60 H42 Z" fill="#F5F1EA"/><path d="M44 60 H56 L53 92 H47 Z" '
-             'fill="#F5F1EA"/>',
-    # chair: a gavel
-    "chair": '<g transform="rotate(-35 50 50)"><rect x="30" y="26" width="40" height="18" rx="4" fill="#F5F1EA"/>'
-             '<rect x="46" y="44" width="8" height="42" rx="3" fill="var(--h)"/></g><rect x="26" y="82" width="48" '
-             'height="8" rx="3" fill="#F5F1EA"/>',
+    # founder, torch and chair: the shared drawings (badge_marks.py; the owner, 2026-11-29: a chair, a proper torch,
+    # "foundry cast that makes something" for Founder)
+    "founder": f'<g fill="#F5F1EA">{MARKS["foundry"]}</g>',
+    "torch": f'<g fill="#F5F1EA">{MARKS["torch"]}</g>',
+    "chair": f'<g fill="#F5F1EA">{MARKS["chair"]}</g>',
     # Olympian: five rings
     "rings": "".join(f'<circle cx="{x}" cy="{y}" r="13" fill="none" stroke="{c}" stroke-width="5"/>'
                      for x, y, c in ((22, 42, "#F5F1EA"), (50, 42, "var(--h)"), (78, 42, "#F5F1EA"),
@@ -246,7 +241,7 @@ BADGE_LOOK = {"Founder": ("gem", "founder", True, "Founder"),
               "All-American": ("shield", "allam", False, "All-American"),
               "New England Champion": ("hex", "light", False, "New England champion"),
               "State Champion": ("hex", "pine", False, "State champion"),
-              "Hall of Famer": ("gem", "hall", False, "Hall of Famer")}
+              "Another Hall of Fame": ("gem", "hall", False, "Another Hall of Fame")}
 
 
 def _inner(poly, c, k):
@@ -899,6 +894,9 @@ function render() {
   document.getElementById('pgr').hidden = pages < 2;
   fitBanner(pages);
   body.querySelectorAll('.tile.fact').forEach(t => fit(t.querySelector('p'), t.querySelector('.ftext'), 40, 22, 2));
+  /* a highlight still too long at the 22 px floor: show one card fewer on each page, so no line is ever cut */
+  const cut = [...body.querySelectorAll('.tile.fact .ftext')].some(b => b.scrollHeight > b.clientHeight + 1);
+  if (cut && per > 1) { const first = page * per; per--; page = Math.floor(first / per); render(); }
 }
 document.getElementById('prev').onclick = () => { if (page > 0) { page--; render(); } };
 document.getElementById('next').onclick = () => { page++; render(); };

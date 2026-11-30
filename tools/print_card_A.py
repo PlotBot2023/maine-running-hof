@@ -135,10 +135,29 @@ GLYPH = {
     "book": lambda h, k: f'<path {_w(k)} d="M24 12c-5-4-12-4-17-2v28c5-2 12-2 17 2 5-4 12-4 17-2V10c-5-2-12-2-17 2z"/><path {_w(h)} d="M24 12v28"/>',
     "home": lambda h, k: f'<path {_w(k)} d="M7 22L24 8l17 14M11 19v21h26V19"/><path {_w(h)} d="M20 40V29h8v11"/>',
     "medal": lambda h, k: f'<path {_w(h)} d="M15 5l9 14 9-14"/><circle {_w(k)} cx="24" cy="30" r="11"/><path {_w(h)} d="M24 25v10"/>',
+    # the owner, 2026-11-29: "pic one should be a chair", the torch "underwhelming", "Founder should be something like
+    # foundry cast that makes something"; the same drawings as the dashboard's (build/variants/times_A.template.html)
+    "chair": lambda h, k: (f'<path d="M18 9h12v13H18z" fill="{h}" fill-opacity=".38"/>' + "".join(
+        f'<circle cx="{x}" cy="{y}" r="1.5" fill="{h}"/>' for x, y in ((21, 12.5), (27, 12.5), (21, 18.5), (27, 18.5)))
+        + f'<path {_w(k)} d="M14 24V9q0-4 4-4h12q4 0 4 4v15"/><path {_w(k)} d="M9 17h7M32 17h7M11 17v8M37 17v8"/>'
+        f'<path {_w(k)} d="M9 25h30v5H9z"/><path {_w(k)} d="M12 30l-1 11M36 30l1 11"/>'),
+    "torch": lambda h, k: (f'<path d="M24 20c-6.5-1-9.5-6-7.5-11 1.5 2.5 3.5 3.5 5 3.5-1.5-4.5 1-8.5 4.5-11 0 4.5 4.5 6.5 4.5 11 0 4.5-2.5 7-6.5 7.5z" '
+        f'fill="{h}" fill-opacity=".9" stroke="{k}" stroke-width="2.5" stroke-linejoin="round"/>'
+        f'<path d="M24 19c-2.5-.8-3.5-3-2.5-5.2 1 1.2 2 1.4 2.8 1.4-.5-2.2.6-4 2.2-5 .3 2.4 2 3.6 2 5.6 0 2-1.6 3-4.5 3.2z" fill="#FFF3D6"/>'
+        f'<path {_w(k)} d="M13 21h22l-4.5 7h-13z"/><path {_w(h)} d="M16 24.5h16"/><path {_w(k)} d="M19.5 28l2.2 15h4.6l2.2-15"/>'
+        f'<path {_w(h)} stroke-width="3" d="M20.9 33.5h6.2"/><path {_w(h)} stroke-width="3" d="M8 8l3 2.5M40 8l-3 2.5M6 17h3.5M42 17h-3.5"/>'),
+    "foundry": lambda h, k: (f'<g transform="translate(10 3) rotate(50)"><path d="M1 1.2h15l-.6 2.6H1.6z" fill="{h}"/>'
+        f'<path {_w(k)} d="M0 0h17l-3.5 15h-10z"/><path {_w(k)} d="M1.8 7.5H-7"/></g>'
+        f'<path d="M21.5 16c2.5 1.8 3.5 6 3.5 12" fill="none" stroke="{h}" stroke-width="4" stroke-linecap="round"/>'
+        f'<circle cx="30" cy="21" r="1.5" fill="{h}"/><circle cx="32.5" cy="26" r="1.1" fill="{h}"/><circle cx="20" cy="25" r="1.1" fill="{h}"/>'
+        f'<path {_w(k)} d="M6 31h36v11H6z"/><path {_w(k)} d="M21.5 31l2-3h3l2 3"/>'
+        f'<rect x="29.5" y="33.5" width="10.5" height="6.5" rx="1" fill="{k}" fill-opacity=".85"/>'
+        f'<path d="M34.75 33.4l1.15 2.35 2.6.35-1.9 1.8.45 2.6-2.3-1.25-2.3 1.25.45-2.6-1.9-1.8 2.6-.35z" fill="{h}"/>'
+        f'<path {_w(h)} stroke-width="2" stroke-opacity=".75" d="M9 36.5h17"/>'),
 }
 LOOK = {  # badge or runner type -> (shape, glyph)
-    "Founder": ("shield", "building"), "Olympic Torchbearer": ("gem", "flame"), "Chair": ("hex", "star"),
-    "Olympian": ("gem", "rings"), "Hall of Famer": ("shield", "hall"), "National Champion": ("shield", "trophy"),
+    "Founder": ("shield", "foundry"), "Olympic Torchbearer": ("gem", "torch"), "Chair": ("hex", "chair"),
+    "Olympian": ("gem", "rings"), "Another Hall of Fame": ("shield", "hall"), "National Champion": ("shield", "trophy"),
     "New England Champion": ("hex", "trophy"), "State Champion": ("gem", "trophy"), "All-American": ("shield", "star"),
     "Record Setter": ("gem", "arrow"), "Course Record": ("hex", "watch"), "Board": ("hex", "people"),
     "Trailblazer": ("round", "pine"), "Trials Qualifier": ("round", "medal"), "Champion": ("round", "trophy"),
@@ -170,7 +189,7 @@ def crest_svg(name: str, hue: str, rim: str, glyph_ink: str, uid: str) -> str:
             f'<polygon points="{_pts(p)}" fill="url(#f{uid})" stroke="{rim}" stroke-width="5.5"/>'
             f'<polygon points="{_pts(_inner(p, c, .86))}" fill="none" stroke="{hue}" stroke-width="2.6"/>'
             f'<polygon points="{_pts(_inner(p, c, .79))}" fill="none" stroke="{hue}" stroke-width="1" stroke-opacity=".6"/>'
-            f'<g transform="translate({c[0] - 26} {c[1] - 27}) scale(1.08)">{GLYPH[glyph](hue, glyph_ink)}</g></svg>')
+            f'<g transform="translate({c[0] - 30} {c[1] - 31}) scale(1.25)">{GLYPH[glyph](hue, glyph_ink)}</g></svg>')
 
 
 # ---------------------------------------------------------------- data
@@ -551,7 +570,7 @@ def build_html(pid: int) -> tuple[str, dict]:
     emb = emblem(card)
     badges = list(card.get("badges") or [])
     if not badges and not emb and card.get("class_year"):
-        badges = [{"name": "Hall of Famer", "hue": "gold", "why": f"inducted {card['class_year']}"}]
+        badges = [{"name": "Another Hall of Fame", "hue": "gold", "why": f"inducted {card['class_year']}"}]
     nums = key_numbers(card, met)
     bests = bio_bests(card)
     town = hometown(card)
