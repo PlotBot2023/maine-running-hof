@@ -71,6 +71,32 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:linear-gradient(#16221d,#1b
 .sfoot{display:flex;gap:14px;justify-content:center;align-items:center}
 .empty{display:grid;place-items:center;height:calc(100% - 60px);text-align:center;color:var(--ink2);font-size:28px}
 @media (max-width:1300px){main{grid-template-columns:minmax(0,1fr)}.side{display:none}}
+/* a phone (the owner, 2026-11-30: "Make the phone version viewable"): one column that scrolls; the race-type table
+   swipes sideways inside its panel, and the two side panels the narrow desktop drops come back under it */
+@media (max-width:760px){
+  html,body{height:auto;overflow:visible;overflow-x:hidden}
+  body{font-size:18px}
+  .app{display:block;height:auto;padding:10px}
+  .app>*{margin-bottom:10px}
+  .top{gap:8px}
+  .who{min-width:0;flex:1 1 100%;padding:4px 10px}.who h1{font-size:28px}
+  .stat{padding:6px 10px;flex:1 1 40%}.stat .sl{font-size:16px;white-space:normal}
+  .clk{font-size:30px;line-height:40px;padding:0 8px}.clk.sm{font-size:24px;line-height:34px}
+  main{display:block}main>*{margin-bottom:10px}
+  .panel{padding:10px 10px 10px 18px}.panel h2{font-size:22px}.panel h2 small{display:block;margin:2px 0 0;font-size:16px}
+  #board{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  #board table{min-width:640px}
+  th{font-size:16px}td{font-size:18px;padding:5px 6px}td small{font-size:16px}
+  .key{font-size:16px}
+  .side{display:grid;grid-template-rows:auto auto}
+  .kinds{grid-template-columns:repeat(3,minmax(0,1fr))}.kind b{font-size:24px}.kind span{font-size:16px}
+  .bests{grid-template-columns:minmax(0,1fr)}.best b{font-size:22px}
+  .foot{font-size:16px;gap:8px}
+  .cap{min-height:44px;font-size:18px;padding:0 14px}
+  .src{inset:6px;padding:10px 10px 10px 16px}.src h2{font-size:22px}.src h2 small{display:block;margin:2px 0 0;font-size:16px}
+  .srow{grid-template-columns:48px 78px minmax(0,1fr) 58px;gap:6px;padding:6px 8px}.srow b,.srow .yr{font-size:18px}.srow .ev small,.srow .tag{font-size:16px}
+  .empty{font-size:20px}
+}
 </style></head><body>
 <section class="src" id="src" hidden role="dialog" aria-modal="true">
   <h2 id="stitle"></h2><div class="srows" id="srows"></div>

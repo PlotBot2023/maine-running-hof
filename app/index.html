@@ -55,6 +55,30 @@ iframe{width:100%;height:100%;border:0;display:block;background:#121A17}
 .mile{min-height:56px;display:flex;align-items:center;padding:0 22px;border-radius:8px;background:linear-gradient(#2A5440,#1C3A2B);font:700 26px var(--num);
   box-shadow:0 0 0 2px #0A140F,inset 0 0 0 3px var(--parch),inset 0 0 0 5px #1F3D2E}
 @media (max-width:1300px){.brand small{display:none}.brand{font-size:28px}}
+/* a phone (the owner, 2026-11-30: "Make the phone version viewable"): a slim bar, full-word tabs that swipe sideways,
+   44 px controls; the view below scrolls inside its own frame */
+@media (max-width:760px){
+  html,body{font-size:18px}
+  .app{height:100dvh}
+  .strip{gap:8px;padding:8px 10px 16px 18px}
+  .rail{width:8px}
+  .brand{font-size:22px;flex:1 1 100%;overflow:hidden;text-overflow:ellipsis}
+  .sp{display:none}
+  .tray{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:14px;padding:4px;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+  .tray::-webkit-scrollbar{display:none}
+  .tray .cap{flex:none}
+  .tray .lab{padding:0 4px 0 8px}
+  .cap{min-height:44px;padding:0 15px;border-radius:22px}
+  .who{flex:1 1 100%;gap:8px}
+  .bib{min-height:44px;font-size:20px;padding:5px 14px 0;border-top-width:7px;flex:1 1 auto;justify-content:center;overflow:hidden;text-overflow:ellipsis}
+  .pick{padding:12px;gap:10px}
+  .pick h2{font-size:26px}
+  .ph input{min-height:44px;font-size:18px}
+  .run{min-height:60px;padding:6px 12px 6px 18px}
+  .run b{font-size:20px}.run span{font-size:16px}
+  .mile{min-height:44px;font-size:20px;padding:0 14px}
+}
 </style></head><body>
 <div class="app">
   <header class="strip"><span class="rail"></span><span class="tape"></span>
@@ -106,6 +130,8 @@ function draw(){
   sn.hidden = !Object.keys(V.styles).length;
   for (const [s, name] of Object.entries(V.styles)){ const b = el("button","cap", name); b.setAttribute("aria-pressed", s === style);
     b.title = "Style " + s; b.onclick = () => { style = s; go(); }; sn.append(b); }
+  /* on a phone the tabs swipe: the chosen one is brought into view */
+  [vn, sn].forEach(n => { const on = n.querySelector('[aria-pressed="true"]'); if (on && n.scrollWidth > n.clientWidth) n.scrollLeft = on.offsetLeft - (n.clientWidth - on.offsetWidth) / 2; });
   $("#who").hidden = !V.person;
   const p = byId(pid); $("#runner").textContent = p ? p.name : "Choose a runner";
   const f = $("#view"), want = src();
@@ -121,8 +147,8 @@ function list(){ const q = $("#q").value.trim().toLowerCase();
   return PEOPLE.filter(p => !q || p.name.toLowerCase().includes(q) || p.town.toLowerCase().includes(q)); }
 function drawPick(){
   const g = $("#grid"), L = list();
-  const pc = innerWidth >= 1700 ? 5 : innerWidth >= 1300 ? 4 : innerWidth >= 900 ? 3 : 2; g.style.setProperty("--pc", pc);
-  const rows = Math.max(1, Math.floor((g.clientHeight + 12) / (84 + 12))); ppp = pc * rows;
+  const pc = innerWidth >= 1700 ? 5 : innerWidth >= 1300 ? 4 : innerWidth >= 900 ? 3 : innerWidth >= 600 ? 2 : 1; g.style.setProperty("--pc", pc);
+  const rh = innerWidth <= 760 ? 60 : 84, rows = Math.max(1, Math.floor((g.clientHeight + 12) / (rh + 12))); ppp = pc * rows;
   pstart = Math.min(pstart, Math.max(0, L.length - 1)); g.textContent = "";
   for (const p of L.slice(pstart, pstart + ppp)){ const b = el("button","run"); b.append(el("b", null, p.name));
     b.append(el("span", null, [p.cls ? "Class of " + p.cls : "", p.town].filter(Boolean).join(", ") || " "));

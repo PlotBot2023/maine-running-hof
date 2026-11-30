@@ -434,6 +434,54 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
 .pname { font-size:var(--pn); line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
 .prow2 { align-self:center; padding:0 4px; }
 .mat { justify-content:center; justify-self:center; max-width:100%; }
+/* ---------- soft accents to break up the green (the owner, 2026-11-29: "break up the green with some accents and
+   details", "soft"): each plate wears a whisper of its own race's logo colour, the panels a gentle tint each ---------- */
+.plate.rc::after { content:""; position:absolute; left:18px; right:18px; top:9px; height:3px; border-radius:2px; pointer-events:none;
+  background:linear-gradient(90deg, transparent, color-mix(in srgb, var(--rc) 70%, transparent) 18%, color-mix(in srgb, var(--rc) 70%, transparent) 82%, transparent); }
+.plate.rc { background-image:
+    radial-gradient(300px 150px at 100% 0%, color-mix(in srgb, var(--rc) 18%, transparent), transparent 70%),
+    radial-gradient(circle at 16px 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at 16px calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    repeating-linear-gradient(90deg, #DDC4A5 0 30px, transparent 30px 52px),
+    linear-gradient(180deg, #2a3237 0 9px, transparent 9px),
+    linear-gradient(180deg, rgba(233,221,200,.07), transparent 30%),
+    linear-gradient(160deg, #233330 0%, #1b2624 50%, #1a2329 100%);
+  background-size: auto, auto, auto, auto, auto, 100% 5px, auto, auto, auto; background-repeat: no-repeat;
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 2px, 0 0, 0 0, 0 0;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px color-mix(in srgb, var(--rc) 22%, transparent), 0 14px 28px rgba(0,0,0,.5); }
+.portrait { background-image: radial-gradient(420px 220px at 0% 0%, rgba(74,120,145,.20), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.crests { box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px rgba(74,120,145,.30), 0 18px 36px rgba(0,0,0,.48); }
+.bests { background-image: radial-gradient(600px 140px at 50% 0%, rgba(221,196,165,.10), transparent 70%), linear-gradient(180deg, #212b28 0%, #1a2321 60%, #182124 100%); }
+.story { background-image: radial-gradient(380px 200px at 100% 100%, rgba(200,135,74,.10), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.bar { background-image: linear-gradient(90deg, rgba(74,120,145,.10), transparent 30%, transparent 70%, rgba(221,196,165,.08)), linear-gradient(180deg, #1f2b28, #172024); }
+
+/* ---------- a phone (the owner, 2026-11-30: "Make the phone version viewable"): the panels stack in one column and
+   the page scrolls; each panel keeps a set height, so the fitting that pages its contents works as on a desktop ---------- */
+@media (max-width:760px) {
+  html, body { height:auto; overflow:visible; overflow-x:hidden; }
+  body { font-size:20px; }
+  .page, .page.few { display:block; height:auto; padding:10px; }
+  .who, .ran { display:block; }
+  .who > *, .ran > * { margin-bottom:10px; }
+  .portrait { height:330px; }
+  .story { height:300px; }
+  .bests { grid-template-columns:minmax(0,1fr) auto; row-gap:8px; padding:10px 12px 10px 0; }
+  .bests .bestrow { grid-column:1 / -1; grid-row:2; padding-left:12px; }
+  .bests h2 { font-size:26px; } .bests h2 svg { width:32px; height:32px; }
+  .plates { height:790px; }
+  .plate .town { display:none; }                 /* the place is in the table and the tooltip; the clock needs the room */
+  .plate .mat { flex-wrap:wrap; row-gap:6px; }
+  .plate .sign { white-space:nowrap; font-size:20px; padding-left:8px; padding-right:8px; }
+  .plate .prow2 { gap:8px; }
+  .plate { row-gap:10px; }
+  .ran > .board { display:block; }
+  .ran > .board > .bpanel { height:300px; margin-bottom:10px; }
+  .bar { position:sticky; bottom:0; z-index:4; flex-wrap:wrap; gap:8px; padding:8px 10px; }
+  .bar .sp { display:none; }
+  .btn { min-height:44px; padding:0 16px; }
+}
 
 /* ---------- the career curve: Times A's parts ---------- */
 .cc-page { height:100vh; display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:var(--gap); padding:var(--pad); }
@@ -469,6 +517,28 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
 @media (max-height:820px) { .cc-title h1 { font-size:34px; } .cc-stat .clockcap { --dh:34px; padding:4px 10px; } .cc-stat .who2 { display:none; }
   .cc-chart .cc-key { display:none; } .cc-chart { grid-template-rows:auto minmax(0,1fr); } }
 @media (max-width:1500px) { .cc-stat:nth-child(n+4) { display:none; } }
+/* ---------- a phone (the owner, 2026-11-30: "Make the phone version viewable"): one column that scrolls; each panel
+   keeps a set height, so the fitting that pages its contents works as on a desktop ---------- */
+@media (max-width:760px) {
+  html, body { height:auto; overflow:visible; overflow-x:hidden; }
+  body { font-size:20px; }
+  .bar { position:sticky; bottom:0; z-index:4; flex-wrap:wrap; gap:8px; padding:8px 10px; }
+  .btn { min-height:44px; padding:0 16px; }
+  .sign { font-size:20px; }
+  .clockcap { --dh:34px; padding:4px 10px; }
+  .cc-page { display:block; height:auto; padding:10px; }
+  .cc-page > * { margin-bottom:10px; }
+  .cc-top { display:block; padding:10px 12px 12px 0; }
+  .cc-title h1 { font-size:28px; white-space:normal; } .cc-title h1 small { font-size:18px; }
+  .cc-stats { justify-content:flex-start; flex-wrap:wrap; gap:10px; padding:10px 0 0 12px; overflow:visible; }
+  .cc-stat, .cc-stat:nth-child(n+4) { display:flex; } .cc-stat .who2 { display:block; font-size:16px; }
+  .cc-mid { display:block; } .cc-mid > * { margin-bottom:10px; }
+  .cc-chart { height:460px; grid-template-rows:auto minmax(0,1fr) auto; } .cc-chart .cc-key { display:flex; font-size:16px; gap:8px; }
+  .cc-side { height:560px; }
+  .cc-head h2, .cc-side h2 { font-size:24px; } .cc-head h2 small { display:block; margin:2px 0 0; font-size:18px; }
+  .cc-row .nm { font-size:20px; } .cc-row .nm small { font-size:18px; }
+  .cc-note { flex:1 1 100%; font-size:16px; }
+}
 </style></head><body>
 <div class="cc-page">
   <header class="cc-top panel">
@@ -560,11 +630,13 @@ function draw() {
   let s = `<svg viewBox="0 0 ${W} ${H}">`;
   if (m.held) s += `<rect x="${X(m.held[0] - 0.5)}" y="${T}" width="${X(m.held[1] + 0.5) - X(m.held[0] - 0.5)}" height="${H - T - B}" fill="rgba(62,142,110,.14)"/>` +
     `<text x="${X(m.held[0] - 0.5) + 8}" y="${T + 26}" fill="#8fd1b2" font-size="22" font-family="Segoe UI" font-weight="700">Held their level</text>`;
-  for (let g = g0; g <= g1 + 1e-9; g += 0.05) { const y = Y(g);
+  /* a grade label needs about 30 px: a short chart labels every 10 or 20 points */
+  let gs = 0.05; while ((H - T - B) / ((g1 - g0) / gs) < 30) gs *= 2;
+  for (let g = Math.ceil(g0 / gs - 1e-9) * gs; g <= g1 + 1e-9; g += gs) { const y = Y(g);
     s += `<line x1="${L}" x2="${W - R}" y1="${y}" y2="${y}" stroke="rgba(233,221,200,.12)"/><text x="${L - 10}" y="${y + 7}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Bahnschrift,Segoe UI">${Math.round(g * 100)}%</text>`; }
   const step = (a1 - a0) > 30 ? 10 : 5;
   for (let a = Math.ceil(a0 / step) * step; a <= a1; a += step) s += `<text x="${X(a)}" y="${H - 12}" text-anchor="middle" fill="#DDC4A5" font-size="22" font-family="Bahnschrift,Segoe UI">${a}</text>`;
-  s += `<text x="${W - R}" y="${H - 12}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Segoe UI">age</text>`;
+  s += `<text x="${W - R}" y="${H - 12}" text-anchor="end" fill="#DDC4A5" font-size="22" font-family="Segoe UI">${W < 520 ? "" : "age"}</text>`;
   /* the typical line, broken where a year has no typical value */
   let path = "", prev = null;
   for (const t of m.typ) { path += (prev !== null && t.age - prev === 1 ? "L" : "M") + `${X(t.age)},${Y(t.g)}`; prev = t.age; }
