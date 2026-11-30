@@ -31,6 +31,9 @@ def faces_of(path: Path | str) -> list[list[float]]:
         import numpy as np
 
         im = cv2.imdecode(np.fromfile(str(path), dtype=np.uint8), cv2.IMREAD_GRAYSCALE)
+        k = 1500 / max(im.shape)           # one working size, so a photo gives the same faces on every page
+        if k < 1:
+            im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
         h, w = im.shape
         m = max(24, int(min(h, w) * 0.05))
         det = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_alt2.xml")

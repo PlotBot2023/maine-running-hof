@@ -21,6 +21,11 @@ from collections import defaultdict
 from pathlib import Path
 from urllib.parse import quote
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from face_frame import FRAME_JS, faces_attr  # noqa: E402
+
+
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 OUT = Path(__file__).resolve().parent
@@ -140,7 +145,7 @@ def classes(cards):
             badge = (c.get("badges") or [{}])[0].get("name")
             mark = KIND_WORD.get(c["kind"]) or badge or (town and f"From {town}") or "Inducted"
             nm = c["name"].replace(" & ", " and ").replace("&", " and ")
-            people.append({"name": nm, "init": initials(nm), "photo": photo_src(c), "mark": mark})
+            people.append({"name": nm, "init": initials(nm), "photo": photo_src(c), "faces": faces_attr(c["photos"][0]["url"]) if c.get("photos") else "", "mark": mark})
         out.append({"year": y, "n": len(people), "photos": sum(1 for p in people if p["photo"]), "people": people})
     return out
 
@@ -173,7 +178,7 @@ def main() -> int:
             .replace("@@CLASSREAD@@", html.escape(f"{len(cls)} classes, {n_ind} inducted"))
             .replace("@@Y0@@", str(cls[0]["year"])).replace("@@Y1@@", str(cls[-1]["year"]))
             .replace("@@R0@@", str(river[0]["year"])).replace("@@R1@@", str(river[-1]["year"])))
-    (OUT / "eras_B.html").write_text(page, encoding="utf-8")
+    (OUT / "eras_B.html").write_text(page.replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf-8")
     print("wrote", OUT / "eras_B.html", len(page), "bytes;", len(river), "river years,", len(cls), "classes")
     return 0
 
@@ -599,7 +604,7 @@ function renderClass() {
   document.getElementById("dr-prev").disabled = page === 0; document.getElementById("dr-next").disabled = page >= pages - 1;
   const f = document.getElementById("faces"), set = c.people.slice(page * pp, page * pp + pp);
   f.style.gridTemplateColumns = `repeat(${pp}, 1fr)`;
-  f.innerHTML = set.map(p => `<article class="face"><div class="pic">` + (p.photo ? `<img src="${p.photo}" alt="${p.name.replace(/"/g, "")}">` :
+  f.innerHTML = set.map(p => `<article class="face"><div class="pic">` + (p.photo ? `<img src="${p.photo}" data-faces="${p.faces || ""}" alt="${p.name.replace(/"/g, "")}">` :
     `<div class="bib"><span class="top"></span><span class="pins"><i style="left:8px;top:8px"></i><i style="right:8px;top:8px"></i><i style="left:8px;bottom:8px"></i><i style="right:8px;bottom:8px"></i></span><span class="ini">${p.init}</span><span class="cy">Class of ${c.year}</span></div>`) +
     `<span class="mk">${p.mark}</span></div><div class="band"><div class="nm">${p.name}</div></div></article>`).join("");
 }

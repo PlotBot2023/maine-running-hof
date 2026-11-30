@@ -17,6 +17,11 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from face_frame import FRAME_JS, faces_attr  # noqa: E402
+
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -222,7 +227,7 @@ def build() -> Path:
                 srcp = DATA / url
                 shutil.copy2(srcp, OUT / "assets" / srcp.name)
                 src = "assets/" + srcp.name
-            photo = {"src": src, "alt": ph.get("alt") or c["name"]}
+            photo = {"src": src, "alt": ph.get("alt") or c["name"], "faces": faces_attr(ph.get("url"))}
         name = c["name"].replace(" & ", " and ")
         plates.append({
             "id": c["page_id"], "name": name, "kind": c["kind"], "year": c["class_year"],
@@ -239,7 +244,7 @@ def build() -> Path:
     page = page.replace("@@TOPO@@", topo_uri()).replace("@@GRAIN@@", grain_uri()).replace("@@PIN@@", pin_uri())
     page = page.replace("@@N@@", str(len(plates))).replace("@@NM@@", str(len(marks)))
     out = OUT / "badges_C.html"
-    out.write_text(page, encoding="utf8")
+    out.write_text(page.replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf8")
     return out
 
 
@@ -647,7 +652,7 @@ function plateHTML(p, i){
   const kindWord = p.kind === 'person' ? 'Hall of Fame' : `Hall of Fame ${p.kind}`;
   let face;
   if (p.photo){
-    face = `<div class="ph${p.kind==='race'?' logo':''}"><img src="${esc(p.photo.src)}" alt="${esc(p.photo.alt)}" loading="eager" onerror="this.closest('.plate').classList.add('nophoto')"></div>`;
+    face = `<div class="ph${p.kind==='race'?' logo':''}"><img src="${esc(p.photo.src)}" data-faces="${esc(p.photo.faces || '')}" data-box=".plate" alt="${esc(p.photo.alt)}" loading="eager" onerror="this.closest('.plate').classList.add('nophoto')"></div>`;
   } else {
     face = `<div class="ph"><div class="big"><div class="strip">${esc(kindWord)}</div><div class="ini" aria-hidden="true">${esc(p.ini)}</div>
       <div class="yr"><span class="k">Class of</span><span class="y">${p.year}</span></div><div class="chip"></div><span class="pins"></span></div></div>`;
