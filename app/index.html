@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maine Running Hall of Fame</title>
+<style>
+/* VOICE: the Hall's own record room, proud and plain.
+   IDEA: a race-day control tent: one strip of raised chips chooses the view, the view fills the rest.
+   PICTURE: the chosen design page, full size under the strip.
+   COLOUR and TYPE: the dashboard tokens: evergreen, slate, Hall blue #2384BD, parchment; Georgia, Bahnschrift.
+   LAYOUT: one 76 px strip (title, views, styles, runner), then the view; nothing scrolls. */
+:root{--hall:#2384BD;--sand:#DDC4A5;--parch:#E9DDC8;--ink:#F5F1EA;--ink2:#E6DCCB;--wood:#C9B08A;
+  --display:Georgia,"Times New Roman",serif;--num:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;--sans:"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{margin:0;height:100%;overflow:hidden;background:#121A17;color:var(--ink);font:600 24px/1.3 var(--sans)}
+.app{height:100vh;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.strip{position:relative;display:flex;align-items:center;gap:14px;padding:8px 16px 18px 28px;flex-wrap:wrap;
+  background:radial-gradient(520px 160px at 0% 0%,rgba(35,132,189,.22),transparent 70%),linear-gradient(180deg,#2B3E37 0%,#22332D 48%,#1A2723 100%);
+  box-shadow:0 0 0 1px rgba(221,196,165,.34),inset 0 1px 0 rgba(255,255,255,.22),0 10px 24px rgba(0,0,0,.55);z-index:2}
+.rail{position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(180deg,#4FB2EA,var(--hall) 45%,#2F5A43)}
+.tape{position:absolute;left:10px;right:0;bottom:0;height:10px;background:repeating-conic-gradient(#F3EBDC 0 25%,#14201B 0 50%) 0 0/10px 10px}
+.brand{font:700 34px/1 var(--display);white-space:nowrap;text-shadow:0 2px 0 rgba(0,0,0,.5)}
+.brand small{display:block;font:600 22px var(--sans);color:var(--sand);margin-top:4px}
+.tray{display:flex;gap:5px;padding:5px;border-radius:16px;background:linear-gradient(#0B110F,#131C19);box-shadow:inset 0 3px 8px rgba(0,0,0,.65),0 0 0 1px rgba(201,176,138,.24)}
+.tray .lab{align-self:center;padding:0 8px 0 10px;color:var(--sand);white-space:nowrap}
+button{font:inherit;color:inherit}
+.cap{position:relative;overflow:hidden;min-height:56px;padding:0 18px;border:0;border-radius:28px;font-weight:700;cursor:pointer;white-space:nowrap;
+  background:linear-gradient(180deg,#3A4E47 0%,#26352F 55%,#1E2B26 100%);box-shadow:0 0 0 2px #070B09,inset 0 1px 0 rgba(255,255,255,.28),0 4px 10px rgba(0,0,0,.45)}
+.cap::after{content:"";position:absolute;left:10%;right:10%;top:3px;height:42%;border-radius:30px;background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,0));pointer-events:none}
+.cap[aria-pressed=true]{background:linear-gradient(180deg,#2E92CF 0%,#1F6FA3 55%,#185A86 100%);color:#fff;box-shadow:0 0 0 2px #06121B,0 0 14px rgba(35,132,189,.6),inset 0 1px 0 rgba(255,255,255,.5)}
+.cap:focus-visible,input:focus-visible{outline:4px solid var(--hall);outline-offset:3px}
+.cap:disabled{opacity:.4;cursor:default}
+.who{display:flex;align-items:center;gap:12px}
+.bib{display:inline-flex;align-items:center;min-height:56px;padding:7px 18px 0;border-radius:8px;border-top:9px solid var(--hall);color:#14201B;font:700 26px var(--num);white-space:nowrap;cursor:pointer;border-left:0;border-right:0;border-bottom:0;
+  background:repeating-linear-gradient(0deg,rgba(120,95,60,.05) 0 2px,transparent 2px 5px),linear-gradient(#F4ECDD,#E2D3BA);box-shadow:0 0 0 1px rgba(0,0,0,.45),0 4px 10px rgba(0,0,0,.5)}
+.sp{flex:1}
+iframe{width:100%;height:100%;border:0;display:block;background:#121A17}
+/* the runner picker */
+.pick{position:fixed;inset:0;z-index:5;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:18px 22px;
+  background:radial-gradient(900px 600px at 10% 0%,rgba(35,132,189,.25),transparent 70%),linear-gradient(160deg,rgba(14,21,18,.98),rgba(22,32,29,.98))}
+.pick[hidden]{display:none}
+.pick h2{margin:0;font:700 44px var(--display)}
+.ph{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.ph input{min-height:56px;width:min(520px,100%);border-radius:28px;border:0;padding:0 22px;font:600 24px var(--sans);color:var(--ink);
+  background:linear-gradient(#0B110F,#131C19);box-shadow:inset 0 3px 8px rgba(0,0,0,.65),0 0 0 1px rgba(201,176,138,.3)}
+.ph input::placeholder{color:#B9B1A3}
+.grid{display:grid;grid-template-columns:repeat(var(--pc,4),minmax(0,1fr));gap:12px;align-content:start}
+.run{display:grid;gap:2px;text-align:left;min-height:84px;padding:10px 16px 10px 22px;border:0;border-radius:16px;cursor:pointer;position:relative;overflow:hidden;
+  background:linear-gradient(180deg,#334841 0%,#24342E 60%,#1C2924 100%);box-shadow:0 0 0 2px #070B09,0 0 0 3px rgba(221,196,165,.2),inset 0 1px 0 rgba(255,255,255,.2),0 6px 14px rgba(0,0,0,.5)}
+.run::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--hall)}
+.run b{font:700 26px/1.1 var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.run span{color:var(--ink2);font-size:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.run[aria-current=true]{box-shadow:0 0 0 2px #070B09,0 0 0 4px var(--hall),0 0 16px rgba(35,132,189,.6)}
+.pf{display:flex;gap:14px;justify-content:center;align-items:center}
+.mile{min-height:56px;display:flex;align-items:center;padding:0 22px;border-radius:8px;background:linear-gradient(#2A5440,#1C3A2B);font:700 26px var(--num);
+  box-shadow:0 0 0 2px #0A140F,inset 0 0 0 3px var(--parch),inset 0 0 0 5px #1F3D2E}
+@media (max-width:1300px){.brand small{display:none}.brand{font-size:28px}}
+</style></head><body>
+<div class="app">
+  <header class="strip"><span class="rail"></span><span class="tape"></span>
+    <div class="brand">Maine Running Hall of Fame<small>Every inductee, every race</small></div>
+    <nav class="tray" id="views" aria-label="View"></nav>
+    <nav class="tray" id="styles" aria-label="Style"><span class="lab">Style</span></nav>
+    <span class="sp"></span>
+    <div class="who" id="who"><button class="bib" id="runner" aria-label="Choose a runner"></button><button class="cap" id="prevR" aria-label="Previous runner">Earlier</button><button class="cap" id="nextR" aria-label="Next runner">Next</button></div>
+  </header>
+  <iframe id="view" title="The chosen view"></iframe>
+</div>
+<section class="pick" id="pick" hidden role="dialog" aria-modal="true" aria-label="Choose a runner">
+  <div class="ph"><h2>Choose a runner</h2><input id="q" placeholder="Type a name or a town" aria-label="Search"><span class="sp"></span><button class="cap" id="closeP" aria-pressed="true">Close</button></div>
+  <div class="grid" id="grid"></div>
+  <div class="pf"><button class="cap" id="pp">Earlier</button><span class="mile" id="ppg"></span><button class="cap" id="pn">Later</button></div>
+</section>
+<script>
+{
+const PEOPLE = [{"id": 360, "name": "Bucksport Tour du Lac 10-Miler", "cls": 2010, "town": "Bucksport", "n": 0}, {"id": 437, "name": "Great Pumpkin Race 10K", "cls": 2016, "town": "Saco", "n": 0}, {"id": 403, "name": "Maine Track Club Turkey Trot 5K", "cls": 2014, "town": "Cape Elizabeth", "n": 0}, {"id": 709, "name": "The Irish Road Rover 5K", "cls": 2024, "town": "Portland", "n": 0}, {"id": 477, "name": "Gary Allen", "cls": 2018, "town": "Great Cranberry Island", "n": 21}, {"id": 422, "name": "Lawrence (Larry) Allen", "cls": 2016, "town": "Great Cranberry Island", "n": 3}, {"id": 155, "name": "Ann Turbyne Andrews", "cls": 1998, "town": "Winslow", "n": 0}, {"id": 431, "name": "Robert Ashby", "cls": 2016, "town": "Eastport", "n": 79}, {"id": 379, "name": "Susannah Beck", "cls": 2014, "town": "Yarmouth", "n": 21}, {"id": 23, "name": "Joan Benoit-Samuelson", "cls": 1989, "town": "Cape Elizabeth", "n": 1}, {"id": 10, "name": "Bruce Bickford", "cls": 1989, "town": "East Benton", "n": 0}, {"id": 482, "name": "Tom Blake", "cls": 2018, "town": "South Portland", "n": 4}, {"id": 350, "name": "Bob Booker", "cls": 2010, "town": "Media", "n": 0}, {"id": 486, "name": "Pete Bottomley", "cls": 2018, "town": "", "n": 98}, {"id": 170, "name": "Russell Bradley", "cls": 1999, "town": "Cape Elizabeth", "n": 0}, {"id": 606, "name": "Kelly Bennett Brown", "cls": 2020, "town": "Lewiston", "n": 61}, {"id": 242, "name": "Scott Brown", "cls": 2008, "town": "Lewiston", "n": 125}, {"id": 86, "name": "John Cassavola", "cls": 1994, "town": "Portland", "n": 0}, {"id": 206, "name": "Gerry Clapper", "cls": 2002, "town": "Bucksport", "n": 2}, {"id": 77, "name": "Leona Clapper", "cls": 1992, "town": "Bucksport", "n": 3}, {"id": 511, "name": "Mid Winter 10 Mile Classic", "cls": 2018, "town": "Cape Elizabeth", "n": 0}, {"id": 186, "name": "Leo Cloutier", "cls": 2000, "town": "Brunswick", "n": 0}, {"id": 226, "name": "Todd Coffin", "cls": 2004, "town": "Bath", "n": 78}, {"id": 342, "name": "Bob Coughlin", "cls": 2012, "town": "Cape Elizabeth", "n": 83}, {"id": 352, "name": "Joel Croteau", "cls": 2010, "town": "Biddeford", "n": 71}, {"id": 182, "name": "Anne-Marie Davee", "cls": 2000, "town": "Pownal", "n": 20}, {"id": 214, "name": "Red Dean", "cls": 2002, "town": "West Paris", "n": 0}, {"id": 210, "name": "Jane Dolley", "cls": 2002, "town": "", "n": 2}, {"id": 29, "name": "Roland Dyer", "cls": 1990, "town": "Winslow", "n": 0}, {"id": 40, "name": "Bruce Ellis", "cls": 1991, "town": "Newcastle", "n": 0}, {"id": 31, "name": "Robin Emery-Rappa", "cls": 1990, "town": "Ellsworth", "n": 3}, {"id": 178, "name": "Dean Evans", "cls": 1999, "town": "Gorham", "n": 2}, {"id": 100, "name": "Dave Farley", "cls": 1995, "town": "Orrington", "n": 5}, {"id": 234, "name": "Paul Firlotte", "cls": 2006, "town": "Ellsworth", "n": 0}, {"id": 14, "name": "Ken Flanders", "cls": 1989, "town": "Portland", "n": 3}, {"id": 562, "name": "Ralph Fletcher", "cls": 2020, "town": "", "n": 23}, {"id": 46, "name": "Diane Fournier", "cls": 1991, "town": "Topsham", "n": 17}, {"id": 184, "name": "Bruce Freme", "cls": 2000, "town": "Caribou", "n": 26}, {"id": 489, "name": "Faye Gagnon", "cls": 2018, "town": "Auburn", "n": 51}, {"id": 188, "name": "Michael Gaige", "cls": 2000, "town": "Bangor", "n": 0}, {"id": 136, "name": "Brian Gillespie", "cls": 1996, "town": "Portland", "n": 0}, {"id": 70, "name": "Dick Goodie", "cls": 1992, "town": "Portland", "n": 0}, {"id": 493, "name": "Rock Green", "cls": 2018, "town": "", "n": 1}, {"id": 102, "name": "Larry Greer", "cls": 1995, "town": "Cape Elizabeth", "n": 1}, {"id": 329, "name": "Jeanne Hackett", "cls": 2012, "town": "Scarborough", "n": 99}, {"id": 518, "name": "Mount Desert Island Marathon and Half", "cls": 2018, "town": "", "n": 0}, {"id": 212, "name": "Paul Hammond", "cls": 2002, "town": "Westbrook", "n": 11}, {"id": 236, "name": "Andrea Hatch", "cls": 2008, "town": "Castine", "n": 12}, {"id": 230, "name": "Harold Hatch", "cls": 2006, "town": "Castine", "n": 0}, {"id": 134, "name": "Bernd Heinrich", "cls": 1996, "town": "Wilton", "n": 6}, {"id": 48, "name": "Bob Hillgrove", "cls": 1991, "town": "", "n": 3}, {"id": 677, "name": "Stu Hogan", "cls": 2024, "town": "Old Orchard Beach", "n": 69}, {"id": 142, "name": "Barrington Ivers", "cls": 1997, "town": "Brewer", "n": 0}, {"id": 74, "name": "Fred Judkins", "cls": 1992, "town": "Upton", "n": 0}, {"id": 338, "name": "Ron Kelly", "cls": 2012, "town": "Scarborough", "n": 0}, {"id": 383, "name": "Pauline (\"Polly\") Kenniston", "cls": 2014, "town": "Westbrook", "n": 204}, {"id": 240, "name": "Julia Kirtland", "cls": 2008, "town": "", "n": 23}, {"id": 88, "name": "Rick Krause", "cls": 1994, "town": "Manchester", "n": 0}, {"id": 683, "name": "Ric Lamoureux", "cls": 2024, "town": "unnamed town in Downeast Maine", "n": 0}, {"id": 386, "name": "Matt Lane", "cls": 2014, "town": "Yarmouth", "n": 18}, {"id": 389, "name": "Jerry Levasseur", "cls": 2014, "town": "Brunswick", "n": 234}, {"id": 204, "name": "Dale Lincoln", "cls": 2002, "town": "Perry", "n": 9}, {"id": 163, "name": "Harry Richardson and Francis Lindsay", "cls": 1998, "town": "Lee", "n": 0}, {"id": 691, "name": "Jeremy Lisee", "cls": 2024, "town": "", "n": 21}, {"id": 232, "name": "OJ Logue", "cls": 2006, "town": "Southwest Harbor", "n": 2}, {"id": 600, "name": "Louie Luchini", "cls": 2020, "town": "Ellsworth", "n": 26}, {"id": 401, "name": "Bar Harbor Bank & Trust Half Marathon", "cls": 2014, "town": "Bar Harbor", "n": 0}, {"id": 646, "name": "Casco Bay Marathon / Maine Marathon", "cls": 2020, "town": "", "n": 0}, {"id": 72, "name": "Donal Matheson", "cls": 1992, "town": "Winslow", "n": 0}, {"id": 92, "name": "Bruno Mazzeo & Emilio Mazzeo", "cls": 1994, "town": "Rockland", "n": 0}, {"id": 611, "name": "Kevin McDonald", "cls": 2020, "town": "Lowell", "n": 26}, {"id": 68, "name": "Carlton Mendell", "cls": 1992, "town": "Portland", "n": 201}, {"id": 220, "name": "Fred Merriam", "cls": 2004, "town": "Bucksport", "n": 3}, {"id": 161, "name": "Peter Millard", "cls": 1998, "town": "Portland", "n": 1}, {"id": 90, "name": "Kim Moody", "cls": 1994, "town": "Gorham", "n": 24}, {"id": 238, "name": "Erik Nedeau", "cls": 2008, "town": "Kennebunk", "n": 5}, {"id": 694, "name": "Jim Newett", "cls": 2024, "town": "", "n": 25}, {"id": 573, "name": "Gladys Ganiel O'Neill", "cls": 2020, "town": "Harrington", "n": 1}, {"id": 33, "name": "Sam Ouellet", "cls": 1990, "town": "Ashland", "n": 0}, {"id": 180, "name": "Andy Palmer", "cls": 2000, "town": "Madawaska", "n": 0}, {"id": 336, "name": "Ron Paquette", "cls": 2012, "town": "Skowhegan", "n": 172}, {"id": 108, "name": "Danny Paul", "cls": 1995, "town": "Portland", "n": 62}, {"id": 157, "name": "Bob Payne", "cls": 1998, "town": "Raymond", "n": 76}, {"id": 697, "name": "Mike Payson", "cls": 2024, "town": "Falmouth", "n": 114}, {"id": 496, "name": "Colin Peddie", "cls": 2018, "town": "Portland", "n": 1}, {"id": 152, "name": "Sammy Pelletier", "cls": 1997, "town": "Fort Kent", "n": 0}, {"id": 344, "name": "Brian Pettingill", "cls": 2012, "town": "Scarborough", "n": 14}, {"id": 208, "name": "Hank Pfeifle", "cls": 2002, "town": "", "n": 0}, {"id": 434, "name": "Phil Pierce", "cls": 2016, "town": "", "n": 150}, {"id": 391, "name": "Sheri Piers", "cls": 2014, "town": "", "n": 74}, {"id": 35, "name": "Emery Plourde", "cls": 1990, "town": "North Caribou", "n": 0}, {"id": 440, "name": "Steve Podgajny", "cls": 2016, "town": "", "n": 8}, {"id": 358, "name": "Bridgton 4 on the Fourth Road Race", "cls": 2010, "town": "Bridgton", "n": 0}, {"id": 428, "name": "Pat's Pizza Clam Festival Classic Five Mile Race", "cls": 2016, "town": "Yarmouth", "n": 0}, {"id": 700, "name": "Robert Randall", "cls": 2024, "town": "Sanford", "n": 178}, {"id": 578, "name": "Glendon Rand", "cls": 2020, "town": "Orrington", "n": 10}, {"id": 444, "name": "Gretchen Read", "cls": 2016, "town": "Portland", "n": 56}, {"id": 503, "name": "Steve Reed", "cls": 2018, "town": "Damariscotta", "n": 77}, {"id": 447, "name": "William \"Bill\" Reilly", "cls": 2016, "town": "Brownfield", "n": 124}, {"id": 507, "name": "Ed Rice", "cls": 2018, "town": "Saint Andrews", "n": 14}, {"id": 104, "name": "Steve Ross", "cls": 1995, "town": "Scarborough", "n": 13}, {"id": 222, "name": "Gene Roy", "cls": 2004, "town": "Winslow", "n": 8}, {"id": 711, "name": "The Charles E Davis Independence Run", "cls": 2024, "town": "Eastport", "n": 0}, {"id": 340, "name": "Michael James Ryan", "cls": 2012, "town": "New York", "n": 2}, {"id": 42, "name": "Frank Sabasteanski", "cls": 1991, "town": "Portland", "n": 0}, {"id": 106, "name": "Wendy Sayers", "cls": 1995, "town": "Readfield", "n": 0}, {"id": 44, "name": "Ed Shepard", "cls": 1991, "town": "Gorham", "n": 0}, {"id": 703, "name": "Ray Shevenell", "cls": 2024, "town": "Portland", "n": 39}, {"id": 224, "name": "Lloyd Slocum", "cls": 2004, "town": "Philadelphia", "n": 112}, {"id": 172, "name": "Walter Slovenski", "cls": 1999, "town": "Cherry Tree", "n": 0}, {"id": 150, "name": "Don Smith", "cls": 1997, "town": "Easton", "n": 4}, {"id": 228, "name": "Christine Snow-Reaser", "cls": 2006, "town": "Old Orchard Beach", "n": 70}, {"id": 53, "name": "Andrew Sockalexis", "cls": 1989, "town": "Indian Island (Old Town)", "n": 0}, {"id": 583, "name": "Andrew Spaulding", "cls": 2020, "town": "Freeport", "n": 78}, {"id": 621, "name": "Maureen Sproul", "cls": 2020, "town": "Lewiston", "n": 75}, {"id": 159, "name": "Elbridge Stevens", "cls": 1998, "town": "Bangor", "n": 0}, {"id": 146, "name": "Clyde Stinson", "cls": 1997, "town": "South Deer Isle", "n": 0}, {"id": 176, "name": "Ed Styrna", "cls": 1999, "town": "Nashua", "n": 0}, {"id": 218, "name": "Deke Talbot", "cls": 2004, "town": "East Machias", "n": 8}, {"id": 140, "name": "1932 Houlton Cross Country Team", "cls": 1996, "town": "Houlton", "n": 0}, {"id": 354, "name": "1957 Waterville High School Boys Cross-Country Team", "cls": 2010, "town": "Waterville", "n": 0}, {"id": 174, "name": "Marjorie Tennyson", "cls": 1999, "town": "Youngstown", "n": 0}, {"id": 16, "name": "Ralph Thomas", "cls": 1989, "town": "Gardiner", "n": 1}, {"id": 148, "name": "Maurice Toothaker", "cls": 1997, "town": "Phillips", "n": 0}, {"id": 399, "name": "Jim Toulouse", "cls": 2014, "town": "Pittsfield", "n": 80}, {"id": 706, "name": "Stephen Turner", "cls": 2024, "town": "Oakland", "n": 24}, {"id": 589, "name": "Tim Wakeland", "cls": 2020, "town": "Bellevue", "n": 18}, {"id": 132, "name": "Michele Hallett Wakeman", "cls": 1996, "town": "Mars Hill", "n": 0}, {"id": 138, "name": "Conrad Walton", "cls": 1996, "town": "Island Falls", "n": 0}, {"id": 216, "name": "Carol Weeks", "cls": 2004, "town": "Portland", "n": 99}, {"id": 356, "name": "Jim Wescott", "cls": 2010, "town": "Belfast", "n": 0}, {"id": 425, "name": "Michael Westphal", "cls": 2016, "town": "Great Cranberry Island", "n": 3}, {"id": 144, "name": "Bob Winn", "cls": 1997, "town": "Wells", "n": 60}];
+const HAVE = {"A": [10, 14, 16, 23, 29, 31, 33, 35, 40, 42, 44, 46, 48, 53, 68, 70, 72, 74, 77, 86, 88, 90, 92, 100, 102, 104, 106, 108, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150, 152, 155, 157, 159, 161, 163, 170, 172, 174, 176, 178, 180, 182, 184, 186, 188, 204, 206, 208, 210, 212, 214, 216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238, 240, 242, 329, 336, 338, 340, 342, 344, 350, 352, 354, 356, 358, 360, 379, 383, 386, 389, 391, 399, 401, 403, 422, 425, 428, 431, 434, 437, 440, 444, 447, 477, 482, 486, 489, 493, 496, 503, 507, 511, 518, 562, 573, 578, 583, 589, 600, 606, 611, 621, 646, 677, 683, 691, 694, 697, 700, 703, 706, 709, 711, 900001, 900002, 900003, 900004, 900005, 900006, 900007], "B": [10, 14, 16, 23, 29, 31, 33, 35, 40, 42, 44, 46, 48, 53, 68, 70, 72, 74, 77, 86, 88, 90, 92, 100, 102, 104, 106, 108, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150, 152, 155, 157, 159, 161, 163, 170, 172, 174, 176, 178, 180, 182, 184, 186, 188, 204, 206, 208, 210, 212, 214, 216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238, 240, 242, 329, 336, 338, 340, 342, 344, 350, 352, 354, 356, 358, 360, 379, 383, 386, 389, 391, 399, 401, 403, 422, 425, 428, 431, 434, 437, 440, 444, 447, 477, 482, 486, 489, 493, 496, 503, 507, 511, 518, 562, 573, 578, 583, 589, 600, 606, 611, 621, 646, 677, 683, 691, 694, 697, 700, 703, 706, 709, 711, 900001, 900002, 900003, 900004, 900005, 900006, 900007], "C": [10, 14, 16, 23, 29, 31, 33, 35, 40, 42, 44, 46, 48, 53, 68, 70, 72, 74, 77, 86, 88, 90, 92, 100, 102, 104, 106, 108, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150, 152, 155, 157, 159, 161, 163, 170, 172, 174, 176, 178, 180, 182, 184, 186, 188, 204, 206, 208, 210, 212, 214, 216, 218, 220, 222, 224, 226, 228, 230, 232, 234, 236, 238, 240, 242, 329, 336, 338, 340, 342, 344, 350, 352, 354, 356, 358, 360, 379, 383, 386, 389, 391, 399, 401, 403, 422, 425, 428, 431, 434, 437, 440, 444, 447, 477, 482, 486, 489, 493, 496, 503, 507, 511, 518, 562, 573, 578, 583, 589, 600, 606, 611, 621, 646, 677, 683, 691, 694, 697, 700, 703, 706, 709, 711, 900001, 900002, 900003, 900004, 900005, 900006, 900007]};
+const VIEWS = [
+  {k:"times", label:"Times", styles:{A:"Race plates", B:"Track lanes", C:"Trophy room"}, person:true},
+  {k:"numbers", label:"Numbers", styles:{}, person:true},
+  {k:"career", label:"Career", styles:{}, person:true},
+  {k:"boston", label:"Boston", styles:{}, person:false},
+  {k:"eras", label:"Eras", styles:{A:"Across the years", B:"Eras", C:"Decade book"}, person:false},
+  {k:"badges", label:"Badges", styles:{A:"Honours", B:"Pins and medals", C:"Patches and bibs"}, person:false}];
+let view = "times", style = "A", pid = 157, pstart = 0, ppp = 16;
+const $ = s => document.querySelector(s);
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
+const byId = id => PEOPLE.find(p => p.id === id);
+function read(){ const m = /^#(times|numbers|career|boston|eras|badges)(?:-([ABC]))?(?:-(\d+))?$/.exec(location.hash);
+  if (m){ view = m[1]; if (m[2]) style = m[2]; if (m[3] && byId(+m[3])) pid = +m[3]; } }
+function src(){
+  if (view === "times") return HAVE[style] && HAVE[style].includes(pid) ? `times_${style}/${pid}.html` : `times_A/${pid}.html`;
+  if (view === "numbers") return `numbers.html#${pid}`;
+  if (view === "career") return `career.html#${pid}`;
+  if (view === "boston") return "boston.html";
+  return `../variants/${view}_${style}.html`;
+}
+function draw(){
+  const V = VIEWS.find(v => v.k === view);
+  const vn = $("#views"); vn.textContent = "";
+  for (const v of VIEWS){ const b = el("button","cap", v.label); b.setAttribute("aria-pressed", v.k === view);
+    b.onclick = () => { view = v.k; go(); }; vn.append(b); }
+  const sn = $("#styles"); sn.querySelectorAll("button").forEach(b => b.remove());
+  sn.hidden = !Object.keys(V.styles).length;
+  for (const [s, name] of Object.entries(V.styles)){ const b = el("button","cap", name); b.setAttribute("aria-pressed", s === style);
+    b.title = "Style " + s; b.onclick = () => { style = s; go(); }; sn.append(b); }
+  $("#who").hidden = !V.person;
+  const p = byId(pid); $("#runner").textContent = p ? p.name : "Choose a runner";
+  const f = $("#view"), want = src();
+  if (f.getAttribute("src") !== want) f.setAttribute("src", want);
+  document.title = (p && V.person ? p.name + ", " : "") + V.label + ", Maine Running Hall of Fame";
+}
+function go(){ const V = VIEWS.find(v => v.k === view); const h = "#" + view + (Object.keys(V.styles).length ? "-" + style : "") + (V.person ? "-" + pid : "");
+  if (location.hash !== h) location.hash = h; else draw(); }
+function step(d){ const i = PEOPLE.findIndex(p => p.id === pid); pid = PEOPLE[(i + d + PEOPLE.length) % PEOPLE.length].id; go(); }
+$("#prevR").onclick = () => step(-1); $("#nextR").onclick = () => step(1);
+/* picker */
+function list(){ const q = $("#q").value.trim().toLowerCase();
+  return PEOPLE.filter(p => !q || p.name.toLowerCase().includes(q) || p.town.toLowerCase().includes(q)); }
+function drawPick(){
+  const g = $("#grid"), L = list();
+  const pc = innerWidth >= 1700 ? 5 : innerWidth >= 1300 ? 4 : innerWidth >= 900 ? 3 : 2; g.style.setProperty("--pc", pc);
+  const rows = Math.max(1, Math.floor((g.clientHeight + 12) / (84 + 12))); ppp = pc * rows;
+  pstart = Math.min(pstart, Math.max(0, L.length - 1)); g.textContent = "";
+  for (const p of L.slice(pstart, pstart + ppp)){ const b = el("button","run"); b.append(el("b", null, p.name));
+    b.append(el("span", null, [p.cls ? "Class of " + p.cls : "", p.town].filter(Boolean).join(", ") || " "));
+    if (p.id === pid) b.setAttribute("aria-current","true");
+    b.onclick = () => { pid = p.id; $("#pick").hidden = true; go(); }; g.append(b); }
+  if (!L.length) g.append(el("div", null, "No runner by that name or town."));
+  $("#ppg").textContent = `${Math.floor(pstart / ppp) + 1} of ${Math.max(1, Math.ceil(L.length / ppp))}`;
+  $("#pp").disabled = pstart === 0; $("#pn").disabled = pstart + ppp >= L.length;
+}
+$("#runner").onclick = () => { $("#pick").hidden = false; const i = list().findIndex(p => p.id === pid); pstart = 0; drawPick();
+  if (i >= 0){ pstart = Math.floor(i / ppp) * ppp; drawPick(); } $("#q").focus(); };
+$("#closeP").onclick = () => { $("#pick").hidden = true; };
+$("#q").oninput = () => { pstart = 0; drawPick(); };
+$("#pp").onclick = () => { pstart = Math.max(0, pstart - ppp); drawPick(); };
+$("#pn").onclick = () => { pstart += ppp; drawPick(); };
+addEventListener("keydown", e => { if (e.key === "Escape") $("#pick").hidden = true; });
+addEventListener("resize", () => { if (!$("#pick").hidden) drawPick(); });
+addEventListener("hashchange", () => { read(); draw(); });
+read(); draw();
+}
+</script></body></html>

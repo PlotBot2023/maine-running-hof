@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ralph Fletcher, age-group trophy room</title>
+<style>
+:root {
+  --ever:#1F3D2E; --ever2:#2F5A43; --ever3:#3E8E6E; --slate:#2C4A5E; --slate2:#4A7891; --link:#2384BD;
+  --gr1:#3A3F44; --gr2:#5B636B; --gr3:#8B949C; --wood:#C9B08A; --sand:#DDC4A5; --drift:#E9DDC8; --ink:#F5F1EA;
+  --fill-ink:#0A1222; --gold:#E9C46A; --pad:20px; --gap:18px; --medal:120px; --hdr:150px; --crest:96px; --lane:74px; --clk:34px; --torch:clamp(380px, 29vw, 570px);
+  --disp:Georgia, "Times New Roman", serif; --num:Bahnschrift, "DIN Alternate", system-ui, sans-serif;
+}
+@media (max-width:1600px), (max-height:900px) {
+  :root { --pad:12px; --gap:12px; --medal:84px; --hdr:100px; --crest:58px; --lane:58px; --clk:26px; }
+  .who h1 { font-size:50px; }
+  .bib .bib-no { font-size:32px !important; }
+  .lane { grid-template-columns:52px 170px minmax(0,1fr) auto !important; column-gap:14px !important; }
+  .lane h3 { font-size:28px !important; }
+  .caps { gap:8px !important; } .cap { padding:0 12px !important; gap:6px !important; }
+  .trows { gap:14px !important; } .trow .hchip { min-width:0 !important; }
+  .banner { padding:4px 12px 4px 30px !important; }
+  .banner::before { top:8px !important; bottom:8px !important; }
+  .tape { height:8px !important; background-size:8px 8px !important; }
+}
+* { box-sizing:border-box; }
+html, body { margin:0; height:100%; overflow:hidden; }
+body { color:var(--ink); font:600 24px/1.25 system-ui, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(900px 600px at 12% 8%, rgba(62,142,110,.20), transparent 70%),
+    radial-gradient(800px 700px at 92% 90%, rgba(74,120,145,.22), transparent 70%),
+    radial-gradient(600px 400px at 70% 10%, rgba(201,176,138,.08), transparent 70%),
+    linear-gradient(160deg, #121A17 0%, #16201C 45%, #1A2329 100%); }
+/* topographic contours and a granite grain: drawn once, behind everything */
+.ground { position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.55; }
+.grain { position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.10; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .8 0 0 0 0 .8 0 0 0 0 .8 0 0 0 1.4 -.2'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"); }
+.page { position:relative; z-index:1; height:100vh; padding:var(--pad); display:grid; gap:var(--gap);
+  grid-template-rows:var(--hdr) minmax(0,1fr); }
+
+/* ---------- material ---------- */
+.glass { position:relative; border-radius:16px;
+  background:linear-gradient(180deg, rgba(47,90,67,.36), rgba(27,40,38,.82) 30%, rgba(22,32,33,.90));
+  border:1px solid rgba(201,176,138,.30);
+  box-shadow:0 18px 40px rgba(0,0,0,.50), 0 2px 0 rgba(0,0,0,.4), inset 0 1px 0 rgba(245,241,234,.18), inset 0 0 0 1px rgba(0,0,0,.25); }
+.glass::before { content:""; position:absolute; inset:0 0 auto 0; height:40%; border-radius:16px 16px 0 0; pointer-events:none;
+  background:linear-gradient(180deg, rgba(245,241,234,.07), transparent); }
+.brk::after { content:""; position:absolute; inset:8px; pointer-events:none; border-radius:10px;
+  background:
+    linear-gradient(var(--sand),var(--sand)) left top/22px 3px no-repeat, linear-gradient(var(--sand),var(--sand)) left top/3px 22px no-repeat,
+    linear-gradient(var(--sand),var(--sand)) right top/22px 3px no-repeat, linear-gradient(var(--sand),var(--sand)) right top/3px 22px no-repeat,
+    linear-gradient(var(--slate2),var(--slate2)) left bottom/22px 3px no-repeat, linear-gradient(var(--slate2),var(--slate2)) left bottom/3px 22px no-repeat,
+    linear-gradient(var(--slate2),var(--slate2)) right bottom/22px 3px no-repeat, linear-gradient(var(--slate2),var(--slate2)) right bottom/3px 22px no-repeat;
+  opacity:.85; }
+.well { background:linear-gradient(180deg, rgba(8,12,11,.62), rgba(14,20,19,.55)); border-radius:12px;
+  box-shadow:inset 0 3px 8px rgba(0,0,0,.65), inset 0 -1px 0 rgba(245,241,234,.08); }
+.num { font-family:var(--num); font-variant-numeric:tabular-nums; font-weight:700; font-stretch:condensed; }
+button { font:inherit; color:inherit; cursor:pointer; }
+:focus-visible { outline:4px solid var(--link); outline-offset:3px; }
+
+/* ---------- header: the race bib, the name, the crests, on a chip-timing mat ---------- */
+.hdr { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:28px; padding:0 28px 0 22px; overflow:visible; }
+.hdr .mat { position:absolute; left:18px; right:18px; bottom:-1px; height:9px; border-radius:0 0 8px 8px; pointer-events:none;
+  background:repeating-linear-gradient(90deg, #0b0f0e 0 7px, #2b3133 7px 10px); box-shadow:inset 0 2px 3px rgba(0,0,0,.6); opacity:.9; }
+.bib { position:relative; height:calc(var(--hdr) - 26px); border-radius:10px; color:var(--fill-ink);
+  background:linear-gradient(180deg, #F4ECDD, #E2D3BA); box-shadow:0 8px 18px rgba(0,0,0,.55), inset 0 -3px 0 rgba(0,0,0,.12), inset 0 1px 0 #fff;
+  display:grid; grid-template-rows:auto 1fr; overflow:hidden; transform:rotate(-2deg); aspect-ratio:1.6; }
+.bib .bib-top { background:var(--ever); color:var(--ink); font:700 22px/1 var(--num); text-align:center; padding:5px 14px 4px; white-space:nowrap; }
+.bib .bib-no { display:grid; place-items:center; font:800 calc(var(--hdr) * .40)/1 var(--num); letter-spacing:.01em; }
+.bib i { position:absolute; width:11px; height:11px; border-radius:50%; background:#121A17; box-shadow:inset 0 2px 2px rgba(0,0,0,.8), 0 1px 0 rgba(255,255,255,.6); }
+.bib i:nth-of-type(1) { left:7px; top:7px; } .bib i:nth-of-type(2) { right:7px; top:7px; }
+.bib i:nth-of-type(3) { left:7px; bottom:7px; } .bib i:nth-of-type(4) { right:7px; bottom:7px; }
+.who h1 { margin:0; font:700 clamp(56px, 4.4vw, 84px)/1 var(--disp); letter-spacing:-.01em;
+  background:linear-gradient(180deg, #FFFDF8 0 54%, var(--drift) 54% 100%); -webkit-background-clip:text; background-clip:text; color:transparent;
+  filter:drop-shadow(0 3px 0 rgba(0,0,0,.45)); }
+.who { min-width:0; }
+.who .line { margin-top:6px; display:flex; gap:14px; flex-wrap:nowrap; white-space:nowrap; color:var(--drift); }
+.who .line span + span::before { content:""; display:inline-block; width:9px; height:9px; margin-right:14px; vertical-align:middle;
+  transform:rotate(45deg); background:var(--wood); }
+.who .line .aside { text-decoration:underline dotted var(--sand) 2px; text-underline-offset:5px; cursor:help; }
+.who .line b { color:var(--ink); }
+.crests { display:flex; gap:22px; align-items:flex-start; }
+.crest { position:relative; display:grid; justify-items:center; outline-offset:6px; }
+.crest-art { position:relative; width:var(--crest); filter:drop-shadow(0 8px 10px rgba(0,0,0,.6)); }
+.crest-svg { display:block; width:100%; height:auto; overflow:visible; }
+.crest.holo .crest-art::after { content:""; position:absolute; inset:0; pointer-events:none; mix-blend-mode:screen; opacity:.55;
+  clip-path:polygon(30% 4%, 70% 4%, 92% 26%, 92% 70%, 70% 92%, 30% 92%, 8% 70%, 8% 26%);
+  background:linear-gradient(110deg, transparent 30%, rgba(103,232,249,.75) 42%, rgba(233,196,106,.85) 50%, rgba(144,225,153,.7) 58%, transparent 70%) 100% 0/300% 100% no-repeat;
+  animation:sweep 8s ease-in-out infinite; }
+@keyframes sweep { 0% { background-position:100% 0; } 42%, 100% { background-position:0% 0; } }
+.ribbon { margin-top:-14px; position:relative; z-index:2; padding:5px 16px 6px; font:700 22px/1 var(--num); color:var(--fill-ink);
+  background:linear-gradient(180deg, #F6E7BC, var(--gold) 55%, #C9A24A); white-space:nowrap;
+  clip-path:polygon(0 0, 100% 0, calc(100% - 9px) 50%, 100% 100%, 0 100%, 9px 50%); }
+.crest .tip, .tile .tip { display:none; }
+.crest:hover .tip, .crest:focus .tip { display:block; position:absolute; top:100%; right:0; z-index:20; width:340px; margin-top:8px; padding:12px 16px;
+  border-radius:12px; background:#0F1714; border:1px solid var(--wood); color:var(--ink); font-size:22px; box-shadow:0 12px 30px rgba(0,0,0,.6); }
+
+/* ---------- main grid ---------- */
+.main { min-height:0; display:grid; gap:var(--gap); grid-template-columns:minmax(0,1fr) var(--torch);
+  grid-template-rows:minmax(0,1fr) auto; }
+
+/* ---------- the trophy shelf ---------- */
+.shelf { grid-column:1; grid-row:1; min-height:0; min-width:0; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto minmax(0,1fr); }
+.banner { position:relative; display:flex; align-items:center; gap:14px; padding:12px 16px 10px 30px; border-radius:16px 16px 0 0;
+  background:
+    repeating-linear-gradient(135deg, rgba(245,241,234,.035) 0 6px, transparent 6px 14px),
+    linear-gradient(90deg, rgba(233,196,106,.20), rgba(31,61,46,.0) 60%); }
+.banner::before { content:""; position:absolute; left:12px; top:14px; bottom:12px; width:7px; border-radius:4px;
+  background:linear-gradient(180deg, #F6E7BC, var(--gold)); box-shadow:0 0 14px rgba(233,196,106,.6); }
+.banner h2 { margin:0; font:700 clamp(34px, 2.3vw, 44px)/1.05 var(--disp); white-space:nowrap; }
+.pill { min-height:56px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border-radius:999px; white-space:nowrap;
+  background:linear-gradient(180deg, rgba(245,241,234,.16), rgba(245,241,234,.04) 50%, rgba(0,0,0,.12)), #22322D;
+  border:1px solid rgba(233,196,106,.65); box-shadow:0 0 0 3px #0B110F, 0 5px 10px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.25), 0 0 14px rgba(233,196,106,.18); }
+.pill .num { font-size:34px; color:#fff; }
+.pill.note { border-color:rgba(139,148,156,.8); box-shadow:0 0 0 3px #0B110F, 0 5px 10px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.2); }
+.spacer { flex:1; }
+/* the mile-marker signs: the paging buttons */
+.marker { min-height:56px; min-width:56px; padding:0 20px; border-radius:10px; border:0; color:#fff; font:700 24px/1 var(--num);
+  background:linear-gradient(180deg, #3A7A5A, var(--ever2) 50%, #24493A);
+  box-shadow:inset 0 0 0 3px var(--ever2), inset 0 0 0 5px #F5F1EA, 0 0 0 3px #0B110F, 0 6px 12px rgba(0,0,0,.6); }
+.marker:disabled { opacity:.45; cursor:default; }
+.marker:not(:disabled):hover { filter:brightness(1.12); }
+.pageno { font:700 24px/1 var(--num); color:var(--drift); min-width:118px; text-align:center; white-space:nowrap; }
+.tablebtn { min-height:56px; padding:0 20px; border-radius:999px; border:1px solid rgba(74,120,145,.9); font:700 24px/1 var(--num); color:var(--ink);
+  background:linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.02) 50%), var(--slate);
+  box-shadow:0 0 0 3px #0B110F, 0 5px 10px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.25); }
+/* the finish-line tape */
+.tape { height:12px; margin:0 14px; border-radius:3px;
+  background:conic-gradient(#F5F1EA 25%, #1B2421 0 50%, #F5F1EA 0 75%, #1B2421 0) 0 0/12px 12px;
+  box-shadow:0 2px 6px rgba(0,0,0,.6); opacity:.85; }
+.shelf-body { min-height:0; padding:14px 16px 16px; display:grid; gap:14px; }
+.srow { position:relative; min-height:0; display:grid; gap:16px; padding-bottom:14px; }
+.srow::after { content:""; position:absolute; left:-6px; right:-6px; bottom:0; height:14px; border-radius:4px;
+  background:linear-gradient(180deg, #E3CBA4, var(--wood) 35%, #8F7550),
+    repeating-linear-gradient(90deg, rgba(90,62,30,.0) 0 40px, rgba(90,62,30,.25) 40px 42px);
+  box-shadow:0 6px 10px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.5); }
+.tile { position:relative; min-width:0; min-height:0; display:grid; grid-template-columns:var(--medal) minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr) auto; column-gap:14px; row-gap:8px; padding:12px 14px; align-items:center; }
+.tile.well { border-radius:12px 12px 4px 4px; }
+.medal { position:relative; width:var(--medal); align-self:center; }
+.medal .rib { position:absolute; left:50%; top:-10px; width:46%; height:40%; transform:translateX(-50%);
+  background:linear-gradient(90deg, var(--rc) 0 33%, #F5F1EA 33% 40%, var(--rc) 40% 60%, #F5F1EA 60% 67%, var(--rc) 67%);
+  clip-path:polygon(0 0, 100% 0, 78% 100%, 22% 100%); }
+.medal .disc { position:relative; margin-top:16%; width:100%; aspect-ratio:1; border-radius:50%; display:grid; place-items:center;
+  color:var(--fill-ink); font:800 calc(var(--medal) * .40)/1 var(--num); font-variant-numeric:tabular-nums;
+  background:radial-gradient(circle at 34% 28%, var(--m1), var(--m2) 46%, var(--m3) 100%);
+  box-shadow:0 0 0 3px #0B110F, 0 0 0 6px var(--m3), 0 8px 14px rgba(0,0,0,.6), inset 0 -6px 10px rgba(0,0,0,.25), inset 0 4px 6px rgba(255,255,255,.55);
+  clip-path:circle(75% at 50% 50%); }
+.medal .disc::after { content:""; position:absolute; inset:9%; border-radius:50%; border:2px dashed rgba(10,18,34,.35); }
+.gold { --m1:#FFF4C8; --m2:#E9C46A; --m3:#A97E22; --rc:var(--ever2); }
+.silver { --m1:#FFFFFF; --m2:#C9D1D8; --m3:#7E8A95; --rc:var(--slate2); }
+.bronze { --m1:#F6D2B0; --m2:#C98D5C; --m3:#7F5232; --rc:#7A5A3A; }
+.tinfo { min-width:0; display:grid; gap:4px; align-content:center; }
+.tinfo .of { font:700 30px/1.05 var(--num); color:#fff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.tinfo .of small { font-size:24px; color:var(--drift); font-weight:600; }
+.tinfo .race { font:700 24px/1.15 var(--disp); color:var(--drift); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.roomy .tinfo .race { white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; font-size:26px; }
+.roomy .tinfo .of { font-size:34px; }
+.roomy .tile { row-gap:12px; padding:16px 18px; }
+/* tall: one shelf row of taller niches (the shorter window) */
+.tall .tile { grid-template-rows:auto auto auto minmax(0,1fr) auto; row-gap:10px; padding:14px 16px; align-items:start; }
+.tall .tinfo { display:contents; }
+.tall .medal { grid-row:1; grid-column:1; }
+.tall .of { grid-row:1; grid-column:2; align-self:center; font-size:42px; white-space:normal; }
+.tall .of small { display:block; margin-top:4px; }
+.tall .race { grid-row:2; grid-column:1 / -1; white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; font-size:26px; }
+.tall .when { grid-row:3; grid-column:1 / -1; }
+.tall .foot { grid-row:5; }
+.tinfo .when { display:flex; gap:12px; align-items:baseline; color:var(--sand); white-space:nowrap; }
+.tinfo .when .num { font-size:28px; color:var(--ink); }
+.tile .foot { grid-column:1 / -1; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+.dec { font:700 22px/1 var(--num); padding:6px 11px; border-radius:999px; color:var(--ink);
+  background:linear-gradient(180deg, rgba(255,255,255,.18), rgba(255,255,255,.02)), var(--dc); box-shadow:0 0 0 2px #0B110F, 0 3px 6px rgba(0,0,0,.5); }
+.dec.d60s { --dc:var(--ever2); } .dec.d70s { --dc:var(--slate); }
+.hchip { display:inline-flex; align-items:center; min-height:36px; padding:3px 14px; border-radius:999px; white-space:nowrap;
+  font:700 24px/1 var(--num); font-variant-numeric:tabular-nums; color:var(--fill-ink);
+  background:linear-gradient(180deg, rgba(255,255,255,.45), rgba(255,255,255,0) 55%), var(--hc);
+  box-shadow:0 0 0 2px #0B110F, 0 4px 8px rgba(0,0,0,.5); }
+.hchip.neutral { --hc:var(--sand); }
+
+/* ---------- the torch hero ---------- */
+.torch { grid-column:2; grid-row:1; min-height:0; display:grid; grid-template-rows:minmax(0,1fr) auto; overflow:hidden; }
+.photo { position:relative; min-height:0; margin:12px 12px 0; border-radius:12px; overflow:hidden; background:#0b100e;
+  box-shadow:inset 0 0 0 1px rgba(245,241,234,.2), 0 8px 18px rgba(0,0,0,.5); }
+.photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 38%; transition:none; }
+.photo img.scan { object-fit:contain; background:#EDE6D6; }
+.photo .seg { position:absolute; left:14px; top:14px; display:flex; padding:5px; gap:5px; border-radius:999px;
+  background:rgba(10,15,13,.78); box-shadow:0 0 0 1px rgba(245,241,234,.25), 0 6px 14px rgba(0,0,0,.6); backdrop-filter:blur(4px); }
+.seg button { min-height:56px; padding:0 20px; border-radius:999px; border:0; font:700 24px/1 var(--num); color:var(--drift); background:transparent; }
+.seg button[aria-pressed="true"] { color:var(--fill-ink); background:linear-gradient(180deg, #FFF6D8, var(--gold) 60%, #C9A24A);
+  box-shadow:0 0 0 2px #0B110F, 0 3px 8px rgba(0,0,0,.5), 0 0 14px rgba(233,196,106,.45); }
+.tband { position:relative; padding:14px 20px 14px; display:grid; gap:4px; }
+.tband::before { content:""; position:absolute; left:20px; right:20px; top:6px; height:4px;
+  background:repeating-linear-gradient(90deg, var(--gold) 0 26px, transparent 26px 44px); opacity:.85; border-radius:2px; }
+.tband .eyebrow { color:var(--gold); font:700 24px/1.1 var(--num); margin-top:6px; }
+.tband h2 { margin:0; font:700 clamp(34px, 2.2vw, 44px)/1.05 var(--disp); }
+.tband p { margin:0; color:var(--drift); }
+.tband .row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+.photo .words { position:absolute; right:14px; bottom:14px; background:rgba(10,15,13,.85); }
+.ghost { min-height:56px; padding:0 20px; border-radius:999px; font:700 24px/1 var(--num); color:var(--ink); background:rgba(245,241,234,.06);
+  border:2px solid rgba(233,196,106,.75); box-shadow:0 0 0 3px #0B110F, 0 0 14px rgba(233,196,106,.2); }
+
+/* ---------- the three lanes: a recessed track across the page, lanes running left to right ---------- */
+.strip { grid-column:1 / -1; grid-row:2; position:relative; padding:6px 10px; border-radius:16px; display:grid; gap:0;
+  background:linear-gradient(180deg, #24404F, #1B3140); border:1px solid rgba(74,120,145,.7);
+  box-shadow:inset 0 4px 12px rgba(0,0,0,.6), inset 0 -1px 0 rgba(245,241,234,.1), 0 10px 26px rgba(0,0,0,.45); }
+.lane { position:relative; height:var(--lane); display:grid; align-items:center; column-gap:18px;
+  grid-template-columns:56px minmax(150px, 250px) minmax(0,1fr) auto; border-bottom:3px solid rgba(245,241,234,.72); }
+.lane:last-child { border-bottom:0; }
+.laneno { align-self:stretch; display:grid; place-items:center; font:800 calc(var(--lane) * .8)/1 var(--num); color:transparent;
+  -webkit-text-stroke:2.5px var(--drift); }
+.lane h3 { margin:0; font:700 32px/1.05 var(--disp); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.caps { display:flex; gap:12px; min-width:0; }
+.cap { display:inline-flex; gap:8px; height:calc(var(--lane) - 10px); padding:0 16px; border-radius:999px; align-items:center; white-space:nowrap;
+  background:linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.02) 50%, rgba(0,0,0,.15)), #1C2B33;
+  border:1px solid rgba(74,120,145,.8); box-shadow:0 0 0 2px #0B110F, 0 4px 8px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.22); }
+.cap .num { font-size:48px; line-height:1; color:#fff; }
+.cap span { font:600 24px/1 var(--num); color:var(--drift); }
+.trows { display:flex; gap:22px; padding-right:28px; position:relative; }
+.trows::after { content:""; position:absolute; right:0; top:-8px; bottom:-8px; width:12px; opacity:.6;
+  background:conic-gradient(#F5F1EA 25%, transparent 0 50%, #F5F1EA 0 75%, transparent 0) 0 0/6px 6px; }
+.trow { display:flex; align-items:center; gap:10px; }
+.trow .dist { font:700 24px/1 var(--num); color:var(--drift); min-width:44px; text-align:right; }
+.housing { display:inline-flex; align-items:center; height:calc(var(--clk) + 12px); padding:5px 10px; border-radius:8px; background:#070A09;
+  box-shadow:inset 0 2px 6px rgba(0,0,0,.9), 0 0 0 2px #2B3134, 0 0 0 4px #0B110F; }
+.clk { height:var(--clk); width:auto; display:block; overflow:visible; }
+.clk .on { fill:#FFD46A; filter:drop-shadow(0 0 3px rgba(255,190,70,.75)); }
+.clk .off { fill:#FFD46A; opacity:.07; }
+.trow .hchip { min-width:126px; justify-content:center; }
+
+/* ---------- table twin and the words dialog ---------- */
+dialog { max-width:min(1500px, 94vw); max-height:94vh; padding:26px 30px; border-radius:18px; color:var(--ink);
+  background:linear-gradient(180deg, #1D2C27, #141D1B); border:1px solid var(--wood); box-shadow:0 30px 80px rgba(0,0,0,.8); overflow:hidden; }
+dialog::backdrop { background:rgba(6,9,8,.72); }
+dialog h2 { margin:0 0 14px; font:700 36px/1.1 var(--disp); }
+dialog table { border-collapse:collapse; width:100%; font:600 24px/1.2 var(--num); }
+dialog th { text-align:left; color:var(--gold); padding:8px 14px; border-bottom:2px solid rgba(233,196,106,.5); }
+dialog td { padding:7px 14px; border-bottom:1px solid rgba(245,241,234,.12); white-space:nowrap; }
+dialog .close { margin-top:16px; }
+dialog blockquote { margin:0 0 14px; font:italic 600 30px/1.35 var(--disp); max-width:1100px; }
+dialog p { margin:6px 0; color:var(--drift); max-width:1100px; }
+dialog a { color:#7CC4EE; }
+
+/* ---------- motion: marks draw in with clip-path ---------- */
+@keyframes medal-in { from { clip-path:circle(0% at 50% 50%); } to { clip-path:circle(75% at 50% 50%); } }
+@keyframes wipe { from { clip-path:inset(0 100% 0 0); } to { clip-path:inset(0 0 0 0); } }
+.medal .disc { animation:medal-in .7s cubic-bezier(.2,.8,.2,1) both; animation-delay:calc(var(--i) * 60ms); }
+.hchip { animation:wipe .6s ease-out both; animation-delay:calc(var(--i, 0) * 60ms + .25s); }
+.clk g { animation:wipe .9s steps(6) both .2s; }
+@media (prefers-reduced-motion:reduce) {
+  *, *::before, *::after { animation:none !important; transition:none !important; }
+}
+
+/* ---------- for every inductee (issue #2) ---------- */
+.main.nolanes { grid-template-rows:minmax(0,1fr); }
+.main.noshelf { grid-template-columns:minmax(0,1fr); }
+.main.noshelf .torch { grid-column:1; }
+.who h1 { white-space:nowrap; }
+.who h1.wrap { white-space:normal; line-height:1.02; }
+.who .line { overflow:hidden; }
+.crests { flex:none; }
+.crest[hidden] { display:none; }
+.morebtn { align-self:center; min-height:56px; padding:0 18px; border-radius:999px; font:700 24px/1 var(--num); color:var(--ink);
+  background:linear-gradient(180deg, rgba(255,255,255,.14), rgba(255,255,255,.02) 50%), #3A3024;
+  border:1px solid rgba(233,196,106,.75); box-shadow:0 0 0 3px #0B110F, 0 5px 10px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.25); white-space:nowrap; }
+.morebtn[hidden] { display:none; }
+/* the shelf's tabs: raised capsules, the chosen one gold */
+.tabs { display:flex; gap:8px; padding:5px; border-radius:999px; background:rgba(8,12,11,.55);
+  box-shadow:inset 0 3px 8px rgba(0,0,0,.65), inset 0 -1px 0 rgba(245,241,234,.08); min-width:0; }
+.tabs button { min-height:56px; padding:0 18px; border-radius:999px; border:0; display:inline-flex; gap:10px; align-items:center;
+  font:700 24px/1 var(--num); color:var(--drift); background:transparent; white-space:nowrap; }
+.tabs button .num { font-size:24px; padding:4px 10px; border-radius:999px; background:rgba(245,241,234,.12); color:var(--ink); }
+.tabs button[aria-selected="true"] { color:var(--fill-ink); background:linear-gradient(180deg, #FFF6D8, var(--gold) 60%, #C9A24A);
+  box-shadow:0 0 0 2px #0B110F, 0 3px 8px rgba(0,0,0,.5), 0 0 14px rgba(233,196,106,.45); }
+.tabs button[aria-selected="true"] .num { background:rgba(10,18,34,.16); color:var(--fill-ink); }
+.pgr[hidden] { display:none; }
+.pgr { display:contents; }
+/* other medals on the shelf: a finisher's medal, a track medal, a wooden mile marker */
+.finisher { --m1:#E7F1F6; --m2:#8DB6CC; --m3:#3E6378; --rc:var(--slate2); }
+.track { --m1:#F4E6CF; --m2:#D2A979; --m3:#8A6235; --rc:var(--ever2); }
+.wood { --m1:#F1DFC0; --m2:#C9B08A; --m3:#7A5A3A; --rc:#5B4A33; }
+.medal .disc { overflow:hidden; }
+.medal .disc .dn { display:grid; justify-items:center; line-height:.95; }
+.medal .disc .dn .u { font:700 22px/1 var(--num); letter-spacing:0; }
+.medal .disc.l4 { font-size:max(22px, calc(var(--medal) * .32)); }
+.medal .disc.l5 { font-size:max(22px, calc(var(--medal) * .26)); }
+.tile.fact { grid-template-rows:minmax(0,1fr); }
+.tile.fact .ftext { min-width:0; align-self:stretch; display:flex; align-items:center; overflow:hidden; }
+.tile.fact .ftext p { margin:0; font:600 30px/1.3 var(--disp); color:var(--ink); }
+.tall .tile.fact { grid-template-rows:auto minmax(0,1fr); }
+.tall .tile.fact .ftext { grid-row:1 / -1; grid-column:2; }
+.tinfo .of .t { font-family:var(--num); }
+/* the lanes page three at a time */
+.strip { grid-template-columns:minmax(0,1fr) auto; column-gap:12px; align-items:stretch; }
+.lanes { min-width:0; display:grid; }
+.lane[hidden] { display:none; }
+.lanes .lane.last { border-bottom:0; }
+.lpager { display:flex; flex-direction:column; justify-content:center; gap:8px; padding:4px 0; }
+/* the photo's band */
+.clamp2 { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.tband h2.fact { font:700 34px/1.15 var(--disp); max-height:160px; overflow:hidden; }
+.tinfo .of { white-space:normal !important; text-overflow:clip !important; }
+.tile .foot { flex-wrap:wrap; row-gap:6px; }
+.tband .row { margin-top:6px; }
+/* a name plate when there is no photo: a race bib */
+.plate { position:relative; min-height:0; margin:14px 14px 0; border-radius:14px; color:var(--fill-ink); overflow:hidden;
+  background:linear-gradient(180deg, #F4ECDD, #E2D3BA); box-shadow:0 10px 22px rgba(0,0,0,.55), inset 0 -4px 0 rgba(0,0,0,.12), inset 0 1px 0 #fff;
+  display:grid; grid-template-rows:auto minmax(0,1fr) auto; }
+.plate-top { background:var(--ever); color:var(--ink); font:700 26px/1 var(--num); text-align:center; padding:16px 20px 14px; }
+.plate-name { min-height:0; display:grid; place-items:center; padding:12px 26px; text-align:center; overflow:hidden; }
+.plate-name .fitname { font:700 96px/1.02 var(--disp); color:var(--fill-ink); }
+.plate-foot { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:14px 26px 22px; font:700 26px/1.1 var(--num);
+  border-top:4px dashed rgba(10,18,34,.35); }
+.plate-foot { align-items:center; }
+.plate.compact .plate-foot > span { display:none; }
+.plate-foot .num { font-size:48px; }
+.plate .words2 { color:var(--fill-ink); background:rgba(10,18,34,.06); border-color:var(--ever2); box-shadow:0 0 0 3px rgba(10,18,34,.15); }
+.plate i { position:absolute; width:16px; height:16px; border-radius:50%; background:#121A17; box-shadow:inset 0 2px 2px rgba(0,0,0,.8), 0 1px 0 rgba(255,255,255,.6); }
+.plate i:nth-of-type(1) { left:12px; top:66px; } .plate i:nth-of-type(2) { right:12px; top:66px; }
+.plate i:nth-of-type(3) { left:12px; bottom:12px; } .plate i:nth-of-type(4) { right:12px; bottom:12px; }
+/* dialogs */
+dialog .biotext p { font-size:24px; color:var(--ink); line-height:1.4; }
+dialog .drow { display:flex; gap:16px; align-items:center; margin-top:16px; }
+dialog .drow .close { margin-top:0; }
+.linkbtn { display:inline-flex; align-items:center; text-decoration:none; color:var(--ink) !important; }
+.honours { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:14px 28px; }
+.honour { display:grid; grid-template-columns:84px minmax(0,1fr); gap:16px; align-items:center; }
+.honour .crest-art { width:84px; }
+.honour b { font:700 28px/1.1 var(--disp); }
+.honour p { margin:4px 0 0; }
+.tabs { flex:none; }
+.banner.tight { gap:10px; padding-right:12px; }
+.banner.tight .tabs button { padding:0 13px; }
+.banner.tight .tabs button .num { display:none; }
+.banner.tight .pageno { min-width:0; }
+.banner.tighter .pageno { display:none; }
+.banner.tighter .marker, .banner.tighter .tablebtn { padding:0 14px; }
+.tinfo .race { white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+.tall .tile { grid-template-rows:auto auto auto auto; align-content:space-between; }
+.tile { container-type:inline-size; }
+.hchip .cs { display:none; }
+@container (max-width:330px) { .hchip .cf { display:none; } .hchip .cs { display:inline; } }
+.tall .foot { grid-row:4; }
+.strip.tight .lane { grid-template-columns:150px minmax(0,1fr) auto !important; column-gap:12px !important; }
+.strip.tight .laneno { display:none; }
+.strip.tight .trows { padding-right:0; gap:12px !important; }
+.strip.tight .trows::after { display:none; }
+.strip.tight .caps { gap:6px !important; }
+.strip.tighter .cap { padding:0 10px !important; gap:5px !important; }
+.strip.tighter .cap .num { font-size:44px; }
+.strip.tighter .trow { gap:6px; }
+.strip.tighter .trow .hchip { padding:3px 10px; }
+.strip.tighter .lane { grid-template-columns:140px minmax(0,1fr) auto !important; }
+.strip.tighter .lane h3 { font-size:26px !important; }
+@media (max-width:1600px), (max-height:900px) {
+  .tabs button { padding:0 14px; }
+  .tband h2.fact { font-size:28px; max-height:132px; }
+  .plate-name .fitname { font-size:72px; }
+  .plate-foot { padding:8px 20px 14px; }
+  .plate-foot .num { font-size:40px; }
+  .plate-top { padding:12px 16px 10px; }
+  .plate i:nth-of-type(1), .plate i:nth-of-type(2) { top:56px; }
+}
+
+</style></head>
+<body>
+<svg class="ground" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1920 1080" id="topo"></svg>
+<div class="grain" aria-hidden="true"></div>
+<div class="page">
+  <header class="hdr glass brk" id="hdr">
+    <div class="bib" role="img" aria-label="Hall of Fame class of 2020">
+      <div class="bib-top">Class of</div><div class="bib-no">2020</div><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="who" id="who">
+      <h1 id="name">Ralph Fletcher</h1>
+      <div class="line" id="line"><span data-full="&lt;b&gt;82&lt;/b&gt; finishes, ages 25 to 62" data-short="&lt;b&gt;82&lt;/b&gt; finishes"><b>82</b> finishes, ages 25 to 62</span><span data-full="&lt;b&gt;11&lt;/b&gt; age-group wins" data-short="&lt;b&gt;11&lt;/b&gt; wins"><b>11</b> age-group wins</span><span data-full="&lt;span class=&quot;aside&quot; tabindex=&quot;0&quot; title=&quot;Set aside, by the reader&amp;#x27;s checks: outside the pace check for that distance and age (9); several different times under the name in one race, none sure to be theirs (6); another runner of the same name (the age does not fit) (1).&quot;&gt;&lt;b&gt;16&lt;/b&gt; set aside&lt;/span&gt;" data-short="&lt;span class=&quot;aside&quot; tabindex=&quot;0&quot; title=&quot;Set aside, by the reader&amp;#x27;s checks: outside the pace check for that distance and age (9); several different times under the name in one race, none sure to be theirs (6); another runner of the same name (the age does not fit) (1).&quot;&gt;&lt;b&gt;16&lt;/b&gt; set aside&lt;/span&gt;"><span class="aside" tabindex="0" title="Set aside, by the reader&#x27;s checks: outside the pace check for that distance and age (9); several different times under the name in one race, none sure to be theirs (6); another runner of the same name (the age does not fit) (1)."><b>16</b> set aside</span></span></div>
+    </div>
+    <div class="crests" id="crests"><button class="morebtn" id="more" hidden>More</button></div>
+    <div class="mat" aria-hidden="true"></div>
+  </header>
+  <div class="main">
+    <section class="shelf glass" aria-labelledby="shelf-h">
+      <div class="banner">
+        <div class="tabs" role="tablist" aria-label="What the shelf shows"><button role="tab" data-tab="0" aria-selected="true">Medals<b class="num">23</b></button><button role="tab" data-tab="1" aria-selected="false">Best times<b class="num">10</b></button><button role="tab" data-tab="2" aria-selected="false">Highlights<b class="num">5</b></button></div>
+        <span class="spacer"></span>
+        <span class="pgr" id="pgr">
+          <button class="marker" id="prev" aria-label="Previous page">Back</button>
+          <span class="pageno" id="pageno" aria-live="polite"></span>
+          <button class="marker" id="next" aria-label="Next page">Next</button>
+        </span>
+        <button class="tablebtn" id="tbl">Table</button>
+      </div>
+      <div class="tape" aria-hidden="true"></div>
+      <div class="shelf-body" id="body"></div>
+    </section>
+    <section class="torch glass brk" aria-labelledby="torch-h">
+      <div class="photo"><img id="ph" class="" src="../assets/562.jpg" style="object-position:50% 30%" alt="Ralph Fletcher, from the Hall&#x27;s site"><button class="ghost words" id="words">Read the story</button></div>
+      <div class="tband"><div class="eyebrow">From the Hall story</div><h2 id="torch-h" class="fact"><span class="fitfact">At or near the top of the leader board in most races for 6 years from 1978.</span></h2></div>
+    </section>
+    <div class="strip" id="strip"><div class="lanes"><section class="lane" aria-label="Best times" title="From the Hall story"><div class="laneno" aria-hidden="true">1</div><h3>Best times</h3><div class="caps"><div class="cap"><b class="num">2:32:00</b><span>marathon</span></div><div class="cap"><b class="num">4:22</b><span>mile</span></div></div><div class="trows"><div class="trow"><span class="dist">10K</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="10K, 31:40"><g transform="skewX(-6) translate(6 0)"><polygon class="on" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="on" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="on" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="off" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="off" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="off" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="off" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="off" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="on" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="off" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="on" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="off" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="on" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="off" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="on" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="on" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="off" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="on" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="on" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="off" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="on" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="on" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="on" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="on" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip neutral" title="10K: 31:40">his record</span></div><div class="trow"><span class="dist">Half</span><span class="housing"><svg class="clk" viewBox="0 0 376 100" style="aspect-ratio:376/100" role="img" aria-label="Half, 1:12:00"><g transform="skewX(-6) translate(6 0)"><polygon class="off" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="off" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="off" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="off" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><rect class="on" x="74.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="74.0" y="63" width="10" height="10" rx="2"/><polygon class="off" points="98.0,5.5 103.5,0.0 132.5,0.0 138.0,5.5 132.5,11.0 103.5,11.0"/><polygon class="off" points="98.0,50.0 103.5,44.5 132.5,44.5 138.0,50.0 132.5,55.5 103.5,55.5"/><polygon class="off" points="98.0,94.5 103.5,89.0 132.5,89.0 138.0,94.5 132.5,100.0 103.5,100.0"/><polygon class="off" points="95.5,13.5 101.0,19.0 101.0,36.5 95.5,42.0 90.0,36.5 90.0,19.0"/><polygon class="on" points="140.5,13.5 146.0,19.0 146.0,36.5 140.5,42.0 135.0,36.5 135.0,19.0"/><polygon class="off" points="95.5,58.0 101.0,63.5 101.0,81.0 95.5,86.5 90.0,81.0 90.0,63.5"/><polygon class="on" points="140.5,58.0 146.0,63.5 146.0,81.0 140.5,86.5 135.0,81.0 135.0,63.5"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="on" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="off" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="on" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="on" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="off" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><rect class="on" x="226.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="226.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="250.0,5.5 255.5,0.0 284.5,0.0 290.0,5.5 284.5,11.0 255.5,11.0"/><polygon class="off" points="250.0,50.0 255.5,44.5 284.5,44.5 290.0,50.0 284.5,55.5 255.5,55.5"/><polygon class="on" points="250.0,94.5 255.5,89.0 284.5,89.0 290.0,94.5 284.5,100.0 255.5,100.0"/><polygon class="on" points="247.5,13.5 253.0,19.0 253.0,36.5 247.5,42.0 242.0,36.5 242.0,19.0"/><polygon class="on" points="292.5,13.5 298.0,19.0 298.0,36.5 292.5,42.0 287.0,36.5 287.0,19.0"/><polygon class="on" points="247.5,58.0 253.0,63.5 253.0,81.0 247.5,86.5 242.0,81.0 242.0,63.5"/><polygon class="on" points="292.5,58.0 298.0,63.5 298.0,81.0 292.5,86.5 287.0,81.0 287.0,63.5"/><polygon class="on" points="316.0,5.5 321.5,0.0 350.5,0.0 356.0,5.5 350.5,11.0 321.5,11.0"/><polygon class="off" points="316.0,50.0 321.5,44.5 350.5,44.5 356.0,50.0 350.5,55.5 321.5,55.5"/><polygon class="on" points="316.0,94.5 321.5,89.0 350.5,89.0 356.0,94.5 350.5,100.0 321.5,100.0"/><polygon class="on" points="313.5,13.5 319.0,19.0 319.0,36.5 313.5,42.0 308.0,36.5 308.0,19.0"/><polygon class="on" points="358.5,13.5 364.0,19.0 364.0,36.5 358.5,42.0 353.0,36.5 353.0,19.0"/><polygon class="on" points="313.5,58.0 319.0,63.5 319.0,81.0 313.5,86.5 308.0,81.0 308.0,63.5"/><polygon class="on" points="358.5,58.0 364.0,63.5 364.0,81.0 358.5,86.5 353.0,81.0 353.0,63.5"/></g></svg></span><span class="hchip neutral" title="Half marathon: 1:12:00">his record</span></div></div></section><section class="lane" aria-label="His 20s" title="Ages 25 to 25 in the results"><div class="laneno" aria-hidden="true">2</div><h3>His 20s</h3><div class="caps"><div class="cap"><b class="num">1</b><span>race</span></div><div class="cap"><b class="num">1</b><span>win</span></div><div class="cap"><b class="num">1</b><span>medal</span></div></div><div class="trows"></div></section><section class="lane" aria-label="His 30s" title="Ages 34 to 37 in the results"><div class="laneno" aria-hidden="true">3</div><h3>His 30s</h3><div class="caps"><div class="cap"><b class="num">5</b><span>races</span></div><div class="cap"><b class="num">2</b><span>wins</span></div><div class="cap"><b class="num">4</b><span>medals</span></div></div><div class="trows"><div class="trow"><span class="dist">10K</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="10K, 36:01"><g transform="skewX(-6) translate(6 0)"><polygon class="on" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="on" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="on" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="off" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="on" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="on" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="on" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="on" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="off" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="on" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="on" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="off" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="on" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="on" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="on" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="on" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="off" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="off" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="off" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="off" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="on" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="off" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip" style="--hc:#6DC97A" title="Mollyockett Day Classic 1985, 1985: beat 24 of 27">beat 89%</span></div><div class="trow"><span class="dist">15K</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="15K, 52:57"><g transform="skewX(-6) translate(6 0)"><polygon class="on" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="on" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="on" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="on" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="off" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="on" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="on" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="on" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="off" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="on" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="on" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="off" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="on" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="on" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="off" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="off" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="on" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="on" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="off" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="off" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="off" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="on" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="off" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip" style="--hc:#6DC97A" title="Lost Valley 15K, 1984: beat 190 of 203">beat 94%</span></div></div></section><section class="lane" aria-label="His 40s" title="Ages 41 to 48 in the results"><div class="laneno" aria-hidden="true">4</div><h3>His 40s</h3><div class="caps"><div class="cap"><b class="num">13</b><span>races</span></div><div class="cap"><b class="num">2</b><span>wins</span></div><div class="cap"><b class="num">6</b><span>medals</span></div></div><div class="trows"><div class="trow"><span class="dist">5K</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="5K, 16:28"><g transform="skewX(-6) translate(6 0)"><polygon class="off" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="off" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="off" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="off" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="on" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="on" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="on" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="on" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="off" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="on" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="on" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="on" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="off" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="on" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="on" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="off" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="on" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="on" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="on" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="on" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="on" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="on" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip" style="--hc:#389E4C" title="Allen SK, 1995: beat 51 of 53">beat 96%</span></div><div class="trow"><span class="dist">10K</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="10K, 41:25"><g transform="skewX(-6) translate(6 0)"><polygon class="off" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="on" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="off" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="on" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="off" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="off" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="off" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="off" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="on" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="off" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="on" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="on" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="off" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="on" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="on" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="off" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="on" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="on" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="on" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="on" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="off" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="off" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip" style="--hc:#6DC97A" title="Peoples Beach to Beacon 10K, 1999: beat 2,836 of 3,147">beat 90%</span></div></div></section><section class="lane" aria-label="His 50s" title="Ages 51 to 59 in the results"><div class="laneno" aria-hidden="true">5</div><h3>His 50s</h3><div class="caps"><div class="cap"><b class="num">15</b><span>races</span></div><div class="cap"><b class="num">4</b><span>wins</span></div><div class="cap"><b class="num">8</b><span>medals</span></div></div><div class="trows"><div class="trow"><span class="dist">5K</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="5K, 18:39"><g transform="skewX(-6) translate(6 0)"><polygon class="off" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="off" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="off" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="off" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="on" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="on" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="on" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="on" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="on" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="on" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="on" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="on" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="off" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="on" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="off" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="on" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="on" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="on" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="on" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="on" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="on" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="off" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip" style="--hc:#6DC97A" title="Lewiston Auburn 5K Bridge Run, 2002: beat 243 of 263">beat 92%</span></div><div class="trow"><span class="dist">4 mile</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="4 mile, 27:01"><g transform="skewX(-6) translate(6 0)"><polygon class="on" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="on" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="on" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="off" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="on" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="off" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="on" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="off" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="off" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="off" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="on" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="off" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="on" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="off" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="on" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="on" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="on" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="on" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="off" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="off" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="off" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="off" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="on" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="off" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip" style="--hc:#90E199" title="Bridgton 4 on the Fourth, 2009: beat 1,882 of 2,221">beat 85%</span></div></div></section><section class="lane" aria-label="His 60s" title="Ages 60 to 62 in the results"><div class="laneno" aria-hidden="true">6</div><h3>His 60s</h3><div class="caps"><div class="cap"><b class="num">5</b><span>races</span></div><div class="cap"><b class="num">2</b><span>wins</span></div><div class="cap"><b class="num">4</b><span>medals</span></div></div><div class="trows"><div class="trow"><span class="dist">5K</span><span class="housing"><svg class="clk" viewBox="0 0 290 100" style="aspect-ratio:290/100" role="img" aria-label="5K, 19:50"><g transform="skewX(-6) translate(6 0)"><polygon class="off" points="12.0,5.5 17.5,0.0 46.5,0.0 52.0,5.5 46.5,11.0 17.5,11.0"/><polygon class="off" points="12.0,50.0 17.5,44.5 46.5,44.5 52.0,50.0 46.5,55.5 17.5,55.5"/><polygon class="off" points="12.0,94.5 17.5,89.0 46.5,89.0 52.0,94.5 46.5,100.0 17.5,100.0"/><polygon class="off" points="9.5,13.5 15.0,19.0 15.0,36.5 9.5,42.0 4.0,36.5 4.0,19.0"/><polygon class="on" points="54.5,13.5 60.0,19.0 60.0,36.5 54.5,42.0 49.0,36.5 49.0,19.0"/><polygon class="off" points="9.5,58.0 15.0,63.5 15.0,81.0 9.5,86.5 4.0,81.0 4.0,63.5"/><polygon class="on" points="54.5,58.0 60.0,63.5 60.0,81.0 54.5,86.5 49.0,81.0 49.0,63.5"/><polygon class="on" points="78.0,5.5 83.5,0.0 112.5,0.0 118.0,5.5 112.5,11.0 83.5,11.0"/><polygon class="on" points="78.0,50.0 83.5,44.5 112.5,44.5 118.0,50.0 112.5,55.5 83.5,55.5"/><polygon class="on" points="78.0,94.5 83.5,89.0 112.5,89.0 118.0,94.5 112.5,100.0 83.5,100.0"/><polygon class="on" points="75.5,13.5 81.0,19.0 81.0,36.5 75.5,42.0 70.0,36.5 70.0,19.0"/><polygon class="on" points="120.5,13.5 126.0,19.0 126.0,36.5 120.5,42.0 115.0,36.5 115.0,19.0"/><polygon class="off" points="75.5,58.0 81.0,63.5 81.0,81.0 75.5,86.5 70.0,81.0 70.0,63.5"/><polygon class="on" points="120.5,58.0 126.0,63.5 126.0,81.0 120.5,86.5 115.0,81.0 115.0,63.5"/><rect class="on" x="140.0" y="27" width="10" height="10" rx="2"/><rect class="on" x="140.0" y="63" width="10" height="10" rx="2"/><polygon class="on" points="164.0,5.5 169.5,0.0 198.5,0.0 204.0,5.5 198.5,11.0 169.5,11.0"/><polygon class="on" points="164.0,50.0 169.5,44.5 198.5,44.5 204.0,50.0 198.5,55.5 169.5,55.5"/><polygon class="on" points="164.0,94.5 169.5,89.0 198.5,89.0 204.0,94.5 198.5,100.0 169.5,100.0"/><polygon class="on" points="161.5,13.5 167.0,19.0 167.0,36.5 161.5,42.0 156.0,36.5 156.0,19.0"/><polygon class="off" points="206.5,13.5 212.0,19.0 212.0,36.5 206.5,42.0 201.0,36.5 201.0,19.0"/><polygon class="off" points="161.5,58.0 167.0,63.5 167.0,81.0 161.5,86.5 156.0,81.0 156.0,63.5"/><polygon class="on" points="206.5,58.0 212.0,63.5 212.0,81.0 206.5,86.5 201.0,81.0 201.0,63.5"/><polygon class="on" points="230.0,5.5 235.5,0.0 264.5,0.0 270.0,5.5 264.5,11.0 235.5,11.0"/><polygon class="off" points="230.0,50.0 235.5,44.5 264.5,44.5 270.0,50.0 264.5,55.5 235.5,55.5"/><polygon class="on" points="230.0,94.5 235.5,89.0 264.5,89.0 270.0,94.5 264.5,100.0 235.5,100.0"/><polygon class="on" points="227.5,13.5 233.0,19.0 233.0,36.5 227.5,42.0 222.0,36.5 222.0,19.0"/><polygon class="on" points="272.5,13.5 278.0,19.0 278.0,36.5 272.5,42.0 267.0,36.5 267.0,19.0"/><polygon class="on" points="227.5,58.0 233.0,63.5 233.0,81.0 227.5,86.5 222.0,81.0 222.0,63.5"/><polygon class="on" points="272.5,58.0 278.0,63.5 278.0,81.0 272.5,86.5 267.0,81.0 267.0,63.5"/></g></svg></span><span class="hchip neutral" title="Lewiston Auburn 5K Bridge Run, 2011">2011</span></div></div></section></div><div class="lpager"><button class="marker" id="lprev" aria-label="Earlier lanes">Earlier</button><button class="marker" id="lnext" aria-label="Later lanes">Later</button></div></div>
+  </div>
+</div>
+<dialog id="twin" aria-labelledby="twin-h"><h2 id="twin-h">As a table</h2><div id="twin-body"></div>
+  <button class="marker close" data-close="twin">Close</button></dialog>
+<dialog id="wd" aria-labelledby="wd-h"><h2 id="wd-h">Ralph Fletcher, from the Hall story</h2><div class="biotext"><p>Ralph Flher Ralph began running competitively at a summer camp for boys on Sebago Lake in the early 60s. At a track and field meet on the grass around an athletic field, he became the first camper ever to run under 60 seconds for the 440 yard dash. Because it was the lightest footwear he had, Ralph did so in moccasins and, for a tighter fit, two pairs of thick socks.</p><p>The late 60s found him competing for Edward Little High School where, as a sophomore, finished 2nd in the mile and 3rd in the 880 to help EL win the 1966 State Title. The following fall as a junior, he led EL to its first ever Cross Country State Title at the University of Maine in Orono with a third place finish. EL had no indoor track program and a series of training errors and injuries plagued his final three high school running seasons.</p><p>After graduating from Edward Little in 1968, Ralph continued his running under Coach Paul Sweet at the University of New Hampshire where he had modest success, even setting the freshman indoor mile record.</p></div><div class="drow"><button class="marker close" data-close="wd">Close</button><a class="ghost linkbtn" href="https://mainerunninghof.wordpress.com/inductees-2000-present/2020-2/ralph-fletcher/" target="_blank" rel="noopener">The full story on the Hall's site</a></div></dialog>
+<dialog id="hon" aria-labelledby="hon-h"><h2 id="hon-h">Honours</h2><div class="honours"></div>
+  <button class="marker close" data-close="hon">Close</button></dialog>
+<script>
+const TABS = [{"key": "medals", "label": "Medals", "title": "Age-group medals", "items": [{"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 127", "small": "in his group", "race": "Portland Sea Dogs Mother's Day 5K", "when": ["2012", "5K"], "num": "21:05", "chip": "beat 2,490 of 2,619", "chip2": "beat 95%", "heat": "#6DC97A", "pill": "60s", "pc": "#2C4A5E", "note": "12th ANNUAL PORTLAND SEA DOGS MOTHER'S DAY 5K, 2012-05-13, PORTLAND. Age 61. 1st of 127 in the 60 to 69 group. Beat 2,490 of 2,619 overall.", "cells": ["1st of 127", "60 to 69", "Portland Sea Dogs Mother's Day 5K", 2012, "5K", "21:05", "beat 2,490 of 2,619"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 37", "small": "in his group", "race": ". A race he finished third a year ago.", "when": ["1978", ""], "num": "21:22", "chip": "beat 120 of 124", "chip2": "beat 97%", "heat": "#6DC97A", "pill": "20s", "pc": "#5B4A33", "note": ". A race he finished third a year ago., 1978-06-18, Chip Carey. Age 25. 1st of 37 in the 20 to 29 group. Beat 120 of 124 overall.", "cells": ["1st of 37", "20 to 29", ". A race he finished third a year ago.", 1978, "not given", "21:22", "beat 120 of 124"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 27", "small": "in his group", "race": "Solstice Strut Four Mile", "when": ["1986", "4 mile"], "num": "21:27", "chip": "beat 78 of 82", "chip2": "beat 95%", "heat": "#6DC97A", "pill": "30s", "pc": "#2C4A5E", "note": "SOLSTICE STRUT FOUR MILE ROAD RACE, 1986-06-29, Lewi ston-Auburn. Age 35. 1st of 27 in the 30 to 39 group. Beat 78 of 82 overall.", "cells": ["1st of 27", "30 to 39", "Solstice Strut Four Mile", 1986, "4 mile", "21:27", "beat 78 of 82"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 23", "small": "in his group", "race": "New Beginings 5th Annual 5K Run and Walk", "when": ["2008", "5K"], "num": "19:46", "chip": "beat 135 of 143", "chip2": "beat 94%", "heat": "#6DC97A", "pill": "50s", "pc": "#5B4A33", "note": "New Beginings 5th Annual 5K Run/Walk, 2008, Lewiston. Age 58. 1st of 23 in the 50 to 59 group. Beat 135 of 143 overall.", "cells": ["1st of 23", "50 to 59", "New Beginings 5th Annual 5K Run and Walk", 2008, "5K", "19:46", "beat 135 of 143"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 15", "small": "in his group", "race": "Race2The Point 5K", "when": ["2013", "5K"], "num": "23:04", "chip": "beat 307 of 340", "chip2": "beat 90%", "heat": "#6DC97A", "pill": "60s", "pc": "#2C4A5E", "note": "Race2The Point 5K, 2013-03-30, Scarboorough. Age 62. 1st of 15 in the 60 to 69 group. Beat 307 of 340 overall.", "cells": ["1st of 15", "60 to 69", "Race2The Point 5K", 2013, "5K", "23:04", "beat 307 of 340"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 12", "small": "in his group", "race": "Road Race", "when": ["1988", ""], "num": "27:06", "chip": "beat 64 of 65", "chip2": "beat 98%", "heat": "#389E4C", "pill": "30s", "pc": "#2C4A5E", "note": "Road Race, 1988-07-04, Bath. Age 37. 1st of 12 in the 30 to 39 group. Beat 64 of 65 overall.", "cells": ["1st of 12", "30 to 39", "Road Race", 1988, "not given", "27:06", "beat 64 of 65"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 9", "small": "in his group", "race": "Allen SK", "when": ["1995", "5K"], "num": "16:28", "chip": "beat 51 of 53", "chip2": "beat 96%", "heat": "#389E4C", "pill": "40s", "pc": "#2F5A43", "note": "Allen SK, 1995-06-11, Norway. Age 44. 1st of 9 in the 40 to 49 group. Beat 51 of 53 overall.", "cells": ["1st of 9", "40 to 49", "Allen SK", 1995, "5K", "16:28", "beat 51 of 53"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 9", "small": "in his group", "race": "Event 26 W75 100 Meter Dash", "when": ["2009", "5K"], "num": "19:27", "chip": "beat 34 of 42", "chip2": "beat 81%", "heat": "#90E199", "pill": "50s", "pc": "#5B4A33", "note": "Event 26 W75 100 Meter Dash, 2009-09-13, Lincolnville. Age 59. 1st of 9 in the 50 to 59 group. Beat 34 of 42 overall.", "cells": ["1st of 9", "50 to 59", "Event 26 W75 100 Meter Dash", 2009, "5K", "19:27", "beat 34 of 42"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 3", "small": "in his group", "race": "Gray-new Gloucester Athletic Boosters", "when": ["2007", "5K"], "num": "23:32", "chip": "beat 97 of 106", "chip2": "beat 92%", "heat": "#6DC97A", "pill": "50s", "pc": "#5B4A33", "note": "1ST ANNUAL GRAY-NEW GLOUCESTER ATHLETIC BOOSTERS, 2007-09-22. Age 57. 1st of 3 in the 50 to 59 group. Beat 97 of 106 overall.", "cells": ["1st of 3", "50 to 59", "Gray-new Gloucester Athletic Boosters", 2007, "5K", "23:32", "beat 97 of 106"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 2", "small": "in his group", "race": "Camden Snow Bowl Hill Run", "when": ["1991", ""], "num": "21:01", "chip": "beat 3 of 8", "chip2": "beat 38%", "heat": "#FFFFFF", "pill": "40s", "pc": "#2F5A43", "note": "CAMDEN SNOW BOWL HILL RUN, 1991-10-12. Age 41. 1st of 2 in the 40 to 49 group. Beat 3 of 8 overall.", "cells": ["1st of 2", "40 to 49", "Camden Snow Bowl Hill Run", 1991, "not given", "21:01", "beat 3 of 8"]}, {"k": "medal", "metal": "gold", "big": "1st", "unit": "", "head": "of 2", "small": "in his group", "race": "Number of records: 50", "when": ["2009", ""], "num": "20:05", "chip": "beat 27 of 52", "chip2": "beat 52%", "heat": "#FFFFFF", "pill": "50s", "pc": "#5B4A33", "note": "Number of records: 50, 2009-07-26, Auburn. Age 58. 1st of 2 in the 50 to 59 group. Beat 27 of 52 overall.", "cells": ["1st of 2", "50 to 59", "Number of records: 50", 2009, "not given", "20:05", "beat 27 of 52"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 124", "small": "in his group", "race": "Lewiston Auburn 5K Bridge Run", "when": ["2001", "5K"], "num": "19:00", "chip": "beat 594 of 611", "chip2": "beat 97%", "heat": "#6DC97A", "pill": "50s", "pc": "#5B4A33", "note": "L-A 5K Bridge Run, 2001-09-09, Auburn. Age 51. 2nd of 124 in the 50 to 59 group. Beat 594 of 611 overall.", "cells": ["2nd of 124", "50 to 59", "Lewiston Auburn 5K Bridge Run", 2001, "5K", "19:00", "beat 594 of 611"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 42", "small": "in his group", "race": "Emily's Run", "when": ["2008", ""], "num": "19:49", "chip": "beat 339 of 367", "chip2": "beat 92%", "heat": "#6DC97A", "pill": "50s", "pc": "#5B4A33", "note": "Emily's Run, 2008-07-26. Age 57. 2nd of 42 in the 50 to 59 group. Beat 339 of 367 overall.", "cells": ["2nd of 42", "50 to 59", "Emily's Run", 2008, "not given", "19:49", "beat 339 of 367"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 40", "small": "in his group", "race": "Lewiston Auburn 5K Bridge Run", "when": ["2002", "5K"], "num": "18:39", "chip": "beat 243 of 263", "chip2": "beat 92%", "heat": "#6DC97A", "pill": "50s", "pc": "#5B4A33", "note": "L-A 5K Bridge Run, 2002-09-08, Auburn. Age 52. 2nd of 40 in the 50 to 59 group. Beat 243 of 263 overall.", "cells": ["2nd of 40", "50 to 59", "Lewiston Auburn 5K Bridge Run", 2002, "5K", "18:39", "beat 243 of 263"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 25", "small": "in his group", "race": "Emily's Run 5K", "when": ["2011", "5K"], "num": "22:09", "chip": "beat 423 of 496", "chip2": "beat 85%", "heat": "#90E199", "pill": "60s", "pc": "#2C4A5E", "note": "Emily's Run 5K, 2011-07-24, Auburn. Age 60. 2nd of 25 in the 60 to 69 group. Beat 423 of 496 overall.", "cells": ["2nd of 25", "60 to 69", "Emily's Run 5K", 2011, "5K", "22:09", "beat 423 of 496"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 18", "small": "in his group", "race": "(untitled results)", "when": ["1993", ""], "num": "16:35", "chip": "beat 64 of 70", "chip2": "beat 91%", "heat": "#6DC97A", "pill": "40s", "pc": "#2F5A43", "note": "(untitled results), 1993-10-17, Town. Age 43. 2nd of 18 in the 40 to 49 group. Beat 64 of 70 overall.", "cells": ["2nd of 18", "40 to 49", "(untitled results)", 1993, "not given", "16:35", "beat 64 of 70"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 12", "small": "in his group", "race": "Mollyockett Day Classic 1985", "when": ["1985", "10K"], "num": "36:01", "chip": "beat 24 of 27", "chip2": "beat 89%", "heat": "#6DC97A", "pill": "30s", "pc": "#2C4A5E", "note": "MOLLYOCKETT DAY CLASSIC 1985, 1985-07-20, Bethel. Age 34. 2nd of 12 in the 30 to 39 group. Beat 24 of 27 overall.", "cells": ["2nd of 12", "30 to 39", "Mollyockett Day Classic 1985", 1985, "10K", "36:01", "beat 24 of 27"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 12", "small": "in his group", "race": "Race To The Stage 5K", "when": ["2013", "5K"], "num": "24:45", "chip": "beat 188 of 221", "chip2": "beat 85%", "heat": "#90E199", "pill": "60s", "pc": "#2C4A5E", "note": "Race To The Stage 5K, 2013-06-15, Bangor. Age 62. 2nd of 12 in the 60 to 69 group. Beat 188 of 221 overall.", "cells": ["2nd of 12", "60 to 69", "Race To The Stage 5K", 2013, "5K", "24:45", "beat 188 of 221"]}, {"k": "medal", "metal": "silver", "big": "2nd", "unit": "", "head": "of 2", "small": "in his group", "race": "Run", "when": ["1991", ""], "num": "18:24", "chip": "beat 35 of 52", "chip2": "beat 67%", "heat": "#D1F2D3", "pill": "40s", "pc": "#2F5A43", "note": "RUN, 1991. Age 41. 2nd of 2 in the 40 to 49 group. Beat 35 of 52 overall.", "cells": ["2nd of 2", "40 to 49", "Run", 1991, "not given", "18:24", "beat 35 of 52"]}, {"k": "medal", "metal": "bronze", "big": "3rd", "unit": "", "head": "of 91", "small": "in his group", "race": "2 42 Hamel April 16 32 : 21", "when": ["1991", ""], "num": "32:56", "chip": "beat 300 of 469", "chip2": "beat 64%", "heat": "#D1F2D3", "pill": "40s", "pc": "#2F5A43", "note": "2 42 HAMEL APRIL 16 32 : 21, 1991-04-16. Age 41. 3rd of 91 in the 40 to 49 group. Beat 300 of 469 overall.", "cells": ["3rd of 91", "40 to 49", "2 42 Hamel April 16 32 : 21", 1991, "not given", "32:56", "beat 300 of 469"]}, {"k": "medal", "metal": "bronze", "big": "3rd", "unit": "", "head": "of 91", "small": "in his group", "race": "Road Race", "when": ["1995", ""], "num": "27:52", "chip": "beat 237 of 250", "chip2": "beat 95%", "heat": "#6DC97A", "pill": "40s", "pc": "#2F5A43", "note": "Road Race, 1995-10-22, Brunswick. Age 45. 3rd of 91 in the 40 to 49 group. Beat 237 of 250 overall.", "cells": ["3rd of 91", "40 to 49", "Road Race", 1995, "not given", "27:52", "beat 237 of 250"]}, {"k": "medal", "metal": "bronze", "big": "3rd", "unit": "", "head": "of 40", "small": "in his group", "race": "YMCA Fit Fest 5K", "when": ["2008", "5K"], "num": "19:50", "chip": "beat 227 of 249", "chip2": "beat 91%", "heat": "#6DC97A", "pill": "50s", "pc": "#5B4A33", "note": "YMCA Fit Fest 5K, 2008-06-14, Auburn. Age 57. 3rd of 40 in the 50 to 59 group. Beat 227 of 249 overall.", "cells": ["3rd of 40", "50 to 59", "YMCA Fit Fest 5K", 2008, "5K", "19:50", "beat 227 of 249"]}, {"k": "medal", "metal": "bronze", "big": "3rd", "unit": "", "head": "of 34", "small": "in his group", "race": "1985 Heritage Days", "when": ["1985", "5 mile"], "num": "27:57", "chip": "beat 78 of 85", "chip2": "beat 92%", "heat": "#6DC97A", "pill": "30s", "pc": "#2C4A5E", "note": "1985 HERITAGE DAYS ROAD RACE, 1985-07-04, Bath 5 Miles. Age 34. 3rd of 34 in the 30 to 39 group. Beat 78 of 85 overall.", "cells": ["3rd of 34", "30 to 39", "1985 Heritage Days", 1985, "5 mile", "27:57", "beat 78 of 85"]}], "cols": ["Place", "Age group", "Race", "Year", "Distance", "Time", "Overall"]}, {"key": "best", "label": "Best times", "title": "Best times from the Hall story", "items": [{"k": "best", "metal": "track", "big": "26.2", "unit": "miles", "head": "2:32:00", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "", "pc": "#2C4A5E", "note": "1/2 Marathon – 1:12 Marathon – 2:32", "cells": ["not given", "Marathon", "2:32:00", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "1", "unit": "mile", "head": "4:22", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "Track", "pc": "#2C4A5E", "note": "880 – 1:56 Mile – 4:22", "cells": ["not given", "Mile", "4:22", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "10K", "unit": "", "head": "31:40", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "", "pc": "#2C4A5E", "note": "10K – 31:40", "cells": ["not given", "10K", "31:40", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "13.1", "unit": "miles", "head": "1:12:00", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "", "pc": "#2C4A5E", "note": "1/2 Marathon – 1:12 Marathon – 2:32", "cells": ["not given", "Half marathon", "1:12:00", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "5", "unit": "miles", "head": "24:22", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "", "pc": "#2C4A5E", "note": "5 Mile – 24:22", "cells": ["not given", "5 mile", "24:22", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "4", "unit": "miles", "head": "20:00", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "", "pc": "#2C4A5E", "note": "4 Mile – 20:00 Bridgton 4 on the 4th – 20:10", "cells": ["not given", "4 mile", "20:00", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "4", "unit": "miles", "head": "20:10", "small": "", "race": "Bridgton 4 on the 4th", "when": ["", ""], "num": "", "chip": "from the story", "heat": null, "pill": "Road", "pc": "#2C4A5E", "note": "4 Mile – 20:00 Bridgton 4 on the 4th – 20:10", "cells": ["Bridgton 4 on the 4th", "4 mile", "20:10", "not given", "not given", ""]}, {"k": "best", "metal": "track", "big": "15K", "unit": "", "head": "49:49", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "", "pc": "#2C4A5E", "note": "15K – 49:49", "cells": ["not given", "15K", "49:49", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "3", "unit": "miles", "head": "14:27", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "", "pc": "#2C4A5E", "note": "3 Mile – 14:27", "cells": ["not given", "3 mile", "14:27", "not given", "not given", "a record"]}, {"k": "best", "metal": "track", "big": "880", "unit": "yards", "head": "1:56", "small": "", "race": "From the Hall story", "when": ["", ""], "num": "", "chip": "his record", "heat": null, "pill": "Track", "pc": "#2C4A5E", "note": "880 – 1:56 Mile – 4:22", "cells": ["not given", "880", "1:56", "not given", "not given", "a record"]}], "cols": ["Race", "Distance", "Time", "Year", "Place", "Record"]}, {"key": "facts", "label": "Highlights", "title": "Highlights", "items": [{"k": "fact", "metal": "wood", "big": "1", "unit": "", "text": "Began running competitively at a Sebago Lake boys' camp in the early 60s, the first camper under 60 seconds for the 440 in moccasins and two pairs of socks.", "note": "Began running competitively at a Sebago Lake boys' camp in the early 60s, the first camper under 60 seconds for the 440 in moccasins and two pairs of socks.", "cells": [1, "Began running competitively at a Sebago Lake boys' camp in the early 60s, the first camper under 60 seconds for the 440 in moccasins and two pairs of socks."]}, {"k": "fact", "metal": "wood", "big": "2", "unit": "", "text": "Led Edward Little to its first ever Cross Country State Title as a junior with a 3rd place finish.", "note": "Led Edward Little to its first ever Cross Country State Title as a junior with a 3rd place finish.", "cells": [2, "Led Edward Little to its first ever Cross Country State Title as a junior with a 3rd place finish."]}, {"k": "fact", "metal": "wood", "big": "3", "unit": "", "text": "Rode a motorcycle to California and back in 1971 and 1972, then a 7-month cross country trip with his late wife Lyn in 1977 before returning to road racing in 1978.", "note": "Rode a motorcycle to California and back in 1971 and 1972, then a 7-month cross country trip with his late wife Lyn in 1977 before returning to road racing in 1978.", "cells": [3, "Rode a motorcycle to California and back in 1971 and 1972, then a 7-month cross country trip with his late wife Lyn in 1977 before returning to road racing in 1978."]}, {"k": "fact", "metal": "wood", "big": "4", "unit": "", "text": "Coached cross country at Edward Little and outdoor track at Leavitt; on the founding committee of the Greater LA Triple Crown 5K Road Race Series.", "note": "Coached cross country at Edward Little and outdoor track at Leavitt; on the founding committee of the Greater LA Triple Crown 5K Road Race Series.", "cells": [4, "Coached cross country at Edward Little and outdoor track at Leavitt; on the founding committee of the Greater LA Triple Crown 5K Road Race Series."]}, {"k": "fact", "metal": "wood", "big": "5", "unit": "", "text": "His children Ben, Emily and Sam hold numerous high school State and New England championships and several state records.", "note": "His children Ben, Emily and Sam hold numerous high school State and New England championships and several state records.", "cells": [5, "His children Ben, Emily and Sam hold numerous high school State and New England championships and several state records."]}], "cols": ["", "Highlight"]}];
+const HIS = 'his';
+const body = document.getElementById('body');
+let tab = 0, page = 0, per = 9, cols = 3, rows = 3;
+const fmt = x => x == null ? '' : x.toLocaleString('en-US');
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]); }
+function items() { return TABS.length ? TABS[tab].items : []; }
+function kind() { return TABS.length ? TABS[tab].key : ''; }
+/* shrink a box's text until it fits the box (never under the floor) */
+function fit(el, box, max, min, step) {
+  if (!el) return;
+  let s = max; el.style.fontSize = s + 'px';
+  while (s > min && (box.scrollHeight > box.clientHeight + 1 || box.scrollWidth > box.clientWidth + 1)) { s -= step || 2; el.style.fontSize = s + 'px'; }
+}
+function layout(capR, capC) {
+  if (!TABS.length) return;
+  const w = body.clientWidth, h = body.clientHeight;
+  const facts = kind() === 'facts';
+  const medalPx = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--medal')) || 120;
+  const minW = facts ? 560 : 270, minH = facts ? Math.max(120, medalPx * 1.3) : 150, plank = 14, gap = 14, padV = 30;
+  const n = items().length;
+  const maxC = Math.max(1, Math.min(capC || 3, 3, Math.floor((w - 32 + 16) / (minW + 16))));
+  const maxR = Math.max(1, Math.min(capR || 99, Math.floor((h - padV + gap) / (minH + plank + gap))));
+  cols = maxC; rows = maxR;
+  if (n < maxC * maxR) {
+    // never more slots than there are things to show: the fewest empty slots, then the squarest tiles
+    let best = null;
+    for (let c = 1; c <= maxC; c++) {
+      const r = Math.ceil(n / c); if (r > maxR) continue;
+      const tw = (w - 32) / c, th = (h - padV) / r - plank;
+      const score = (c * r - n) * 10 + Math.abs(Math.log((tw / th) / (facts ? 3.2 : 1.9)));
+      if (!best || score < best.score) best = {c, r, score};
+    }
+    if (best) { cols = best.c; rows = best.r; }
+  }
+  const tileH = (h - padV - (rows - 1) * gap) / rows - plank;
+  body.classList.toggle('roomy', rows > 1 && tileH >= 200);
+  body.classList.toggle('tall', rows === 1 && !facts);
+  per = cols * rows;
+  page = Math.max(0, Math.min(page, Math.ceil(n / per) - 1));
+  render();
+  // a tile whose words do not fit at the smallest type gets more room: one row fewer
+  const over = [...body.querySelectorAll('.tile')].some(t => t.scrollHeight > t.clientHeight + 2 || t.scrollWidth > t.clientWidth + 2);
+  if (over && rows > 1) layout(rows - 1, capC);
+  else if (over && cols > 1) layout(capR, cols - 1);
+}
+/* the shelf's banner: short labels when the full ones do not fit */
+function fitBanner(pages) {
+  const ban = document.querySelector('.banner'), pn = document.getElementById('pageno');
+  ban.classList.remove('tight', 'tighter');
+  pn.textContent = `Page ${page + 1} of ${pages}`;
+  if (ban.scrollWidth > ban.clientWidth + 1) { ban.classList.add('tight'); pn.textContent = `${page + 1} of ${pages}`; }
+  if (ban.scrollWidth > ban.clientWidth + 1) ban.classList.add('tighter');
+}
+function disc(m) {
+  const len = String(m.big).length;
+  const cls = len >= 5 ? 'l5' : len === 4 ? 'l4' : '';
+  const inner = m.unit ? `<span class="dn"><span>${esc(m.big)}</span><span class="u">${esc(m.unit)}</span></span>` : esc(m.big);
+  return `<div class="medal ${m.metal}"><div class="rib"></div><div class="disc ${cls}">${inner}</div></div>`;
+}
+function tile(m, i) {
+  if (m.k === 'fact') {
+    return `<article class="tile well fact" style="--i:${i}" title="${esc(m.note)}">${disc(m)}<div class="ftext"><p>${esc(m.text)}</p></div></article>`;
+  }
+  const when = m.when.filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('');
+  const txt = m.chip2 ? `<span class="cf">${esc(m.chip)}</span><span class="cs">${esc(m.chip2)}</span>` : esc(m.chip);
+  const chip = m.chip ? (m.heat ? `<span class="hchip" style="--hc:${m.heat};--i:${i}" title="${esc(m.chip)}">${txt}</span>`
+                                : `<span class="hchip neutral" style="--i:${i}">${txt}</span>`) : '<span></span>';
+  const pill = m.pill ? `<span class="dec" style="--dc:${m.pc}">${esc(m.pill)}</span>` : '';
+  const head = m.k === 'medal' ? `${esc(m.head)} <small>${esc(m.small)}</small>` : `<span class="t">${esc(m.head)}</span> <small>${esc(m.small)}</small>`;
+  return `<article class="tile well" style="--i:${i}" title="${esc(m.note)}" aria-label="${esc(m.big + ' ' + m.head + ' ' + m.small + ', ' + m.race)}">
+    ${disc(m)}
+    <div class="tinfo"><div class="of">${head}</div>
+      <div class="race">${esc(m.race)}</div>
+      <div class="when">${when}${m.num ? `<b class="num">${esc(m.num)}</b>` : ''}</div></div>
+    <div class="foot">${chip}${pill}</div></article>`;
+}
+function render() {
+  const all = items();
+  const pages = Math.max(1, Math.ceil(all.length / per));
+  const slice = all.slice(page * per, page * per + per);
+  const used = Math.max(1, Math.ceil(slice.length / cols));
+  body.style.gridTemplateRows = `repeat(${used}, minmax(0,1fr))`;
+  let out = '';
+  for (let r = 0; r < used; r++) {
+    const part = slice.slice(r * cols, r * cols + cols);
+    out += `<div class="srow" style="grid-template-columns:repeat(${part.length}, minmax(0,1fr))">${part.map((m, j) => tile(m, r * cols + j)).join('')}</div>`;
+  }
+  body.innerHTML = out;
+  document.getElementById('prev').disabled = page === 0;
+  document.getElementById('next').disabled = page >= pages - 1;
+  document.getElementById('pgr').hidden = pages < 2;
+  fitBanner(pages);
+  body.querySelectorAll('.tile.fact').forEach(t => fit(t.querySelector('p'), t.querySelector('.ftext'), 40, 22, 2));
+}
+document.getElementById('prev').onclick = () => { if (page > 0) { page--; render(); } };
+document.getElementById('next').onclick = () => { page++; render(); };
+document.querySelectorAll('.tabs [role=tab]').forEach(b => b.onclick = () => {
+  tab = +b.dataset.tab; page = 0;
+  document.querySelectorAll('.tabs [role=tab]').forEach(x => x.setAttribute('aria-selected', String(x === b)));
+  layout();
+});
+document.getElementById('tbl').onclick = () => {
+  const t = TABS[tab]; if (!t) return;
+  const slice = t.items.slice(page * per, page * per + per);
+  document.getElementById('twin-body').innerHTML = `<table><thead><tr>${t.cols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>` +
+    slice.map(m => `<tr>${m.cells.map((c, j) => `<td${t.key === 'facts' && j === 1 ? ' style="white-space:normal"' : ''}>${esc(c)}</td>`).join('')}</tr>`).join('') + `</tbody></table>`;
+  document.getElementById('twin-h').textContent = `${t.title}, page ${page + 1}, as a table`;
+  document.getElementById('twin').showModal();
+};
+document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => document.getElementById(b.dataset.close).close());
+const words = document.getElementById('words');
+if (words) words.onclick = () => document.getElementById('wd').showModal();
+document.getElementById('more').onclick = () => document.getElementById('hon').showModal();
+document.querySelectorAll('.seg button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+  const ph = document.getElementById('ph'); ph.src = b.dataset.src; ph.className = b.dataset.fit; ph.alt = b.dataset.alt;
+});
+/* the lanes: three at a time */
+const lanes = [...document.querySelectorAll('.lane')];
+let lp = 0;
+function showLanes() {
+  const per = 3, pages = Math.ceil(lanes.length / per);
+  lanes.forEach((l, i) => { l.hidden = Math.floor(i / per) !== lp; l.classList.remove('last'); });
+  const vis = lanes.filter(l => !l.hidden); if (vis.length) vis[vis.length - 1].classList.add('last');
+  const a = document.getElementById('lprev'), b = document.getElementById('lnext');
+  if (a) { a.disabled = lp === 0; b.disabled = lp >= pages - 1; }
+}
+if (document.getElementById('lprev')) {
+  document.getElementById('lprev').onclick = () => { if (lp > 0) { lp--; showLanes(); fitLanes(); layout(); } };
+  document.getElementById('lnext').onclick = () => { lp++; showLanes(); fitLanes(); layout(); };
+}
+showLanes();
+function fitLanes() {
+  const strip = document.getElementById('strip'); if (!strip) return;
+  strip.classList.remove('tight');
+  const over = () => lanes.some(l => !l.hidden && [l, ...l.querySelectorAll('.caps, .trows')].some(e => e.scrollWidth > e.clientWidth + 1));
+  if (over()) strip.classList.add('tight');
+  if (over()) strip.classList.add('tighter');
+}
+/* the header: crests take at most two fifths of it (the rest wait behind a More button); the name fits the rest */
+function fitHeader() {
+  const hdr = document.getElementById('hdr'), who = document.getElementById('who');
+  const box = document.getElementById('crests'), more = document.getElementById('more');
+  const cs = [...box.querySelectorAll('.crest')];
+  cs.forEach(c => c.hidden = false); more.hidden = true;
+  let hidden = 0;
+  while (cs.length && box.offsetWidth > hdr.clientWidth * 0.4 && hidden < cs.length) {
+    hidden++; cs[cs.length - hidden].hidden = true; more.hidden = false;
+    more.textContent = hidden === cs.length ? 'Honours' : `${hidden} more`;
+  }
+  const line = document.getElementById('line');
+  line.querySelectorAll('span[data-full]').forEach(x => x.innerHTML = x.dataset.full);
+  if (line.scrollWidth > line.clientWidth + 1) line.querySelectorAll('span[data-full]').forEach(x => x.innerHTML = x.dataset.short);
+  const h1 = document.getElementById('name');
+  h1.classList.remove('wrap');
+  const big = innerWidth > 1600 && innerHeight > 900 ? 84 : 50;
+  fit(h1, who, big, 32, 2);
+  if (who.scrollWidth > who.clientWidth + 1) {
+    h1.classList.add('wrap');
+    let s = big; h1.style.fontSize = s + 'px';
+    const room = () => who.clientHeight;
+    while (s > 32 && (h1.scrollHeight + line.offsetHeight + 6 > hdr.clientHeight - 8 || h1.scrollWidth > h1.clientWidth + 1)) { s -= 2; h1.style.fontSize = s + 'px'; }
+  }
+}
+function fitHero() {
+  const pn = document.querySelector('.plate-name');
+  if (pn) {
+    const plate = pn.closest('.plate'); plate.classList.remove('compact');
+    const go = () => fit(pn.querySelector('.fitname'), pn, innerWidth > 1600 && innerHeight > 900 ? 110 : 80, 32, 2);
+    go();
+    // the class year is on the header's bib too: when the name needs the room, the plate gives it up
+    if (pn.scrollHeight > pn.clientHeight + 1) { plate.classList.add('compact'); go(); }
+  }
+  const f = document.querySelector('.tband h2.fact');
+  if (f) fit(f.querySelector('.fitfact'), f, innerWidth > 1600 && innerHeight > 900 ? 34 : 28, 22, 1);
+}
+/* topographic contour lines: nested wobbling rings around three summits */
+(function topo() {
+  const svg = document.getElementById('topo'); let d = '';
+  const peaks = [[260, 820, 14], [1500, 260, 16], [1080, 980, 10]];
+  peaks.forEach(([cx, cy, k], pi) => {
+    for (let r = 1; r <= k; r++) {
+      const R = r * 46; let p = '';
+      for (let a = 0; a <= 64; a++) {
+        const t = a / 64 * Math.PI * 2;
+        const rr = R * (1 + .13 * Math.sin(3 * t + pi + r * .3) + .07 * Math.cos(5 * t + r * .5));
+        p += (a ? 'L' : 'M') + (cx + rr * Math.cos(t)).toFixed(1) + ' ' + (cy + rr * .72 * Math.sin(t)).toFixed(1);
+      }
+      d += p + 'Z';
+    }
+  });
+  svg.innerHTML = `<path d="${d}" fill="none" stroke="#6FA58C" stroke-opacity=".16" stroke-width="1.4"/>`;
+})();
+function all() { fitHeader(); fitHero(); fitLanes(); layout(); }
+window.addEventListener('resize', all);
+all();
+</script>
+</body></html>
