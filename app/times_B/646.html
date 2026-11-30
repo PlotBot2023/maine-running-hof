@@ -681,6 +681,9 @@ function drawNotes(){
   ul.style.removeProperty("--ntf");
   if (pages === 1){ let f = parseFloat(getComputedStyle(ul.firstChild).fontSize);
     while (f < 40){ ul.style.setProperty("--ntf", (f + 2) + "px"); if (ul.scrollHeight > ul.clientHeight + 1){ ul.style.setProperty("--ntf", f + "px"); break; } f += 2; } }
+  /* a line taller than the box on its own (a page always keeps its first line) steps the type down until it fits, never under 20 px */
+  for (let f = parseFloat(getComputedStyle(ul.firstChild).fontSize); ul.scrollHeight > ul.clientHeight + 1 && f > 20;){
+    f -= 2; ul.style.setProperty("--ntf", f + "px"); }
   pager($("#nPager"), nPage, pages, p => { nPage = p; drawNotes(); }, "lines");
 }
 function start(){

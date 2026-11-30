@@ -498,6 +498,9 @@ function render() {
   document.getElementById('pgr').hidden = pages < 2;
   fitBanner(pages);
   body.querySelectorAll('.tile.fact').forEach(t => fit(t.querySelector('p'), t.querySelector('.ftext'), 40, 22, 2));
+  /* a highlight still too long at the 22 px floor: show one card fewer on each page, so no line is ever cut */
+  const cut = [...body.querySelectorAll('.tile.fact .ftext')].some(b => b.scrollHeight > b.clientHeight + 1);
+  if (cut && per > 1) { const first = page * per; per--; page = Math.floor(first / per); render(); }
 }
 document.getElementById('prev').onclick = () => { if (page > 0) { page--; render(); } };
 document.getElementById('next').onclick = () => { page++; render(); };
