@@ -95,10 +95,70 @@ def tidy(name: str) -> str:
     return " ".join(words).replace("5k", "5K").replace("10k", "10K").replace("8k", "8K")
 
 
+VOL_LINKS: dict = {}
+
+
+def volume_links(rids: list[int]) -> dict:
+    """result_id -> the Results Project volume's PDF on Digital Maine, opened at the row's page."""
+    sys.path.insert(0, str(ROOT))
+    from mrhof import db
+    conn = db.connect()
+    cur = conn.cursor()
+    cur.execute("""SELECT x.result_id, a.pdf_url, x.page FROM mrhof.race_result x
+                   JOIN mrhof.archive_item a ON a.year = x.volume_year AND a.title ILIKE 'Maine Running Hall of Fame Results Project%%'
+                   WHERE x.result_id = ANY(%s)""", (rids,))
+    out = {rid: f"{url}#page={page}" if page else url for rid, url, page in cur.fetchall() if url}
+    conn.close()
+    return out
+
+
+def discrepancies(t: dict, card: dict) -> list[dict]:
+    """What does not agree, for the family to settle first (the owner, 2026-11-29: "Include links to any discrepancies in
+    the approval section"): each with the links to the sources involved."""
+    out = []
+    for f in t["volume_finishes"]:
+        if f["plausible"]:
+            continue
+        link = f.get("url") if f.get("source") == "magazine" else VOL_LINKS.get(f["result_id"])
+        where = f"{f['issue']}, page {f['page']}" if f.get("source") == "magazine" else f"Results Project volume, {f['year']}"
+        out.append({"id": f"check-race-{f['result_id']}", "tab": "Please check", "title": f"Set aside: {tidy(f['race'])}",
+                    "when": ", ".join(x for x in (day(f.get("date")) or str(f.get("year") or ""), tidy(f.get("town") or "")) if x),
+                    "claim": clock(f["time_s"]), "detail": "Why: " + (f.get("set_aside_why") or "the pace is faster than any runner has run at that distance"),
+                    "source": where + ", as printed:", "printed": (f.get("raw_line") or "").strip(), "link": link,
+                    "flag": "Approve to keep it set aside, Not approve if it is right and should count."})
+    m = json.loads((DATA / "metrics.json").read_text(encoding="utf-8"))
+    me = next((p for p in m["people"] if p["page_id"] == PID), {})
+    for x in me.get("sources") or []:
+        typ, year, ev, ts, g, ok, why, where, url, line = x
+        if ok and g and g > 0.92:
+            out.append({"id": f"check-grade-{year}-{ts}", "tab": "Please check", "title": f"Unconfirmed age grade {round(g * 100)}%: {tidy(ev)}",
+                        "when": str(year or ""), "claim": clock(ts), "detail": "Near the world best for that age, and no second source prints this race yet.",
+                        "source": where + ":", "printed": line, "link": url or None,
+                        "flag": "Approve if this time is right, Not approve if the course or the time was wrong."})
+    bos = [a for a in card.get("award_items") or [] if a.get("award_type") == "boston_marathon"]
+    if bos:
+        out.append({"id": "check-boston-count", "tab": "Please check", "title": "Bostons: the biography and the records",
+                    "when": "", "claim": f"The biography: {bos[0]['text']}. Found: {len(t['boston'])} finishes.",
+                    "detail": "The B.A.A. lists every finisher from 1897 to 2000; a missing year may be a race not finished or a name printed differently.",
+                    "source": "B.A.A. historical results, 1897 to 2000:", "printed": bos[0].get("sentence") or "",
+                    "link": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+                    "flag": "Add a note with any year the family remembers."})
+    fam = json.loads((DATA / "family_runners.json").read_text(encoding="utf-8")).get(str(PID), [])
+    for person in fam:
+        for b in person.get("boston", []):
+            out.append({"id": f"check-family-{b['year']}", "tab": "Please check", "title": f"{person['name']}, Boston {b['year']}",
+                        "when": person["relation"], "claim": b["time"], "detail": "Kept off Bob's record as his son's finish. " + (b.get("note") or ""),
+                        "source": b["source"] + ", as printed:", "printed": b["printed"],
+                        "link": "https://www.baa.org/wp-content/uploads/docs/2025-06/BostonMarathonHistoricalResults.pdf",
+                        "flag": "Approve if this is Robert Payne Jr., Not approve if it is Bob."})
+    return out
+
+
 def items() -> list[dict]:
     t = json.loads((DATA / "variants" / "times" / f"{PID}.json").read_text(encoding="utf-8"))
     card = next(c for c in json.loads((DATA / "cards.json").read_text(encoding="utf-8"))["cards"] if c["page_id"] == PID)
-    out = []
+    VOL_LINKS.update(volume_links([f["result_id"] for f in t["volume_finishes"] if f.get("source") != "magazine"]))
+    out = discrepancies(t, card)
     for f in t["volume_finishes"]:
         bits = [f"{clock(f['time_s'])}"]
         if f.get("age"):
@@ -115,7 +175,7 @@ def items() -> list[dict]:
                     "claim": " ".join(bits), "detail": ", ".join(line2),
                     "source": (f"{f['issue']}, page {f['page']}, as printed:" if f.get("source") == "magazine"
                                else f"Maine Running Hall of Fame Results Project, {f['year']} volume, as printed:"),
-                    "link": f.get("url") if f.get("source") == "magazine" else None,
+                    "link": f.get("url") if f.get("source") == "magazine" else VOL_LINKS.get(f["result_id"]),
                     "printed": f.get("raw_line", "").strip(),
                     "flag": ("We set this one aside: " + (f.get("set_aside_why") or "the pace is faster than any runner has run at this distance, so the time was likely misread") + ".") if not f["plausible"] else "",
                     "race_key": race_key(f["race"]), "race_name": race_name(f["race"]), "town": tidy(f.get("town") or ""),
