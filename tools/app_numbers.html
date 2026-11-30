@@ -134,7 +134,10 @@ function draw(){
         tr.append(el("td", null, r.best_pace_s ? clock(r.best_pace_s) : ""));
         const typ = el("td", null, r.median_pace_s ? clock(r.median_pace_s) : ""); if (r.pace_spread_s) typ.append(el("small", null, `steady within ${r.pace_spread_s} s`)); tr.append(typ);
         tr.append(heatCell(k, "share_beaten_median", r.share_beaten_median));
-        tr.append(heatCell(k, "age_grade_best", r.age_grade_best));
+        const gb = heatCell(k, "age_grade_best", r.age_grade_best);
+        if (r.age_grade_unconfirmed){ const u = el("small", null, `${pct(r.age_grade_unconfirmed)} unconfirmed, ${r.age_grade_unconfirmed_year || ""}`);
+          u.title = "Near the world best for that age, with no second source yet: " + (r.age_grade_unconfirmed_event || ""); gb.append(u); }
+        tr.append(gb);
         tr.append(heatCell(k, "age_grade_median", r.age_grade_median));
         tr.append(el("td", null, r.age_group_wins ? `${r.age_group_wins} of ${r.finishes}` : ""));
         tr.tabIndex = 0; tr.title = "Open the races behind this row and where each was printed";
