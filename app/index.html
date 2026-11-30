@@ -20,6 +20,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#121A17;color:var(--in
 .tape{position:absolute;left:10px;right:0;bottom:0;height:10px;background:repeating-conic-gradient(#F3EBDC 0 25%,#14201B 0 50%) 0 0/10px 10px}
 .brand{font:700 34px/1 var(--display);white-space:nowrap;text-shadow:0 2px 0 rgba(0,0,0,.5)}
 .brand small{display:block;font:600 22px var(--sans);color:var(--sand);margin-top:4px}
+.brand .upd{margin-left:14px;padding-left:14px;border-left:2px solid rgba(255,255,255,.22);color:#BFD9CC;font-weight:600}
 .tray{display:flex;gap:5px;padding:5px;border-radius:16px;background:linear-gradient(#0B110F,#131C19);box-shadow:inset 0 3px 8px rgba(0,0,0,.65),0 0 0 1px rgba(201,176,138,.24)}
 .tray .lab{align-self:center;padding:0 8px 0 10px;color:var(--sand);white-space:nowrap}
 button{font:inherit;color:inherit}
@@ -57,7 +58,7 @@ iframe{width:100%;height:100%;border:0;display:block;background:#121A17}
 </style></head><body>
 <div class="app">
   <header class="strip"><span class="rail"></span><span class="tape"></span>
-    <div class="brand">Maine Running Hall of Fame<small>Every inductee, every race</small></div>
+    <div class="brand">Maine Running Hall of Fame<small>Every inductee, every race<span class="upd">Updated <time data-upd>29 Nov 2026</time></span></small></div>
     <nav class="tray" id="views" aria-label="View"></nav>
     <nav class="tray" id="styles" aria-label="Style"><span class="lab">Style</span></nav>
     <span class="sp"></span>
