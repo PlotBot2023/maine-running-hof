@@ -160,11 +160,15 @@ GLYPHS = {
     "stripes": (f'<path d="M8 22H40M8 31H40M8 40H40" stroke="{W}" stroke-width="4.2" stroke-linecap="round"/>'
                 f'<polygon points="24,2 26.8,9.5 34.5,9.6 28.4,14.4 30.6,21.6 24,17.3 17.4,21.6 19.6,14.4 13.5,9.6 21.2,9.5" fill="{W}"/>'),
 }
+# the chair, the torch and the foundry pour are the shared drawings (badge_marks.py), as on every other badge style
+from badge_marks import mark  # noqa: E402
+
+GLYPHS.update({k: mark(k, W, 48) for k in ("chair", "torch", "foundry")})
 # name: (shape, glyph, face hue, tier). Hues are identity (Maine palette), never a value.
 BADGES = {
     "Olympian": ("gem", "rings", "#C9A15A", 1),
-    "Founder": ("gem", "key", "#C9A15A", 1),
-    "Olympic Torchbearer": ("gem", "flame", "#C9A15A", 1),
+    "Founder": ("gem", "foundry", "#C9A15A", 1),
+    "Olympic Torchbearer": ("gem", "torch", "#C9A15A", 1),
     "National Champion": ("shield", "star", "#2F7A5B", 2),
     "New England Champion": ("shield", "lighthouse", "#3B6C86", 2),
     "State Champion": ("shield", "pine", "#2F6B4E", 2),
@@ -172,7 +176,7 @@ BADGES = {
     "Course Record": ("hex", "flag", "#2C6F9A", 3),
     "All-American": ("chevron", "stripes", "#9C7E56", 3),
     "Another Hall of Fame": ("chevron", "laurel", "#A88A60", 3),
-    "Chair": ("kite", "gavel", "#6E7780", 4),
+    "Chair": ("kite", "chair", "#6E7780", 4),
     "Board": ("kite", "compass", "#5B636B", 4),
 }
 ORDER = list(BADGES)
@@ -231,6 +235,12 @@ def initials(card) -> list[str]:
     ws = [w for w in re.findall(r"[A-Za-z][A-Za-z'.-]*", re.sub(r"\(.*?\)|\".*?\"", "", name))
           if w.lower() not in {"jr", "sr", "ii", "iii", "dr"}]
     return [(ws[0][0] + ws[-1][0]).upper()] if len(ws) > 1 else [ws[0][:2].upper()]
+
+
+import sys  # noqa: E402
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from mrhof.faces import faces_of  # noqa: E402
 
 
 def photo_src(card) -> str | None:
@@ -297,7 +307,8 @@ def build_decade(d, cards, series, bob):
             note.append("Honours: " + ", ".join(b["name"] for b in bl))
         tiles.append({
             "name": plain(c["name"]), "cy": c["class_year"], "kind": c["kind"], "ini": initials(c),
-            "photo": photo_src(c), "alt": plain((c["photos"][0].get("alt") or c["name"])) if c.get("photos") else "",
+            "photo": photo_src(c), "faces": faces_of(DATA / c["photos"][0]["url"]) if c.get("photos") and not c["photos"][0]["url"].startswith("http") else [],
+            "alt": plain((c["photos"][0].get("alt") or c["name"])) if c.get("photos") else "",
             "crests": [b["name"] for b in bl[:1]], "more": max(0, len(bl) - 1),
             "note": ". ".join(note),
         })
@@ -565,6 +576,8 @@ button:focus-visible{outline:4px solid var(--sand);outline-offset:3px}
   box-shadow:0 0 0 2px #0B100E, 0 6px 12px -4px rgba(0,0,0,.9), inset 0 -2px 0 rgba(0,0,0,.12)}
 .tag::before,.tag::after{content:"";position:absolute;top:4px;width:6px;height:6px;border-radius:50%;background:#5B636B;box-shadow:inset 0 1px 1px rgba(0,0,0,.7)}
 .tag::before{left:6px}.tag::after{right:6px}
+.media.low .tag{top:auto;bottom:10px}
+.media.low .crs{top:auto;bottom:6px}
 .crs{position:absolute;right:8px;top:6px;z-index:3;display:flex;flex-direction:column;gap:2px;align-items:center}
 .cr{width:clamp(56px,6vh,68px);height:auto;filter:drop-shadow(0 4px 6px rgba(0,0,0,.8))}
 .more{min-width:46px;padding:6px 8px;border-radius:999px;text-align:center;font:700 22px/1 var(--num);color:var(--ink);
@@ -787,6 +800,26 @@ function faces(){
       // a long name without a photo is set whole on its bib; a photo tile keeps a third line
       if (!t.photo) fp.outerHTML = tileHTML(Object.assign({}, t, {named: true}), +fp.dataset.i); else n.style.webkitLineClamp = '3';
     } } });
+  /* frame each photo so no head is cut off, and keep the year tag and the crest off the faces: every framing height,
+     with the overlays at the top or at the foot, is scored by how much face it hides; a tie keeps the usual look */
+  g.querySelectorAll('.fp').forEach((fp) => { const t = items[+fp.dataset.i], img = fp.querySelector('img');
+    if (!t || !t.faces || !t.faces.length || !img) return;
+    const place = () => { const media = fp.querySelector('.media'), M = media.getBoundingClientRect();
+      const s = Math.max(M.width / img.naturalWidth, M.height / img.naturalHeight), dw = img.naturalWidth * s, dh = img.naturalHeight * s;
+      const over = (a, b) => Math.max(0, Math.min(a[0]+a[2], b[0]+b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[1]+a[3], b[1]+b[3]) - Math.max(a[1], b[1]));
+      const box = {}; ['', 'low'].forEach((cl) => { media.classList.toggle('low', cl === 'low');
+        box[cl] = [...media.querySelectorAll('.tag, .crs')].map((e) => { const r = e.getBoundingClientRect(); return [r.left - M.left, r.top - M.top, r.width, r.height]; }); });
+      let best = null;
+      for (const py of [0.22, 0.1, 0, 0.35, 0.5, 0.7]) for (const px of [0.5, 0.25, 0.75, 0, 1]) for (const cl of ['', 'low']) {
+        let hid = 0;
+        t.faces.forEach(([x, y, w, h]) => { const gx = w*dw*0.3, gt = h*dh*0.45, gb = h*dh*0.25;
+          const f = [(M.width - dw)*px + x*dw - gx, (M.height - dh)*py + y*dh - gt, w*dw + 2*gx, h*dh + gt + gb];
+          hid += f[2]*f[3] - over(f, [0, 0, M.width, M.height]); box[cl].forEach((b) => hid += over(f, b)); });
+        const score = hid * 1000 + (cl ? 10 : 0) + (py !== 0.22) + (px !== 0.5);
+        if (!best || score < best.score) best = {score, py, px, cl};
+      }
+      media.classList.toggle('low', best.cl === 'low'); img.style.objectPosition = `${best.px*100}% ${best.py*100}%`; };
+    if (img.complete && img.naturalWidth) place(); else img.addEventListener('load', place, {once: true}); });
   $('#fcap').textContent = `${d.n_people} in all, ${d.n_photo} with photos`;
   pagerSet('f', st.fp, L.pages);
 }
