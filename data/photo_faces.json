@@ -1,5 +1,5 @@
 {
- "_about": "Faces marked by hand (2026-11-30) in photos where the face finder finds none. Each box is [x, y, width, height] as fractions of the picture, from the top left. mrhof/faces.py reads this before it looks.",
+ "_about": "Faces marked by hand (2026-11-30) in photos where the face finder finds none, misses one, or finds a face that is not there. Each box is [x, y, width, height] as fractions of the picture, from the top left. mrhof/faces.py reads this before it looks.",
  "media/photos/michael_westphal.jpg": [
   [
    0.28,
@@ -30,6 +30,20 @@
    0.12,
    0.16,
    0.26
+  ]
+ ],
+ "media/torch_1984_photo_toned.jpg": [
+  [
+   0.326,
+   0.131,
+   0.082,
+   0.075
+  ],
+  [
+   0.4,
+   0.14,
+   0.075,
+   0.07
   ]
  ]
 }

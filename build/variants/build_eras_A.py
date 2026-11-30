@@ -16,6 +16,11 @@ import shutil
 import statistics
 from pathlib import Path
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from face_frame import FRAME_JS, faces_attr  # noqa: E402
+
+
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "build" / "variants"
 ASSETS = OUT / "assets"
@@ -190,6 +195,7 @@ def load() -> dict:
     cl_mu, cl_sd = statistics.mean(sizes), statistics.pstdev(sizes)
     for c in cards:
         c["_src"] = photo_src(c)
+        c["_faces"] = faces_attr(c["photos"][0]["url"]) if c.get("photos") else ""
     return dict(cards=cards, eras=eras_doc["eras"], yr=yr, sh=(sh_mu, sh_sd), classes=classes, cl=(cl_mu, cl_sd),
                 bob=bob, version=eras_doc.get("version", ""), cards_version=cards_doc.get("version", ""))
 
@@ -229,7 +235,7 @@ def race_clock(value: str, label: str) -> str:
 def face(card: dict, big: bool = False) -> str:
     nm = esc(card["name"])
     if card["_src"]:
-        inner = f'<img src="{esc(card["_src"])}" alt="" loading="eager" decoding="async">'
+        inner = f'<img src="{esc(card["_src"])}" data-faces="{card.get("_faces", "")}" alt="" loading="eager" decoding="async">'
     else:
         # no photo: a name tag with the surname (the owner, 2026-11-29: "names not initials"); the full name on hover
         surname = re.split(r"\s+(?:and|&)\s+", card["name"])[0].replace('"', "").split()[-1]
@@ -281,7 +287,7 @@ def tile(card: dict, chip: str) -> str:
     nm = card["name"]
     b = top_badge(card)
     cr = crest(b) if b else ""
-    photo = (f'<div class="t-photo"><img src="{esc(card["_src"])}" alt="" loading="lazy" decoding="async">{cr}</div>' if card["_src"] else
+    photo = (f'<div class="t-photo"><img src="{esc(card["_src"])}" data-faces="{card.get("_faces", "")}" alt="" loading="eager" decoding="async">{cr}</div>' if card["_src"] else
              f'<div class="t-photo t-type"><div class="bib-big"><span class="pin p1"></span><span class="pin p2"></span>'
              f'<span class="pin p3"></span><span class="pin p4"></span><span class="bb-ini">{esc(initials(nm))}</span>'
              f'<span class="bb-yr">{card["class_year"]}</span></div>{cr}</div>')
@@ -857,5 +863,5 @@ window.addEventListener('load',fit);
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "eras_A.html").write_text(build(), encoding="utf-8")
+    (OUT / "eras_A.html").write_text(build().replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf-8")
     print("wrote", OUT / "eras_A.html")

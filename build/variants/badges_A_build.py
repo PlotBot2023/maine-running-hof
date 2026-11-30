@@ -14,6 +14,11 @@ import shutil
 import statistics
 from pathlib import Path
 
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from face_frame import FRAME_JS, faces_attr  # noqa: E402
+
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 DATA = ROOT / "data"
@@ -51,6 +56,9 @@ STYLE_MARKS = {  # archetype -> glyph, accent (identity colour only, never a val
     "Keeper of the Story": ("quill", "#DDC4A5"),
     "Community Builder": ("handshake", "#7FB0D9"),
     "Masters Standout": ("medal", "#E3C08D"),
+    # the two runner types of issue #7 had no mark here, and the page stopped drawing at the first plate that wore one
+    "All-Weather": ("cloud", "#8FD0F5"),
+    "Hill Climber": ("mountain", "#9CC08A"),
 }
 TIER_ACCENT = {1: "#F6C94E", 2: "#D6E6F0", 3: "#E5AC7C"}
 METAL = {1: "gold", 2: "silver", 3: "bronze", 0: "pewter"}
@@ -151,6 +159,7 @@ GLYPHS = {
              f'<polygon points="{star(24, 32, 6.4, 2.7)}" fill="{K}"/>',
 }
 GLYPHS["torch"] = mark("torch", W, 48)   # the shared torch replaces the old one above
+GLYPHS["cloud"] = mark("cloud", W, 48)   # All-Weather (issue #7)
 
 SHIELD = [[10, 6], [50, 0], [90, 6], [90, 54], [79, 82], [50, 106], [21, 82], [10, 54]]
 GEM = [[30, 2], [70, 2], [97, 28], [97, 76], [70, 104], [30, 104], [3, 76], [3, 28]]
@@ -453,7 +462,7 @@ def main():
         top_why = mk[0][1] if mk else ""
         people.append({
             "id": c["page_id"], "name": clean(c["name"]), "cls": c["class_year"], "kind": c["kind"],
-            "photo": photo, "ini": initials(c["name"], c["kind"]), "marks": mk, "clock": clock,
+            "photo": photo, "faces": faces_attr(c["photos"][0]["url"]) if c["photos"] else "", "ini": initials(c["name"], c["kind"]), "marks": mk, "clock": clock,
             "why": (top_why[:1].upper() + top_why[1:]).split(" (")[0] if top_why else "",
             "ncls": n_cls, "dup": [a["name"] for a in c["archetypes"] if a["name"] in badge_names],
         })
@@ -462,7 +471,7 @@ def main():
             "family": FAMILY_WORD}
     tpl = (HERE / "badges_A_template.html").read_text(encoding="utf8")
     out = tpl.replace("/*__DATA__*/", "const D = " + json.dumps(data, ensure_ascii=False) + ";").replace("<!--__DEFS__-->", DEFS).replace("/*__TOPO__*/", topo_uri())
-    (HERE / "badges_A.html").write_text(out, encoding="utf8")
+    (HERE / "badges_A.html").write_text(out.replace("</body>", "<script>" + FRAME_JS + "</script></body>"), encoding="utf8")
     print("wrote", HERE / "badges_A.html", len(out) // 1024, "KB;", len(people), "plates;", len(marks), "marks")
 
 

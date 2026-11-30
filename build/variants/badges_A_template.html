@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maine Running Hall of Fame: honours and marks</title>
+<style>
+:root{
+  --ever:#1F3D2E; --ever2:#2F5A43; --ever3:#3E8E6E;
+  --sea:#2C4A5E; --sea2:#4A7891; --link:#2384BD; --sea-lt:#7FB6D6;
+  --gran:#3A3F44; --gran2:#5B636B; --gran3:#8B949C;
+  --wood:#C9B08A; --sand:#DDC4A5; --drift:#E9DDC8;
+  --ink:#F5F1EA; --ink2:#E3DCCF; --dark:#0A1222;
+  --disp:Georgia,"Times New Roman",serif;
+  --num:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;
+  --body:"Segoe UI",system-ui,-apple-system,sans-serif;
+  --gap:20px; --pad:20px;
+  --cols:5; --hw:1.2fr;
+}
+@media (max-width:1700px){ :root{ --cols:4; --gap:16px; --pad:16px; } main#hall{grid-template-columns:minmax(0,1.25fr) minmax(0,1.25fr) repeat(2,minmax(0,1fr))} }
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden}
+body{
+  font:600 24px/1.25 var(--body); color:var(--ink);
+  background:
+    radial-gradient(ellipse 60% 55% at 12% 0%, rgba(62,142,110,.22), transparent 70%),
+    radial-gradient(ellipse 55% 60% at 95% 100%, rgba(74,120,145,.24), transparent 70%),
+    radial-gradient(ellipse 40% 40% at 60% 40%, rgba(201,176,138,.06), transparent 70%),
+    /*__TOPO__*/ center/cover no-repeat,
+    linear-gradient(160deg,#121A17 0%,#16201C 45%,#1A2329 100%);
+  display:grid; grid-template-rows:auto 14px 1fr; gap:12px; padding:var(--pad);
+}
+body::before{ /* granite grain */
+  content:""; position:fixed; inset:0; pointer-events:none; opacity:.35; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .8 0 0 0 0 .78 0 0 0 0 .74 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+button{font:inherit;color:inherit}
+
+/* ── header ── */
+header{display:flex;align-items:center;gap:22px;min-width:0;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:16px;min-width:0;flex:1}
+.watch{width:68px;height:68px;flex:none;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 35% 30%,#3E8E6E,#1F3D2E 70%);
+  box-shadow:0 0 0 3px #0c1511,0 0 0 5px rgba(221,196,165,.55),0 8px 18px rgba(0,0,0,.55),inset 0 2px 0 rgba(255,255,255,.18)}
+.watch svg{width:44px;height:44px}
+.titles{min-width:0}
+h1{margin:0;font:700 clamp(36px,2.4vw,46px)/1.05 var(--disp);letter-spacing:.005em;color:var(--ink);
+  text-shadow:0 2px 0 rgba(0,0,0,.45)}
+.key{display:flex;gap:22px;margin-top:6px;align-items:center;flex-wrap:nowrap}
+.key span{display:inline-flex;align-items:center;gap:8px;font:600 22px/1 var(--body);color:var(--ink2);white-space:nowrap}
+.key .crest{--cs:36px}
+.ctl{display:flex;align-items:center;gap:14px;flex:none}
+.btn{min-height:56px;min-width:56px;padding:0 24px;border-radius:999px;cursor:pointer;font:700 24px/1 var(--body);
+  color:var(--ink);background:linear-gradient(180deg,#30566b 0%,#26425a 55%,#1b3142 100%);
+  border:2px solid #0b1620; box-shadow:0 0 0 2px rgba(127,182,214,.55),0 6px 14px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.22);
+  position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;left:10%;right:10%;top:3px;height:42%;border-radius:999px;
+  background:linear-gradient(180deg,rgba(255,255,255,.13),transparent);pointer-events:none}
+.btn:hover{box-shadow:0 0 0 3px #DDC4A5,0 6px 14px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.22)}
+.btn:focus-visible,.plate:focus-visible{outline:4px solid #F2C54B;outline-offset:3px}
+.btn[aria-disabled="true"]{filter:saturate(.3);cursor:default;color:#d9d3c8}
+.btn.list{background:linear-gradient(180deg,#336649 0%,#284e3a 55%,#1b3528 100%);box-shadow:0 0 0 2px rgba(169,201,164,.6),0 6px 14px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.22)}
+/* the mile-marker sign: the page you are on */
+.mile{min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 20px;
+  border-radius:10px;background:#17573A;color:#fff;
+  box-shadow:inset 0 0 0 3px #17573A,inset 0 0 0 6px #F7F3EC,0 6px 14px rgba(0,0,0,.55);font-family:var(--num)}
+.mile small{font:700 22px/1 var(--num)}
+.mile b{font:700 30px/1.05 var(--num);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* the road under the header: centre-line dashes, drawn in */
+.road{position:relative;border-radius:7px;background:linear-gradient(180deg,#2a2f33,#1d2124);
+  box-shadow:inset 0 2px 3px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.06)}
+.road::before{content:"";position:absolute;left:0;right:0;top:2px;height:2px;background:rgba(245,241,234,.55)}
+.road::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:rgba(245,241,234,.55)}
+.road i{position:absolute;left:14px;right:14px;top:5px;height:4px;
+  background:repeating-linear-gradient(90deg,#DDC4A5 0 46px,transparent 46px 82px);animation:draw 1s ease-out both}
+
+/* ── the hall grid ── */
+main{position:relative;min-height:0;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.2fr) repeat(3,minmax(0,1fr));
+  grid-template-rows:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.panel{position:relative;border-radius:16px;min-width:0;min-height:0;
+  background:linear-gradient(180deg,rgba(62,99,84,.30),rgba(18,30,26,.86) 40%,rgba(16,25,24,.92));
+  border:1px solid rgba(221,196,165,.24);
+  box-shadow:0 18px 38px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14),inset 0 0 0 1px rgba(0,0,0,.35)}
+.panel::before,.panel::after{content:"";position:absolute;width:26px;height:26px;pointer-events:none;z-index:4}
+.panel::before{left:8px;top:8px;border-left:3px solid var(--sand);border-top:3px solid var(--sand);border-top-left-radius:6px;opacity:.85}
+.panel::after{right:8px;bottom:8px;border-right:3px solid var(--sea-lt);border-bottom:3px solid var(--sea-lt);border-bottom-right-radius:6px;opacity:.85}
+
+/* a plate: the photo leads (60 per cent or more), the name on a band below, finish tape between */
+.plate{text-align:left;cursor:pointer;display:flex;flex-direction:column;overflow:hidden;
+  animation:wipe .7s cubic-bezier(.2,.7,.2,1) both}
+.plate:hover{border-color:rgba(242,197,75,.7)}
+.plate.on{box-shadow:0 0 0 3px #F2C54B,0 18px 38px rgba(0,0,0,.55)}
+.top{position:relative;flex:1 1 0;min-height:60%;container-type:size;overflow:hidden;border-radius:15px 15px 0 0;background:#1a2420}
+.top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 12%;
+  filter:saturate(.92) contrast(1.04)}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;pointer-events:none;
+  background:linear-gradient(180deg,transparent,rgba(8,14,12,.82))}
+/* the plate without a photo: a granite plaque with engraved initials */
+.plaque{position:absolute;inset:0;display:block;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 120' preserveAspectRatio='none'%3E%3Cpath d='M0 120V78L40 52L70 70L118 30L160 64L200 44L240 72L290 26L330 58L366 40L400 62V120Z' fill='%23C9B08A' fill-opacity='.10'/%3E%3Cpath d='M0 120V96L14 84L20 92L28 74L36 92L44 82L52 96L70 88L80 70L90 92L110 86L124 100L150 90L162 76L174 96L200 92L230 100L252 84L262 70L272 90L300 94L320 80L332 66L344 92L370 88L384 76L400 92V120Z' fill='%23C9B08A' fill-opacity='.10'/%3E%3C/svg%3E") left bottom/100% 55% no-repeat,
+    repeating-radial-gradient(circle at 70% 120%,rgba(201,176,138,.10) 0 2px,transparent 2px 26px),
+    radial-gradient(circle at 30% 20%,#4a5259,#2b3136 65%,#202529)}
+.plaque b{position:absolute;right:20px;top:38%;transform:translateY(-50%);font:700 min(44cqh,30cqw)/1 var(--disp);color:#D9C6A6;letter-spacing:.02em;
+  text-shadow:0 -2px 0 rgba(0,0,0,.65),0 2px 0 rgba(255,255,255,.18)}
+.hcard .plaque b{top:62%;font-size:min(46cqh,44cqw)}
+/* the race bib with its four safety-pin holes: the class year */
+.bib{position:absolute;left:14px;top:14px;z-index:3;padding:10px 16px 8px;border-radius:7px;min-width:108px;text-align:center;
+  background:linear-gradient(180deg,#FAF5EC,#EDE3D1);color:#14201B;transform:rotate(-2.5deg);
+  box-shadow:0 6px 12px rgba(0,0,0,.55),inset 0 -2px 0 rgba(0,0,0,.08)}
+.bib::before,.bib::after{content:"";position:absolute;top:6px;width:9px;height:9px;border-radius:50%;
+  background:radial-gradient(circle,#2a2f33 40%,#a9b1b8 45% 60%,transparent 62%)}
+.bib::before{left:6px}.bib::after{right:6px}
+.bib i{position:absolute;bottom:6px;width:9px;height:9px;border-radius:50%;
+  background:radial-gradient(circle,#2a2f33 40%,#a9b1b8 45% 60%,transparent 62%)}
+.bib i:first-child{left:6px}.bib i:last-child{right:6px}
+.bib small{display:block;font:700 22px/1 var(--body);color:#2C4A5E}
+.bib b{display:block;font:700 40px/1 var(--num);font-variant-numeric:tabular-nums;letter-spacing:.01em;color:#14201B;
+  border-top:3px solid #2384BD;margin-top:5px;padding-top:4px}
+/* With a photo the bib is pinned at the photo's foot, first in the row of crests (and at the hero photo's bottom right),
+   never at the top where the face is. The band stays free for the name, so the photo keeps 60 per cent of the plate
+   (a bib on the name band measured 59 per cent at 1920 and under 50 at 1366). */
+.bib.bib-pin{position:relative;left:auto;top:auto;z-index:1;flex:none;width:100px;min-width:0;margin-right:8px;padding:9px 6px 6px;transform:rotate(-3deg)}
+.bib.bib-pin small{white-space:nowrap}
+.bib.bib-pin b{font-size:30px;margin-top:3px;padding-top:3px}
+.bib.bib-foot{left:auto;top:auto;right:14px;bottom:14px;transform:rotate(2deg)}
+/* crests pinned along the foot of the photo */
+.pins{position:absolute;left:12px;right:12px;bottom:10px;z-index:3;display:flex;gap:0;align-items:flex-end}
+.pins > *{margin-right:-2px}
+.more{flex:none;min-width:56px;padding:0 6px;margin-left:6px;height:calc(var(--cs) * 1.04);border-radius:14px;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;background:linear-gradient(180deg,#3a4248,#22282c);color:var(--ink);
+  box-shadow:0 0 0 2px #0b1014,0 0 0 4px rgba(221,196,165,.5),0 6px 12px rgba(0,0,0,.5),inset 0 2px 0 rgba(255,255,255,.16);
+  animation:stamp .5s ease-out both}
+.more b{font:700 30px/1 var(--num);font-variant-numeric:tabular-nums}
+.more small{font:700 22px/1 var(--body)}
+/* the finish tape */
+.tape{flex:none;height:12px;position:relative;
+  background:linear-gradient(180deg,#F7F0E1,#DDC4A5 55%,#bfa57f);box-shadow:0 2px 4px rgba(0,0,0,.5)}
+.tape::after{content:"";position:absolute;inset:3px 0;background:repeating-linear-gradient(90deg,rgba(35,132,189,.55) 0 18px,transparent 18px 36px)}
+.band{flex:none;padding:10px 18px 12px 18px;display:flex;flex-direction:column;gap:4px;min-height:0}
+.name{font:700 clamp(32px,1.8vw,36px)/1.08 var(--disp);color:var(--ink);overflow-wrap:anywhere;hyphens:manual}
+.words{font:600 24px/1.2 var(--body);color:var(--ink2);white-space:nowrap;overflow:hidden}
+@media (max-height:950px){ .plate .words{display:none} }
+
+/* ── a crest ── */
+.crest{--cs:72px;position:relative;display:inline-block;flex:none;width:var(--cs);aspect-ratio:124/130;line-height:0;
+  filter:drop-shadow(0 6px 8px rgba(0,0,0,.6));animation:stamp .55s cubic-bezier(.2,.8,.2,1.2) both}
+.crest .cr-svg{width:100%;height:100%;display:block;overflow:visible}
+.cr-glow{fill:none;stroke:var(--glow,#7fc9a4);stroke-width:7;filter:blur(3.2px);opacity:.55}
+.c-role .cr-glow{--glow:#7FB6D6}
+.c-hon.t1 .cr-glow,.c-role.t1 .cr-glow{--glow:#F6D77A;opacity:.75}
+.cr-bloom{filter:blur(8px);opacity:.5}
+.pp{fill:none}
+.pp-u{stroke:#0b1410}
+.pp-1{stroke:#CFE3F0}
+.pp-2{stroke:#F6D77A;filter:drop-shadow(0 0 2px rgba(246,215,122,.9))}
+.pp-gap{stroke:#0b1410}
+.holo{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:.7;clip-path:var(--clip);
+  background-image:
+    linear-gradient(110deg,transparent 34%,rgba(127,226,214,.75) 42%,rgba(246,215,122,.85) 48%,rgba(255,255,255,.75) 52%,rgba(143,195,224,.75) 58%,transparent 66%),
+    linear-gradient(135deg,rgba(127,226,214,.14),rgba(246,215,122,.16) 55%,rgba(143,195,224,.14));
+  background-repeat:no-repeat;background-size:300% 100%,100% 100%;background-position:100% 0,0 0;
+  animation:sweep 7s ease-in-out 1.2s infinite}
+
+/* ── the hero: the plate opened up, every mark large with its name ── */
+.hero{grid-column:1 / span 2;grid-row:1 / span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);
+  grid-template-rows:minmax(0,1fr) auto;gap:16px;padding:16px;animation:wipe .7s cubic-bezier(.2,.7,.2,1) both}
+.hcard{position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;min-height:0;
+  background:#16201c;box-shadow:0 0 0 1px rgba(221,196,165,.25),0 10px 24px rgba(0,0,0,.5)}
+.hcard .top{min-height:42%}
+.hcard .bib b{font-size:48px}
+.hname{font:700 clamp(40px,2.8vw,56px)/1.04 var(--disp);color:var(--ink)}
+.hwhy{font:600 24px/1.25 var(--body);color:var(--ink2)}
+.hcard{grid-row:1;grid-column:1}
+.case{grid-row:1;grid-column:2}
+/* the race clock: a recessed well, seven-segment digits */
+.clock{grid-row:2;grid-column:1 / span 2;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;align-items:center;
+  border-radius:14px;padding:10px 16px;position:relative;
+  background:linear-gradient(180deg,#0f1512,#161d1a);
+  box-shadow:inset 0 3px 8px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.05),0 1px 0 rgba(255,255,255,.08)}
+.clock .lbl{font:600 22px/1.2 var(--body);color:var(--ink2);white-space:nowrap}
+.digits svg{height:var(--dh,68px)}
+.clock .race{font:700 24px/1.2 var(--body);color:var(--ink)}
+.digits{display:flex;align-items:center;gap:12px;margin:4px 0 0}
+.digits svg{height:var(--dh,60px);width:auto;overflow:visible;animation:draw .9s steps(12) .2s both}
+.seg-on{fill:#FFE7A8;filter:drop-shadow(0 0 4px rgba(255,214,120,.85))}
+.seg-off{fill:#262c2a}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+/* a heat chip: the colour on its tab, the words beside it on the dark capsule (7:1 ink) */
+.chip{display:inline-flex;align-items:center;min-height:56px;border-radius:999px;overflow:hidden;
+  background:linear-gradient(180deg,#2b3236,#1b2023);box-shadow:0 0 0 2px #0b1014,0 0 0 3.5px var(--c),0 5px 10px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.14)}
+.chip .tab.sw{min-width:30px;padding:0}
+.chip .tab{align-self:stretch;min-width:50px;display:grid;place-items:center;padding:0 10px;background:var(--c);color:var(--dark);
+  font:700 24px/1 var(--num);font-variant-numeric:tabular-nums;box-shadow:inset -2px 0 0 rgba(0,0,0,.25),inset 0 2px 0 rgba(255,255,255,.45)}
+.chip .tx{padding:4px 14px 4px 10px;font:700 24px/1.1 var(--body);color:var(--ink)}
+.chip .tx small{display:block;font:600 22px/1.15 var(--body);color:var(--ink2)}
+.ag{display:inline-flex;align-items:center;min-height:56px;padding:0 18px;border-radius:999px;font:700 24px/1.1 var(--body);color:var(--ink);
+  background:linear-gradient(180deg,#2b3236,#1b2023);box-shadow:0 0 0 2px #0b1014,0 0 0 3.5px rgba(221,196,165,.55),inset 0 2px 0 rgba(255,255,255,.14)}
+.cinfo{display:flex;flex-direction:column;gap:8px;min-width:0}
+/* the crest case */
+.case{flex:1 1 0;min-height:0;display:flex;flex-direction:column;gap:10px;border-radius:14px;padding:12px;
+  background:linear-gradient(180deg,rgba(10,16,14,.55),rgba(10,16,14,.35));box-shadow:inset 0 2px 6px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.04)}
+.case-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.case-h h2{margin:0;font:700 26px/1.1 var(--disp);color:var(--ink);white-space:nowrap}
+.case-h .btn{padding:0 16px;white-space:nowrap;flex:none}
+.case-b{flex:1 1 0;min-height:0;display:grid;align-content:space-evenly;justify-items:center;gap:8px}
+.mk{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;width:100%}
+.mk .lab{font:700 24px/1.08 var(--num);font-stretch:80%;color:var(--ink);max-width:100%}
+
+/* the table twin */
+.twin{position:absolute;inset:0;z-index:20;display:none;flex-direction:column;gap:14px;padding:22px 26px;
+  border-radius:16px;background:linear-gradient(180deg,#18241f,#121a17);border:1px solid rgba(221,196,165,.35);
+  box-shadow:0 20px 50px rgba(0,0,0,.7)}
+.twin.open{display:flex;overflow:hidden}
+.twin-h{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.twin-h h2{margin:0;font:700 34px/1.1 var(--disp)}
+.twin table{width:100%;flex:1 1 auto;border-collapse:collapse;font:600 24px/1.2 var(--body)}
+.twin th{text-align:left;font:700 24px/1.2 var(--body);color:var(--sand);padding:8px 12px;border-bottom:2px solid rgba(221,196,165,.4)}
+.twin td{padding:8px 12px;border-bottom:1px solid rgba(221,196,165,.16);vertical-align:middle;color:var(--ink)}
+.twin td.n{font:700 26px/1.15 var(--disp);white-space:nowrap}
+.twin .note{font:600 22px/1.3 var(--body);color:var(--ink2)}
+
+@media (max-width:1700px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}
+  .watch{display:none}
+  .key{gap:16px}
+  .ctl{gap:10px}
+  .btn{padding:0 20px}
+}
+@keyframes wipe{from{clip-path:inset(0 0 100% 0 round 16px)}to{clip-path:inset(0 0 0 0 round 16px)}}
+@keyframes stamp{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(80% at 50% 50%)}}
+@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes sweep{0%{background-position:100% 0,0 0}40%,100%{background-position:0% 0,0 0}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .holo{background-position:50% 0,0 0}
+}
+</style>
+</head>
+<body>
+<!--__DEFS__-->
+<header>
+  <div class="brand">
+    <div class="watch" aria-hidden="true"><svg viewBox="0 0 48 48" style="--gw:#F7F3EC;--gh:#F2C54B;--gk:#13201A" id="watchglyph"></svg></div>
+    <div class="titles">
+      <h1>Maine Running Hall of Fame</h1>
+      <div class="key" id="key" aria-label="How to read the crests"></div>
+    </div>
+  </div>
+  <div class="ctl">
+    <button class="btn" id="prev" type="button" aria-label="Back one page">Back</button>
+    <div class="mile" role="status" aria-live="polite"><small>Page</small><b id="pg">1 of 1</b></div>
+    <button class="btn" id="next" type="button" aria-label="Next page">Next</button>
+    <button class="btn list" id="listbtn" type="button" aria-expanded="false" aria-controls="twin">Marks as a list</button>
+  </div>
+</header>
+<div class="road" aria-hidden="true"><i></i></div>
+<main id="hall" aria-label="Inductee plates">
+  <section class="panel hero" id="hero" aria-label="The plate opened up"></section>
+  <div class="twin" id="twin" role="region" aria-label="The marks as a table"></div>
+</main>
+<script>
+/*__DATA__*/
+const M = D.marks, P = D.people;
+const esc = s => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const FAM = {hon:'Honour', role:'Role in the Hall', sty:'Running style'};
+let page = 0, heroId = 157, casePage = 0, listOpen = false, twinPage = 0;
+
+function crest(key, size, why, delay){
+  const m = M[key];
+  const label = `${m.name}. ${FAM[m.fam]}${why ? '. ' + why : ''}`;
+  return `<span class="crest c-${m.fam} t${m.tier}" role="img" aria-label="${esc(label)}" title="${esc(label)}"
+    style="--cs:${size}px;--clip:${m.clip};animation-delay:${delay||0}ms">${m.svg}${m.tier===1?'<span class="holo"></span>':''}</span>`;
+}
+
+// the header's stopwatch and the crest key
+document.getElementById('watchglyph').innerHTML = (M['b:Record Setter'].svg.match(/<g transform="translate[^"]*">([\s\S]*)<\/g><\/svg>$/)||['',''])[1];
+document.getElementById('key').innerHTML =
+  `<span>${crest('b:State Champion',36)}Wreath: honour</span>` +
+  `<span>${crest('b:Board',36)}Shield: role in the Hall</span>` +
+  `<span>${crest('s:Endurance',36)}Gem: running style</span>`;
+
+// seven-segment race clock digits
+const SEG = {a:[5,0,20,5],b:[25,4,5,21],c:[25,29,5,21],d:[5,49,20,5],e:[0,29,5,21],f:[0,4,5,21],g:[5,24.5,20,5]};
+const DIG = {'0':'abcdef','1':'bc','2':'abged','3':'abgcd','4':'fgbc','5':'afgcd','6':'afgedc','7':'abc','8':'abcdefg','9':'abfgcd'};
+function sevenSeg(t){
+  let x = 0, g = '';
+  for (const ch of t){
+    if (ch === ':'){ g += `<circle class="seg-on" cx="${x+4}" cy="17" r="3.4"/><circle class="seg-on" cx="${x+4}" cy="37" r="3.4"/>`; x += 12; continue; }
+    const on = DIG[ch] || '';
+    for (const s in SEG){ const [sx,sy,w,h] = SEG[s];
+      g += `<rect class="${on.includes(s)?'seg-on':'seg-off'}" x="${x+sx}" y="${sy}" width="${w}" height="${h}" rx="2.4"/>`; }
+    x += 38;
+  }
+  return `<svg viewBox="-4 -2 ${x} 58" role="img" aria-label="${t}"><g transform="skewX(-7)">${g}</g></svg>`;
+}
+
+function slots(){ return (parseInt(getComputedStyle(document.documentElement).getPropertyValue('--cols')) - 2) * 2; }
+function pages(){ return Math.ceil(P.length / slots()); }
+function topHTML(p, hero){
+  const body = p.photo ? `<img src="${esc(p.photo)}" data-faces="${esc(p.faces || '')}" alt="${esc('Photo of ' + p.name)}" loading="eager">`
+                       : `<div class="plaque" aria-hidden="true"><b>${esc(p.ini)}</b></div>`;
+  // the bib never covers the runner: with a photo it is pinned at the photo's foot (first in the plate's row of pins,
+  // at the hero's bottom right corner), never at the top where the face is; without one it stays on the plaque
+  return p.photo ? (hero ? `${body}${bibHTML(p, 'bib-foot')}` : body) : `${body}${bibHTML(p)}`;
+}
+function bibHTML(p, cls){
+  return `<div class="bib${cls ? ' ' + cls : ''}" aria-label="Class of ${p.cls}"><i></i><small>Class of</small><b>${p.cls}</b><i></i></div>`;
+}
+function wordsFor(p){
+  if (!p.marks.length) return `Inducted ${p.cls}`;
+  const first = M[p.marks[0][0]].name, n = p.marks.length - 1;
+  return n ? `${first} and ${n} more` : first;
+}
+
+function renderPlates(){
+  document.querySelectorAll('.plate').forEach(e => e.remove());
+  const n = slots(), hall = document.getElementById('hall');
+  const list = P.slice(page * n, page * n + n);
+  list.forEach((p, i) => {
+    const b = document.createElement('div');
+    b.setAttribute('role', 'button'); b.tabIndex = 0; b.className = 'panel plate' + (p.id === heroId ? ' on' : '');
+    b.style.animationDelay = (80 + i * 70) + 'ms';
+    b.setAttribute('aria-label', `${p.name}, class of ${p.cls}. ${p.marks.length} marks: ${p.marks.map(m => M[m[0]].name).join(', ')}. Open this plate.`);
+    b.innerHTML = `<div class="top">${topHTML(p)}<div class="pins"></div></div><div class="tape" aria-hidden="true"></div>
+      <div class="band"><div class="name">${esc(p.name)}</div><div class="words">${esc(wordsFor(p))}</div></div>`;
+    b.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); b.click(); } };
+    b.onclick = () => { heroId = p.id; casePage = 0; renderHero(); document.querySelectorAll('.plate').forEach(x => x.classList.toggle('on', x === b)); };
+    hall.insertBefore(b, document.getElementById('twin'));
+  });
+  // pin as many crests as the plate's width holds, 64 px at the least
+  document.querySelectorAll('.plate').forEach((b, i) => {
+    const p = list[i], pins = b.querySelector('.pins');
+    const bibW = p.photo ? 108 : 0, w = pins.clientWidth - bibW, step0 = -2, moreW = 62;
+    const cs = Math.max(64, Math.min(88, Math.floor(b.clientHeight * 0.19), Math.floor(pins.clientWidth / (p.photo ? 4.4 : 3.8))));
+    const total = p.marks.length;
+    const fitAll = Math.floor((w + 2) / (cs + step0));
+    let show = total <= fitAll ? total : Math.max(1, Math.floor((w - moreW + 2) / (cs + step0)));
+    let h = p.marks.slice(0, show).map((m, j) => crest(m[0], cs, m[1], 300 + i * 70 + j * 60)).join('');
+    if (total > show) h += `<span class="more" style="--cs:${cs}px;animation-delay:${360 + i*70 + show*60}ms" aria-hidden="true"><b>${total - show}</b><small>more</small></span>`;
+    pins.innerHTML = (p.photo ? bibHTML(p, 'bib-pin') : '') + h;
+    const wd = b.querySelector('.words');
+    if (wd && wd.scrollWidth > wd.clientWidth + 1) wd.textContent = `${total} marks`;
+  });
+  document.getElementById('pg').textContent = `${page + 1} of ${pages()}`;
+  document.getElementById('prev').setAttribute('aria-disabled', page === 0);
+  document.getElementById('next').setAttribute('aria-disabled', page >= pages() - 1);
+  if (listOpen){ twinPage = 0; renderTwin(); }
+}
+
+function clockHTML(p){
+  const c = p.clock;
+  if (!c) return `<div class="clock"><div><div class="lbl">Inducted</div><div class="digits">${sevenSeg(String(p.cls))}</div></div>
+    <div class="cinfo"><div class="race">Class of ${p.cls}${p.ncls ? ', one of ' + p.ncls + ' that year' : ''}</div></div></div>`;
+  if (c.kind === 'field'){
+    return `<div class="clock"><div><div class="lbl">Best race</div><div class="digits">${sevenSeg(c.t)}</div></div>
+      <div class="cinfo"><div class="race">${esc(c.race)}</div>
+      <div class="chips">
+        <span class="chip" style="--c:${c.heat}" title="${esc('z ' + c.z.toFixed(2) + ' against everyone in the race: ' + c.words + '. Best of his finishes against the field.')}"><span class="tab sw" aria-hidden="true"></span><span class="tx">${esc(c.chip)}<small>${esc(c.ag)}</small></span></span>
+        <span class="chip" style="--c:${c.vol_col}" title="${esc(c.vol + ' finishes in the results books, ' + c.vol_words + ' (z ' + c.vol_z + ' among ' + c.vol_n + ' inductees with finishes on record). ' + c.held + ' more were set aside for checking.')}"><span class="tab">${c.vol}</span><span class="tx">finishes<small>on record</small></span></span>
+      </div></div></div>`;
+  }
+  const w = c.chip.split(' ');
+  return `<div class="clock"><div><div class="lbl">Best on record</div><div class="digits">${sevenSeg(c.t)}</div></div>
+    <div class="cinfo"><div class="race">${esc(c.race)}</div>
+    <div class="chips"><span class="chip" style="--c:#C9B08A"><span class="tab">${esc(w[0])}</span><span class="tx">${esc(w.slice(1).join(' '))}</span></span></div></div></div>`;
+}
+
+function renderHero(){
+  const p = P.find(x => x.id === heroId) || P[0];
+  const hero = document.getElementById('hero');
+  hero.setAttribute('aria-label', `${p.name}, class of ${p.cls}, opened up`);
+  hero.innerHTML = `<div class="hcard"><div class="top">${topHTML(p, true)}</div><div class="tape" aria-hidden="true"></div>
+      <div class="band"><div class="hname">${esc(p.name)}</div>${p.why ? `<div class="hwhy">${esc(p.why)}</div>` : ''}</div></div>
+      <div class="case"><div class="case-h"><h2>${p.marks.length} ${p.marks.length === 1 ? 'mark' : 'marks'}</h2><button class="btn" id="casenext" type="button">More marks</button></div>
+      <div class="case-b" id="caseb"></div></div>${clockHTML(p)}`;
+  hero.style.animation = 'none'; void hero.offsetWidth; hero.style.animation = '';
+  const hn = hero.querySelector('.hname');   // the name steps down until its longest word fits, 36 px at the least
+  for (let f = parseFloat(getComputedStyle(hn).fontSize); hn.scrollWidth > hn.clientWidth + 1 && f > 36; f -= 2) hn.style.fontSize = (f - 2) + 'px';
+  layCase(p);
+}
+
+function layCase(p){
+  const box = document.getElementById('caseb'), btn = document.getElementById('casenext');
+  const total = Math.max(1, p.marks.length);
+  const W = box.clientWidth;
+  const fit = (s, Hh) => { const cols = Math.max(1, Math.floor(W / Math.max(s + 14, 128)));
+                           const rows = Math.max(1, Math.floor((Hh + 8) / (s + 72))); return {s, cols, rows, per: cols * rows}; };
+  btn.style.display = 'none';
+  let Hh = box.clientHeight, best = null;
+  for (let s = 150; s >= 84; s -= 2){ const f = fit(s, Hh); if (f.per >= total){ best = f; break; } }
+  if (!best){ // paging: the pager shows, the body loses its height; the biggest crest that shows six or more
+    btn.style.display = ''; Hh = box.clientHeight;
+    const want = Math.min(total, 9, fit(64, Hh).per);
+    for (let s = 150; s >= 64; s -= 2){ const f = fit(s, Hh); if (f.per >= want || s === 64){ best = f; break; } }
+  }
+  const np = Math.ceil(total / best.per);
+  casePage = Math.min(casePage, np - 1);
+  btn.textContent = `More marks, ${casePage + 1} of ${np}`;
+  btn.onclick = () => { casePage = (casePage + 1) % np; layCase(p); };
+  box.style.gridTemplateColumns = `repeat(${best.cols}, minmax(0,1fr))`;
+  box.innerHTML = p.marks.slice(casePage * best.per, casePage * best.per + best.per).map((m, j) =>
+    `<div class="mk">${crest(m[0], best.s, m[1], 200 + j * 70)}<div class="lab">${esc(M[m[0]].name)}</div></div>`).join('')
+    || `<div class="mk"><div class="lab">Inducted ${p.cls}</div></div>`;
+}
+
+function renderTwin(){
+  const t = document.getElementById('twin'), n = slots();
+  const hero = P.find(x => x.id === heroId);
+  const rows = [hero, ...P.slice(page * n, page * n + n).filter(p => p.id !== heroId)];
+  const cell = (p, fam) => [...p.marks.filter(m => (fam === 'sty') === (M[m[0]].fam === 'sty')).map(m => M[m[0]].name),
+                            ...(fam === 'sty' ? (p.dup || []).map(n => n + ' (shown with the honour)') : [])].join(', ') || 'None named';
+  const c = hero.clock;
+  const note = c ? `<tr class="nt"><td colspan="4" class="note">${esc(hero.name)}, on the clock: ${esc(c.t)}, ${esc(c.race)}${c.kind==='field' ? `. ${esc(c.chip)}, ${esc(c.words)} (z ${c.z}). ${esc(c.ag)}. ${c.vol} finishes on record, ${esc(c.vol_words)} (z ${c.vol_z}); ${c.held} more set aside for checking.` : `. ${esc(c.chip)}.`}</td></tr>` : '';
+  const trs = rows.map(p => `<tr><td class="n">${esc(p.name)}</td><td>${p.cls}</td><td>${esc(cell(p,'hon'))}</td><td>${esc(cell(p,'sty'))}</td></tr>`);
+  if (note) trs.push(note);
+  const draw = (a, b, more) => {
+    t.innerHTML = `<div class="twin-h"><h2>The marks, as a list</h2>${more ? `<button class="btn" id="twinmore" type="button">More rows, ${twinPage + 1} of ${more}</button>` : ''}</div>
+      <table><thead><tr><th scope="col">Name</th><th scope="col">Class</th><th scope="col">Honours and roles</th><th scope="col">Running style</th></tr></thead>
+      <tbody>${trs.slice(a, b).join('')}</tbody></table>`;
+  };
+  // page the rows so the table never runs past the panel
+  const fits = () => t.scrollHeight <= t.clientHeight + 1;
+  const pagesOf = [];
+  let a = 0;
+  while (a < trs.length){
+    let b = trs.length;
+    draw(a, b, 2);
+    while (b > a + 1 && !fits()){ b--; draw(a, b, 2); }
+    pagesOf.push([a, b]); a = b;
+  }
+  twinPage = Math.min(twinPage, pagesOf.length - 1);
+  draw(pagesOf[twinPage][0], pagesOf[twinPage][1], pagesOf.length > 1 ? pagesOf.length : 0);
+  const mb = document.getElementById('twinmore');
+  if (mb) mb.onclick = () => { twinPage = (twinPage + 1) % pagesOf.length; renderTwin(); };
+}
+function toggleList(){
+  listOpen = !listOpen;
+  const t = document.getElementById('twin');
+  t.classList.toggle('open', listOpen);
+  document.getElementById('listbtn').setAttribute('aria-expanded', listOpen);
+  document.getElementById('listbtn').textContent = listOpen ? 'Back to the plates' : 'Marks as a list';
+  if (listOpen) renderTwin();
+}
+document.getElementById('listbtn').onclick = toggleList;
+document.getElementById('prev').onclick = () => { if (page > 0){ page--; renderPlates(); } };
+document.getElementById('next').onclick = () => { if (page < pages() - 1){ page++; renderPlates(); } };
+document.addEventListener('keydown', e => { if (e.key === 'ArrowRight') document.getElementById('next').click(); if (e.key === 'ArrowLeft') document.getElementById('prev').click(); });
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { page = Math.min(page, pages() - 1); renderHero(); renderPlates(); }, 150); });
+renderHero(); renderPlates();
+</script>
+</body>
+</html>
