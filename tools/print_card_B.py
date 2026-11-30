@@ -293,7 +293,8 @@ def payload(pid: int) -> dict:
         "type": {"name": rt["name"], "hue": rt["hue"], "words": type_words(rt)} if rt else None,
         "sig": {"name": sig, "years": sig_years} if sig else None, "acc": acc,
         "notable": card.get("notable") or [], "story": story, "bests": lifetime_bests(card), "nums": nums,
-        "boston_best": clock(min(bt)) if bt else None, "map": mp, "curve": cur,
+        "boston_best": clock(min(bt)) if bt else None, "map": mp, "curve": None,   # the owner, 2026-11-30: "Dont show that chart here"; its room goes to the story
+        
         "sources": sources_line(card, met, sig, col, mp, cur)}}
 
 
