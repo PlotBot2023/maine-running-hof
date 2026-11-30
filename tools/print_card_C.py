@@ -600,19 +600,19 @@ body {{ font-family: "Segoe UI", Arial, sans-serif; font-weight: 600; color: {IN
 .tiles.n0 {{ display: none }} .tiles.n1 {{ grid-template-columns: 1fr }} .tiles.n2 {{ grid-template-columns: 1fr 1fr }}
 .tiles.n3, .tiles.n6 {{ grid-template-columns: repeat(3, 1fr) }}
 .tile {{ background: #fff; border: 2px solid {SLATE}; border-left: .08in solid {a["band"]}; border-radius: .06in;
-  padding: .03in .06in .04in .08in; display: flex; flex-direction: column }}
+  padding: .03in .06in .04in .06in; display: flex; flex-direction: column; align-items: center; text-align: center; justify-content: center }}
 .tile b {{ font: 700 25pt/1 Bahnschrift, "Arial Narrow", sans-serif; font-stretch: condensed; color: {EVERGREEN_DK} }}
 .tile span {{ font: 700 14pt/1.05 "Segoe UI", Arial, sans-serif; color: {SLATE_DK} }}
 .place {{ display: flex; gap: .1in; align-items: stretch }}
 .mainemap {{ flex: 0 0 auto; width: 1.0in; height: auto; align-self: center }}
 .pcol {{ flex: 1 1 auto; display: flex; flex-direction: column; gap: .05in; min-width: 0 }}
 .sig {{ background: #fff; border: 2px solid {a["band"]}; border-radius: .06in; padding: .04in .1in; display: flex;
-  align-items: center; gap: .1in }}
+  align-items: center; justify-content: center; gap: .1in }}
 .sig .k {{ display: block; font: 700 14pt/1.1 "Segoe UI", Arial, sans-serif; color: {SLATE_DK} }}
 .sig b {{ display: block; font: 800 15pt/1.15 Rockwell, Georgia, serif; color: {INK} }}
 .sig em {{ font: 700 34pt/1 Bahnschrift, "Arial Narrow", sans-serif; font-stretch: condensed; font-style: normal; color: {EVERGREEN_DK} }}
 .bq {{ background: {SLATE}; color: #fff; border-radius: .06in; padding: .04in .1in; display: flex; align-items: center;
-  gap: .07in }}
+  justify-content: center; gap: .07in }}
 .bq b {{ font: 700 26pt/1 Bahnschrift, "Arial Narrow", sans-serif; font-stretch: condensed; color: #fff }}
 .bq span {{ font: 700 14pt/1.05 "Segoe UI", Arial, sans-serif; color: {SAND}; margin-right: .08in }}
 .sec {{ display: flex; align-items: baseline; gap: .1in; white-space: nowrap; border-bottom: 2px solid {EVERGREEN}; padding-bottom: .02in }}
@@ -630,14 +630,14 @@ table.bests {{ width: 100%; border-collapse: collapse; font: 700 14pt/1.2 "Segoe
   padding: .05in .12in; box-shadow: inset 0 1px 0 rgba(255,255,255,.3) }}
 .chip.more {{ background: {SLATE} }}
 .story {{ background: #fff; border-left: .08in solid {a["main"]}; border-radius: .06in; padding: .06in .12in }}
-.story h4 {{ font: 800 15pt/1.15 Rockwell, Georgia, serif; color: {EVERGREEN_DK} }}
+.story h4 {{ font: 800 15pt/1.15 Rockwell, Georgia, serif; color: {EVERGREEN_DK}; padding-left: .3in }}
 .story ul {{ list-style: none; margin: .04in 0 0; padding: 0 }}
 .story li {{ position: relative; font: 600 13.5pt/1.2 "Segoe UI", Arial, sans-serif; padding: .04in 0 .04in .3in;
   border-top: 1px solid {SAND} }}
 .story li:first-child {{ border-top: 0 }}
-.story li::before {{ content: ""; position: absolute; left: .05in; top: .1in; width: .12in; height: .12in;
+.story li::before {{ content: ""; position: absolute; left: .07in; top: calc(.04in + .6em - .06in); width: .12in; height: .12in;
   background: {a["main"]}; transform: rotate(45deg); box-shadow: 0 0 0 2px #fff, 0 0 0 3.5px {a["main"]} }}
-.back footer {{ flex: 0 0 auto; padding: .05in .16in .08in; font: 600 14pt/1.15 "Segoe UI", Arial, sans-serif; color: {SLATE};
+.back footer {{text-align: center;  flex: 0 0 auto; padding: .05in .16in .08in; font: 600 14pt/1.15 "Segoe UI", Arial, sans-serif; color: {SLATE};
   border-top: 2px solid {SAND} }}
 """
 
