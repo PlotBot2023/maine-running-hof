@@ -1,0 +1,43 @@
+{
+ "key": "beach to beacon",
+ "name": "Beach to Beacon 10K",
+ "race_keys": [
+  "beach to beacon"
+ ],
+ "years": "1998 to today",
+ "distance_m": 10000,
+ "method": "ways",
+ "anchor": "finish",
+ "ways": [
+  11407297,
+  1444544048,
+  1458274996,
+  1458274995,
+  1444544047,
+  11410302,
+  845831078,
+  32767465,
+  11404837,
+  11404804,
+  815870144,
+  800817608,
+  11385142
+ ],
+ "sources": [
+  {
+   "url": "https://www.beach2beacon.org/race-weekend/10k-race-info/",
+   "what": "course roads in order and the race's elevation figures"
+  },
+  {
+   "url": "https://www.beach2beacon.org/wp-content/uploads/2026/07/B2B-Course-Map-2026-640x495.png",
+   "what": "course map with the six mile markers"
+  }
+ ],
+ "official": {
+  "start_ft": 50,
+  "finish_ft": 25,
+  "high_ft": 100,
+  "low_ft": 20
+ },
+ "notes": "Bowery Beach Road (Route 77) past Crescent Beach, Old Ocean House Road, Route 77 by the town hall, Shore Road, into Fort Williams Park. The start is set 10 km before the finish on the park road by Portland Head Light; the six mile markers fall where the race map puts them."
+}

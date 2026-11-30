@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses, Maine Running Hall of Fame</title>
+<style>
+@@CSS@@
+/* ---------- the courses: Times A's parts ---------- */
+.co-page { height:100vh; display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:var(--gap); padding:var(--pad); }
+.co-top { display:grid; grid-template-columns:auto auto minmax(0,1fr); align-items:center; gap:18px; padding:10px 18px 10px 0; overflow:hidden; }
+.co-title { display:flex; align-items:center; gap:16px; }
+.co-title h1 { font:700 44px/1 var(--disp); white-space:nowrap; }
+.co-title h1 small { display:block; font:700 22px/1.2 var(--body); color:var(--ink2); margin-top:6px; }
+.co-pick { display:flex; gap:10px; }
+.co-pick .btn[aria-selected="true"], #table[aria-pressed="true"] { background:linear-gradient(180deg,#F1DFB4,#C9A765); color:#14201a; box-shadow:0 0 0 2px #0a0f10, 0 0 14px -2px #E8C77A, inset 0 1px 0 rgba(255,255,255,.6); }
+.co-stats { display:flex; gap:14px; justify-content:flex-end; align-items:center; min-width:0; overflow:hidden; }
+.co-stat { display:flex; flex-direction:column; align-items:center; gap:6px; flex:none; }
+.co-stat .who2 { font:700 22px/1 var(--body); color:var(--ink2); white-space:nowrap; }
+.co-mid { display:grid; gap:var(--gap); min-height:0; grid-template-columns:minmax(0,1fr) minmax(400px,26vw); grid-template-rows:minmax(0,1fr) minmax(0,1fr);
+  grid-template-areas:"map side" "prof side"; }
+.co-mid.tall { grid-template-columns:minmax(360px,.62fr) minmax(0,1.2fr) minmax(400px,26vw); grid-template-rows:minmax(0,1fr); grid-template-areas:"map prof side"; }
+.co-map { grid-area:map; } .co-prof { grid-area:prof; } .co-side { grid-area:side; }
+.co-box { position:relative; display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:8px; padding:14px 18px 12px; min-height:0; }
+.co-box h2 { font:700 30px/1.1 var(--disp); }
+.co-box h2 small { font:700 22px var(--body); color:var(--ink2); margin-left:10px; }
+.co-fig { position:relative; min-height:0; border-radius:14px; background:linear-gradient(180deg,#0b1012,#111819);
+  box-shadow: inset 0 3px 10px rgba(0,0,0,.75), inset 0 -1px 0 rgba(233,221,200,.08); }
+.co-fig svg { position:absolute; inset:0; width:100%; height:100%; }
+.co-read { font:600 22px/1.25 var(--body); color:var(--ink); }
+.co-side { display:grid; grid-template-rows:auto minmax(0,1fr) auto auto; gap:10px; padding:14px 16px 12px; min-height:0; position:relative; }
+.co-side h2 { font:700 30px/1.1 var(--disp); }
+.co-side h2 small { display:block; font:700 22px/1.2 var(--body); color:var(--ink2); margin-top:4px; }
+.co-rows { display:grid; gap:8px; align-content:start; min-height:0; overflow:hidden; }
+.co-row { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:12px; min-height:56px; padding:4px 12px 4px 6px; border-radius:14px;
+  background:linear-gradient(180deg,#0b1012,#111819); box-shadow: inset 0 3px 8px rgba(0,0,0,.7), inset 0 -1px 0 rgba(233,221,200,.08); }
+.co-row .disc { --disc:48px; --disc-f:22px; }
+.co-row .nm { font:700 24px/1.15 var(--disp); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.co-row .nm small { display:block; font:700 22px/1.1 var(--body); color:var(--ink2); }
+.co-row .bt { font:700 24px/1.1 var(--num); color:var(--ink); white-space:nowrap; text-align:right; }
+.co-row .bt small { display:block; font:700 22px/1.1 var(--body); color:var(--ink2); }
+.co-chk { display:grid; gap:4px; font:600 22px/1.2 var(--body); }
+.co-chk h3 { font:700 22px/1.15 var(--body); color:var(--ink2); margin:4px 0 2px; }
+.co-chk div { display:flex; flex-wrap:wrap; gap:10px; align-items:baseline; }
+.co-chk b { font:700 22px var(--num); }
+.co-chk .ok { color:#8fd1b2; } .co-chk .no { color:#E8A05A; }
+.co-twin { grid-column:1; grid-row:1 / 3; display:none; padding:14px 18px; overflow:hidden; z-index:3; min-height:0; }
+.co-mid.tall .co-twin { grid-column:1 / 3; grid-row:1; }
+.co-twin.on { display:block; }
+.co-twin .cols { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr); gap:14px; height:100%; }
+.co-twin table { width:100%; border-collapse:separate; border-spacing:0 4px; font:700 22px var(--num); align-self:start; }
+.co-twin th, .co-twin td { white-space:nowrap; }
+.co-twin th { text-align:left; color:var(--ink2); font:700 22px var(--body); padding:0 8px; }
+.co-twin td { padding:4px 8px; background:linear-gradient(180deg,#0b1012,#111819); }
+.co-note { font:600 22px/1.25 var(--body); color:var(--ink2); min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.co-note a { color:#8FD0F5; }
+@media (max-height:820px) { .co-title h1 { font-size:34px; } .co-stat .clockcap { --dh:34px; padding:4px 10px; } .co-stat .who2 { display:none; }
+  .co-box h2, .co-side h2 { font-size:26px; } .co-read { display:none; } .co-box { grid-template-rows:auto minmax(0,1fr); } }
+@media (max-width:1700px) { .co-row .bt small { display:none; } }
+@media (max-width:1760px) { .co-stat:nth-child(n+5) { display:none; } }
+@media (max-width:1620px) { .co-stat:nth-child(n+4) { display:none; } }
+@media (max-width:1500px) { .co-mid, .co-mid.tall { grid-template-columns:minmax(0,1fr) minmax(360px,30vw); }
+  .co-mid.tall { grid-template-columns:minmax(260px,.6fr) minmax(0,1fr) minmax(340px,28vw); } }
+</style></head><body>
+<div class="co-page">
+  <header class="co-top panel">
+    <div class="co-title"><div class="rail"><div class="finish" aria-hidden="true"></div></div><h1 id="name"><small>Course and hills</small></h1></div>
+    <div class="co-pick" id="pick" role="tablist" aria-label="Course"></div>
+    <div class="co-stats" id="stats"></div>
+  </header>
+  <section class="co-mid" id="mid">
+    <div class="co-map co-box panel"><span class="brk"></span>
+      <h2>The course<small id="mapsub"></small></h2>
+      <div class="co-fig" id="map" role="img"></div>
+      <div class="co-read" id="mapread"></div>
+    </div>
+    <div class="co-prof co-box panel"><span class="brk"></span>
+      <h2>Height along the course<small>feet above sea level</small></h2>
+      <div class="co-fig" id="prof" role="img"></div>
+      <div class="co-read" id="read"></div>
+    </div>
+    <div class="co-twin panel" id="twin"></div>
+    <div class="co-side panel"><span class="brk"></span>
+      <h2>Ran it most<small id="sidesub"></small></h2>
+      <div class="co-rows" id="rows"></div>
+      <div class="co-chk" id="chk"></div>
+    </div>
+  </section>
+  <nav class="bar panel" aria-label="Courses">
+    <button class="btn" id="table">Table</button>
+    <button class="btn" id="more">More runners</button>
+    <span class="co-note" id="note"></span>
+  </nav>
+</div>
+<script>
+{
+const D = @@DATA@@;
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $ = (id) => document.getElementById(id);
+@@SEG@@
+const clock = (s) => `${Math.floor(s / 3600)}:${String(Math.floor(s % 3600 / 60)).padStart(2, "0")}:${String(Math.round(s % 60)).padStart(2, "0")}`.replace(/^0:/, "");
+const MI = 1609.344, CY = "#8FD0F5", SAND = "#DDC4A5", GOLD = "#E8C77A";
+let tpage = 0, tpages = 1;
+let cur = 0, table = false, rstart = 0, rnext = 0;
+const TX = (x, y, t, o = {}) => `<text x="${x}" y="${y}" text-anchor="${o.a || "start"}" fill="${o.f || SAND}" font-size="${o.s || 22}" font-family="${o.ff || "Bahnschrift,Segoe UI"}" font-weight="${o.w || 700}">${esc(t)}</text>`;
+
+function pick() {
+  const m = /^#c(\d+)$/.exec(location.hash); if (m && D.courses[+m[1]]) cur = +m[1];
+  $("pick").innerHTML = D.courses.map((c, i) => `<button class="btn${i === cur ? " on" : ""}" role="tab" aria-selected="${i === cur}" data-i="${i}">${esc(c.short)}</button>`).join("");
+  $("pick").querySelectorAll("button").forEach(b => b.onclick = () => { rstart = 0; tpage = 0; location.hash = "c" + b.dataset.i; });
+}
+function drawMap(c) {
+  const fig = $("map"), W = fig.clientWidth, H = fig.clientHeight, pad = 34;
+  const k = Math.cos(c.line[0][0] * Math.PI / 180);
+  const xs = c.line.map(p => p[1] * k), ys = c.line.map(p => p[0]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const s = Math.min((W - 2 * pad) / (x1 - x0 || 1e-9), (H - 2 * pad) / (y1 - y0 || 1e-9));
+  const ox = (W - (x1 - x0) * s) / 2, oy = (H - (y1 - y0) * s) / 2;
+  const P = (la, lo) => [ox + (lo * k - x0) * s, H - oy - (la - y0) * s];
+  const d = "M" + c.line.map(p => P(p[0], p[1]).map(v => v.toFixed(1)).join(",")).join(" L");
+  let g = `<svg viewBox="0 0 ${W} ${H}">`;
+  for (let x = 40; x < W; x += 60) g += `<line x1="${x}" x2="${x}" y1="0" y2="${H}" stroke="rgba(143,208,245,.05)"/>`;
+  for (let y = 40; y < H; y += 60) g += `<line y1="${y}" y2="${y}" x1="0" x2="${W}" stroke="rgba(143,208,245,.05)"/>`;
+  g += `<path d="${d}" fill="none" stroke="rgba(143,208,245,.22)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>`;
+  g += `<path d="${d}" fill="none" stroke="${CY}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  /* the steepest 200 m, in amber on the line */
+  const st = c.marks.steep; if (st) g += `<path d="M${st.map(p => P(p[0], p[1]).map(v => v.toFixed(1)).join(",")).join(" L")}" fill="none" stroke="#E8A05A" stroke-width="8" stroke-linecap="round"/>`;
+  const every = c.marks.miles.length > 12 ? 5 : 1;
+  c.marks.miles.forEach((p, i) => { const m = i + 1; if (m % every) return; const [x, y] = P(p[0], p[1]);
+    g += `<circle cx="${x}" cy="${y}" r="17" fill="#141c1a" stroke="${GOLD}" stroke-width="3"/>` + TX(x, y + 7, m, { a: "middle", f: GOLD, s: m > 9 ? 18 : 20, ff: "Segoe UI", w: 800 }); });
+  const [sx, sy] = P(...c.line[0]), [fx, fy] = P(...c.line[c.line.length - 1]), [hx, hy] = P(...c.marks.high);
+  /* Start and Finish are written on the side away from the course, so they never sit on a mile marker */
+  const mid = (sx + fx) / 2, lab = (x, y, t) => { const out = x < mid ? -1 : 1, room = out < 0 ? x > 110 : x < W - 110, dir = room ? out : -out;
+    if (!room) return TX(Math.min(Math.max(x, 60), W - 60), y > 60 ? y - 26 : y + 44, t, { a: "middle", f: "#F5F1EA", ff: "Segoe UI" });
+    return TX(x + dir * 20, y + 8, t, { a: dir > 0 ? "start" : "end", f: "#F5F1EA", ff: "Segoe UI" }); };
+  g += `<path d="M${hx},${hy - 13} l11,19 h-22z" fill="${GOLD}" stroke="#0a0f10" stroke-width="2"/>`;
+  g += `<circle cx="${sx}" cy="${sy}" r="12" fill="#7BD88F" stroke="#0a0f10" stroke-width="3"/>` + lab(sx, sy, "Start");
+  g += `<circle cx="${fx}" cy="${fy}" r="12" fill="#F5F1EA" stroke="#0a0f10" stroke-width="3"/><circle cx="${fx}" cy="${fy}" r="5" fill="#0a0f10"/>` + lab(fx, fy, "Finish");
+  /* one mile, to scale, and north */
+  const mile = MI / 110540 * s;
+  g += `<line x1="16" x2="${16 + mile}" y1="24" y2="24" stroke="${SAND}" stroke-width="4" stroke-linecap="round"/>` + TX(16, 52, "1 mile");
+  g += `<path d="M${W - 30},${22} l9,24 l-9,-6 l-9,6z" fill="${SAND}"/>` + TX(W - 30, 70, "N", { a: "middle" });
+  fig.innerHTML = g + "</svg>";
+  fig.setAttribute("aria-label", `${c.name}: the course on a map, ${c.marks.miles.length} mile markers`);
+  $("mapsub").textContent = c.years || "";
+  $("mapread").innerHTML = `<span style="color:${GOLD}">&#9650;</span> highest point, ${c.high_mile ? "mile " + c.high_mile : "the start"}. <span style="color:#E8A05A">&#9644;</span> steepest 200 m, ${c.steepest_pct}% at mile ${c.steepest_mile}.`;
+}
+function drawProfile(c) {
+  const fig = $("prof"), W = fig.clientWidth, H = fig.clientHeight, L = 86, R = 20, Tp = 40, B = 46;
+  const total = c.profile[c.profile.length - 1][0], top = Math.max(...c.profile.map(p => p[1]));
+  let step = top > 300 ? 100 : top > 120 ? 50 : 25; while ((H - Tp - B) / (top * 1.12 / step) < 34) step *= 2;
+  const ymax = Math.ceil((top * 1.12) / step) * step;
+  const X = m => L + m / total * (W - L - R), Y = f => Tp + (1 - Math.max(0, f) / ymax) * (H - Tp - B);
+  let g = `<svg viewBox="0 0 ${W} ${H}"><defs><linearGradient id="ar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${CY}" stop-opacity=".45"/><stop offset="1" stop-color="${CY}" stop-opacity=".03"/></linearGradient></defs>`;
+  for (let v = 0; v <= ymax; v += step) g += `<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="rgba(233,221,200,.12)"/>` + TX(L - 10, Y(v) + 7, v + " ft", { a: "end" });
+  const nm = Math.floor(total / MI), ev = nm > 12 ? ((W - L - R) / nm < 62 ? 5 : 2) : 1, word = (W - L - R) / nm * ev >= 110;
+  g += TX(X(0), H - 12, "Start", { a: "start" });
+  for (let m = ev; m <= nm; m += ev) { g += `<line x1="${X(m * MI)}" x2="${X(m * MI)}" y1="${H - B}" y2="${H - B + 8}" stroke="${SAND}"/>` + TX(X(m * MI), H - 12, (word ? "Mile " : "") + m, { a: "middle" }); }
+  if (!word) g += TX(W - R, Tp - 14, "miles along the course →", { a: "end", ff: "Segoe UI" });
+  const pts = c.profile.map(p => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(" L");
+  g += `<path d="M${X(0)},${Y(0)} L${pts} L${X(total)},${Y(0)} Z" fill="url(#ar)"/><path d="M${pts}" fill="none" stroke="${CY}" stroke-width="4" stroke-linejoin="round"/>`;
+  const sa = c.steepest_mile * MI, seg = c.profile.filter(p => p[0] >= sa - 1 && p[0] <= sa + 201);
+  if (seg.length > 1) g += `<path d="M${seg.map(p => `${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(" L")}" fill="none" stroke="#E8A05A" stroke-width="7" stroke-linecap="round"/>`;
+  const hx = X(c.high_mile * MI), hy = Y(c.high_ft), lab = c.high_mile ? `${c.high_ft} ft at mile ${c.high_mile}` : `${c.high_ft} ft at the start`;
+  g += `<path d="M${hx},${hy - 20} l10,-16 h-20z" fill="${GOLD}" stroke="#0a0f10" stroke-width="2" transform="rotate(180 ${hx} ${hy - 28})"/>`;
+  g += TX(Math.min(Math.max(hx, L + 130), W - R - 130), Math.max(24, hy - 44), lab, { a: "middle", f: GOLD, ff: "Segoe UI" });
+  fig.innerHTML = g + "</svg>";
+  fig.setAttribute("aria-label", `${c.name}: height along the course, ${c.climb_ft} feet of climb`);
+  const net = c.finish_ft - c.start_ft;
+  $("read").textContent = `${c.climb_ft.toLocaleString()} ft of climbing and ${c.descent_ft.toLocaleString()} ft of descent. The finish is ${Math.abs(net)} ft ${net < 0 ? "below" : "above"} the start.`;
+  const tw = $("twin"); tw.classList.toggle("on", table);
+  if (table) { const per = Math.max(4, Math.floor((tw.clientHeight - 80) / 46)), cols = [];
+    for (let i = 0; i < c.miles.length; i += per) cols.push(c.miles.slice(i, i + per));
+    const fit = Math.max(1, Math.floor((tw.clientWidth - 30) / 380)); tpages = Math.ceil(cols.length / fit); if (tpage >= tpages) tpage = 0;
+    tw.innerHTML = `<div class="cols">` + cols.slice(tpage * fit, tpage * fit + fit).map(rows => `<table><thead><tr><th>Mile</th><th>Ends at, ft</th><th>Climb, ft</th><th>Drop, ft</th></tr></thead><tbody>` +
+      rows.map(r => `<tr><td>${r.mile}</td><td>${r.end_ft}</td><td>${r.climb_ft}</td><td>${r.drop_ft}</td></tr>`).join("") + `</tbody></table>`).join("") + `</div>`; }
+}
+function drawSide(c) {
+  $("sidesub").textContent = `${c.n_runners} inductees, ${c.n_finishes} finishes on record`;
+  /* the race's own figures: how many agree, then each one that does not */
+  const ok = c.checks.filter(k => k.agrees);
+  $("chk").innerHTML = c.checks.length ? `<h3>The race's own figures: <span class="ok">${ok.length} of ${c.checks.length} agree</span></h3>` +
+    (ok.length ? `<div><span class="ok">${esc(ok.map(k => k.what).join(", "))}</span></div>` : "") + c.checks.filter(k => !k.agrees).map(k =>
+    `<div><span>${esc(k.what)}</span><b>${esc(k.measured)}</b><span class="no">race says ${esc(k.race)}</span></div>`).join("") : "";
+  const box = $("rows"); box.innerHTML = "";
+  if (rstart >= c.runners.length) rstart = 0;
+  let shown = 0;
+  for (const r of c.runners.slice(rstart)) {
+    const d = document.createElement("div"); d.className = "co-row";
+    d.innerHTML = `<span class="disc">${r.n}</span><span class="nm">${esc(r.name)}<small>${r.first === r.last ? r.first : r.first + " to " + r.last}</small></span><span class="bt">${r.best ? clock(r.best) : ""}<small>${r.climb ? r.climb.toLocaleString() + " ft climbed" : ""}</small></span>`;
+    box.appendChild(d); if (box.scrollHeight > box.clientHeight + 1 && shown) { d.remove(); break; } shown++;
+  }
+  rnext = rstart + shown;
+  $("sidesub").textContent = `${c.n_runners} inductees, ${c.n_finishes} finishes. Showing ${rstart + 1} to ${rnext}`;
+  $("more").disabled = shown >= c.runners.length;
+}
+function draw() {
+  pick();
+  const c = D.courses[cur];
+  $("mid").classList.toggle("tall", c.tall);
+  $("name").innerHTML = `${esc(c.name)}<small>Course and hills</small>`;
+  const stat = (label, val, who) => `<div class="co-stat"><span class="sign">${esc(label)}</span><span class="clockcap">${seg7(val, label + " " + val)}</span>${who ? `<span class="who2">${esc(who)}</span>` : ""}</div>`;
+  $("stats").innerHTML = stat("Climb", String(c.climb_ft), "feet") + stat("Descent", String(c.descent_ft), "feet") + stat("High point", String(c.high_ft), c.high_mile ? `feet, mile ${c.high_mile}` : "feet, at the start") +
+    stat("Steepest", String(c.steepest_pct), "percent, over 200 m") + stat("Length", (c.distance_m / 1000).toFixed(1), "km as traced");
+  drawMap(c); drawProfile(c); drawSide(c);
+  $("note").innerHTML = `Course: ${esc(c.how)}. Heights: U.S. Geological Survey 3D Elevation Program. ${esc(c.notes || "")} Data as of ${esc(D.as_of)}.`;
+  $("note").title = $("note").textContent;
+}
+$("more").onclick = () => { rstart = rnext >= D.courses[cur].runners.length ? 0 : rnext; draw(); };
+/* Table opens the mile table; while more miles wait it turns the page; then it goes back to the chart */
+$("table").onclick = () => { if (table && tpage + 1 < tpages) tpage++; else { table = !table; tpage = 0; } draw();
+  $("table").setAttribute("aria-pressed", table); $("table").textContent = !table ? "Table" : tpage + 1 < tpages ? "More miles" : "Back to the chart"; };
+addEventListener("hashchange", draw);
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
+(document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(draw);
+}
+</script>
+</body></html>
