@@ -123,20 +123,6 @@ def self_check(rows: list[dict], card: dict) -> None:
             r["ok"], r["why"] = False, "far faster than the runner's usual pace"
 
 
-HIGH_GRADE = 0.92
-
-
-def confirm_high_grades(rows: list[dict]) -> None:
-    """An age grade above 92 percent is confirmed only by a second, independent source printing the same race: another
-    row from another source in the same year within a minute, or a Boston row whose sources merged (issue #6, item 3)."""
-    for r in rows:
-        if not r.get("grade") or r["grade"] <= HIGH_GRADE:
-            continue
-        twin = any(o is not r and o.get("source") != r.get("source") and o.get("year") == r.get("year")
-                   and abs(o["time_s"] - r["time_s"]) <= 60 for o in rows)
-        r["confirmed"] = bool(r.get("also")) or twin
-
-
 def summarise(rows: list[dict], km: float | None) -> dict:
     good = [r for r in rows if r["ok"]]
     times = [r["time_s"] for r in good]
@@ -153,17 +139,9 @@ def summarise(rows: list[dict], km: float | None) -> dict:
     ag = [r["ag_place"] for r in good if r["ag_place"]]
     grades = [r for r in good if r.get("grade")]
     if grades:
-        # a best near the world best for that age needs a second source (issue #6, item 3)
-        sure = [r for r in grades if r.get("confirmed", True)]
-        top = max(sure, key=lambda r: r["grade"]) if sure else None
-        if top:
-            out.update({"age_grade_best": top["grade"], "age_grade_best_year": top.get("year"), "age_grade_best_event": top.get("event")})
-        unsure = [r for r in grades if not r.get("confirmed", True) and (not top or r["grade"] > top["grade"])]
-        if unsure:
-            u = max(unsure, key=lambda r: r["grade"])
-            out.update({"age_grade_unconfirmed": u["grade"], "age_grade_unconfirmed_year": u.get("year"),
-                        "age_grade_unconfirmed_event": u.get("event")})
-        out.update({"age_grade_median": round(st.median(r["grade"] for r in grades), 4), "age_graded": len(grades)})
+        top = max(grades, key=lambda r: r["grade"])
+        out.update({"age_grade_best": top["grade"], "age_grade_best_year": top.get("year"), "age_grade_best_event": top.get("event"),
+                    "age_grade_median": round(st.median(r["grade"] for r in grades), 4), "age_graded": len(grades)})
     out.update({
         "age_group_wins": sum(1 for p in ag if p == 1), "age_group_top3": sum(1 for p in ag if p <= 3),
         "share_beaten_median": round(st.median(shares), 4) if shares else None,
@@ -198,7 +176,6 @@ def main(argv=None) -> int:
     for c in cards:
         rows = finishes_of(c)
         self_check(rows, c)
-        confirm_high_grades(rows)
         ded_mod.attach(rows, c, vol, starts)
         for r in rows:                              # every finish's race conditions, for the cards and the check list
             if r.get("cond"):
@@ -214,8 +191,7 @@ def main(argv=None) -> int:
             age = r.get("age") or ((r["year"] - born) if born and r.get("year") else None)
             if r["ok"] and r.get("grade") and age:
                 pts.append({"age": age, "year": r.get("year"), "grade": r["grade"], "event": r.get("event"),
-                            "type": race_type(r["km"]), "time_s": r["time_s"], "age_printed": bool(r.get("age")),
-                            "confirmed": r.get("confirmed", True)})
+                            "type": race_type(r["km"]), "time_s": r["time_s"], "age_printed": bool(r.get("age"))})
         if pts:
             career_all[str(c["page_id"])] = {"name": c["name"], "sex": c.get("_sex"), "born": born, "points": pts}
         by: dict[str, list] = {}

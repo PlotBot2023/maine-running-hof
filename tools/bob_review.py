@@ -126,15 +126,6 @@ def discrepancies(t: dict, card: dict) -> list[dict]:
                     "claim": clock(f["time_s"]), "detail": "Why: " + (f.get("set_aside_why") or "the pace is faster than any runner has run at that distance"),
                     "source": where + ", as printed:", "printed": (f.get("raw_line") or "").strip(), "link": link,
                     "flag": "Approve to keep it set aside, Not approve if it is right and should count."})
-    m = json.loads((DATA / "metrics.json").read_text(encoding="utf-8"))
-    me = next((p for p in m["people"] if p["page_id"] == PID), {})
-    for x in me.get("sources") or []:
-        typ, year, ev, ts, g, ok, why, where, url, line = x
-        if ok and g and g > 0.92:
-            out.append({"id": f"check-grade-{year}-{ts}", "tab": "Please check", "title": f"Unconfirmed age grade {round(g * 100)}%: {tidy(ev)}",
-                        "when": str(year or ""), "claim": clock(ts), "detail": "Near the world best for that age, and no second source prints this race yet.",
-                        "source": where + ":", "printed": line, "link": url or None,
-                        "flag": "Approve if this time is right, Not approve if the course or the time was wrong."})
     bos = [a for a in card.get("award_items") or [] if a.get("award_type") == "boston_marathon"]
     if bos:
         out.append({"id": "check-boston-count", "tab": "Please check", "title": "Bostons: the biography and the records",
