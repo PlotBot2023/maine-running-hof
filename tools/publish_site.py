@@ -12,6 +12,7 @@ keeps its history). The main branch is untouched.
 from __future__ import annotations
 
 import argparse
+import re
 import os
 import shutil
 import subprocess
@@ -52,12 +53,21 @@ def worktree() -> None:
         git("rm", "-rq", "--cached", ".", cwd=WT, check=False)
 
 
+def stamp(page: Path) -> None:
+    """Set the header's "Updated" date to the day of publishing, so the live site says how fresh it is."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_app import updated_text
+    html = page.read_text(encoding="utf-8")
+    page.write_text(re.sub(r"(<time data-upd>)[^<]*(</time>)", lambda m: m[1] + updated_text() + m[2], html), encoding="utf-8")
+
+
 def fill() -> int:
     for p in WT.iterdir():                        # start clean every time, so a page taken off the dashboard leaves the site
         if p.name == ".git":
             continue
         shutil.rmtree(p) if p.is_dir() else p.unlink()
     shutil.copytree(BUILD / "app", WT / "app", ignore=shutil.ignore_patterns("*.png", "shots"))
+    stamp(WT / "app" / "index.html")
     (WT / "variants").mkdir()
     for f in KEEP_VARIANTS:
         if (BUILD / "variants" / f).exists():

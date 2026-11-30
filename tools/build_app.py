@@ -22,6 +22,13 @@ DATA = ROOT / "data"
 APP = ROOT / "build" / "app"
 
 
+def updated_text(day=None) -> str:
+    """The header's "Updated" date in plain words (29 Nov 2026); publish_site.py stamps it again on publishing."""
+    import datetime as _dt
+    d = day or _dt.date.today()
+    return f"{d.day} {d:%b %Y}"
+
+
 def people() -> list[dict]:
     cards = json.loads((DATA / "cards.json").read_text(encoding="utf-8"))["cards"]
     out = []
@@ -38,7 +45,8 @@ def main() -> int:
     have = {v: sorted(int(f.stem) for f in (APP / f"times_{v}").glob("*.html")) for v in "ABC"}
     tpl = (ROOT / "tools" / "app_frame.html").read_text(encoding="utf-8")
     page = tpl.replace("@@PEOPLE@@", json.dumps(ppl, ensure_ascii=False).replace("<", "\\u003c")) \
-              .replace("@@HAVE@@", json.dumps(have))
+              .replace("@@HAVE@@", json.dumps(have)) \
+              .replace("@@UPDATED@@", updated_text())
     (APP / "index.html").write_text(page, encoding="utf-8")
     m = json.loads((DATA / "metrics.json").read_text(encoding="utf-8"))
     num = (ROOT / "tools" / "app_numbers.html").read_text(encoding="utf-8")
