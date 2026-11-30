@@ -66,7 +66,7 @@ def finishes_of(card: dict) -> list[dict]:
         out.append({"km": float(r["distance_km"]) if r.get("distance_km") else None, "time_s": r["time_s"], "year": r.get("year"),
                     "ok": r.get("plausible", True), "share": r.get("share_beaten"), "z": r.get("z_vs_field"), "beat": r.get("beat"),
                     "field": r.get("field"), "ag_place": r.get("age_group_place"), "age": r.get("age"), "event": r.get("event"),
-                    "source": r["source"], "result_id": r.get("result_id"),
+                    "source": r["source"], "result_id": r.get("result_id"), "url": r.get("url"), "line": r.get("sentence"),
                     **({"issue": r.get("issue"), "page": r.get("page")} if r.get("issue") else {})})
     for b in card.get("boston") or []:
         t = b.get("official_s") or b.get("net_s")
@@ -76,7 +76,8 @@ def finishes_of(card: dict) -> list[dict]:
         share = (fld - pl) / (fld - 1) if fld and pl and fld > 1 else None
         out.append({"km": BOSTON_KM, "time_s": t, "year": b.get("race_year"), "ok": True, "share": share, "z": None,
                     "beat": (fld - pl) if fld and pl else None, "field": fld, "ag_place": b.get("age_group_place"),
-                    "age": b.get("age"), "event": "Boston Marathon", "source": b.get("source"), "sex": b.get("sex")})
+                    "age": b.get("age"), "event": "Boston Marathon", "source": b.get("source"), "sex": b.get("sex"),
+                    "url": b.get("source_url"), "line": b.get("line"), "also": [a.get("source") for a in b.get("also") or []]})
     return out
 
 
@@ -211,7 +212,15 @@ def main(argv=None) -> int:
                 t = race_type(float(b["distance_km"]))
                 if t not in bio_best or b["time_s"] < bio_best[t]["time_s"]:
                     bio_best[t] = {"time_s": b["time_s"], "sentence": b.get("sentence")}
-        people.append({"page_id": c["page_id"], "name": c["name"], "sex": c["_sex"], "total": total, "by_type": types, "bio_bests": bio_best,
+        # a source on every number (issue #6, item 1): each finish behind the race-type rows, with where it was printed
+        srcs = []
+        for r in sorted(rows, key=lambda r: (r.get("year") or 0, r["time_s"])):
+            where = (f"{r['issue']}, page {r['page']}" if r.get("issue") else
+                     f"Results Project volume, {r['year']}" if r["source"] == "results volume" else (r.get("source") or ""))
+            srcs.append([race_type(r["km"]), r.get("year"), r.get("event") or "", r["time_s"], r.get("grade"), r["ok"],
+                         r.get("why") or "", where + (" (and " + ", ".join(r["also"]) + ")" if r.get("also") else ""),
+                         r.get("url") or "", (r.get("line") or "")[:120]])
+        people.append({"page_id": c["page_id"], "name": c["name"], "sex": c["_sex"], "sources": srcs, "total": total, "by_type": types, "bio_bests": bio_best,
                        "dedication": ded, "earned": earned_all[str(c["page_id"])]})
     # z of each best pace against the other inductees at the same race type (lower pace is better, so the sign is flipped)
     for t, _ in TYPES:

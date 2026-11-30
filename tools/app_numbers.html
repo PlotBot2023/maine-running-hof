@@ -56,9 +56,26 @@ td small{display:block;font:600 22px var(--sans);color:var(--ink2)}
   background:linear-gradient(180deg,#3A4E47,#1E2B26);box-shadow:0 0 0 2px #070B09,inset 0 1px 0 rgba(255,255,255,.28)}
 .cap:disabled{opacity:.4}
 .cap:focus-visible{outline:4px solid var(--hall);outline-offset:3px}
+tbody tr{cursor:pointer}tbody tr:hover td{background:linear-gradient(#16221d,#1b2a25)}tbody tr:focus-visible td{outline:3px solid var(--hall)}
+.src{position:fixed;inset:14px;z-index:5;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:12px;padding:16px 20px 14px 28px;border-radius:16px;
+  background:linear-gradient(180deg,#243530,#18241f);box-shadow:0 0 0 1px rgba(221,196,165,.3),0 20px 60px rgba(0,0,0,.7)}
+.src[hidden]{display:none}
+.src h2{margin:0;font:700 34px var(--display)}.src h2 small{font:600 22px var(--sans);color:var(--ink2);margin-left:12px}
+.srows{display:grid;gap:8px;align-content:start;min-height:0;overflow:hidden}
+.srow{display:grid;grid-template-columns:90px 130px minmax(0,1fr) 90px;gap:14px;align-items:center;padding:8px 12px;border-radius:12px;background:linear-gradient(#0E1512,#141D1A)}
+.srow b{font:700 26px var(--num);color:#FFD98A}.srow .yr{font:700 26px var(--num)}
+.srow .ev{display:grid;gap:2px;min-width:0}.srow .ev span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.srow .ev small{font-size:22px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.srow .ev a{color:#8FD0F5}
+.srow.aside{opacity:.75}.srow .tag{font-size:22px;color:#F0B49F}
+.sfoot{display:flex;gap:14px;justify-content:center;align-items:center}
 .empty{display:grid;place-items:center;height:calc(100% - 60px);text-align:center;color:var(--ink2);font-size:28px}
 @media (max-width:1300px){main{grid-template-columns:minmax(0,1fr)}.side{display:none}}
 </style></head><body>
+<section class="src" id="src" hidden role="dialog" aria-modal="true">
+  <h2 id="stitle"></h2><div class="srows" id="srows"></div>
+  <div class="sfoot"><button class="cap" id="sprev">Earlier</button><span id="spg"></span><button class="cap" id="snext">Later</button><button class="cap" id="sclose">Close</button></div>
+</section>
 <div class="app">
   <div class="top" id="top"></div>
   <main><section class="panel" id="board"></section><div class="side"><section class="panel" id="ded" style="--hue:#5FA8A0"></section><section class="panel" id="bio" style="--hue:#C9B08A"></section></div></main>
@@ -120,6 +137,8 @@ function draw(){
         tr.append(heatCell(k, "age_grade_best", r.age_grade_best));
         tr.append(heatCell(k, "age_grade_median", r.age_grade_median));
         tr.append(el("td", null, r.age_group_wins ? `${r.age_group_wins} of ${r.finishes}` : ""));
+        tr.tabIndex = 0; tr.title = "Open the races behind this row and where each was printed";
+        tr.onclick = () => openSources(p, k); tr.onkeydown = e => { if (e.key === "Enter") openSources(p, k); };
         body.append(tr); } };
     const key = el("div","key"); key.append(el("span", null, "Key:")); for (const h of HEAT){ const s = el("span","heat", h[2]); s.style.background = h[1]; key.append(s); }
     const nav = el("div","key"), a = el("button","cap","Earlier"), b = el("button","cap","Later"), lab = el("span");
@@ -145,7 +164,37 @@ function draw(){
   const g2 = el("div","bests"); for (const [k, v] of bb){ const c = el("div","best"); c.title = v.sentence || ""; c.append(el("span", null, k === "Half marathon" ? "Half" : k), el("b", null, clock(v.time_s))); g2.append(c); } Bi.append(g2);
   while (g2.children.length > 2 && Bi.scrollHeight > Bi.clientHeight + 2) g2.lastChild.remove();
 }
-addEventListener("hashchange", () => { start = 0; draw(); });
+/* a source on every number (issue #6, item 1): the races behind a row, each with where it was printed */
+let S = { list: [], at: 0, per: 6 };
+function openSources(p, type){
+  S.list = (p.sources || []).filter(x => x[0] === type); S.at = 0;
+  $("#stitle").textContent = ""; $("#stitle").append(document.createTextNode(`${p.name}, ${type}`));
+  const aside = S.list.filter(x => !x[5]).length;
+  const sm = el("small", null, `${S.list.length} ${S.list.length === 1 ? "race" : "races"}${aside ? ", " + aside + " set aside" : ""}, each with where it was printed`); $("#stitle").append(sm);
+  $("#src").hidden = false; drawSources();
+}
+function drawSources(){
+  const box = $("#srows"); box.textContent = "";
+  let n = 0;
+  for (const x of S.list.slice(S.at)){
+    const [type, year, ev, t, g, ok, why, where, url, line] = x;
+    const r = el("div", "srow" + (ok ? "" : " aside"));
+    r.append(el("span", "yr", String(year || "")), el("b", null, clock(t)));
+    const e = el("span", "ev"); e.append(el("span", null, ev || "Race"));
+    const w = el("small"); if (url && url.startsWith("https://")){ const a = el("a", null, where); a.href = url; a.target = "_blank"; a.rel = "noopener"; w.append(a); } else w.textContent = where;
+    e.append(w); if (line) e.append(el("small", null, "Printed: " + line)); if (!ok) e.append(el("small", "tag", "Set aside: " + (why || "the card's pace check")));
+    r.append(e, el("span", null, g && ok ? pct(g) : "")); box.append(r); n++;
+    if (box.scrollHeight > box.clientHeight + 1){ r.remove(); n--; break; }
+  }
+  S.per = Math.max(1, n);
+  $("#spg").textContent = `${Math.min(S.list.length, S.at + 1)} to ${Math.min(S.list.length, S.at + S.per)} of ${S.list.length}`;
+  $("#sprev").disabled = S.at === 0; $("#snext").disabled = S.at + S.per >= S.list.length;
+}
+$("#sprev").onclick = () => { S.at = Math.max(0, S.at - S.per); drawSources(); };
+$("#snext").onclick = () => { S.at += S.per; drawSources(); };
+$("#sclose").onclick = () => { $("#src").hidden = true; };
+addEventListener("keydown", e => { if (e.key === "Escape") $("#src").hidden = true; });
+addEventListener("hashchange", () => { start = 0; $("#src").hidden = true; draw(); });
 let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
 draw();
 let lastH = 0;                                                      // fit again whenever the board's own height changes
