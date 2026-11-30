@@ -25,6 +25,7 @@ Sources: OpenStreetMap (road lines, ODbL), its Overpass servers and the FOSSGIS 
     python -m mrhof.courses                    build every recipe
     python -m mrhof.courses --key "boston marathon"
     python -m mrhof.courses --summary          one line per course
+    python -m mrhof.courses --roads "Shore Road|ME 77" --bbox 43.55,-70.27,43.65,-70.19     list road pieces for a recipe
 """
 
 from __future__ import annotations
@@ -347,6 +348,20 @@ def build(r: dict) -> dict:
     return rec
 
 
+def roads(names: str, bbox: str) -> list[dict]:
+    """The OpenStreetMap road pieces with one of these names (a|b|c) or route numbers inside south,west,north,east:
+    what a recipe's "ways" list is written from. Each row: id, name, ref, metres, first and last point."""
+    q = (f'[out:json][timeout:90];(way({bbox})["highway"]["name"~"^({names})$",i];'
+         f'way({bbox})["highway"]["ref"~"^({names})$",i];);out geom;')
+    out = []
+    for e in overpass(q)["elements"]:
+        g = [(p["lat"], p["lon"]) for p in e["geometry"]]
+        t = e.get("tags", {})
+        out.append({"id": e["id"], "name": t.get("name", ""), "ref": t.get("ref", ""), "m": round(cum(g)[-1]),
+                    "from": [round(g[0][0], 5), round(g[0][1], 5)], "to": [round(g[-1][0], 5), round(g[-1][1], 5)]})
+    return sorted(out, key=lambda r: (r["name"], r["from"]))
+
+
 def summary_line(rec: dict) -> str:
     if rec.get("status") != "traced":
         return f"{rec['name']:<38} not found"
@@ -359,7 +374,13 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--key", action="append")
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--roads", help='road names or route numbers, a|b|c; needs --bbox')
+    ap.add_argument("--bbox", help="south,west,north,east")
     a = ap.parse_args(argv)
+    if a.roads:
+        for r in roads(a.roads, a.bbox):
+            print(r["id"], r["name"] or "-", r["ref"] or "-", f'{r["m"]} m', r["from"], "->", r["to"])
+        return 0
     if a.summary:
         for f in sorted(OUT.glob("*.json")):
             print(summary_line(json.loads(f.read_text(encoding="utf-8"))))
