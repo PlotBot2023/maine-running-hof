@@ -434,6 +434,28 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
 .pname { font-size:var(--pn); line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; }
 .prow2 { align-self:center; padding:0 4px; }
 .mat { justify-content:center; justify-self:center; max-width:100%; }
+/* ---------- soft accents to break up the green (the owner, 2026-11-29: "break up the green with some accents and
+   details", "soft"): each plate wears a whisper of its own race's logo colour, the panels a gentle tint each ---------- */
+.plate.rc::after { content:""; position:absolute; left:18px; right:18px; top:9px; height:3px; border-radius:2px; pointer-events:none;
+  background:linear-gradient(90deg, transparent, color-mix(in srgb, var(--rc) 70%, transparent) 18%, color-mix(in srgb, var(--rc) 70%, transparent) 82%, transparent); }
+.plate.rc { background-image:
+    radial-gradient(300px 150px at 100% 0%, color-mix(in srgb, var(--rc) 18%, transparent), transparent 70%),
+    radial-gradient(circle at 16px 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) 26px, #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at 16px calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    radial-gradient(circle at calc(100% - 16px) calc(100% - 16px), #070a0b 0 4px, #9aa3ab 4px 6px, rgba(0,0,0,.5) 6px 7px, transparent 7.5px),
+    repeating-linear-gradient(90deg, #DDC4A5 0 30px, transparent 30px 52px),
+    linear-gradient(180deg, #2a3237 0 9px, transparent 9px),
+    linear-gradient(180deg, rgba(233,221,200,.07), transparent 30%),
+    linear-gradient(160deg, #233330 0%, #1b2624 50%, #1a2329 100%);
+  background-size: auto, auto, auto, auto, auto, 100% 5px, auto, auto, auto; background-repeat: no-repeat;
+  background-position: 0 0, 0 0, 0 0, 0 0, 0 0, 0 2px, 0 0, 0 0, 0 0;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px color-mix(in srgb, var(--rc) 22%, transparent), 0 14px 28px rgba(0,0,0,.5); }
+.portrait { background-image: radial-gradient(420px 220px at 0% 0%, rgba(74,120,145,.20), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.crests { box-shadow: inset 0 1px 0 rgba(255,255,255,.10), inset 0 0 0 1px rgba(74,120,145,.30), 0 18px 36px rgba(0,0,0,.48); }
+.bests { background-image: radial-gradient(600px 140px at 50% 0%, rgba(221,196,165,.10), transparent 70%), linear-gradient(180deg, #212b28 0%, #1a2321 60%, #182124 100%); }
+.story { background-image: radial-gradient(380px 200px at 100% 100%, rgba(200,135,74,.10), transparent 70%), linear-gradient(180deg, #1f2b28 0%, #18221f 55%, #172024 100%); }
+.bar { background-image: linear-gradient(90deg, rgba(74,120,145,.10), transparent 30%, transparent 70%, rgba(221,196,165,.08)), linear-gradient(180deg, #1f2b28, #172024); }
 
 /* ---------- the Boston board: Times A's parts in a board of their own ---------- */
 .bm-page { height:100vh; display:grid; grid-template-rows:auto minmax(0,1fr) auto auto; gap:var(--gap); padding:var(--pad); }
@@ -472,8 +494,16 @@ a.ph:focus-visible { outline:4px solid var(--sand); outline-offset:-8px; }
 @media (max-height:820px) { .bm-grid { --ph:204px; } .bm-grid .plate { padding:16px 16px 10px; }
   .bm-chart { grid-template-rows:auto minmax(0,1fr); padding:10px 16px 8px; } .bm-chart .bm-key { display:none; }
   .bm-stat .clockcap { --dh:34px; padding:4px 10px; } .bm-stat .sign { font-size:22px; padding:3px 10px 4px; } .bm-stat .who2 { display:none; } .bm-top { padding:4px 14px 4px 0; } .bm-title h1 { font-size:34px; } .bm-stat .clockcap { --dh:40px; } }
+@media (max-height:660px) { .bm-grid { --ph:186px; } .bm-grid .plate { padding:10px 14px 8px; row-gap:2px; } .bm-row { min-height:48px; padding-top:2px; padding-bottom:2px; } .bm-rows { gap:4px; } }
 .bm-grid .plate { --pn:28px; grid-template-rows: calc(1.2 * var(--pn) + 4px) minmax(0,1fr) auto; row-gap:6px; }
-.bm-grid .mat { justify-content:center; justify-self:center; max-width:100%; flex-wrap:wrap; }
+.bm-grid .mat { justify-content:center; justify-self:center; max-width:100%; flex-wrap:nowrap; overflow:hidden; }
+.bm-grid .mat.tight .wx.sky b { display:none; }
+.bm-grid .mat.tight .wx.sky { padding:0 10px; }
+.bm-grid .mat.tighter .hp, .bm-grid .mat.tighter .wx { font-size:20px; padding-left:10px; padding-right:10px; }
+.wx.sky b { font:inherit; }
+.bm-grid .prow1 { display:flex; gap:12px; align-items:baseline; }
+.bm-grid .prow1 .pname { flex:1 1 auto; min-width:0; }
+.bm-grid .hrs { flex:none; font:700 22px/1 var(--num); color:var(--ink2); white-space:nowrap; }
 .bm-grid .pname { font-size:var(--pn); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; display:block; line-height:1.2; }
 .bm-grid .prow1 { align-items:center; padding:0 22px; }
 .wx { color:var(--ink); background:linear-gradient(180deg,#3d6078,#2C4A5E 60%,#243f50); display:inline-flex; align-items:center; gap:8px;
@@ -609,19 +639,28 @@ const hhmm = h => { if (h == null) return ""; let H = Math.floor(h), M = Math.ro
 function wxPills(c) {
   if (!c) return `<span class="ap">Weather not measured</span>`;
   const hot = c.feels_max >= 80, cold = c.feels_min != null && c.feels_min <= 25, wet = (c.rain_during || 0) >= 0.05 || /rain|drizzle|shower|thunder/.test(c.sky || "");
+  /* the sky as a small drawing with its word; on a narrow plate the word gives way and the drawing stays (the owner's
+     picture, 2026-11-30: the chips wrapped to a second row and were cut off) */
+  const sky = c.sky || "fair", W = 'fill="none" stroke="#F5F1EA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"';
+  const cloud = `<path ${W} d="M8 19a5 5 0 0 1 .6-10 7 7 0 0 1 13.4 2 4.2 4.2 0 0 1-.6 8z"/>`;
+  const ico = /snow|sleet/.test(sky) ? cloud + `<path ${W} d="M10 23v.1M15 24v.1M20 23v.1"/>` :
+    /rain|drizzle|shower|thunder/.test(sky) ? cloud + `<path ${W} d="M10 22l-1 3M15 22l-1 3M20 22l-1 3"/>` :
+    /overcast|cloud|fog|mist/.test(sky) ? cloud :
+    `<circle ${W} cx="14" cy="14" r="5"/><path ${W} d="M14 3v2.5M14 22.5V25M3 14h2.5M22.5 14H25M6.2 6.2l1.8 1.8M20 20l1.8 1.8M6.2 21.8L8 20M20 8l1.8-1.8"/>`;
+  const words = `${esc(sky)}${(c.rain_during || 0) >= 0.01 ? ", " + c.rain_during.toFixed(2) + " in" : ""}`;
   return `<span class="wx${hot || cold ? " hard" : ""}">${Math.round(c.temp_start)}° to ${Math.round(c.temp_finish)}°F</span>` +
-    `<span class="wx${wet ? " hard" : ""}">${esc(c.sky || "fair")}${(c.rain_during || 0) >= 0.01 ? ", " + c.rain_during.toFixed(2) + " in" : ""}</span>`;
+    `<span class="wx sky${wet ? " hard" : ""}" title="${words}"><svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true">${ico}</svg><b>${words}</b></span>`;
 }
 function plate(f, i) {
   const h = heatOf(f.share);
   const heat = h ? `<span class="hp" style="--h:${h}">beat ${(f.field - f.place).toLocaleString()} of ${f.field.toLocaleString()}</span>` : "";
   const top = st._by === "name" ? esc(f.name) : (f.age ? `Age ${f.age}` : "Boston Marathon");
-  const hours = f.cond ? `Ran ${hhmm(f.cond.start_h)} to ${hhmm(f.cond.finish_h)}` : "Hopkinton to Boston";
+  const hours = f.cond ? `${hhmm(f.cond.start_h)} to ${hhmm(f.cond.finish_h)}` : "to Boston";
   const note = `${f.name}, Boston ${f.year}, ${f.time}. Source: ${f.src || ""}${f.also ? " (and " + f.also + " more)" : ""}.` +
     (f.cond ? ` Ran ${hhmm(f.cond.start_h)} to ${hhmm(f.cond.finish_h)}; start: ${f.cond.start_how}.` : "");
   return `<article class="plate" title="${esc(note)}" style="--i:${i}">
-    <div class="prow1"><h3 class="pname">${top}</h3></div>
-    <div class="prow2"><span class="disc">${f.year}</span><div class="where"><span class="sign">26.2 miles</span><span class="town">${hours}</span></div>
+    <div class="prow1"><h3 class="pname">${top}</h3>${f.cond ? `<span class="hrs">ran ${hours}</span>` : ""}</div>
+    <div class="prow2"><span class="disc">${f.year}</span><div class="where"></div>
       <span class="clockcap">${seg7(f.time, "Time " + spoken(f.time))}</span></div>
     <div class="mat">${heat}${wxPills(f.cond)}</div></article>`;
 }
@@ -633,6 +672,9 @@ function plates() {
   const pages = Math.max(1, Math.ceil(c.list.length / st.per)); st.page = Math.min(st.page, pages - 1);
   const items = c.list.slice(st.page * st.per, st.page * st.per + st.per);
   g.innerHTML = items.map(plate).join("");
+  /* one row of chips on every plate: the sky's word gives way first, then the type steps down a size */
+  g.querySelectorAll(".mat").forEach(m => { if (m.scrollWidth > m.clientWidth + 1) m.classList.add("tight");
+    if (m.scrollWidth > m.clientWidth + 1) m.classList.add("tighter"); });
   g.style.display = st.table ? "none" : "grid";
   $("pageof").textContent = `Page ${st.page + 1} of ${pages}`;
   $("prev").disabled = st.page === 0; $("next").disabled = st.page >= pages - 1;
@@ -641,8 +683,10 @@ function plates() {
     items.map(f => `<tr><td>${f.year}</td><td>${esc(f.name)}</td><td>${f.time}</td><td>${f.field ? `beat ${(f.field - f.place).toLocaleString()} of ${f.field.toLocaleString()}` : "place not printed"}</td>` +
       `<td>${f.cond ? `${Math.round(f.cond.temp_start)} to ${Math.round(f.cond.temp_finish)}°F, ${esc(f.cond.sky || "fair")}` : "not measured"}</td><td>${esc((f.src || "").slice(0, 40))}</td></tr>`).join("") + `</tbody></table>`;
 }
-function drawAll() { chart(); lead(); plates();
-  $("note").textContent = D.likely ? `${D.likely} more finishes are likely but not yet confirmed, on the family check list.` : ""; }
+/* the note and the plates first: they set the height left for the chart and the list, which then fit whole rows */
+function drawAll() {
+  $("note").textContent = D.likely ? `${D.likely} more finishes are likely but not yet confirmed, on the family check list.` : "";
+  plates(); chart(); lead(); }
 $("c-all").onclick = () => { st.boom = false; $("c-all").setAttribute("aria-pressed", true); $("c-boom").setAttribute("aria-pressed", false); chart(); };
 $("c-boom").onclick = () => { st.boom = true; $("c-boom").setAttribute("aria-pressed", true); $("c-all").setAttribute("aria-pressed", false); chart(); };
 $("prev").onclick = () => { st.page--; plates(); }; $("next").onclick = () => { st.page++; plates(); };
