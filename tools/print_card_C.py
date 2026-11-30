@@ -508,12 +508,12 @@ body {{ font-family: "Segoe UI", Arial, sans-serif; font-weight: 600; color: {IN
 .tab {{ position: absolute; left: 0; top: .18in; z-index: 2; background: {EVERGREEN_DK}; color: #fff;
   font: 800 14pt/1.1 Rockwell, Georgia, serif; letter-spacing: .02em; padding: .07in .16in .07in .14in;
   border-radius: 0 .2in .2in 0; box-shadow: 0 2px 0 {SAND_LT}, 0 6px 12px rgba(0,0,0,.45) }}
-.medal {{ position: absolute; right: .14in; top: .1in; z-index: 2; width: 1.12in; height: 1.12in; border-radius: 50%;
+.medal {{ position: absolute; right: .14in; top: .1in; z-index: 2; width: 1.26in; height: 1.26in; border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.28), transparent 55%), {a["medal"]};
-  border: 4px solid {SAND}; box-shadow: 0 0 0 2px {INK}, 0 8px 16px rgba(0,0,0,.5);
+  border: 4px solid {SAND}; box-shadow: 0 0 0 2px {INK}, inset 0 0 0 5px rgba(255,255,255,.16), inset 0 0 0 6.5px rgba(0,0,0,.25), 0 8px 16px rgba(0,0,0,.5);
   display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff }}
-.medal span {{ font: 800 14pt/1 "Segoe UI", Arial, sans-serif }}
-.medal b {{ font: 800 27pt/1 Rockwell, Georgia, serif; margin-top: 2px }}
+.medal span {{ font: 800 13pt/1 "Segoe UI", Arial, sans-serif; letter-spacing: .02em }}
+.medal b {{ font: 800 24pt/1 Rockwell, Georgia, serif; margin-top: 3px }}
 .emblem {{ position: absolute; right: .12in; bottom: .1in; z-index: 2; display: flex; flex-direction: column; align-items: center;
   filter: drop-shadow(0 6px 8px rgba(0,0,0,.6)) }}
 .emblem b {{ margin-top: -.05in; font: 800 14pt/1 Rockwell, Georgia, serif; color: {INK}; background: {SAND_LT};
