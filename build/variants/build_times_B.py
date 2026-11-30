@@ -152,16 +152,21 @@ def _inner(poly, c, k):
 
 
 
+from badge_marks import MARKS  # noqa: E402
+
 GLYPHS = {
     # a Maine white pine: the founder planted the Hall
     "pine": '<path d="M50 18 L64 40 H57 L69 58 H60 L73 76 H54 V88 H46 V76 H27 L40 58 H31 L43 40 H36 Z"/>',
-    # the Olympic torch: a flame over a tapered handle
-    "torch": '<path d="M50 14 C60 26 64 34 58 44 C64 40 64 34 63 30 C70 40 68 52 56 56 H44 C33 52 31 40 40 30 '
-             'C40 36 42 40 45 42 C41 32 44 24 50 14 Z"/><path d="M38 59 H62 L56 66 L53 92 H47 L44 66 Z"/>',
+    # the Olympic torch, the chair and the foundry pour: shared with every badge style (badge_marks.py)
+    "torch": MARKS["torch"],
     # the chair's gavel
     "gavel": '<g transform="rotate(-38 50 50)"><rect x="30" y="26" width="40" height="18" rx="4"/>'
              '<rect x="24" y="22" width="8" height="26" rx="2"/><rect x="68" y="22" width="8" height="26" rx="2"/>'
              '<rect x="46" y="44" width="8" height="40" rx="3"/></g><rect x="22" y="84" width="40" height="8" rx="3"/>',
+    # the chair: a high-backed armchair with buttoned upholstery (the owner, 2026-11-29: "pic one should be a chair")
+    "chair": MARKS["chair"],
+    # the founder: a crucible tipped to pour into a mould that casts a star ("foundry cast that makes something")
+    "foundry": MARKS["foundry"],
     # a five-point star: a national title
     "star": '<path d="M50.0 14.0 L60.0 40.2 L88.0 41.6 L66.2 59.3 L73.5 86.4 L50.0 71.0 L26.5 86.4 L33.8 59.3 '
             'L12.0 41.6 L40.0 40.2Z"/>',
@@ -233,10 +238,10 @@ def crest_svg(shape: str, hue: str, glyph: str, tier: str) -> str:
 
 
 BADGE_LOOK = {   # name: (shape, hue, glyph, tier, the word under the crest)
-    "Founder": ("shield", "#E3B655", "pine", "strong", "Founder"),
+    "Founder": ("shield", "#E3B655", "foundry", "strong", "Founder"),
     "Olympic Torchbearer": ("gem", "#F0C766", "torch", "elite", "Torchbearer"),
     "Olympian": ("gem", "#F0C766", "rings", "elite", "Olympian"),
-    "Chair": ("hex", "#D99A5B", "gavel", "good", "Chair"),
+    "Chair": ("hex", "#D99A5B", "chair", "good", "Chair"),
     "Board": ("hex", "#6FA9C9", "key", "good", "Board"),
     "National Champion": ("shield", "#7FC8E8", "star", "strong", "National champion"),
     "New England Champion": ("hex", "#7FC8E8", "light", "good", "New England champion"),
@@ -244,7 +249,7 @@ BADGE_LOOK = {   # name: (shape, hue, glyph, tier, the word under the crest)
     "All-American": ("shield", "#9DB8F0", "star", "good", "All-American"),
     "Record Setter": ("gem", "#F2A3C4", "bolt", "strong", "Record setter"),
     "Course Record": ("hex", "#F2A3C4", "watch", "good", "Course record"),
-    "Hall of Famer": ("shield", "#D8C3A0", "hall", "good", "Hall of Famer"),
+    "Another Hall of Fame": ("shield", "#D8C3A0", "hall", "good", "Another Hall of Fame"),
 }
 DEFAULT_LOOK = ("hex", "#D8C3A0", "star", "good", None)
 
@@ -1432,6 +1437,9 @@ function drawNotes(){
   ul.style.removeProperty("--ntf");
   if (pages === 1){ let f = parseFloat(getComputedStyle(ul.firstChild).fontSize);
     while (f < 40){ ul.style.setProperty("--ntf", (f + 2) + "px"); if (ul.scrollHeight > ul.clientHeight + 1){ ul.style.setProperty("--ntf", f + "px"); break; } f += 2; } }
+  /* a line taller than the box on its own (a page always keeps its first line) steps the type down until it fits, never under 20 px */
+  for (let f = parseFloat(getComputedStyle(ul.firstChild).fontSize); ul.scrollHeight > ul.clientHeight + 1 && f > 20;){
+    f -= 2; ul.style.setProperty("--ntf", f + "px"); }
   pager($("#nPager"), nPage, pages, p => { nPage = p; drawNotes(); }, "lines");
 }
 function start(){

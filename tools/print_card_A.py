@@ -157,7 +157,7 @@ GLYPH = {
 }
 LOOK = {  # badge or runner type -> (shape, glyph)
     "Founder": ("shield", "foundry"), "Olympic Torchbearer": ("gem", "torch"), "Chair": ("hex", "chair"),
-    "Olympian": ("gem", "rings"), "Hall of Famer": ("shield", "hall"), "National Champion": ("shield", "trophy"),
+    "Olympian": ("gem", "rings"), "Another Hall of Fame": ("shield", "hall"), "National Champion": ("shield", "trophy"),
     "New England Champion": ("hex", "trophy"), "State Champion": ("gem", "trophy"), "All-American": ("shield", "star"),
     "Record Setter": ("gem", "arrow"), "Course Record": ("hex", "watch"), "Board": ("hex", "people"),
     "Trailblazer": ("round", "pine"), "Trials Qualifier": ("round", "medal"), "Champion": ("round", "trophy"),
@@ -570,7 +570,7 @@ def build_html(pid: int) -> tuple[str, dict]:
     emb = emblem(card)
     badges = list(card.get("badges") or [])
     if not badges and not emb and card.get("class_year"):
-        badges = [{"name": "Hall of Famer", "hue": "gold", "why": f"inducted {card['class_year']}"}]
+        badges = [{"name": "Another Hall of Fame", "hue": "gold", "why": f"inducted {card['class_year']}"}]
     nums = key_numbers(card, met)
     bests = bio_bests(card)
     town = hometown(card)

@@ -17,7 +17,7 @@ from mrhof.paths import DATA
 
 VERSION = "cards-2026-11-29.1"
 BADGE_ORDER = ["Founder", "Chair", "Board", "Olympian", "Record Setter", "National Champion", "All-American", "New England Champion",
-               "State Champion", "Course Record", "Hall of Famer"]
+               "State Champion", "Course Record", "Another Hall of Fame"]
 
 
 def load_json(p: Path, default):
@@ -71,7 +71,7 @@ def badges_for(p: dict, roles: list[dict], awards: set[str]) -> list[dict]:
     if "course_record" in awards:
         b.append({"name": "Course Record", "hue": "orange", "why": "a course record"})
     if "other_hall_of_fame" in awards:
-        b.append({"name": "Hall of Famer", "hue": "violet", "why": "inducted into another hall of fame too"})
+        b.append({"name": "Another Hall of Fame", "hue": "violet", "why": "inducted into another hall of fame too"})
     b.sort(key=lambda x: BADGE_ORDER.index(x["name"]))
     return b
 

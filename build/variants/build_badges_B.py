@@ -22,14 +22,14 @@ P, S, K = "#F5F1EA", "#DDC4A5", "#0E1512"   # parchment ink, drift sand, deep in
 # honours: the Hall's own blue enamel with a gold, silver or bronze rim by tier; gold ones hang as medals
 HONOURS = {
     "Olympian": ("gold", "laurel"),
-    "Founder": ("gold", "keystone"),
+    "Founder": ("gold", "foundry"),
     "Olympic Torchbearer": ("gold", "torch"),
     "National Champion": ("gold", "star"),
     "All-American": ("silver", "shield"),
     "New England Champion": ("silver", "compass"),
     "Record Setter": ("silver", "stopwatch"),
-    "Hall of Famer": ("silver", "hall"),
-    "Chair": ("silver", "gavel"),
+    "Another Hall of Fame": ("silver", "hall"),
+    "Chair": ("silver", "chair"),
     "State Champion": ("bronze", "maine"),
     "Course Record": ("bronze", "road"),
     "Board": ("bronze", "table"),
@@ -46,6 +46,7 @@ STYLES = {
     "Speed": ("#9C3D54", "shoe"),
     "Endurance": ("#26435A", "mountain"),
     "Ironwill": ("#A4552F", "anchor"),
+    "All-Weather": ("#5E8FB0", "cloud"), "Hill Climber": ("#6E8B5A", "mountain"),
     "Hometown Hero": ("#2E7090", "lighthouse"),
     "Keeper of the Story": ("#6B4A33", "quill"),
     "Community Builder": ("#4A7891", "bridge"),
@@ -106,7 +107,13 @@ def maine_glyph():
     return poly(" ".join(pts), P, f' stroke="{K}" stroke-width="1" stroke-linejoin="round"')
 
 
+from badge_marks import mark  # noqa: E402
+
 GLYPHS = {
+    # the owner, 2026-11-29: a chair, a proper torch, a foundry pour for Founder (shared drawings, badge_marks.py)
+    "chair": mark("chair", P, 48),
+    "foundry": mark("foundry", P, 48),
+    "torch": mark("torch", P, 48),
     "laurel": laurel(),
     "keystone": line("M8 45V26A16 16 0 0 1 40 26V45", P, 7)
     + poly("18,3 30,3 28,15 20,15", S, f' stroke="{K}" stroke-width="1.4"') + line("M3 45H45", S, 3.5),
@@ -171,6 +178,8 @@ GLYPHS = {
                      for r, c, w in ((21, P, 4.2), (15, S, 3), (9.5, P, 3), (4.5, S, 3)))
     + line("M24 24L44 14", K, 2),
 }
+GLYPHS["torch"] = mark("torch", P, 48)   # the shared torch replaces the old one above
+GLYPHS["cloud"] = mark("cloud", P, 48)
 
 MARKS: dict[str, dict] = {}
 for _n, (_tier, _glyph) in HONOURS.items():
@@ -244,7 +253,7 @@ def padded(box):
 def legend_rows():
     """The four medal tiers: one word each, and what they mean for the hover note."""
     rows = []
-    for tier, word, sample in (("gold", "Gold", "h:National Champion"), ("silver", "Silver", "h:Hall of Famer"),
+    for tier, word, sample in (("gold", "Gold", "h:National Champion"), ("silver", "Silver", "h:Another Hall of Fame"),
                                ("bronze", "Bronze", "h:State Champion"), ("pewter", "Pewter", "s:Trailblazer")):
         names = [n for n, (t, _g) in HONOURS.items() if t == tier] if tier != "pewter" else list(STYLES)
         if tier == "gold":

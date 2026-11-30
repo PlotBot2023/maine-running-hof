@@ -34,7 +34,7 @@ HEAT_WORDS = ["In the pack", "In the pack", "In the pack", "Near the middle", "M
 # a finish whose field is not printed (and every Boston finish) wears a plain ocean chip, outside the heat
 NEUTRAL = "#A9C6D6"
 # the rarest badge leads; the first three are drawn as crests, the rest are paged
-BADGE_RANK = ["Olympic Torchbearer", "Founder", "Olympian", "Hall of Famer", "National Champion", "Chair",
+BADGE_RANK = ["Olympic Torchbearer", "Founder", "Olympian", "Another Hall of Fame", "National Champion", "Chair",
               "All-American", "New England Champion", "State Champion", "Record Setter", "Course Record", "Board"]
 
 

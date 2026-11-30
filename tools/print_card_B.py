@@ -41,7 +41,7 @@ OUT = ROOT / "build" / "print" / "B"
 HALL_BLUE, SAND = "#2384BD", "#DDC4A5"
 WANT = ["Mile", "5K", "10K", "Half marathon", "Marathon"]
 TYPE_ORDER = ["Olympian", "Trials Qualifier", "Record Setter", "Champion", "Trailblazer"]
-BADGE_RANK = ["Olympic Torchbearer", "Founder", "Olympian", "Hall of Famer", "National Champion", "Chair",
+BADGE_RANK = ["Olympic Torchbearer", "Founder", "Olympian", "Another Hall of Fame", "National Champion", "Chair",
               "All-American", "New England Champion", "State Champion", "Record Setter", "Course Record", "Board"]
 EVIDENCE_WORDS = {"founder": "Founder", "race_director": "Race director", "coach": "Coach", "olympian": "Olympian"}
 
