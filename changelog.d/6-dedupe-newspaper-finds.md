@@ -1,0 +1,1 @@
+- Newspaper finds: a Boston story that carries over to the next page counts once, with the second page kept as a source (the 1987 Bangor Daily News find for Bruce Bickford, pages 35 and 36).
