@@ -267,6 +267,38 @@ def looks_like_boston_list(lines: list[tuple[int, int, str]]) -> bool:
     return bool(re.search(r"(?i)boston", text)) and len(TIME.findall(text)) >= 12
 
 
+def find_key(r: dict) -> tuple:
+    """One find is one runner's time in one paper on one day. A story that carries over to the next page (the 1987
+    Bangor Daily News, pages 35 and 36: the owner, 2026-11-30, "Deduplicate") is the same find, not two."""
+    return (r["inductee_id"], r["paper"], r["date"], r["time"])
+
+
+def add_find(found: list[dict], rec: dict) -> bool:
+    """Adds a find, or keeps a second page of the same find under the first as also_pages (page, link, line): no
+    source is thrown away. True when the find is new."""
+    for r in found:
+        if find_key(r) == find_key(rec):
+            if rec["page"] != r["page"] and rec["page"] not in {a["page"] for a in r.get("also_pages", [])}:
+                r.setdefault("also_pages", []).append({"page": rec["page"], "url": rec["url"], "line": rec["line"]})
+            return False
+    found.append(rec)
+    return True
+
+
+def dedupe(found: list[dict]) -> list[dict]:
+    out: list[dict] = []
+    for r in found:
+        extra = r.pop("also_pages", [])
+        if add_find(out, r):
+            out[-1]["also_pages"] = extra
+            if not extra:
+                del out[-1]["also_pages"]
+        else:
+            for a in extra:
+                add_find(out, {**r, **a})
+    return out
+
+
 def name_patterns():
     from mrhof.magazines import name_patterns as np_
     ind = json.loads((DATA / "inductees.json").read_text(encoding="utf-8"))
@@ -296,8 +328,7 @@ def main(argv=None) -> int:
     sess = requests.Session()
     sess.headers.update(UA)
     found_f = DATA / "boston_news.json"
-    found = json.loads(found_f.read_text(encoding="utf-8")) if found_f.exists() else []
-    seen = {(x["inductee_id"], x["paper"], x["date"], x["page"], x["time"]) for x in found}
+    found = dedupe(json.loads(found_f.read_text(encoding="utf-8"))) if found_f.exists() else []
     for year in years_arg(a.years):
         race = dt.date.fromisoformat(windows[str(year)]["race_day"])
         for key in a.papers.split(","):
@@ -329,10 +360,7 @@ def main(argv=None) -> int:
                             rec = {"inductee_id": pid, "inductee": names[pid], "paper": name, "date": day.isoformat(), "race_year": year,
                                    "page": p["n"], "url": page_url(iss, p["pid"]), "time": f"{t.group(1)}:{t.group(2)}:{t.group(3)}",
                                    "line": text, "x": x, "y": y}
-                            k2 = (pid, name, day.isoformat(), p["n"], rec["time"])
-                            if k2 not in seen:
-                                seen.add(k2)
-                                found.append(rec)
+                            if add_find(found, rec):
                                 log(f"    FOUND {names[pid]} {rec['time']} | {text}")
                     found_f.write_text(json.dumps(found, ensure_ascii=False, indent=0), encoding="utf-8")
     log(f"done: {len(found)} finds")
